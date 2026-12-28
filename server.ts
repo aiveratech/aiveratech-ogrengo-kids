@@ -4283,7 +4283,7 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
       action: 'parental.consent_code_requested',
       targetType: 'user',
       targetId: auth.userId,
-      details: { parentEmail },
+      details: { deliveryProvider: IS_PROD ? 'resend' : 'development_preview' },
       req,
     });
   }
