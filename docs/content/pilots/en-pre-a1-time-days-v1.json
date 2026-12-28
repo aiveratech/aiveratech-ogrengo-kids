@@ -1,0 +1,548 @@
+{
+  "content_id": "en-pre-a1-time-days-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "time-days",
+  "status": "draft",
+  "title": {
+    "en": "Days and Times of Day",
+    "tr": "Haftanın Günleri ve Günün Zamanları"
+  },
+  "summary": {
+    "tr": "Haftanın yedi gününü ve sabah, öğleden sonra, akşam ifadelerini takvim ve kurgusal sahnelerle tanıma."
+  },
+  "learning_objectives": [
+    {
+      "code": "TD-01",
+      "statement_tr": "Haftanın yedi gün adından en az altısını görsel veya işitsel destekle tanır.",
+      "evidence": "En az 6/7 doğru."
+    },
+    {
+      "code": "TD-02",
+      "statement_tr": "Sabah, öğleden sonra ve akşam ifadelerini uygun görsel bağlamla eşleştirir.",
+      "evidence": "Üç ifadeden en az ikisini doğru eşleştirir."
+    },
+    {
+      "code": "TD-03",
+      "statement_tr": "Hedef gün veya zaman ifadesini kısa bir İngilizce örnekte tanır ya da kullanmayı dener.",
+      "evidence": "Dört kısa maddeden en az üçünü doğru tamamlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "Monday",
+      "translation_tr": "Pazartesi",
+      "example_en": "It is Monday.",
+      "example_tr": "Bugün Pazartesi."
+    },
+    {
+      "term": "Tuesday",
+      "translation_tr": "Salı",
+      "example_en": "It is Tuesday.",
+      "example_tr": "Bugün Salı."
+    },
+    {
+      "term": "Wednesday",
+      "translation_tr": "Çarşamba",
+      "example_en": "It is Wednesday.",
+      "example_tr": "Bugün Çarşamba."
+    },
+    {
+      "term": "Thursday",
+      "translation_tr": "Perşembe",
+      "example_en": "It is Thursday.",
+      "example_tr": "Bugün Perşembe."
+    },
+    {
+      "term": "Friday",
+      "translation_tr": "Cuma",
+      "example_en": "It is Friday.",
+      "example_tr": "Bugün Cuma."
+    },
+    {
+      "term": "Saturday",
+      "translation_tr": "Cumartesi",
+      "example_en": "It is Saturday.",
+      "example_tr": "Bugün Cumartesi."
+    },
+    {
+      "term": "Sunday",
+      "translation_tr": "Pazar",
+      "example_en": "It is Sunday.",
+      "example_tr": "Bugün Pazar."
+    },
+    {
+      "term": "morning",
+      "translation_tr": "sabah",
+      "example_en": "Good morning!",
+      "example_tr": "Günaydın!"
+    },
+    {
+      "term": "afternoon",
+      "translation_tr": "öğleden sonra",
+      "example_en": "Good afternoon!",
+      "example_tr": "İyi günler!"
+    },
+    {
+      "term": "evening",
+      "translation_tr": "akşam",
+      "example_en": "Good evening!",
+      "example_tr": "İyi akşamlar!"
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Takvimi fark et",
+      "instruction_tr": "Kurgusal bir haftalık takvimde gün adlarını incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Günleri öğren",
+      "instruction_tr": "Yedi gün adını İngilizce ve Türkçe karşılıklarıyla tanı."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Gün adlarını dinleyip doğru seçeneği bul.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Zamanı eşleştir",
+      "instruction_tr": "Sabah, öğleden sonra ve akşam ifadelerini sade sahnelerle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri kullan",
+      "instruction_tr": "“It is Monday.” ve “Good morning!” örneklerini tanı."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrenmeyi kontrol et",
+      "instruction_tr": "Gün sırası, anlam, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "activities": [
+    {
+      "id": "TD-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“Monday” hangi gündür?",
+      "prompt_en": "Which day is “Monday”?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Pazartesi",
+        "Salı",
+        "Cuma"
+      ],
+      "answer_key": "Pazartesi"
+    },
+    {
+      "id": "TD-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“Friday” hangi gündür?",
+      "prompt_en": "Which day is “Friday”?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Pazar",
+        "Cuma",
+        "Çarşamba"
+      ],
+      "answer_key": "Cuma"
+    },
+    {
+      "id": "TD-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Günleri Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match the days with their Turkish meanings.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "Monday",
+          "Pazartesi"
+        ],
+        [
+          "Tuesday",
+          "Salı"
+        ],
+        [
+          "Sunday",
+          "Pazar"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TD-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Pazartesi etiketli takvim karesini seç.",
+      "prompt_en": "Choose the calendar square labelled Monday.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "asset_required": "calendar_monday",
+      "asset_alt_text_tr": "Hedef gün veya zaman dilimini yazılı etiketle de belirten sade takvim çizimi.",
+      "answer_key": "calendar_monday"
+    },
+    {
+      "id": "TD-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun günü seç.",
+      "prompt_en": "Listen and choose the day you hear.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "audio_text_en": "Tuesday.",
+      "audio_status": "recording_required",
+      "answer_key": "Tuesday"
+    },
+    {
+      "id": "TD-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“Saturday” hangi gündür?",
+      "prompt_en": "Which day is “Saturday”?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Cumartesi",
+        "Pazartesi",
+        "Perşembe"
+      ],
+      "answer_key": "Cumartesi"
+    },
+    {
+      "id": "TD-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Sabah, öğleden sonra ve akşam ifadelerini eşleştir.",
+      "prompt_en": "Match morning, afternoon and evening.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "morning",
+          "sabah"
+        ],
+        [
+          "afternoon",
+          "öğleden sonra"
+        ],
+        [
+          "evening",
+          "akşam"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TD-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Akşam sahnesini gösteren görseli seç.",
+      "prompt_en": "Choose the illustration showing evening.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "asset_required": "time_evening",
+      "asset_alt_text_tr": "Hedef gün veya zaman dilimini yazılı etiketle de belirten sade takvim çizimi.",
+      "answer_key": "time_evening"
+    },
+    {
+      "id": "TD-Q09",
+      "band": "age_6_8",
+      "type": "pronunciation",
+      "prompt_tr": "“Wednesday” kelimesini dinle ve söylemeyi dene.",
+      "prompt_en": "Listen and try saying “Wednesday”.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "audio_text_en": "Wednesday.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Hedef ifadeyi anlaşılır biçimde kullanmayı dener; kişisel program veya rutin bilgisi istenmez."
+    },
+    {
+      "id": "TD-Q10",
+      "band": "age_6_8",
+      "type": "multiple_choice",
+      "prompt_tr": "“Good morning!” hangi zaman diliminde söylenir?",
+      "prompt_en": "When do we say “Good morning”?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Sabah",
+        "Akşam",
+        "Gece"
+      ],
+      "answer_key": "Sabah"
+    },
+    {
+      "id": "TD-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: It / is / Monday.",
+      "prompt_en": "Put the words in order: It / is / Monday.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "words_to_order": [
+        "It",
+        "is",
+        "Monday."
+      ],
+      "answer_key": [
+        "It",
+        "is",
+        "Monday."
+      ]
+    },
+    {
+      "id": "TD-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“Good ____!” (sabah)",
+      "prompt_en": "“Good ____!” (morning)",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "answer_key": "morning"
+    },
+    {
+      "id": "TD-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Haftanın günlerini sıralarıyla eşleştir.",
+      "prompt_en": "Match the days with their positions in the week.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "Monday",
+          "haftanın 1. günü"
+        ],
+        [
+          "Wednesday",
+          "haftanın 3. günü"
+        ],
+        [
+          "Friday",
+          "haftanın 5. günü"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TD-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Oku: “It is Sunday. It is evening.” Hangi gün yazıyor?",
+      "prompt_en": "Read: “It is Sunday. It is evening.” Which day is named?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "options": [
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "answer_key": "Sunday"
+    },
+    {
+      "id": "TD-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“Thursday” hangi gündür?",
+      "prompt_en": "Which day is “Thursday”?",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "options": [
+        "Salı",
+        "Perşembe",
+        "Cumartesi"
+      ],
+      "answer_key": "Perşembe"
+    },
+    {
+      "id": "TD-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“Good afternoon!” ifadesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “Good afternoon!”",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "options": [
+        "İyi günler!",
+        "Günaydın!",
+        "İyi geceler!"
+      ],
+      "answer_key": "İyi günler!"
+    },
+    {
+      "id": "TD-Q17",
+      "band": "age_9_12",
+      "type": "fill_blank",
+      "prompt_tr": "“It is ____.” (Cuma / Friday)",
+      "prompt_en": "“It is ____.” (Friday)",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "options": [
+        "Friday",
+        "Monday",
+        "Sunday"
+      ],
+      "answer_key": "Friday"
+    },
+    {
+      "id": "TD-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal bir takvim için iki İngilizce gün etiketi yaz.",
+      "prompt_en": "Write two English day labels for a fictional calendar.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "Hedef ifadeyi anlaşılır biçimde kullanmayı dener; kişisel program veya rutin bilgisi istenmez."
+    },
+    {
+      "id": "TD-Q19",
+      "band": "age_13_17",
+      "type": "speaking",
+      "prompt_tr": "Bir gün adını ve bir zaman ifadesini İngilizce söylemeyi dene.",
+      "prompt_en": "Try saying one day name and one time-of-day expression in English.",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "Hedef ifadeyi anlaşılır biçimde kullanmayı dener; kişisel program veya rutin bilgisi istenmez."
+    },
+    {
+      "id": "TD-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: Good / evening!",
+      "prompt_en": "Put the words in order: Good / evening!",
+      "explanation_tr": "Gün ve zaman ifadesini takvim görseli ve örnekle kontrol et.",
+      "explanation_en": "Check the day or time expression using the calendar visual and example.",
+      "difficulty": 1,
+      "words_to_order": [
+        "Good",
+        "evening!"
+      ],
+      "answer_key": [
+        "Good",
+        "evening!"
+      ]
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük takvim kareleri, üç günlük mini seçimler ve resimli zaman dilimleri.",
+      "avoid_tr": "Haftanın tamamını ezberlemeyi veya kişisel rutin anlatmayı zorunlu tutmak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Gün kartlarını sıraya koyma ve kısa selamlaşma ifadeleri.",
+      "avoid_tr": "Gerçek okul programı veya aile takvimi istemek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kurgusal haftalık takvimden gün ve zaman bilgisi bulma.",
+      "avoid_tr": "Gerçek konum, etkinlik saati veya kişisel program bilgisi istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal karakterler için kısa gün etiketleri ve zaman ifadeleri yazma.",
+      "avoid_tr": "Öğrencinin gerçek günlük planını paylaşmasını istemek."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Takvim ve kısa diyaloglar üzerinden gün ve zaman ifadelerini tekrar etme.",
+      "avoid_tr": "Kişisel çalışma veya yaşam programı bilgisi istemek."
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Today, tomorrow, yesterday, at + saat ve “What day is it?” soru-cevap kalıpları A1 uzantısıdır; Pre-A1 hedeflerinden ayrı tutulur.",
+    "patterns": [
+      {
+        "en": "What day is it?",
+        "tr": "Bugün günlerden ne?"
+      },
+      {
+        "en": "Today is Monday.",
+        "tr": "Bugün Pazartesi."
+      },
+      {
+        "en": "Tomorrow is Tuesday.",
+        "tr": "Yarın Salı."
+      },
+      {
+        "en": "It is eight o’clock.",
+        "tr": "Saat sekiz."
+      }
+    ],
+    "note_tr": "Zamanı sıralama ve saat söyleme becerileri bu ünitenin Pre-A1 ölçütlerine dahil değildir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Yedi gün adından en az altısını tanıma",
+      "Üç zaman dilimi ifadesinden en az ikisini eşleştirme",
+      "Dört kısa ifade maddesinden en az üçünü doğru tamamlama"
+    ],
+    "retry_guidance_tr": "Gün adları farklı takvim düzenleri ve sesli tekrarlarla yeniden sunulur; gerçek program veya rutin paylaşımı istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Günler yalnızca renkle kodlanmaz; yazılı etiket ve sıralama ipucu bulunur.",
+      "Takvim haftasının başlangıç günü kültürel bağlama göre değişebileceğinden sıralama etkinliklerinde kullanılan düzen açıkça belirtilir.",
+      "Sesli yönergeler yazılı metinle desteklenir.",
+      "Gerçek takvim, konum, okul programı veya kişisel rutin bilgisi istenmez."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
