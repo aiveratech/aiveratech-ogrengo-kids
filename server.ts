@@ -635,6 +635,40 @@ const app = express();
 app.set('trust proxy', 1);
 app.disable('x-powered-by');
 
+// Explicit CORS allowlist for the Capacitor Android WebView.
+// Same-origin web requests do not require CORS; never use wildcard origins here.
+const CORS_ALLOWED_ORIGINS = new Set([
+  'https://localhost',
+  ...(process.env.CORS_ALLOWED_ORIGINS || '')
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean),
+]);
+
+app.use((req: Request, res: Response, next: NextFunction) => {
+  const origin = req.headers.origin;
+  const isAllowedOrigin = Boolean(origin && CORS_ALLOWED_ORIGINS.has(origin));
+
+  if (isAllowedOrigin && origin) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type, apikey, x-client-info');
+    res.setHeader('Access-Control-Max-Age', '600');
+  }
+
+  if (req.method === 'OPTIONS') {
+    if (!isAllowedOrigin) {
+      res.status(403).end();
+      return;
+    }
+    res.status(204).end();
+    return;
+  }
+
+  next();
+});
+
 // Raw body parser MUST be mounted before express.json() for Stripe webhook HMAC verification.
 app.post(
   '/api/billing/stripe-webhook',
