@@ -1,0 +1,607 @@
+{
+  "content_id": "en-pre-a1-home-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "home",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "At Home",
+    "tr": "Evimiz"
+  },
+  "summary": {
+    "tr": "Öğrenci ev ve odalarla ilgili temel İngilizce sözcükleri tanır; basit ev eşyalarını ve konum ifadelerini örnek bağlamlarda fark eder."
+  },
+  "learning_objectives": [
+    {
+      "code": "HOM-PREA1-01",
+      "statement_tr": "En az sekiz temel ev, oda ve eşya sözcüğünü görsel veya bağlam desteğiyle tanır.",
+      "evidence": "10 sözcükten en az 8'ini doğru anlam veya görselle eşleştirir."
+    },
+    {
+      "code": "HOM-PREA1-02",
+      "statement_tr": "Temel ev bölümlerini ve ev eşyalarını örneklerle eşleştirir.",
+      "evidence": "En az dört oda-eşya veya nesne-anlam eşleştirmesini doğru yapar."
+    },
+    {
+      "code": "HOM-PREA1-03",
+      "statement_tr": "Ev ve eşya konulu kısa ifadelerin temel anlamını kavrar.",
+      "evidence": "Dört kısa ifade veya yönergeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "home",
+      "translation_tr": "ev",
+      "ipa": "/hoʊm/",
+      "pronunciation_hint_tr": "houm",
+      "example_en": "This is my home.",
+      "example_tr": "Burası benim evim."
+    },
+    {
+      "term": "house",
+      "translation_tr": "ev",
+      "ipa": "/haʊs/",
+      "pronunciation_hint_tr": "haus",
+      "example_en": "The house is small.",
+      "example_tr": "Ev küçük."
+    },
+    {
+      "term": "room",
+      "translation_tr": "oda",
+      "ipa": "/ruːm/",
+      "pronunciation_hint_tr": "ruum",
+      "example_en": "This is my room.",
+      "example_tr": "Burası benim odam."
+    },
+    {
+      "term": "kitchen",
+      "translation_tr": "mutfak",
+      "ipa": "/ˈkɪtʃ.ən/",
+      "pronunciation_hint_tr": "kiçın",
+      "example_en": "The kitchen is clean.",
+      "example_tr": "Mutfak temiz."
+    },
+    {
+      "term": "bedroom",
+      "translation_tr": "yatak odası",
+      "ipa": "/ˈbed.ruːm/",
+      "pronunciation_hint_tr": "bedruum",
+      "example_en": "The bedroom has a bed.",
+      "example_tr": "Yatak odasında bir yatak var."
+    },
+    {
+      "term": "bathroom",
+      "translation_tr": "banyo",
+      "ipa": "/ˈbæθ.ruːm/",
+      "pronunciation_hint_tr": "bethruum",
+      "example_en": "The bathroom has a sink.",
+      "example_tr": "Banyoda bir lavabo var."
+    },
+    {
+      "term": "door",
+      "translation_tr": "kapı",
+      "ipa": "/dɔːr/",
+      "pronunciation_hint_tr": "door",
+      "example_en": "Open the door.",
+      "example_tr": "Kapıyı aç."
+    },
+    {
+      "term": "window",
+      "translation_tr": "pencere",
+      "ipa": "/ˈwɪn.doʊ/",
+      "pronunciation_hint_tr": "windou",
+      "example_en": "The window is open.",
+      "example_tr": "Pencere açık."
+    },
+    {
+      "term": "table",
+      "translation_tr": "masa",
+      "ipa": "/ˈteɪ.bəl/",
+      "pronunciation_hint_tr": "teybıl",
+      "example_en": "The book is on the table.",
+      "example_tr": "Kitap masanın üzerinde."
+    },
+    {
+      "term": "chair",
+      "translation_tr": "sandalye",
+      "ipa": "/tʃer/",
+      "pronunciation_hint_tr": "çer",
+      "example_en": "The chair is blue.",
+      "example_tr": "Sandalye mavi."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Ev ortamını keşfet",
+      "instruction_tr": "Farklı ev ve oda çizimlerini incele; nesneleri fark et.",
+      "learner_action_tr": "Ev bölümlerini ve temel eşyaları görsellerde tanır."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri öğren",
+      "instruction_tr": "İngilizce sözcüğü Türkçe anlamı ve örnek cümlesiyle incele.",
+      "learner_action_tr": "Ev konulu sözcükleri anlamlarıyla ilişkilendirir."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinleyerek duyduğun oda veya eşya sözcüğünü seç.",
+      "learner_action_tr": "Duyduğu sözcüğü doğru anlamla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Oda ve eşyaları ilişkilendir",
+      "instruction_tr": "Eşyaları yaygın olarak bulundukları odalarla örnekler üzerinden eşleştir.",
+      "learner_action_tr": "Ev içindeki temel nesne ve oda ilişkilerini fark eder."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri anla",
+      "instruction_tr": "“The door is open.” gibi kısa cümleleri oku, dinle veya tamamla.",
+      "learner_action_tr": "Ev ve eşya sözcüklerini basit cümlelerde tanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, eşleştirme, okuma ve kısa ifade etkinliklerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı etkinlik türlerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade oda/eşya çizimleri, az seçenekli tanıma ve yetişkin eşliğinde sözcük tekrarı.",
+      "avoid_tr": "Çocuğun kendi evini veya odasını göstermesini istemek."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kurgusal ev planları, eşya-oda eşleştirmeleri ve kısa yönerge oyunları.",
+      "avoid_tr": "Her evin aynı odalara veya eşyalara sahip olduğunu varsaymak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa karakter metinleri, oda betimlemeleri ve temel konum ifadeleri.",
+      "avoid_tr": "Gerçek adres, ev fotoğrafı veya aile yaşam koşullarını sormak."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal mekân betimlemeleri, kısa okuma ve günlük yaşam senaryoları.",
+      "avoid_tr": "Ev büyüklüğü, mülkiyet veya ekonomik koşullar üzerinden kıyaslama."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük yaşam ve yön tarifine hazırlık sağlayan basit ev/oda senaryoları.",
+      "avoid_tr": "Gerçek adres, güvenlik düzeni veya özel yaşam ayrıntısı istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "HOM-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“home” ne demektir?",
+      "prompt_en": "What does “home” mean?",
+      "options": [
+        "Ev",
+        "Okul",
+        "Park"
+      ],
+      "answer_key": "Ev",
+      "explanation_tr": "Home, ev veya yuva anlamında kullanılır.",
+      "explanation_en": "Home is the place where someone lives.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“kitchen” hangi anlama gelir?",
+      "prompt_en": "What does “kitchen” mean?",
+      "options": [
+        "Mutfak",
+        "Yatak odası",
+        "Banyo"
+      ],
+      "answer_key": "Mutfak",
+      "explanation_tr": "Kitchen, mutfak demektir.",
+      "explanation_en": "A kitchen is a room where food is prepared.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_translation_match",
+      "prompt_tr": "Oda sözcüklerini Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the room words with their Turkish meanings.",
+      "pairs": [
+        {
+          "left": "bedroom",
+          "right": "yatak odası"
+        },
+        {
+          "left": "bathroom",
+          "right": "banyo"
+        },
+        {
+          "left": "kitchen",
+          "right": "mutfak"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her oda sözcüğünü doğru anlamıyla eşleştir.",
+      "explanation_en": "Match each room with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Bir kapıyı gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a door.",
+      "asset_required": "home_door_illustration",
+      "asset_alt_text_tr": "Door etiketiyle belirtilmiş sade bir kapı çizimi.",
+      "answer_key": "home_door_illustration",
+      "explanation_tr": "Door, kapı demektir.",
+      "explanation_en": "A door is an entrance or exit.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun ev bölümü sözcüğünü seç.",
+      "prompt_en": "Listen and choose the home word you hear.",
+      "audio_text_en": "Bedroom.",
+      "audio_status": "recording_required",
+      "options": [
+        "bedroom",
+        "kitchen",
+        "window"
+      ],
+      "answer_key": "bedroom",
+      "explanation_tr": "Bedroom, yatak odası demektir.",
+      "explanation_en": "You heard the word bedroom.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“window” ne demektir?",
+      "prompt_en": "What does “window” mean?",
+      "options": [
+        "Pencere",
+        "Kapı",
+        "Masa"
+      ],
+      "answer_key": "Pencere",
+      "explanation_tr": "Window, pencere demektir.",
+      "explanation_en": "A window lets light into a room.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "object_translation_match",
+      "prompt_tr": "Ev eşyalarını Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the home objects with their Turkish meanings.",
+      "pairs": [
+        {
+          "left": "table",
+          "right": "masa"
+        },
+        {
+          "left": "chair",
+          "right": "sandalye"
+        },
+        {
+          "left": "door",
+          "right": "kapı"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Nesneleri doğru Türkçe karşılıklarıyla eşleştir.",
+      "explanation_en": "Match each object with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Bir pencereyi gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a window.",
+      "asset_required": "home_window_illustration",
+      "asset_alt_text_tr": "Window etiketi bulunan sade pencere çizimi.",
+      "answer_key": "home_window_illustration",
+      "explanation_tr": "Window, pencere demektir.",
+      "explanation_en": "A window is an opening in a wall.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "listen_repeat",
+      "prompt_tr": "“Home” sözcüğünü dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen and try to say “home”.",
+      "audio_text_en": "Home.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci home sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir ve anlaşılabilir çaba desteklenir.",
+      "explanation_tr": "Sözcüğü yavaşça tekrar edebilirsin.",
+      "explanation_en": "Try saying the word slowly.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "find_the_object",
+      "prompt_tr": "Resimdeki sandalyeyi bul.",
+      "prompt_en": "Find the chair in the picture.",
+      "asset_required": "home_chair_illustration",
+      "asset_alt_text_tr": "Chair etiketiyle işaretlenmiş tek sandalye çizimi.",
+      "answer_key": "home_chair_illustration",
+      "explanation_tr": "Chair, sandalye demektir.",
+      "explanation_en": "A chair is something people sit on.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “The / door / is / open.”",
+      "prompt_en": "Put the words in order: “The / door / is / open.”",
+      "words_to_order": [
+        "The",
+        "door",
+        "is",
+        "open."
+      ],
+      "answer_key": [
+        "The",
+        "door",
+        "is",
+        "open."
+      ],
+      "explanation_tr": "Doğru cümle: “The door is open.”",
+      "explanation_en": "The correct sentence is “The door is open.”",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "home_vocabulary_context",
+      "prompt_tr": "“I sit on a ____.” cümlesini tamamla.",
+      "prompt_en": "Complete: “I sit on a ____.”",
+      "options": [
+        "chair",
+        "window",
+        "kitchen"
+      ],
+      "answer_key": "chair",
+      "explanation_tr": "Chair, üzerine oturulan sandalyedir.",
+      "explanation_en": "A chair is something you sit on.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "room_object_match",
+      "prompt_tr": "Eşyaları yaygın olarak bulundukları odalarla eşleştir.",
+      "prompt_en": "Match the objects with rooms where they are commonly found.",
+      "pairs": [
+        {
+          "left": "bed",
+          "right": "bedroom"
+        },
+        {
+          "left": "cooker",
+          "right": "kitchen"
+        },
+        {
+          "left": "shower",
+          "right": "bathroom"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Bunlar yaygın örneklerdir; evlerin düzeni farklı olabilir.",
+      "explanation_en": "These are common examples; homes can be different.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "short_reading_comprehension",
+      "prompt_tr": "Metni oku: “This is Lee's home. The table is in the kitchen. The chair is near the window.” Sandalye nerededir?",
+      "prompt_en": "Read: “This is Lee's home. The table is in the kitchen. The chair is near the window.” Where is the chair?",
+      "reading_passage": "This is Lee's home. The table is in the kitchen. The chair is near the window.",
+      "options": [
+        "Near the window",
+        "In the bathroom",
+        "In the bedroom"
+      ],
+      "answer_key": "Near the window",
+      "explanation_tr": "Metinde sandalyenin pencerenin yakınında olduğu söylenir.",
+      "explanation_en": "The text says the chair is near the window.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“bathroom” hangi yerdir?",
+      "prompt_en": "Which room is a bathroom?",
+      "options": [
+        "Banyo",
+        "Mutfak",
+        "Yatak odası"
+      ],
+      "answer_key": "Banyo",
+      "explanation_tr": "Bathroom, banyo demektir.",
+      "explanation_en": "A bathroom is a room with washing facilities.",
+      "difficulty": 1
+    },
+    {
+      "id": "HOM-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "meaning_in_context",
+      "prompt_tr": "“The book is on the table.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The book is on the table.”",
+      "options": [
+        "Kitap masanın üzerinde.",
+        "Kitap sandalyenin altında.",
+        "Kitap pencerede."
+      ],
+      "answer_key": "Kitap masanın üzerinde.",
+      "explanation_tr": "On the table, masanın üzerinde demektir.",
+      "explanation_en": "The sentence tells us where the book is.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "contextual_vocabulary",
+      "prompt_tr": "“You can look outside through a ____.” cümlesini tamamla.",
+      "prompt_en": "Complete: “You can look outside through a ____.”",
+      "options": [
+        "window",
+        "chair",
+        "table"
+      ],
+      "answer_key": "window",
+      "explanation_tr": "Dışarıyı pencereden görebilirsin.",
+      "explanation_en": "You can look outside through a window.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "fictional_home_description",
+      "prompt_tr": "Kurgusal bir ev hakkında iki kısa İngilizce cümle yaz; en az iki ünite sözcüğü kullan.",
+      "prompt_en": "Write two short English sentences about a fictional home. Use at least two unit words.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki ünite sözcüğünü uygun kullanır; kendi evini anlatması veya fotoğraf paylaşması istenmez.",
+      "explanation_tr": "Kurgusal bir ev seçerek pratik yapabilirsin.",
+      "explanation_en": "You can practise by describing an imaginary home.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "fictional_room_description",
+      "prompt_tr": "Kurgusal bir evdeki bir odayı tanıt ve içinde bulunan iki nesneyi söyle.",
+      "prompt_en": "Describe one room in a fictional home and name two objects in it.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Bir oda sözcüğünü ve iki nesne sözcüğünü anlaşılır biçimde kullanır; gerçek adres veya ev bilgisi paylaşması beklenmez.",
+      "explanation_tr": "Kısa ve anlaşılır ifadeler yeterlidir.",
+      "explanation_en": "Short and clear expressions are enough.",
+      "difficulty": 2
+    },
+    {
+      "id": "HOM-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “This / is / my / home.”",
+      "prompt_en": "Put the words in order: “This / is / my / home.”",
+      "words_to_order": [
+        "This",
+        "is",
+        "my",
+        "home."
+      ],
+      "answer_key": [
+        "This",
+        "is",
+        "my",
+        "home."
+      ],
+      "explanation_tr": "Doğru cümle: “This is my home.”",
+      "explanation_en": "The correct sentence is “This is my home.”",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Ev ve odalar hakkında basit soru sorma/yanıtlama; temel konum ifadeleriyle nesnelerin yerini kısa cümlelerde belirtme.",
+    "patterns": [
+      {
+        "en": "Where is the table?",
+        "tr": "Masa nerede?"
+      },
+      {
+        "en": "It is in the kitchen.",
+        "tr": "Mutfakta."
+      },
+      {
+        "en": "The chair is near the window.",
+        "tr": "Sandalye pencerenin yakınında."
+      },
+      {
+        "en": "There is a bed in the bedroom.",
+        "tr": "Yatak odasında bir yatak var."
+      }
+    ],
+    "note_tr": "Konum soruları ve there is/are yapısının üretimi A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 ev ve oda sözcüğünden en az sekizini doğru tanıma",
+      "En az dört oda-eşya veya nesne-anlam eşleştirmesini doğru yapma",
+      "En az üç kısa ev/ eşya ifadesini anlama"
+    ],
+    "retry_guidance_tr": "Yanlış yanıtta sözcük, anlam ve kurgusal görsel örneği birlikte sunulur. Yeni denemede farklı çizimler kullanılır; öğrenciden adres veya özel yaşam bilgisi istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Nesneler yalnızca renkle değil, şekil ve metin etiketiyle de ayırt edilir.",
+      "Görseller farklı ev türlerini ve yaşam koşullarını yargılamadan temsil eder.",
+      "Öğrenciden ev fotoğrafı, adres veya güvenlik düzeni paylaşması istenmez.",
+      "Oda-eşya eşleştirmeleri yaygın örnekler olarak sunulur; tüm evlerin aynı olduğu varsayılmaz.",
+      "Metin ve ses birlikte sunulur; sesli yönergeler tekrar edilebilir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference. Home vocabulary is original thematic content, not claimed verbatim CEFR descriptors.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
