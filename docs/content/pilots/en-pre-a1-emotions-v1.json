@@ -1,0 +1,549 @@
+{
+  "content_id": "en-pre-a1-emotions-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "emotions",
+  "status": "draft",
+  "title": {
+    "en": "Emotions",
+    "tr": "Duygular"
+  },
+  "summary": {
+    "tr": "Kurgusal karakterler ve güvenli hikâye bağlamları üzerinden temel duygu sözcüklerini tanıma ve kısa ifadeleri anlama."
+  },
+  "learning_objectives": [
+    {
+      "code": "EM-01",
+      "statement_tr": "10 duygu sözcüğünden en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "EM-02",
+      "statement_tr": "Temel duygu sözcüklerini kurgusal karakter çizimleriyle eşleştirir.",
+      "evidence": "En az dört eşleştirmeyi doğru yapar."
+    },
+    {
+      "code": "EM-03",
+      "statement_tr": "Duygu bildiren kısa İngilizce cümlelerin temel anlamını anlar.",
+      "evidence": "Dört ifadeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "happy",
+      "translation_tr": "mutlu",
+      "example_en": "The cat is happy.",
+      "example_tr": "Kedi mutlu."
+    },
+    {
+      "term": "sad",
+      "translation_tr": "üzgün",
+      "example_en": "The bear is sad.",
+      "example_tr": "Ayı üzgün."
+    },
+    {
+      "term": "angry",
+      "translation_tr": "kızgın",
+      "example_en": "The dragon is angry.",
+      "example_tr": "Ejderha kızgın."
+    },
+    {
+      "term": "scared",
+      "translation_tr": "korkmuş",
+      "example_en": "The mouse is scared.",
+      "example_tr": "Fare korkmuş."
+    },
+    {
+      "term": "tired",
+      "translation_tr": "yorgun",
+      "example_en": "The robot is tired.",
+      "example_tr": "Robot yorgun."
+    },
+    {
+      "term": "excited",
+      "translation_tr": "heyecanlı",
+      "example_en": "The puppy is excited.",
+      "example_tr": "Yavru köpek heyecanlı."
+    },
+    {
+      "term": "calm",
+      "translation_tr": "sakin",
+      "example_en": "The turtle is calm.",
+      "example_tr": "Kaplumbağa sakin."
+    },
+    {
+      "term": "surprised",
+      "translation_tr": "şaşırmış",
+      "example_en": "The bird is surprised.",
+      "example_tr": "Kuş şaşırmış."
+    },
+    {
+      "term": "worried",
+      "translation_tr": "endişeli",
+      "example_en": "The fox is worried.",
+      "example_tr": "Tilki endişeli."
+    },
+    {
+      "term": "proud",
+      "translation_tr": "gururlu",
+      "example_en": "The lion is proud.",
+      "example_tr": "Aslan gururlu."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Duyguları fark et",
+      "instruction_tr": "Kurgusal karakterlerin farklı yüz ifadelerini incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri öğren",
+      "instruction_tr": "İngilizce duygu sözcüklerini Türkçe anlamları ve örnekleriyle tanı."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun duygu sözcüğünü seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "Sözcükleri kurgusal karakter çizimleri ve hikâye sahneleriyle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Cümleleri anla",
+      "instruction_tr": "“The cat is happy.” gibi kısa cümleleri yorumla."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini kontrol et",
+      "instruction_tr": "Sözcük, dinleme, eşleştirme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Sade yüz ifadeleri, kısa ses kayıtları ve iki seçenekli görsel tanıma.",
+      "avoid_tr": "Çocuğun kendi duygusunu açıklamasını veya belirli bir yüz ifadesini taklit etmesini zorunlu tutmak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kurgusal karakter kartları, temel eşleştirme ve kısa cümleler.",
+      "avoid_tr": "Duyguları iyi-kötü diye etiketlemek veya her durumda tek doğru tepki varmış gibi sunmak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa hikâyelerde karakterlerin duygu sözcüklerini bağlamdan çıkarma.",
+      "avoid_tr": "Gerçek yaşam travmaları veya korkutucu görseller kullanmak."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal hikâye karakterleri üzerinden kısa yazılı betimleme.",
+      "avoid_tr": "Kişisel ruh sağlığı değerlendirmesi veya özel deneyim paylaşımı istemek."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Kurgusal diyalog ve hikâye bağlamlarında temel duygu ifadeleri.",
+      "avoid_tr": "Kişisel veya klinik duygu değerlendirmesi yapmak."
+    }
+  ],
+  "activities": [
+    {
+      "id": "EM-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“happy” ne demektir?",
+      "prompt_en": "What does “happy” mean?",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "options": [
+        "Mutlu",
+        "Yorgun",
+        "Şaşırmış"
+      ],
+      "answer_key": "Mutlu"
+    },
+    {
+      "id": "EM-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“tired” ne demektir?",
+      "prompt_en": "What does “tired” mean?",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "options": [
+        "Yorgun",
+        "Gururlu",
+        "Sakin"
+      ],
+      "answer_key": "Yorgun"
+    },
+    {
+      "id": "EM-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Duygu sözcüklerini Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the emotion words with their Turkish meanings.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "sad",
+          "üzgün"
+        ],
+        [
+          "angry",
+          "kızgın"
+        ],
+        [
+          "calm",
+          "sakin"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "EM-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Mutlu kurgusal karakterin çizimini seç.",
+      "prompt_en": "Choose the illustration of the happy fictional character.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "asset_required": "emotions_happy_character",
+      "asset_alt_text_tr": "Mutlu ifadeli kurgusal bir hayvan karakterin sade çizimi.",
+      "answer_key": "emotions_happy_character"
+    },
+    {
+      "id": "EM-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun duygu sözcüğünü seç.",
+      "prompt_en": "Listen and choose the emotion word you hear.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "audio_text_en": "Surprised.",
+      "audio_status": "recording_required",
+      "options": [
+        "surprised",
+        "worried",
+        "proud"
+      ],
+      "answer_key": "surprised"
+    },
+    {
+      "id": "EM-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“calm” ne demektir?",
+      "prompt_en": "What does “calm” mean?",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "options": [
+        "Sakin",
+        "Korkmuş",
+        "Heyecanlı"
+      ],
+      "answer_key": "Sakin"
+    },
+    {
+      "id": "EM-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Duygu sözcüklerini anlamlarıyla eşleştir.",
+      "prompt_en": "Match the emotion words with their meanings.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "excited",
+          "heyecanlı"
+        ],
+        [
+          "scared",
+          "korkmuş"
+        ],
+        [
+          "proud",
+          "gururlu"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "EM-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Şaşırmış karakterin çizimini seç.",
+      "prompt_en": "Choose the illustration of the surprised character.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "asset_required": "emotions_surprised_character",
+      "asset_alt_text_tr": "Şaşırmış ifadeli kurgusal bir karakterin sade çizimi.",
+      "answer_key": "emotions_surprised_character"
+    },
+    {
+      "id": "EM-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“Happy” sözcüğünü dinle ve tekrar et.",
+      "prompt_en": "Listen and repeat “happy”.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "audio_text_en": "Happy.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci sözcüğü söylemeyi dener; aksan taklidi zorunlu değildir."
+    },
+    {
+      "id": "EM-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "prompt_tr": "Üzgün kurgusal karakteri bul.",
+      "prompt_en": "Find the sad fictional character.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "asset_required": "emotions_sad_character",
+      "asset_alt_text_tr": "Üzgün ifadeli kurgusal karakterin sade çizimi.",
+      "answer_key": "emotions_sad_character"
+    },
+    {
+      "id": "EM-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / cat / is / happy.",
+      "prompt_en": "Put the words in order: The / cat / is / happy.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "cat",
+        "is",
+        "happy."
+      ],
+      "answer_key": [
+        "The",
+        "cat",
+        "is",
+        "happy."
+      ]
+    },
+    {
+      "id": "EM-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“The robot is ____.” (yorgun)",
+      "prompt_en": "Complete: “The robot is ____.” (tired)",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "options": [
+        "tired",
+        "kite",
+        "blue"
+      ],
+      "answer_key": "tired"
+    },
+    {
+      "id": "EM-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Kurgusal karakterleri uygun duygu sözcükleriyle eşleştir.",
+      "prompt_en": "Match the fictional characters with the suitable emotion words.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "smiling character",
+          "happy"
+        ],
+        [
+          "sleepy character",
+          "tired"
+        ],
+        [
+          "wide-eyed character",
+          "surprised"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "EM-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Metni oku: “The turtle is calm. The bird is excited.” Hangi karakter sakin?",
+      "prompt_en": "Read: “The turtle is calm. The bird is excited.” Which character is calm?",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "reading_passage": "The turtle is calm. The bird is excited.",
+      "options": [
+        "The turtle",
+        "The bird",
+        "The fox"
+      ],
+      "answer_key": "The turtle"
+    },
+    {
+      "id": "EM-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“worried” ne demektir?",
+      "prompt_en": "What does “worried” mean?",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 1,
+      "options": [
+        "Endişeli",
+        "Gururlu",
+        "Mutlu"
+      ],
+      "answer_key": "Endişeli"
+    },
+    {
+      "id": "EM-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“The mouse is scared.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The mouse is scared.”",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "options": [
+        "Fare korkmuş.",
+        "Fare gururlu.",
+        "Fare sakin."
+      ],
+      "answer_key": "Fare korkmuş."
+    },
+    {
+      "id": "EM-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "“The lion is ____.” (gururlu)",
+      "prompt_en": "Complete: “The lion is ____.” (proud)",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "options": [
+        "proud",
+        "sad",
+        "tired"
+      ],
+      "answer_key": "proud"
+    },
+    {
+      "id": "EM-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal iki karakterin duygularını anlatan iki İngilizce cümle yaz.",
+      "prompt_en": "Write two English sentences describing the emotions of two fictional characters.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki duygu sözcüğünü doğru kullanır; kendi duygularını açıklaması istenmez."
+    },
+    {
+      "id": "EM-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "prompt_tr": "Kurgusal bir hikâyedeki iki karakterin duygusunu iki kısa ifadeyle anlat.",
+      "prompt_en": "Describe two characters' emotions in an imaginary story using two short phrases.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki duygu sözcüğünü anlaşılır biçimde kullanır; kişisel deneyim paylaşımı zorunlu değildir."
+    },
+    {
+      "id": "EM-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / fox / is / worried.",
+      "prompt_en": "Put the words in order: The / fox / is / worried.",
+      "explanation_tr": "Duygu sözcüğünü kurgusal karakterin yüz ifadesi ve cümle bağlamıyla eşleştir.",
+      "explanation_en": "Match the emotion word to the fictional character's expression and sentence context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "fox",
+        "is",
+        "worried."
+      ],
+      "answer_key": [
+        "The",
+        "fox",
+        "is",
+        "worried."
+      ]
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Basit duygu soruları ve üçüncü kişi ifadelerine giriş.",
+    "patterns": [
+      {
+        "en": "How does the character feel?",
+        "tr": "Karakter nasıl hissediyor?"
+      },
+      {
+        "en": "The character feels happy.",
+        "tr": "Karakter mutlu hissediyor."
+      },
+      {
+        "en": "Why is the character sad?",
+        "tr": "Karakter neden üzgün?"
+      }
+    ],
+    "note_tr": "Soru-cevap ve neden açıklama kalıpları A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 sözcükten en az sekizini tanıma",
+      "En az dört duygu sözcüğünü görselle eşleştirme",
+      "Üç kısa ifadeyi anlama"
+    ],
+    "retry_guidance_tr": "Sözcük farklı kurgusal karakter ve cümle bağlamıyla tekrar sunulur. Öğrenciden kişisel duygu, aile durumu veya hassas deneyim paylaşması istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Duygular yalnızca renklerle kodlanmaz; metin etiketi ve alternatif metin bulunur.",
+      "Yüz ifadeleri tek bir kültürel veya fiziksel görünüş normuna indirgenmez.",
+      "Korku ve öfke çizimleri hafif, yaşa uygun ve tehdit içermeyen biçimde sunulur.",
+      "Sesli yönergeler yazılı metinle desteklenir.",
+      "Öğrencinin kendi duygularını açıklaması veya kişisel deneyim paylaşması zorunlu değildir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
