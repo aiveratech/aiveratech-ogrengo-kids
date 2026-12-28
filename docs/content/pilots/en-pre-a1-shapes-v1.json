@@ -1,0 +1,567 @@
+{
+  "content_id": "en-pre-a1-shapes-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "shapes",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Shapes",
+    "tr": "Şekiller"
+  },
+  "summary": {
+    "tr": "Öğrenci temel geometrik şekil adlarını görsel destekle tanır, benzer şekilleri eşleştirir ve çevresindeki nesneleri şekillerine göre sınıflandırır."
+  },
+  "learning_objectives": [
+    {
+      "code": "SHP-PREA1-01",
+      "statement_tr": "Temel şekil sözcüklerini görsel destekle tanır ve doğru şekille eşleştirir.",
+      "evidence": "Şekil-sözcük eşleştirmesinde en az 8/10 doğru."
+    },
+    {
+      "code": "SHP-PREA1-02",
+      "statement_tr": "Daire, kare, üçgen ve dikdörtgen gibi temel şekilleri benzer örnekler arasından ayırt eder.",
+      "evidence": "Görsel ayırt etme görevlerinde en az 4/5 doğru."
+    },
+    {
+      "code": "SHP-PREA1-03",
+      "statement_tr": "Tanıdık nesneleri temel şekillerine göre sınıflandırır ve şekil adını söyler.",
+      "evidence": "En az dört nesneyi uygun şekil adıyla eşleştirir."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "circle",
+      "translation_tr": "daire",
+      "ipa": "/ˈsɝː.kəl/",
+      "pronunciation_hint_tr": "sörkıl",
+      "example_en": "A circle is round.",
+      "example_tr": "Daire yuvarlaktır."
+    },
+    {
+      "term": "square",
+      "translation_tr": "kare",
+      "ipa": "/skwer/",
+      "pronunciation_hint_tr": "skver",
+      "example_en": "A square has four equal sides.",
+      "example_tr": "Karenin dört eşit kenarı vardır."
+    },
+    {
+      "term": "triangle",
+      "translation_tr": "üçgen",
+      "ipa": "/ˈtraɪˌæŋ.ɡəl/",
+      "pronunciation_hint_tr": "trayeng-gıl",
+      "example_en": "A triangle has three sides.",
+      "example_tr": "Üçgenin üç kenarı vardır."
+    },
+    {
+      "term": "rectangle",
+      "translation_tr": "dikdörtgen",
+      "ipa": "/ˈrekˌtæŋ.ɡəl/",
+      "pronunciation_hint_tr": "rek-teng-gıl",
+      "example_en": "A door can look like a rectangle.",
+      "example_tr": "Bir kapı dikdörtgene benzeyebilir."
+    },
+    {
+      "term": "oval",
+      "translation_tr": "oval",
+      "ipa": "/ˈoʊ.vəl/",
+      "pronunciation_hint_tr": "ouvıl",
+      "example_en": "An egg is oval.",
+      "example_tr": "Yumurta ovaldir."
+    },
+    {
+      "term": "star",
+      "translation_tr": "yıldız",
+      "ipa": "/stɑːr/",
+      "pronunciation_hint_tr": "staar",
+      "example_en": "A star has points.",
+      "example_tr": "Yıldızın köşeleri vardır."
+    },
+    {
+      "term": "heart",
+      "translation_tr": "kalp şekli",
+      "ipa": "/hɑːrt/",
+      "pronunciation_hint_tr": "haart",
+      "example_en": "The card has a heart shape.",
+      "example_tr": "Kartta kalp şekli var."
+    },
+    {
+      "term": "diamond",
+      "translation_tr": "eşkenar dörtgen",
+      "ipa": "/ˈdaɪ.ə.mənd/",
+      "pronunciation_hint_tr": "dayımınd",
+      "example_en": "The tile has a diamond shape.",
+      "example_tr": "Fayans eşkenar dörtgen şeklinde."
+    },
+    {
+      "term": "line",
+      "translation_tr": "çizgi",
+      "ipa": "/laɪn/",
+      "pronunciation_hint_tr": "layn",
+      "example_en": "Draw a straight line.",
+      "example_tr": "Düz bir çizgi çiz."
+    },
+    {
+      "term": "shape",
+      "translation_tr": "şekil",
+      "ipa": "/ʃeɪp/",
+      "pronunciation_hint_tr": "şeyp",
+      "example_en": "What shape is it?",
+      "example_tr": "Bu hangi şekil?"
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Şekilleri fark et",
+      "instruction_tr": "Şekil kartlarını incele; aynı şekle sahip olanları bul.",
+      "learner_action_tr": "Şekil biçimlerini görsel olarak ayırt eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Şekil adını dinle ve doğru şekli seç.",
+      "learner_action_tr": "Duyduğu şekil sözcüğünü görselle eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "İngilizce şekil adlarını Türkçe karşılıkları ve görsellerle eşleştir.",
+      "learner_action_tr": "Şekil adını anlamıyla ilişkilendirir."
+    },
+    {
+      "stage": "observe",
+      "title_tr": "Çevrende bul",
+      "instruction_tr": "Çevrendeki nesneleri incele ve benzediği şekli belirle.",
+      "learner_action_tr": "Şekil bilgisini gerçek nesnelere aktarır."
+    },
+    {
+      "stage": "create",
+      "title_tr": "Çiz ve anlat",
+      "instruction_tr": "Bir şekil çiz veya hazır şekillerden bir tasarım oluştur; adını söyle.",
+      "learner_action_tr": "Şekil sözcüğünü üretim etkinliğinde kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini dene",
+      "instruction_tr": "Tanıma, eşleştirme ve sınıflandırma görevlerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı görsellerde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük, dokunsal ve yüksek kontrastlı şekil kartları; daire/kare/üçgen ile başlama; yetişkin eşliği.",
+      "avoid_tr": "Çok sayıda benzer şekli aynı anda sunmak ve uzun yazılı yönergeler."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Şekil avı, çizme, eşleştirme ve basit şekillerden resim oluşturma.",
+      "avoid_tr": "Tanım ve özellikleri ezberletmeye dayalı uzun anlatım."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Şekil özelliklerini gözlemleme, nesne sınıflandırma ve basit desen oluşturma.",
+      "avoid_tr": "Çocuklaştırılmış görseller ve gereksiz tekrar."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Mimari, tasarım, arayüz ve günlük eşya örnekleri üzerinden şekil tanıma.",
+      "avoid_tr": "Bebeksi görsel dil."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "İşaretler, ambalaj, yapı ve gündelik nesnelerden örnekler; sade yönergeler ve isteğe bağlı ses.",
+      "avoid_tr": "Yaşa dayalı varsayımlar veya gereksiz oyunlaştırma."
+    }
+  ],
+  "activities": [
+    {
+      "id": "SHP-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "shape_recognition",
+      "prompt_tr": "“circle” hangi şekildir?",
+      "prompt_en": "Which shape is a circle?",
+      "options": [
+        "Daire",
+        "Kare",
+        "Üçgen"
+      ],
+      "answer_key": "Daire",
+      "explanation_tr": "Circle, daire demektir.",
+      "explanation_en": "Circle is the word for a round shape.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "shape_recognition",
+      "prompt_tr": "“square” hangi şekildir?",
+      "prompt_en": "Which shape is a square?",
+      "options": [
+        "Oval",
+        "Kare",
+        "Yıldız"
+      ],
+      "answer_key": "Kare",
+      "explanation_tr": "Square, kare demektir.",
+      "explanation_en": "A square has four equal sides.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "shape_recognition",
+      "prompt_tr": "“triangle” hangi şekildir?",
+      "prompt_en": "Which shape is a triangle?",
+      "options": [
+        "Dikdörtgen",
+        "Daire",
+        "Üçgen"
+      ],
+      "answer_key": "Üçgen",
+      "explanation_tr": "Triangle, üçgen demektir.",
+      "explanation_en": "A triangle has three sides.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "shape_recognition",
+      "prompt_tr": "“rectangle” hangi şekildir?",
+      "prompt_en": "Which shape is a rectangle?",
+      "options": [
+        "Dikdörtgen",
+        "Kalp",
+        "Daire"
+      ],
+      "answer_key": "Dikdörtgen",
+      "explanation_tr": "Rectangle, dikdörtgen demektir.",
+      "explanation_en": "A rectangle has four sides and four right angles.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "shape_recognition",
+      "prompt_tr": "“oval” hangi şekildir?",
+      "prompt_en": "Which shape is an oval?",
+      "options": [
+        "Yıldız",
+        "Oval",
+        "Kare"
+      ],
+      "answer_key": "Oval",
+      "explanation_tr": "Oval, oval şekildir.",
+      "explanation_en": "An oval is rounded and elongated.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_meaning_match",
+      "prompt_tr": "Şekil sözcüklerini Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match each shape word to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "star",
+          "right": "yıldız"
+        },
+        {
+          "left": "heart",
+          "right": "kalp şekli"
+        },
+        {
+          "left": "diamond",
+          "right": "eşkenar dörtgen"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Şekil sözcüklerini anlamlarıyla birlikte tekrar et.",
+      "explanation_en": "Review each shape word with its meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q07",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun şekil adını seç.",
+      "prompt_en": "Listen and choose the shape you hear.",
+      "audio_text_en": "Circle.",
+      "audio_status": "recording_required",
+      "options": [
+        "circle",
+        "square",
+        "triangle"
+      ],
+      "answer_key": "circle",
+      "explanation_tr": "Circle, daire demektir.",
+      "explanation_en": "You heard the word circle.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q08",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun şekil adını seç.",
+      "prompt_en": "Listen and choose the shape you hear.",
+      "audio_text_en": "Triangle.",
+      "audio_status": "recording_required",
+      "options": [
+        "oval",
+        "triangle",
+        "rectangle"
+      ],
+      "answer_key": "triangle",
+      "explanation_tr": "Triangle, üçgen demektir.",
+      "explanation_en": "You heard the word triangle.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Daire şeklindeki görseli seç.",
+      "prompt_en": "Choose the circle.",
+      "asset_required": "shape_circle",
+      "asset_alt_text_tr": "Tek bir daire; şeklin adı metin etiketiyle de gösterilir.",
+      "answer_key": "shape_circle",
+      "explanation_tr": "Bu şekil circle, yani dairedir.",
+      "explanation_en": "This shape is a circle.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Üçgen şeklindeki görseli seç.",
+      "prompt_en": "Choose the triangle.",
+      "asset_required": "shape_triangle",
+      "asset_alt_text_tr": "Üç kenarlı ve üç köşeli bir üçgen; şeklin adı metin etiketiyle de gösterilir.",
+      "answer_key": "shape_triangle",
+      "explanation_tr": "Bu şekil triangle, yani üçgendir.",
+      "explanation_en": "This shape is a triangle.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "activity_pattern": "two_choice_shape",
+      "prompt_tr": "Kareyi bul: square.",
+      "prompt_en": "Find the square.",
+      "options": [
+        "square",
+        "circle"
+      ],
+      "answer_key": "square",
+      "explanation_tr": "Square, karedir.",
+      "explanation_en": "Square is the four-sided shape with equal sides.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "tap_and_say",
+      "prompt_tr": "Daireye dokun ve “circle” kelimesini tekrar et.",
+      "prompt_en": "Touch the circle and say “circle”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Doğru şekli seçer; circle kelimesini söylemeyi dener.",
+      "explanation_tr": "Circle kelimesini yavaşça tekrar et.",
+      "explanation_en": "Try saying the word circle clearly.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q13",
+      "band": "age_6_8",
+      "type": "writing",
+      "activity_pattern": "shape_drawing",
+      "prompt_tr": "Bir daire, bir kare ve bir üçgen çiz; her birinin İngilizce adını yaz.",
+      "prompt_en": "Draw a circle, a square, and a triangle. Write each shape name.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç şekli tanınabilir biçimde çizer; İngilizce adlarını doğru yazar.",
+      "explanation_tr": "Şekli çizdikten sonra İngilizce adını kontrol et.",
+      "explanation_en": "Check the spelling of each shape name.",
+      "difficulty": 1
+    },
+    {
+      "id": "SHP-Q14",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "object_shape_match",
+      "prompt_tr": "Nesneleri benzediği şekille eşleştir.",
+      "prompt_en": "Match each object to the shape it looks like.",
+      "pairs": [
+        {
+          "left": "coin",
+          "right": "circle"
+        },
+        {
+          "left": "window",
+          "right": "rectangle"
+        },
+        {
+          "left": "warning sign",
+          "right": "triangle"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Nesneler farklı olabilir; benzer oldukları şekle göre eşleştir.",
+      "explanation_en": "Match each object with the shape it most closely resembles.",
+      "difficulty": 2
+    },
+    {
+      "id": "SHP-Q15",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "classification",
+      "prompt_tr": "Verilen nesneleri daire, kare, üçgen veya dikdörtgene benzeme durumuna göre sınıflandır.",
+      "prompt_en": "Sort the objects by the basic shape they most closely resemble.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Nesneleri uygun şekil grubuna yerleştirir; benzerlik ile kusursuz geometrik eşitliği birbirinden ayırır.",
+      "explanation_tr": "Günlük nesneler bir şekle benzeyebilir; her zaman kusursuz geometrik şekil değildir.",
+      "explanation_en": "Everyday objects may resemble a shape without being a perfect geometric example.",
+      "difficulty": 2
+    },
+    {
+      "id": "SHP-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "shape_observation",
+      "prompt_tr": "Çevrenden dört nesne seç ve her birinin benzediği şeklin İngilizce adını yaz.",
+      "prompt_en": "Choose four objects around you and write the English name of the shape each one resembles.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Dört nesne örneği verir; her birini makul bir şekil adıyla eşleştirir.",
+      "explanation_tr": "Nesnenin genel biçimine bak; benzerliği açıklayabilirsin.",
+      "explanation_en": "Look at the overall outline of each object.",
+      "difficulty": 2
+    },
+    {
+      "id": "SHP-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "dialogue_completion",
+      "prompt_tr": "A: What shape is the sign? B: It is a ___. Üçgen levha görseline göre tamamla.",
+      "prompt_en": "Complete the dialogue: A: What shape is the sign? B: It is a ___.",
+      "asset_required": "triangle_sign",
+      "asset_alt_text_tr": "Üçgen biçiminde uyarı levhası.",
+      "answer_key": "triangle",
+      "explanation_tr": "Triangle, üçgen demektir.",
+      "explanation_en": "The sign has a triangular shape.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "SHP-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "shape_description",
+      "prompt_tr": "Bir tasarım veya arayüzde kullandığın iki şekli İngilizce adlarıyla tanımla.",
+      "prompt_en": "Describe two shapes used in a design or interface.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki şekli doğru adlandırır; her biri için anlaşılır kısa ifade yazar.",
+      "explanation_tr": "Şekil adlarını doğru kullanmaya ve açık yazmaya dikkat et.",
+      "explanation_en": "Use accurate shape words and clear short descriptions.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "SHP-Q19",
+      "band": "age_18_plus",
+      "type": "writing",
+      "activity_pattern": "real_life_task",
+      "prompt_tr": "Bir odadaki üç nesneyi tarif et ve benzediği şekilleri İngilizce belirt.",
+      "prompt_en": "Describe three objects in a room and name the shapes they resemble.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç nesneyi anlaşılır biçimde tanımlar; şekil sözcüklerini uygun kullanır.",
+      "explanation_tr": "Nesne ve şekil arasındaki benzerliği kısa ifadelerle anlat.",
+      "explanation_en": "Describe the resemblance between each object and its shape.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "SHP-Q20",
+      "band": "age_18_plus",
+      "type": "writing",
+      "activity_pattern": "recall",
+      "prompt_tr": "Günlük yaşamda gördüğün beş farklı şekli İngilizce adlarıyla listele.",
+      "prompt_en": "List five different shapes you notice in everyday life.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Beş örnek verir; şekil adlarını anlaşılır ve doğru yazar.",
+      "explanation_tr": "Şekil adlarını çevrendeki gerçek örneklerle pekiştir.",
+      "explanation_en": "Connect each shape word to a real example.",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“What shape is it?” sorusuna kısa tam cümleyle yanıt verme ve şekil özelliklerini basit ifadelerle tanımlama.",
+    "patterns": [
+      {
+        "en": "What shape is it?",
+        "tr": "Bu hangi şekil?"
+      },
+      {
+        "en": "It is a circle.",
+        "tr": "Bu bir daire."
+      },
+      {
+        "en": "A triangle has three sides.",
+        "tr": "Üçgenin üç kenarı vardır."
+      }
+    ],
+    "note_tr": "Tam soru-cevap kalıpları ve şekil özelliklerini cümleyle açıklama A1 uzantısıdır; Pre-A1 temel tanıma kazanımlarıyla karıştırılmaz."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Temel şekil sözcüklerinden en az sekizini görselle eşleştirme",
+      "Daire, kare, üçgen ve dikdörtgeni benzer örnekler arasından ayırt etme",
+      "En az dört günlük nesneyi uygun şekil adıyla ilişkilendirme"
+    ],
+    "retry_guidance_tr": "Yanlış yapılan şekil önce ad, görsel ve gerçek nesne örneğiyle birlikte gösterilir. Sonraki denemede farklı bir nesne kullanılır; ezberlenmiş aynı görsel tekrar edilmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Şekiller renk ile değil, dış hatları ve metin etiketleriyle ayırt edilir.",
+      "Şekil çizgileri ve arka plan arasında yeterli kontrast bulunur.",
+      "Görseller için şeklin adı, kenar/köşe gibi ayırt edici özellikleri açıklayan alternatif metin hazırlanır.",
+      "Dokunma hedefleri küçük çocukların motor becerilerine uygun büyüklükte tasarlanır.",
+      "Sesli yönergeler yazılı yönerge ve tekrar seçeneğiyle desteklenir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference; shape vocabulary is an original thematic vocabulary selection, not a claimed verbatim CEFR descriptor.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
