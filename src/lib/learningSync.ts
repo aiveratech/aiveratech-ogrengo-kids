@@ -1,3 +1,4 @@
+import { apiUrl } from './apiUrl';
 import type {
   CEFRLevel,
   LessonProgressRecord,
@@ -171,7 +172,7 @@ async function authorizedJsonFetch<T>(
     throw new Error('NOT_AUTHENTICATED');
   }
 
-  const res = await fetch(url, {
+  const res = await fetch(apiUrl(url), {
     method: options.method,
     headers: {
       'Content-Type': 'application/json',
