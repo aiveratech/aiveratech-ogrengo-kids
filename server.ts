@@ -4261,7 +4261,9 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
       const cleanup = await supabaseAdmin!
         .from('parental_controls')
         .update({ consent_token_hash: null, consent_code_expires_at: null })
-        .eq('user_id', auth.userId);
+        .eq('user_id', auth.userId)
+        .eq('consent_token_hash', codeHash)
+        .eq('consent_code_expires_at', expiresAtIso);
       if (cleanup.error) {
         console.error('[parental-consent] Failed to clear an undelivered verification code.');
       }
