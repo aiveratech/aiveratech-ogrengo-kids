@@ -54,20 +54,41 @@ for (const file of files) {
   if (activityIds.some((id) => !id)) fail("every activity must have a stable id.");
   if (new Set(activityIds).size !== activityIds.length) fail("duplicate activity ids found.");
 
+  const supportedExerciseTypes = new Set([
+    "multiple_choice", "word_matching", "sentence_ordering", "fill_blank",
+    "listening", "image_vocab", "translation", "spelling", "pronunciation",
+    "reading", "writing", "speaking"
+  ]);
   for (const activity of content.activities ?? []) {
-    if (!activity.prompt_tr?.trim()) fail(`activity ${activity.id ?? "(unknown)"} has no Turkish prompt.`);
-    if (["multiple_choice", "two_choice"].includes(activity.type)) {
-      if (!Array.isArray(activity.options) || activity.options.length < 2) fail(`activity ${activity.id} needs at least two options.`);
-      if (!activity.options?.includes(activity.answer_key)) fail(`activity ${activity.id} answer_key must match one option.`);
+    const label = activity.id ?? "(unknown)";
+    if (!supportedExerciseTypes.has(activity.type)) fail(`activity ${label} uses unsupported app exercise type "${activity.type}".`);
+    if (!activity.prompt_tr?.trim()) fail(`activity ${label} has no Turkish prompt.`);
+    if (!activity.prompt_en?.trim()) fail(`activity ${label} has no English prompt.`);
+    if (!activity.answer_key?.toString().trim()) fail(`activity ${label} has no answer_key or rubric marker.`);
+    if (!activity.explanation_en?.trim() || !activity.explanation_tr?.trim()) fail(`activity ${label} needs bilingual feedback.`);
+    if (![1, 2, 3].includes(activity.difficulty)) fail(`activity ${label} difficulty must be 1, 2, or 3.`);
+
+    if (activity.type === "multiple_choice") {
+      if (!Array.isArray(activity.options) || activity.options.length < 2) fail(`activity ${label} needs at least two options.`);
+      if (!activity.options?.includes(activity.answer_key)) fail(`activity ${label} answer_key must match one option.`);
     }
-    if (["short_response", "description", "real_life_task", "recall", "classification", "tap_and_say"].includes(activity.type)) {
-      if (!Array.isArray(activity.rubric) && !activity.expected_response) fail(`open response activity ${activity.id} needs a rubric or expected_response.`);
+    if (activity.type === "word_matching" && (!Array.isArray(activity.pairs) || activity.pairs.length < 2)) {
+      fail(`activity ${label} needs at least two matching pairs.`);
     }
-    if (activity.type === "listening_script" && activity.audio_status !== "recording_required") {
-      fail(`listening activity ${activity.id} must state its recording status.`);
+    if (activity.type === "sentence_ordering" && (!Array.isArray(activity.words_to_order) || activity.words_to_order.length < 2)) {
+      fail(`activity ${label} needs words_to_order.`);
     }
-    if (activity.type === "image_identification" && !activity.asset_required) {
-      fail(`image activity ${activity.id} must declare its required asset.`);
+    if (["writing", "speaking", "pronunciation"].includes(activity.type) && !activity.assessment_criteria?.trim()) {
+      fail(`open response activity ${label} needs assessment_criteria.`);
+    }
+    if (activity.type === "listening" && (!activity.audio_text_en?.trim() || activity.audio_status !== "recording_required")) {
+      fail(`listening activity ${label} needs audio_text_en and recording status.`);
+    }
+    if (activity.type === "image_vocab" && (!activity.asset_required || !activity.asset_alt_text_tr?.trim())) {
+      fail(`image activity ${label} needs an asset and Turkish alternative text.`);
+    }
+    if (activity.type === "reading" && !activity.reading_passage?.trim()) {
+      fail(`reading activity ${label} needs a reading_passage.`);
     }
   }
 
