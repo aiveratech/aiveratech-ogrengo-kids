@@ -465,5 +465,17 @@
     "original_content": true,
     "editorial_status": "draft",
     "revision": 1
+  },
+  "pronunciation_variant": "en-US",
+  "accessibility": {
+    "color_independent_cues": true,
+    "requirements_tr": [
+      "Renk hiçbir etkinlikte tek başına doğru cevabı kodlamaz; renk adı metin etiketiyle birlikte gösterilir.",
+      "Renk kartlarında ayırt edici şekil veya desen desteği kullanılır.",
+      "Dinleme etkinliklerinde yazılı yönerge ve gerektiğinde tekrar olanağı sağlanır.",
+      "Görseller için anlamı açıklayan alternatif metin hazırlanır.",
+      "Renk algısı farklılıklarında görev metin, desen veya nesne etiketiyle tamamlanabilir."
+    ],
+    "asset_alt_text_required": true
   }
 }
