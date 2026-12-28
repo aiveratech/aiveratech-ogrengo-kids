@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.ogrengo.app',
+  appId: 'com.ogrengokids.app',
   appName: 'ÖğrenGo Kids',
   webDir: 'dist',
   android: {
