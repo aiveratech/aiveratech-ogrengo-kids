@@ -199,7 +199,11 @@
         "3"
       ],
       "answer_key": "1",
-      "explanation_tr": "One, bir demektir."
+      "explanation_tr": "One, bir demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the number for “one”.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q02",
@@ -212,7 +216,11 @@
         "6"
       ],
       "answer_key": "4",
-      "explanation_tr": "Four, dört demektir."
+      "explanation_tr": "Four, dört demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the number for “four”.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q03",
@@ -225,7 +233,11 @@
         "8"
       ],
       "answer_key": "7",
-      "explanation_tr": "Seven, yedi demektir."
+      "explanation_tr": "Seven, yedi demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the number for “seven”.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q04",
@@ -238,7 +250,11 @@
         "10"
       ],
       "answer_key": "9",
-      "explanation_tr": "Nine, dokuz demektir."
+      "explanation_tr": "Nine, dokuz demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the number for “nine”.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q05",
@@ -251,12 +267,16 @@
         "10"
       ],
       "answer_key": "10",
-      "explanation_tr": "Ten, on demektir."
+      "explanation_tr": "Ten, on demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the number for “ten”.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q06",
       "band": "all",
-      "type": "matching",
+      "type": "word_matching",
       "prompt_tr": "Sayı sözcüklerini doğru rakamlarla eşleştir.",
       "pairs": [
         {
@@ -273,108 +293,176 @@
         }
       ],
       "answer_key": "all_pairs",
-      "explanation_tr": "Sayı sözcüklerini rakamlarla tekrar et."
+      "explanation_tr": "Sayı sözcüklerini rakamlarla tekrar et.",
+      "activity_pattern": "matching",
+      "prompt_en": "Match each number word to its numeral.",
+      "explanation_en": "Review the number word, numeral, and quantity together.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q07",
       "band": "all",
-      "type": "listening_script",
+      "type": "listening",
       "prompt_tr": "Kayıtta duyduğun sayı sözcüğünün rakamını seç.",
-      "script_en": "Three.",
       "answer_key": "3",
-      "audio_status": "recording_required"
+      "audio_status": "recording_required",
+      "activity_pattern": "listening_script",
+      "prompt_en": "Listen and choose the numeral you hear.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "audio_text_en": "Three."
     },
     {
       "id": "NUM-Q08",
       "band": "all",
-      "type": "listening_script",
+      "type": "listening",
       "prompt_tr": "Kayıtta duyduğun sayı sözcüğünün rakamını seç.",
-      "script_en": "Six.",
       "answer_key": "6",
-      "audio_status": "recording_required"
+      "audio_status": "recording_required",
+      "activity_pattern": "listening_script",
+      "prompt_en": "Listen and choose the numeral you hear.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "audio_text_en": "Six."
     },
     {
       "id": "NUM-Q09",
       "band": "all",
-      "type": "image_identification",
+      "type": "image_vocab",
       "prompt_tr": "Üç elmanın bulunduğu görseli seç.",
       "asset_required": "three_apples",
-      "answer_key": "three_apples"
+      "answer_key": "three_apples",
+      "activity_pattern": "image_identification",
+      "prompt_en": "Choose the picture with three apples.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Yan yana duran üç elma."
     },
     {
       "id": "NUM-Q10",
       "band": "all",
-      "type": "image_identification",
+      "type": "image_vocab",
       "prompt_tr": "Beş yıldızın bulunduğu görseli seç.",
       "asset_required": "five_stars",
-      "answer_key": "five_stars"
+      "answer_key": "five_stars",
+      "activity_pattern": "image_identification",
+      "prompt_en": "Choose the picture with five stars.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Beş yıldız."
     },
     {
       "id": "NUM-Q11",
       "band": "age_3_5",
-      "type": "two_choice",
+      "type": "multiple_choice",
       "prompt_tr": "İki topun olduğu grubu bul: two.",
       "options": [
         "two_balls",
         "four_balls"
       ],
-      "answer_key": "two_balls"
+      "answer_key": "two_balls",
+      "activity_pattern": "two_choice",
+      "prompt_en": "Find the group with two balls.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q12",
       "band": "age_3_5",
-      "type": "tap_and_say",
+      "type": "pronunciation",
       "prompt_tr": "Dört nesneye sırayla dokun ve “four” kelimesini tekrar et.",
       "expected_response": "spoken_word: four",
       "rubric": [
         "Dört nesnenin her birine bir kez dokunur",
         "Sayı sözcüğünü söylemeyi dener"
-      ]
+      ],
+      "activity_pattern": "tap_and_say",
+      "prompt_en": "Touch four objects and say “four”.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "assessment_criteria": "Dört nesnenin her birine bir kez dokunur; Sayı sözcüğünü söylemeyi dener",
+      "answer_key": "rubric"
     },
     {
       "id": "NUM-Q13",
       "band": "age_6_8",
-      "type": "sequence_order",
+      "type": "sentence_ordering",
       "prompt_tr": "Eksik sayıyı tamamla: 1, 2, __, 4, 5.",
       "answer_key": "3",
       "options": [
         "3",
         "6",
         "8"
+      ],
+      "activity_pattern": "sequence_order",
+      "prompt_en": "Complete the missing number in the sequence.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "words_to_order": [
+        "1",
+        "2",
+        "__",
+        "4",
+        "5"
       ]
     },
     {
       "id": "NUM-Q14",
       "band": "age_6_8",
-      "type": "count_and_select",
+      "type": "image_vocab",
       "prompt_tr": "Altı kalemi say ve doğru rakamı seç.",
       "asset_required": "six_pencils",
-      "answer_key": "6"
+      "answer_key": "6",
+      "activity_pattern": "count_and_select",
+      "prompt_en": "Count the pencils and choose the total.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Altı kalem."
     },
     {
       "id": "NUM-Q15",
       "band": "age_9_12",
-      "type": "classification",
+      "type": "word_matching",
       "prompt_tr": "Verilen nesne gruplarını 1–10 arasındaki miktarlarına göre sınıflandır.",
       "rubric": [
         "Her gruptaki nesneleri tek tek sayar",
         "Miktarı doğru rakamla eşleştirir"
-      ]
+      ],
+      "activity_pattern": "classification",
+      "prompt_en": "Sort the object groups by quantity.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1
     },
     {
       "id": "NUM-Q16",
       "band": "age_9_12",
-      "type": "short_response",
+      "type": "writing",
       "prompt_tr": "Çevrende gördüğün üç nesne grubunu say ve her grubun miktarını İngilizce sayı sözcüğüyle yaz.",
       "rubric": [
         "Üç grubu doğru sayar",
         "İngilizce sayı sözcüklerini doğru yazar"
-      ]
+      ],
+      "activity_pattern": "short_response",
+      "prompt_en": "Count three groups of objects and write each number word.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 1,
+      "assessment_criteria": "Üç grubu doğru sayar; İngilizce sayı sözcüklerini doğru yazar",
+      "answer_key": "rubric"
     },
     {
       "id": "NUM-Q17",
       "band": "age_13_17",
-      "type": "dialogue_completion",
+      "type": "fill_blank",
       "prompt_tr": "A: How many notebooks? B: ___ notebooks. Görseldeki miktarı sayı sözcüğüyle tamamla.",
       "accepted_answers": [
         "two",
@@ -383,40 +471,67 @@
         "five"
       ],
       "cefr_extension": "A1",
-      "asset_required": "notebook_quantity"
+      "asset_required": "notebook_quantity",
+      "activity_pattern": "dialogue_completion",
+      "prompt_en": "Complete the answer: “___ notebooks.”",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 2,
+      "answer_key": "two"
     },
     {
       "id": "NUM-Q18",
       "band": "age_13_17",
-      "type": "description",
+      "type": "writing",
       "prompt_tr": "Bir görseldeki nesne miktarını İngilizce sayı sözcüğüyle ve nesne adıyla ifade et.",
       "rubric": [
         "Sayı sözcüğü doğru",
         "Nesne adı anlaşılır",
         "Miktar ile nesne sayısı tutarlı"
       ],
-      "cefr_extension": "A1"
+      "cefr_extension": "A1",
+      "activity_pattern": "description",
+      "prompt_en": "Describe the quantity and name of the objects.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "Sayı sözcüğü doğru; Nesne adı anlaşılır; Miktar ile nesne sayısı tutarlı",
+      "answer_key": "rubric"
     },
     {
       "id": "NUM-Q19",
       "band": "age_18_plus",
-      "type": "real_life_task",
+      "type": "writing",
       "prompt_tr": "Bir alışveriş listesindeki ürün adetlerini İngilizce sayı sözcükleriyle ifade et.",
       "rubric": [
         "Ürün miktarları doğru sayılır",
         "Sayı sözcükleri doğru kullanılır"
       ],
-      "cefr_extension": "A1"
+      "cefr_extension": "A1",
+      "activity_pattern": "real_life_task",
+      "prompt_en": "Write the quantities on a shopping list using English number words.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "Ürün miktarları doğru sayılır; Sayı sözcükleri doğru kullanılır",
+      "answer_key": "rubric"
     },
     {
       "id": "NUM-Q20",
       "band": "age_18_plus",
-      "type": "recall",
+      "type": "writing",
       "prompt_tr": "Günlük yaşamında karşılaştığın beş farklı miktarı 1–10 arasındaki İngilizce sayı sözcükleriyle yaz.",
       "rubric": [
         "Beş örnek sunar",
         "Sayı sözcükleri doğru yazılır"
-      ]
+      ],
+      "activity_pattern": "recall",
+      "prompt_en": "Recall five quantities you see in everyday life and write them in English.",
+      "explanation_en": "Use the number word and the visible quantity to check your answer.",
+      "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "Beş örnek sunar; Sayı sözcükleri doğru yazılır",
+      "answer_key": "rubric"
     }
   ],
   "a1_extension": {
