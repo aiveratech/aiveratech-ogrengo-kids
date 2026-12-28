@@ -20,7 +20,7 @@ for (const file of files) {
   }
 
   const fail = (message) => errors.push(`${file}: ${message}`);
-  const required = ["content_id", "language_code", "cefr_level", "status", "title", "learning_objectives", "vocabulary", "lesson_steps", "audience_bands", "activities", "assessment", "provenance"];
+  const required = ["content_id", "language_code", "cefr_level", "status", "title", "learning_objectives", "vocabulary", "lesson_steps", "audience_bands", "activities", "assessment", "provenance", "pronunciation_variant", "accessibility"];
   for (const key of required) {
     if (!(key in content)) fail(`missing required field "${key}"`);
   }
@@ -35,6 +35,20 @@ for (const file of files) {
   const terms = (content.vocabulary ?? []).map((item) => item.term?.trim().toLocaleLowerCase("en"));
   if (terms.some((term) => !term)) fail("every vocabulary item must have a term.");
   if (new Set(terms).size !== terms.length) fail("duplicate vocabulary terms found.");
+  for (const item of content.vocabulary ?? []) {
+    if (!item.translation_tr?.trim()) fail(`vocabulary "${item.term}" has no Turkish translation.`);
+    if (!item.ipa?.trim()) fail(`vocabulary "${item.term}" has no IPA pronunciation.`);
+    if (!item.example_en?.trim()) fail(`vocabulary "${item.term}" has no English example.`);
+  }
+  if (!/^(en-US|en-GB)$/.test(content.pronunciation_variant ?? "")) {
+    fail('pronunciation_variant must explicitly be "en-US" or "en-GB".');
+  }
+  if (content.accessibility?.color_independent_cues !== true) {
+    fail("color-dependent content must provide non-color cues.");
+  }
+  if (content.accessibility?.asset_alt_text_required !== true) {
+    fail("visual assets must require alternative text.");
+  }
 
   const activityIds = (content.activities ?? []).map((item) => item.id);
   if (activityIds.some((id) => !id)) fail("every activity must have a stable id.");
