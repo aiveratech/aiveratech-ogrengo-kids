@@ -4193,6 +4193,17 @@ function blockParentalConsentWithoutEmailDelivery(res: Response): boolean {
 app.post('/api/auth/parental-consent/request', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
   if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
+    sendError(
+      res,
+      503,
+      'PARENTAL_CONSENT_STORAGE_NOT_CONFIGURED',
+      'Persistent parental consent storage is not configured.',
+      'Veli onay kayıt alanı henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+    );
+    return;
+  }
+
   const parentEmail = sanitizeText(req.body?.parentEmail, 254).toLowerCase();
   if (!isValidEmail(parentEmail)) {
     sendError(res, 400, 'INVALID_PARENT_EMAIL', 'Please enter a valid parent email address.', 'Lütfen geçerli bir ebeveyn e-posta adresi girin.');
@@ -4203,8 +4214,6 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
   const codeHash = crypto.createHash('sha256').update(`${SESSION_SECRET}:${auth.userId}:${code}`).digest('hex');
   const expiresAtMs = Date.now() + 15 * 60_000;
   const expiresAtIso = new Date(expiresAtMs).toISOString();
-
-  consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const up006 = await supabaseAdmin.from('parental_controls').upsert(
@@ -4218,16 +4227,49 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
       },
       { onConflict: 'user_id' }
     );
-    if (up006.error && up006.error.code === 'PGRST204') {
-      await supabaseAdmin.from('parental_controls').upsert(
-        {
-          user_id: auth.userId,
-          parent_email: parentEmail,
-          consent_verified: false,
-        },
-        { onConflict: 'user_id' }
-      );
+    if (up006.error) {
+      if (up006.error.code === 'PGRST204' && !IS_PROD) {
+        const fallback = await supabaseAdmin.from('parental_controls').upsert(
+          { user_id: auth.userId, parent_email: parentEmail, consent_verified: false },
+          { onConflict: 'user_id' }
+        );
+        if (fallback.error) {
+          sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
+          return;
+        }
+        consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+      } else {
+        sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
+        return;
+      }
     }
+  } else {
+    consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+  }
+
+  if (IS_PROD) {
+    try {
+      await sendParentalConsentEmail(parentEmail, code);
+    } catch {
+      const cleanup = await supabaseAdmin!
+        .from('parental_controls')
+        .update({ consent_token_hash: null, consent_code_expires_at: null })
+        .eq('user_id', auth.userId);
+      if (cleanup.error) {
+        console.error('[parental-consent] Failed to clear an undelivered verification code.');
+      }
+      sendError(
+        res,
+        502,
+        'PARENTAL_EMAIL_DELIVERY_FAILED',
+        'Parental consent email could not be delivered.',
+        'Veli onay e-postası gönderilemedi. Lütfen daha sonra tekrar deneyin.'
+      );
+      return;
+    }
+  }
+
+  if (supabaseAdmin && auth.authMode === 'supabase') {
     await writeAdminAuditLog({
       actorUserId: auth.userId,
       actorEmail: auth.email,
@@ -4243,11 +4285,10 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
     ok: true,
     parentEmail,
     expiresAt: expiresAtIso,
-    // Preview verification code is returned ONLY outside production environments until transactional SMTP is wired.
     devPreviewCode: !IS_PROD ? code : undefined,
     messageTr: !IS_PROD
-      ? `6 haneli doğrulama kodu oluşturuldu (${code}). Üretim ortamında ebeveyn e-postasına gönderilir.`
-      : '6 haneli doğrulama kodu üretildi ve onay için kaydedildi.',
+      ? `6 haneli önizleme doğrulama kodu oluşturuldu (${code}).`
+      : 'Veli onay kodu e-posta adresine gönderildi.',
   });
 });
 
