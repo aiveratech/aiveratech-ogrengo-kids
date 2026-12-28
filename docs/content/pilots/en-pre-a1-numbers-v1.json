@@ -393,24 +393,24 @@
       "id": "NUM-Q13",
       "band": "age_6_8",
       "type": "sentence_ordering",
-      "prompt_tr": "Eksik sayıyı tamamla: 1, 2, __, 4, 5.",
-      "answer_key": "3",
+      "prompt_tr": "1'den 5'e kadar sayıları doğru sıraya diz.",
+      "answer_key": "1,2,3,4,5",
       "options": [
         "3",
         "6",
         "8"
       ],
       "activity_pattern": "sequence_order",
-      "prompt_en": "Complete the missing number in the sequence.",
+      "prompt_en": "Arrange the numbers from 1 to 5 in the correct order.",
       "explanation_en": "Use the number word and the visible quantity to check your answer.",
       "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
       "difficulty": 1,
       "words_to_order": [
-        "1",
-        "2",
-        "__",
         "4",
-        "5"
+        "1",
+        "5",
+        "2",
+        "3"
       ]
     },
     {
@@ -430,7 +430,7 @@
     {
       "id": "NUM-Q15",
       "band": "age_9_12",
-      "type": "word_matching",
+      "type": "writing",
       "prompt_tr": "Verilen nesne gruplarını 1–10 arasındaki miktarlarına göre sınıflandır.",
       "rubric": [
         "Her gruptaki nesneleri tek tek sayar",
@@ -440,7 +440,9 @@
       "prompt_en": "Sort the object groups by quantity.",
       "explanation_en": "Use the number word and the visible quantity to check your answer.",
       "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
-      "difficulty": 1
+      "difficulty": 1,
+      "answer_key": "rubric",
+      "assessment_criteria": "Her gruptaki nesneleri tek tek sayar; Miktarı doğru rakamla eşleştirir"
     },
     {
       "id": "NUM-Q16",
@@ -463,21 +465,19 @@
       "id": "NUM-Q17",
       "band": "age_13_17",
       "type": "fill_blank",
-      "prompt_tr": "A: How many notebooks? B: ___ notebooks. Görseldeki miktarı sayı sözcüğüyle tamamla.",
+      "prompt_tr": "Görseldeki iki defteri say ve cevabı tamamla: ___ notebooks.",
       "accepted_answers": [
-        "two",
-        "three",
-        "four",
-        "five"
+        "two"
       ],
       "cefr_extension": "A1",
       "asset_required": "notebook_quantity",
       "activity_pattern": "dialogue_completion",
-      "prompt_en": "Complete the answer: “___ notebooks.”",
+      "prompt_en": "Count the two notebooks in the picture and complete: ___ notebooks.",
       "explanation_en": "Use the number word and the visible quantity to check your answer.",
       "explanation_tr": "Sayı sözcüğünü, rakamı ve nesne miktarını birlikte kontrol et.",
       "difficulty": 2,
-      "answer_key": "two"
+      "answer_key": "two",
+      "asset_alt_text_tr": "Yan yana duran iki defter."
     },
     {
       "id": "NUM-Q18",
