@@ -1,0 +1,572 @@
+{
+  "content_id": "en-pre-a1-food-drinks-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "food-drinks",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Food and Drinks",
+    "tr": "Yiyecekler ve İçecekler"
+  },
+  "summary": {
+    "tr": "Öğrenci temel yiyecek ve içecek adlarını görsel ve günlük yaşam bağlamında tanır; duyduğu veya okuduğu sözcüğü doğru görselle eşleştirir."
+  },
+  "learning_objectives": [
+    {
+      "code": "FD-PREA1-01",
+      "statement_tr": "En az sekiz temel yiyecek ve içecek sözcüğünü görsel destekle tanır.",
+      "evidence": "10 görselden en az 8'ini doğru sözcükle eşleştirir."
+    },
+    {
+      "code": "FD-PREA1-02",
+      "statement_tr": "Duyduğu yiyecek veya içecek adını doğru görselle eşleştirir.",
+      "evidence": "Dinleme görevlerinde en az 4/5 doğru."
+    },
+    {
+      "code": "FD-PREA1-03",
+      "statement_tr": "Yiyecek ve içecekleri temel kategorilerine göre ayırt eder.",
+      "evidence": "En az dört öğeyi yiyecek veya içecek olarak doğru sınıflandırır."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "apple",
+      "translation_tr": "elma",
+      "ipa": "/ˈæp.əl/",
+      "pronunciation_hint_tr": "epıl",
+      "example_en": "This is an apple.",
+      "example_tr": "Bu bir elma."
+    },
+    {
+      "term": "banana",
+      "translation_tr": "muz",
+      "ipa": "/bəˈnæn.ə/",
+      "pronunciation_hint_tr": "bınena",
+      "example_en": "I eat a banana.",
+      "example_tr": "Bir muz yerim."
+    },
+    {
+      "term": "bread",
+      "translation_tr": "ekmek",
+      "ipa": "/bred/",
+      "pronunciation_hint_tr": "bred",
+      "example_en": "The bread is fresh.",
+      "example_tr": "Ekmek taze."
+    },
+    {
+      "term": "rice",
+      "translation_tr": "pirinç / pilav",
+      "ipa": "/raɪs/",
+      "pronunciation_hint_tr": "rays",
+      "example_en": "We eat rice.",
+      "example_tr": "Pirinç/pilav yeriz."
+    },
+    {
+      "term": "egg",
+      "translation_tr": "yumurta",
+      "ipa": "/eɡ/",
+      "pronunciation_hint_tr": "eg",
+      "example_en": "I have an egg.",
+      "example_tr": "Bir yumurtam var."
+    },
+    {
+      "term": "milk",
+      "translation_tr": "süt",
+      "ipa": "/mɪlk/",
+      "pronunciation_hint_tr": "milk",
+      "example_en": "The milk is cold.",
+      "example_tr": "Süt soğuk."
+    },
+    {
+      "term": "water",
+      "translation_tr": "su",
+      "ipa": "/ˈwɔː.t̬ɚ/",
+      "pronunciation_hint_tr": "votır",
+      "example_en": "I drink water.",
+      "example_tr": "Su içerim."
+    },
+    {
+      "term": "juice",
+      "translation_tr": "meyve suyu",
+      "ipa": "/dʒuːs/",
+      "pronunciation_hint_tr": "cuus",
+      "example_en": "I like orange juice.",
+      "example_tr": "Portakal suyunu severim."
+    },
+    {
+      "term": "cheese",
+      "translation_tr": "peynir",
+      "ipa": "/tʃiːz/",
+      "pronunciation_hint_tr": "çiiz",
+      "example_en": "The cheese is on the plate.",
+      "example_tr": "Peynir tabakta."
+    },
+    {
+      "term": "sandwich",
+      "translation_tr": "sandviç",
+      "ipa": "/ˈsæn.wɪtʃ/",
+      "pronunciation_hint_tr": "senviç",
+      "example_en": "This is my sandwich.",
+      "example_tr": "Bu benim sandviçim."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Yiyecekleri ve içecekleri tanı",
+      "instruction_tr": "Günlük yiyecek ve içecek görsellerini incele.",
+      "learner_action_tr": "Öğeleri görsel olarak tanır ve adlarını fark eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Sözcüğü dinle ve doğru görseli seç.",
+      "learner_action_tr": "Duyduğu sözcüğü görselle eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "İngilizce sözcükleri Türkçe karşılıklarıyla eşleştir.",
+      "learner_action_tr": "Sözcük ve anlam arasında bağlantı kurar."
+    },
+    {
+      "stage": "sort",
+      "title_tr": "Gruplara ayır",
+      "instruction_tr": "Öğeleri yiyecek ve içecek olarak sınıflandır.",
+      "learner_action_tr": "Temel kategorileri ayırt eder."
+    },
+    {
+      "stage": "say",
+      "title_tr": "Tercihini söyle",
+      "instruction_tr": "Bir yiyecek veya içecek seç; adını söyle veya yaz.",
+      "learner_action_tr": "Kelimeyi kısa ve anlamlı bağlamda kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini dene",
+      "instruction_tr": "Görsel tanıma, dinleme ve sınıflandırma görevlerini tamamla.",
+      "learner_action_tr": "Öğrendiklerini farklı örneklerde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade fotoğraf kartları; gerçek yiyecek kullanmadan görsel tanıma; iki seçenekli kısa oyunlar.",
+      "avoid_tr": "Alerji veya beslenme tercihleri hakkında varsayım yapmak; yiyecek tadımı zorunlu kılmak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kahvaltı ve beslenme çantası temalı görsel eşleştirme, sınıflandırma ve tekrar.",
+      "avoid_tr": "Aynı anda çok fazla yeni sözcük sunmak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Yiyecek-içecek kategorileri, menü görselleri ve kısa günlük yaşam bağlamları.",
+      "avoid_tr": "Beslenme biçimlerini yargılayan veya tek tip aile alışkanlığı varsayan örnekler."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kafe, market ve okul kantini gibi bağlamlarda sözcük tanıma ve kısa tercih ifadeleri.",
+      "avoid_tr": "Bebeksi görsel dil veya kişisel beslenme tercihini açıklamaya zorlama."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Market, kafe ve günlük rutin senaryoları; sade dil, isteğe bağlı ses ve tekrar.",
+      "avoid_tr": "Kişisel sağlık, diyet veya inanç temelli beslenme tercihlerine dair varsayımlar."
+    }
+  ],
+  "activities": [
+    {
+      "id": "FD-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "food_recognition",
+      "prompt_tr": "“apple” hangi yiyecektir?",
+      "prompt_en": "Which food is an apple?",
+      "options": [
+        "Elma",
+        "Ekmek",
+        "Peynir"
+      ],
+      "answer_key": "Elma",
+      "explanation_tr": "Apple, elma demektir.",
+      "explanation_en": "Apple is the word for this fruit.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "food_recognition",
+      "prompt_tr": "“bread” hangi yiyecektir?",
+      "prompt_en": "Which food is bread?",
+      "options": [
+        "Muz",
+        "Ekmek",
+        "Yumurta"
+      ],
+      "answer_key": "Ekmek",
+      "explanation_tr": "Bread, ekmek demektir.",
+      "explanation_en": "Bread is a common food.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "food_recognition",
+      "prompt_tr": "“cheese” hangi yiyecektir?",
+      "prompt_en": "Which food is cheese?",
+      "options": [
+        "Peynir",
+        "Su",
+        "Pirinç"
+      ],
+      "answer_key": "Peynir",
+      "explanation_tr": "Cheese, peynir demektir.",
+      "explanation_en": "Cheese is a food made from milk.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "drink_recognition",
+      "prompt_tr": "“water” hangi içecektir?",
+      "prompt_en": "Which drink is water?",
+      "options": [
+        "Meyve suyu",
+        "Süt",
+        "Su"
+      ],
+      "answer_key": "Su",
+      "explanation_tr": "Water, su demektir.",
+      "explanation_en": "Water is a drink.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "drink_recognition",
+      "prompt_tr": "“juice” hangi içecektir?",
+      "prompt_en": "Which drink is juice?",
+      "options": [
+        "Meyve suyu",
+        "Ekmek",
+        "Yumurta"
+      ],
+      "answer_key": "Meyve suyu",
+      "explanation_tr": "Juice, meyve suyu demektir.",
+      "explanation_en": "Juice is a drink, often made from fruit.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_meaning_match",
+      "prompt_tr": "Yiyecek sözcüklerini Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match each food word to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "banana",
+          "right": "muz"
+        },
+        {
+          "left": "rice",
+          "right": "pirinç / pilav"
+        },
+        {
+          "left": "egg",
+          "right": "yumurta"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her sözcüğü doğru Türkçe anlamıyla eşleştir.",
+      "explanation_en": "Match each word with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q07",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun yiyeceği seç.",
+      "prompt_en": "Listen and choose the food you hear.",
+      "audio_text_en": "Banana.",
+      "audio_status": "recording_required",
+      "options": [
+        "banana",
+        "bread",
+        "cheese"
+      ],
+      "answer_key": "banana",
+      "explanation_tr": "Banana, muz demektir.",
+      "explanation_en": "You heard the word banana.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q08",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun içeceği seç.",
+      "prompt_en": "Listen and choose the drink you hear.",
+      "audio_text_en": "Milk.",
+      "audio_status": "recording_required",
+      "options": [
+        "water",
+        "milk",
+        "juice"
+      ],
+      "answer_key": "milk",
+      "explanation_tr": "Milk, süt demektir.",
+      "explanation_en": "You heard the word milk.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Elma görselini seç.",
+      "prompt_en": "Choose the apple.",
+      "asset_required": "food_apple",
+      "asset_alt_text_tr": "Arka planı sade, tek bir bütün elma; yiyecek adı metin etiketiyle de gösterilir.",
+      "answer_key": "food_apple",
+      "explanation_tr": "Bu yiyecek apple, yani elmadır.",
+      "explanation_en": "This food is an apple.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Su bardağı görselini seç.",
+      "prompt_en": "Choose the water.",
+      "asset_required": "drink_water_glass",
+      "asset_alt_text_tr": "İçinde su bulunan tek, şeffaf bardak; içecek adı metin etiketiyle de gösterilir.",
+      "answer_key": "drink_water_glass",
+      "explanation_tr": "Bu içecek water, yani sudur.",
+      "explanation_en": "This drink is water.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "activity_pattern": "two_choice_food",
+      "prompt_tr": "Muzu bul: banana.",
+      "prompt_en": "Find the banana.",
+      "options": [
+        "banana",
+        "milk"
+      ],
+      "answer_key": "banana",
+      "explanation_tr": "Banana, muzdur.",
+      "explanation_en": "Banana is the word for this fruit.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "tap_and_say",
+      "prompt_tr": "Su görseline dokun ve “water” kelimesini tekrar et.",
+      "prompt_en": "Touch the water picture and say “water”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Doğru içecek görselini seçer; water kelimesini söylemeyi dener.",
+      "explanation_tr": "Water kelimesini yavaşça tekrar et.",
+      "explanation_en": "Try saying the word water clearly.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "food_drink_sort",
+      "prompt_tr": "Öğeleri yiyecek veya içecek grubuyla eşleştir.",
+      "prompt_en": "Match each item to food or drink.",
+      "pairs": [
+        {
+          "left": "bread",
+          "right": "food"
+        },
+        {
+          "left": "juice",
+          "right": "drink"
+        },
+        {
+          "left": "egg",
+          "right": "food"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Yiyecekler yenir; içecekler içilir. Bu temel sınıflandırmadır.",
+      "explanation_en": "Food is eaten and drinks are drunk. This is a basic classification.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q14",
+      "band": "age_6_8",
+      "type": "writing",
+      "activity_pattern": "label_the_picture",
+      "prompt_tr": "Üç yiyecek veya içecek resmi çiz ve İngilizce adlarını yaz.",
+      "prompt_en": "Draw three food or drink items and write their English names.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç öğeyi tanınabilir biçimde gösterir ve İngilizce adlarını anlaşılır biçimde yazar.",
+      "explanation_tr": "Kelime listesinden yararlanarak yazımını kontrol et.",
+      "explanation_en": "Use the vocabulary list to check spelling.",
+      "difficulty": 1
+    },
+    {
+      "id": "FD-Q15",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "categorization",
+      "prompt_tr": "Verilen öğeleri yiyecek ve içecek olarak iki gruba ayır.",
+      "prompt_en": "Sort the items into food and drink groups.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğeleri doğru temel kategoriye yerleştirir; sınıflandırmasını kısa biçimde açıklar.",
+      "explanation_tr": "Bir öğenin yiyecek mi içecek mi olduğunu düşün.",
+      "explanation_en": "Decide whether each item is food or a drink.",
+      "difficulty": 2
+    },
+    {
+      "id": "FD-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "sentence_frame",
+      "prompt_tr": "“I like …” kalıbıyla sevdiğin iki yiyecek veya içecek hakkında cümle yaz.",
+      "prompt_en": "Write two sentences about food or drinks using “I like …”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "I like kalıbını iki uygun yiyecek veya içecek adıyla tamamlar.",
+      "explanation_tr": "Kişisel tercih sorusu isteğe bağlıdır; örnek öğeler de kullanılabilir.",
+      "explanation_en": "You may use example items instead of sharing a personal preference.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "FD-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "dialogue_completion",
+      "prompt_tr": "A: What do you drink? B: I drink ___. Su görseline göre tamamla.",
+      "prompt_en": "Complete the dialogue: A: What do you drink? B: I drink ___.",
+      "asset_required": "drink_water_glass",
+      "asset_alt_text_tr": "İçinde su bulunan tek, şeffaf bardak.",
+      "answer_key": "water",
+      "explanation_tr": "Water, su demektir.",
+      "explanation_en": "The picture shows water.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "FD-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "menu_vocabulary",
+      "prompt_tr": "Basit bir kafe menüsü için üç yiyecek ve iki içecek adını İngilizce yaz.",
+      "prompt_en": "Write three food items and two drinks for a simple café menu.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç yiyecek ve iki içecek adı yazar; kategorileri doğru ayırır.",
+      "explanation_tr": "Menüde yiyecek ve içecekleri ayrı başlıklarla gösterebilirsin.",
+      "explanation_en": "You can place food and drinks under separate headings.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "FD-Q19",
+      "band": "age_18_plus",
+      "type": "writing",
+      "activity_pattern": "practical_task",
+      "prompt_tr": "Bir market listesine beş yiyecek veya içecek ekle ve İngilizce adlarını yaz.",
+      "prompt_en": "Add five food or drink items to a shopping list and write their English names.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Beş uygun öğe listeler; sözcükleri anlaşılır ve doğru yazar.",
+      "explanation_tr": "Günlük yaşamda kullanabileceğin sözcükleri seç.",
+      "explanation_en": "Choose words that are useful in everyday situations.",
+      "difficulty": 2
+    },
+    {
+      "id": "FD-Q20",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "simple_preference",
+      "prompt_tr": "Örneklerden yararlanarak “I like …” veya “I drink …” kalıbıyla iki kısa cümle söyle.",
+      "prompt_en": "Use the examples to say two short sentences with “I like …” or “I drink …”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar; yiyecek veya içecek adlarını uygun kullanır.",
+      "explanation_tr": "Kişisel tercih paylaşmak istemezsen örnek karakter üzerinden yanıt verebilirsin.",
+      "explanation_en": "If you prefer not to share personal choices, speak for an example character.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“I like …”, “I don't like …” ve “I drink …” kalıplarıyla temel tercih ve alışkanlık cümleleri kurma.",
+    "patterns": [
+      {
+        "en": "I like apples.",
+        "tr": "Elmaları severim."
+      },
+      {
+        "en": "I don't like milk.",
+        "tr": "Sütü sevmem."
+      },
+      {
+        "en": "I drink water.",
+        "tr": "Su içerim."
+      },
+      {
+        "en": "Do you like juice?",
+        "tr": "Meyve suyunu sever misin?"
+      }
+    ],
+    "note_tr": "Kişisel tercihleri açıklama zorunlu değildir; örnek karakterler veya hayalî seçenekler kullanılabilir. Bu cümle kalıpları A1 uzantısıdır."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Temel yiyecek ve içecek sözcüklerinden en az sekizini görselle eşleştirme",
+      "Duyduğu sözcüğü doğru görselle eşleştirme",
+      "En az dört öğeyi yiyecek veya içecek olarak doğru sınıflandırma"
+    ],
+    "retry_guidance_tr": "Yanlış yapılan sözcük farklı bir görsel ve örnek cümleyle tekrar sunulur. Öğrenciye yiyecek tadımı veya kişisel tercih açıklaması zorunlu tutulmaz.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Görseller yiyecek veya içeceği tek başına ve sade arka planda göstermelidir.",
+      "Görsel anlamı yalnızca renge dayandırılmaz; metin etiketi ve alternatif metin sağlanır.",
+      "Alerjen, diyet, sağlık, din veya kültürel beslenme tercihlerine ilişkin varsayım yapılmaz.",
+      "Gerçek yiyecek tüketimi, tadım veya satın alma etkinliği zorunlu değildir.",
+      "Sesli yönergeler yazılı yönerge ve tekrar seçeneğiyle desteklenir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference; food and drink vocabulary is an original thematic selection, not a claimed verbatim CEFR descriptor.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
