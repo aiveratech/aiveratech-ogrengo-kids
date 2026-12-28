@@ -1,0 +1,559 @@
+{
+  "content_id": "en-pre-a1-questions-answers-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "questions-answers",
+  "status": "draft",
+  "title": {
+    "en": "Questions and Answers",
+    "tr": "Sorular ve Cevaplar"
+  },
+  "summary": {
+    "tr": "Nesne, renk, kişi, sayı ve basit evet-hayır sorularını kurgusal görseller ve kısa diyaloglarla anlama."
+  },
+  "learning_objectives": [
+    {
+      "code": "QA-01",
+      "statement_tr": "10 temel soru ve cevap kalıbından en az sekizini tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "QA-02",
+      "statement_tr": "En az altı soru kalıbını uygun cevap veya görselle eşleştirir.",
+      "evidence": "En az 6 doğru eşleştirme."
+    },
+    {
+      "code": "QA-03",
+      "statement_tr": "Basit soru-cevap diyaloglarının ana anlamını kavrar.",
+      "evidence": "Dört kısa maddeden en az üçünü doğru yanıtlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "What is this?",
+      "translation_tr": "Bu ne?",
+      "example_en": "What is this? It is a ball.",
+      "example_tr": "Bu ne? Bu bir top."
+    },
+    {
+      "term": "What color is it?",
+      "translation_tr": "Ne renk?",
+      "example_en": "What color is it? It is blue.",
+      "example_tr": "Ne renk? Mavi."
+    },
+    {
+      "term": "Who is this?",
+      "translation_tr": "Bu kim?",
+      "example_en": "Who is this? This is a teacher.",
+      "example_tr": "Bu kim? Bu bir öğretmen."
+    },
+    {
+      "term": "How many?",
+      "translation_tr": "Kaç tane?",
+      "example_en": "How many? Three apples.",
+      "example_tr": "Kaç tane? Üç elma."
+    },
+    {
+      "term": "Is it a ...?",
+      "translation_tr": "Bu bir ... mı?",
+      "example_en": "Is it a cat? Yes, it is.",
+      "example_tr": "Bu bir kedi mi? Evet."
+    },
+    {
+      "term": "Yes, it is.",
+      "translation_tr": "Evet, öyle.",
+      "example_en": "Is it a ball? Yes, it is.",
+      "example_tr": "Bu bir top mu? Evet, öyle."
+    },
+    {
+      "term": "No, it isn't.",
+      "translation_tr": "Hayır, değil.",
+      "example_en": "Is it a dog? No, it isn't.",
+      "example_tr": "Bu bir köpek mi? Hayır, değil."
+    },
+    {
+      "term": "Where is it?",
+      "translation_tr": "Nerede?",
+      "example_en": "Where is it? It is here.",
+      "example_tr": "Nerede? Burada."
+    },
+    {
+      "term": "What are these?",
+      "translation_tr": "Bunlar ne?",
+      "example_en": "What are these? They are books.",
+      "example_tr": "Bunlar ne? Bunlar kitap."
+    },
+    {
+      "term": "What is your name?",
+      "translation_tr": "Adın ne?",
+      "example_en": "What is your name? My name is Alex.",
+      "example_tr": "Adın ne? Benim adım Alex."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Soruyu fark et",
+      "instruction_tr": "Kurgusal görsellerde nesne, renk, kişi ve sayı hakkında sorulan soruları incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Soru kalıplarını öğren",
+      "instruction_tr": "İngilizce soru kalıplarını Türkçe anlamları ve kısa cevaplarıyla tanı."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Soruyu dinleyip uygun cevabı veya soru kalıbını seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Soru ve cevabı eşleştir",
+      "instruction_tr": "Kısa soruları görsel ve cevaplarla eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Mini diyalog kur",
+      "instruction_tr": "Kurgusal nesne ve karakterler hakkında kısa soru-cevapları dene."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrenmeyi kontrol et",
+      "instruction_tr": "Soru tanıma, eşleştirme, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "activities": [
+    {
+      "id": "QA-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“What is this?” ne demektir?",
+      "prompt_en": "What does “What is this?” mean?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "Bu ne?",
+        "Bu kim?",
+        "Nerede?"
+      ],
+      "answer_key": "Bu ne?"
+    },
+    {
+      "id": "QA-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“How many?” ne demektir?",
+      "prompt_en": "What does “How many?” mean?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "Kaç tane?",
+        "Ne renk?",
+        "Bu kim?"
+      ],
+      "answer_key": "Kaç tane?"
+    },
+    {
+      "id": "QA-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Soruları Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the questions with their Turkish meanings.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "What is this?",
+          "Bu ne?"
+        ],
+        [
+          "Who is this?",
+          "Bu kim?"
+        ],
+        [
+          "What color is it?",
+          "Ne renk?"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "QA-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Bir topun gösterildiği görsele uygun soruyu seç.",
+      "prompt_en": "Choose the question that fits the picture of a ball.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "asset_required": "qa_what_is_this_ball",
+      "asset_alt_text_tr": "Tek bir topu gösteren sade çizim; kişisel olmayan nesne.",
+      "options": [
+        "What is this?",
+        "Who is this?",
+        "How many?"
+      ],
+      "answer_key": "What is this?"
+    },
+    {
+      "id": "QA-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun soruyu seç.",
+      "prompt_en": "Listen and choose the question you hear.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "audio_text_en": "What color is it?",
+      "audio_status": "recording_required",
+      "options": [
+        "What color is it?",
+        "Who is this?",
+        "Where is it?"
+      ],
+      "answer_key": "What color is it?"
+    },
+    {
+      "id": "QA-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“Who is this?” hangi sorudur?",
+      "prompt_en": "Which question is “Who is this”?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "Bu kim?",
+        "Bu ne?",
+        "Kaç tane?"
+      ],
+      "answer_key": "Bu kim?"
+    },
+    {
+      "id": "QA-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Kısa soru-cevapları eşleştir.",
+      "prompt_en": "Match the short questions and answers.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "What color is it?",
+          "It is blue."
+        ],
+        [
+          "How many?",
+          "Three."
+        ],
+        [
+          "Where is it?",
+          "It is here."
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "QA-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Üç elma görseline uygun soruyu seç.",
+      "prompt_en": "Choose the question that fits a picture of three apples.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "asset_required": "qa_how_many_apples",
+      "asset_alt_text_tr": "Yan yana duran üç elma; sayılabilir nesneler.",
+      "options": [
+        "How many?",
+        "Who is this?",
+        "What color is it?"
+      ],
+      "answer_key": "How many?"
+    },
+    {
+      "id": "QA-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“What is this?” sorusunu dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen and try repeating “What is this?”",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "audio_text_en": "What is this?",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Çocuk ifadeyi söylemeyi dener; telaffuz mükemmelliği beklenmez."
+    },
+    {
+      "id": "QA-Q10",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "“Is it a cat?” sorusuna olumlu cevap hangisidir?",
+      "prompt_en": "Which is the positive answer to “Is it a cat?”",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "Three."
+      ],
+      "answer_key": "Yes, it is."
+    },
+    {
+      "id": "QA-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: What / is / this?",
+      "prompt_en": "Put the words in order: What / is / this?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "words_to_order": [
+        "What",
+        "is",
+        "this?"
+      ],
+      "answer_key": [
+        "What",
+        "is",
+        "this?"
+      ]
+    },
+    {
+      "id": "QA-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“What ____ is it?” (renk)",
+      "prompt_en": "“What ____ is it?” (color)",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "color",
+        "many",
+        "who"
+      ],
+      "answer_key": "color"
+    },
+    {
+      "id": "QA-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Soruları uygun cevaplarla eşleştir.",
+      "prompt_en": "Match each question with a suitable answer.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "Is it a dog?",
+          "No, it isn't."
+        ],
+        [
+          "What color is it?",
+          "It is red."
+        ],
+        [
+          "How many?",
+          "Two."
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "QA-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Oku: “What is this? It is a kite. What color is it? It is yellow.” Uçurtma ne renk?",
+      "prompt_en": "Read: “What is this? It is a kite. What color is it? It is yellow.” What color is the kite?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "reading_passage": "What is this? It is a kite. What color is it? It is yellow.",
+      "options": [
+        "Yellow",
+        "Blue",
+        "Green"
+      ],
+      "answer_key": "Yellow"
+    },
+    {
+      "id": "QA-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“What are these?” hangi anlama gelir?",
+      "prompt_en": "What does “What are these?” mean?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 1,
+      "options": [
+        "Bunlar ne?",
+        "Bu kim?",
+        "Nerede?"
+      ],
+      "answer_key": "Bunlar ne?"
+    },
+    {
+      "id": "QA-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“No, it isn't.” cevabının Türkçesini seç.",
+      "prompt_en": "Choose the Turkish meaning of “No, it isn't.”",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "options": [
+        "Hayır, değil.",
+        "Evet, öyle.",
+        "Bu ne?"
+      ],
+      "answer_key": "Hayır, değil."
+    },
+    {
+      "id": "QA-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "“____ is this?” (Bu kim?)",
+      "prompt_en": "“____ is this?” (Who)",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "options": [
+        "Who",
+        "How many",
+        "What color"
+      ],
+      "answer_key": "Who"
+    },
+    {
+      "id": "QA-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal bir nesne hakkında iki soru ve iki cevap yaz.",
+      "prompt_en": "Write two questions and two answers about an imaginary object.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hedef soru kalıbı ve bunlara uygun kısa cevap kullanır."
+    },
+    {
+      "id": "QA-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "prompt_tr": "Kurgusal bir görsel hakkında “What is this?” ve “What color is it?” sorularını sorup cevaplamayı dene.",
+      "prompt_en": "Try asking and answering “What is this?” and “What color is it?” about an imaginary picture.",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki hedef soru kalıbını anlaşılır biçimde kullanır ve uygun kısa cevap verir."
+    },
+    {
+      "id": "QA-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: Is / it / a / cat?",
+      "prompt_en": "Put the words in order: Is / it / a / cat?",
+      "explanation_tr": "Soruyu, görseli ve verilen cevabı birlikte kontrol et.",
+      "explanation_en": "Check the question, visual and given answer together.",
+      "difficulty": 2,
+      "words_to_order": [
+        "Is",
+        "it",
+        "a",
+        "cat?"
+      ],
+      "answer_key": [
+        "Is",
+        "it",
+        "a",
+        "cat?"
+      ]
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Tek nesneli büyük görseller, iki seçenekli sorular ve kısa tekrarlar.",
+      "avoid_tr": "Kişisel fotoğraf, isim veya aile bilgisi istemek."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Renk, oyuncak ve hayvan çizimleriyle soru-cevap eşleştirme.",
+      "avoid_tr": "Gerçek kişileri tanımlamaya veya özel bilgi paylaşmaya yönlendirmek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa resimli metinlerde soru kökünü ve cevabı bulma.",
+      "avoid_tr": "Gerçek hesap, profil veya kişisel fotoğraf kullanmak."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal nesne ve karakterlerle kısa diyalog yazma.",
+      "avoid_tr": "Kişisel kimlik veya iletişim bilgisi istemek."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Görsel destekli soru-cevap pratikleri ve kısa sözlü yanıtlar.",
+      "avoid_tr": "Gerçek kişisel verileri etkinlik cevabı olarak zorunlu tutmak."
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“Where do you live?”, “What do you like?”, “Why…?” ve daha uzun kişisel soru-cevap yapıları A1 uzantısıdır; çocuk etkinliklerinde kişisel bilgi talep edilmez.",
+    "patterns": [
+      {
+        "en": "Where is the ball?",
+        "tr": "Top nerede?"
+      },
+      {
+        "en": "It is under the table.",
+        "tr": "Masanın altında."
+      },
+      {
+        "en": "Do you like apples?",
+        "tr": "Elma sever misin?"
+      }
+    ],
+    "note_tr": "Yer edatları ve do/does ile soru yapıları A1 uzantısıdır; gerçek konum veya kişisel tercih açıklaması zorunlu değildir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 soru/cevap kalıbından en az sekizini tanıma",
+      "En az altı kalıbı uygun cevap veya görselle eşleştirme",
+      "Dört kısa soru-cevap maddesinden en az üçünü doğru yanıtlama"
+    ],
+    "retry_guidance_tr": "Sorular farklı kurgusal nesne ve karakter görselleriyle yeniden sunulur; kişisel bilgi paylaşımı istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Görsel sorular yazılı etiket ve alternatif metinle desteklenir.",
+      "Sesli yönergeler yazılı metinle birlikte sunulur.",
+      "Etkinliklerde kurgusal karakter ve nesneler kullanılır; kişisel fotoğraf veya veri istenmez.",
+      "Telaffuz etkinliklerinde aksan taklidi veya kusursuz telaffuz zorunlu değildir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; question patterns are original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
