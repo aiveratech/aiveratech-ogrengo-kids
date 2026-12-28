@@ -1,0 +1,572 @@
+{
+  "content_id": "en-pre-a1-objects-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "objects",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Everyday Objects",
+    "tr": "Günlük Nesneler"
+  },
+  "summary": {
+    "tr": "Öğrenci evde, okulda ve günlük yaşamda sık karşılaşılan nesnelerin İngilizce adlarını görsel ve bağlam desteğiyle tanır; nesneleri kullanım alanlarıyla ilişkilendirir."
+  },
+  "learning_objectives": [
+    {
+      "code": "OBJ-PREA1-01",
+      "statement_tr": "Günlük yaşamda sık karşılaşılan en az sekiz nesnenin İngilizce adını görsel destekle tanır.",
+      "evidence": "10 nesne görselinden en az 8'ini doğru adla eşleştirir."
+    },
+    {
+      "code": "OBJ-PREA1-02",
+      "statement_tr": "Nesne adlarını duyduğunda veya okuduğunda doğru nesneyle eşleştirir.",
+      "evidence": "Dinleme ve sözcük eşleştirme görevlerinde en az 4/5 doğru."
+    },
+    {
+      "code": "OBJ-PREA1-03",
+      "statement_tr": "Basit bağlamlarda nesneleri okul, ev veya kişisel kullanım alanlarıyla ilişkilendirir.",
+      "evidence": "En az dört nesneyi uygun kullanım alanıyla sınıflandırır."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "book",
+      "translation_tr": "kitap",
+      "ipa": "/bʊk/",
+      "pronunciation_hint_tr": "buk",
+      "example_en": "This is a book.",
+      "example_tr": "Bu bir kitap."
+    },
+    {
+      "term": "pencil",
+      "translation_tr": "kurşun kalem",
+      "ipa": "/ˈpen.səl/",
+      "pronunciation_hint_tr": "pensıl",
+      "example_en": "I have a pencil.",
+      "example_tr": "Bir kurşun kalemim var."
+    },
+    {
+      "term": "pen",
+      "translation_tr": "tükenmez kalem",
+      "ipa": "/pen/",
+      "pronunciation_hint_tr": "pen",
+      "example_en": "The pen is blue.",
+      "example_tr": "Kalem mavidir."
+    },
+    {
+      "term": "bag",
+      "translation_tr": "çanta",
+      "ipa": "/bæɡ/",
+      "pronunciation_hint_tr": "beg",
+      "example_en": "My bag is here.",
+      "example_tr": "Çantam burada."
+    },
+    {
+      "term": "chair",
+      "translation_tr": "sandalye",
+      "ipa": "/tʃer/",
+      "pronunciation_hint_tr": "çer",
+      "example_en": "Sit on the chair.",
+      "example_tr": "Sandalyeye otur."
+    },
+    {
+      "term": "table",
+      "translation_tr": "masa",
+      "ipa": "/ˈteɪ.bəl/",
+      "pronunciation_hint_tr": "teybıl",
+      "example_en": "The book is on the table.",
+      "example_tr": "Kitap masanın üzerinde."
+    },
+    {
+      "term": "cup",
+      "translation_tr": "fincan / kupa",
+      "ipa": "/kʌp/",
+      "pronunciation_hint_tr": "kap",
+      "example_en": "The cup is on the table.",
+      "example_tr": "Kupa masanın üzerinde."
+    },
+    {
+      "term": "key",
+      "translation_tr": "anahtar",
+      "ipa": "/kiː/",
+      "pronunciation_hint_tr": "kii",
+      "example_en": "This is my key.",
+      "example_tr": "Bu benim anahtarım."
+    },
+    {
+      "term": "phone",
+      "translation_tr": "telefon",
+      "ipa": "/foʊn/",
+      "pronunciation_hint_tr": "foun",
+      "example_en": "My phone is here.",
+      "example_tr": "Telefonum burada."
+    },
+    {
+      "term": "door",
+      "translation_tr": "kapı",
+      "ipa": "/dɔːr/",
+      "pronunciation_hint_tr": "door",
+      "example_en": "Open the door, please.",
+      "example_tr": "Lütfen kapıyı aç."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Nesneleri tanı",
+      "instruction_tr": "Evde ve okulda kullanılan nesnelerin görsellerini incele.",
+      "learner_action_tr": "Nesnelerin biçimini ve kullanımını gözlemler."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve bul",
+      "instruction_tr": "Nesne adını dinle ve doğru görseli seç.",
+      "learner_action_tr": "Duyduğu sözcüğü nesneyle eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Sözcükleri eşleştir",
+      "instruction_tr": "İngilizce nesne adlarını Türkçe karşılıklarıyla eşleştir.",
+      "learner_action_tr": "Nesne adlarını anlamlarıyla ilişkilendirir."
+    },
+    {
+      "stage": "sort",
+      "title_tr": "Kullanım alanına göre ayır",
+      "instruction_tr": "Nesneleri okul, ev veya kişisel kullanım alanlarına göre grupla.",
+      "learner_action_tr": "Nesneleri basit bağlamlarda sınıflandırır."
+    },
+    {
+      "stage": "speak",
+      "title_tr": "Göster ve söyle",
+      "instruction_tr": "Bir nesne seç ve İngilizce adını söyle veya yaz.",
+      "learner_action_tr": "Yeni sözcüğü kısa üretim etkinliğinde kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini dene",
+      "instruction_tr": "Görsel tanıma, dinleme ve sınıflandırma görevlerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı nesne görsellerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Gerçek nesne veya büyük fotoğraf kartları; az seçenek; yetişkin eşliğinde göster-adlandır oyunu.",
+      "avoid_tr": "Küçük parçalarla güvenli olmayan etkinlikler ve uzun yazılı yönergeler."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Sınıf eşyalarıyla nesne avı, resim-sözcük eşleştirme ve basit gruplama.",
+      "avoid_tr": "Tek oturumda çok fazla yeni sözcük yüklemek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Okul ve ev nesnelerini kullanım amacına göre sınıflandırma; kısa bağlam cümleleri.",
+      "avoid_tr": "Yaş düzeyine uymayan aşırı çocuklaştırılmış görseller."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Günlük teknoloji, okul ve kişisel eşya örnekleri; bağlam temelli sözcük çalışması.",
+      "avoid_tr": "Gereksiz bebeksi oyunlaştırma ve tek tip örnekler."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Ev, iş ve günlük yaşam senaryoları; sade görseller, isteğe bağlı ses ve tekrar.",
+      "avoid_tr": "Yaşa dayalı varsayımlar veya çocuklara özgü bağlamları zorunlu kılmak."
+    }
+  ],
+  "activities": [
+    {
+      "id": "OBJ-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "object_recognition",
+      "prompt_tr": "“book” hangi nesnedir?",
+      "prompt_en": "Which object is a book?",
+      "options": [
+        "Kitap",
+        "Çanta",
+        "Anahtar"
+      ],
+      "answer_key": "Kitap",
+      "explanation_tr": "Book, kitap demektir.",
+      "explanation_en": "Book is the word for a reading item.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "object_recognition",
+      "prompt_tr": "“pencil” hangi nesnedir?",
+      "prompt_en": "Which object is a pencil?",
+      "options": [
+        "Telefon",
+        "Kurşun kalem",
+        "Kupa"
+      ],
+      "answer_key": "Kurşun kalem",
+      "explanation_tr": "Pencil, kurşun kalem demektir.",
+      "explanation_en": "A pencil is used for writing or drawing.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "object_recognition",
+      "prompt_tr": "“chair” hangi nesnedir?",
+      "prompt_en": "Which object is a chair?",
+      "options": [
+        "Masa",
+        "Kapı",
+        "Sandalye"
+      ],
+      "answer_key": "Sandalye",
+      "explanation_tr": "Chair, sandalye demektir.",
+      "explanation_en": "A chair is something we sit on.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "object_recognition",
+      "prompt_tr": "“key” hangi nesnedir?",
+      "prompt_en": "Which object is a key?",
+      "options": [
+        "Anahtar",
+        "Kitap",
+        "Kalem"
+      ],
+      "answer_key": "Anahtar",
+      "explanation_tr": "Key, anahtar demektir.",
+      "explanation_en": "A key can open a lock.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "object_recognition",
+      "prompt_tr": "“phone” hangi nesnedir?",
+      "prompt_en": "Which object is a phone?",
+      "options": [
+        "Kupa",
+        "Telefon",
+        "Masa"
+      ],
+      "answer_key": "Telefon",
+      "explanation_tr": "Phone, telefon demektir.",
+      "explanation_en": "A phone is used to communicate.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_meaning_match",
+      "prompt_tr": "Nesne sözcüklerini Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match each object word to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "bag",
+          "right": "çanta"
+        },
+        {
+          "left": "cup",
+          "right": "fincan / kupa"
+        },
+        {
+          "left": "door",
+          "right": "kapı"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her İngilizce sözcüğü doğru Türkçe anlamıyla eşleştir.",
+      "explanation_en": "Match each English word with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q07",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun nesneyi seç.",
+      "prompt_en": "Listen and choose the object you hear.",
+      "audio_text_en": "Pencil.",
+      "audio_status": "recording_required",
+      "options": [
+        "pencil",
+        "phone",
+        "table"
+      ],
+      "answer_key": "pencil",
+      "explanation_tr": "Pencil, kurşun kalem demektir.",
+      "explanation_en": "You heard the word pencil.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q08",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun nesneyi seç.",
+      "prompt_en": "Listen and choose the object you hear.",
+      "audio_text_en": "Chair.",
+      "audio_status": "recording_required",
+      "options": [
+        "book",
+        "chair",
+        "key"
+      ],
+      "answer_key": "chair",
+      "explanation_tr": "Chair, sandalye demektir.",
+      "explanation_en": "You heard the word chair.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Kitap görselini seç.",
+      "prompt_en": "Choose the book.",
+      "asset_required": "object_book",
+      "asset_alt_text_tr": "Kapalı, tek bir kitap; nesnenin adı metin etiketiyle de gösterilir.",
+      "answer_key": "object_book",
+      "explanation_tr": "Bu nesne book, yani kitaptır.",
+      "explanation_en": "This object is a book.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Anahtar görselini seç.",
+      "prompt_en": "Choose the key.",
+      "asset_required": "object_key",
+      "asset_alt_text_tr": "Tek bir metal anahtar; nesnenin adı metin etiketiyle de gösterilir.",
+      "answer_key": "object_key",
+      "explanation_tr": "Bu nesne key, yani anahtardır.",
+      "explanation_en": "This object is a key.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "activity_pattern": "two_choice_object",
+      "prompt_tr": "Kitabı bul: book.",
+      "prompt_en": "Find the book.",
+      "options": [
+        "book",
+        "cup"
+      ],
+      "answer_key": "book",
+      "explanation_tr": "Book, kitaptır.",
+      "explanation_en": "Book is the word for this object.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "tap_and_say",
+      "prompt_tr": "Çanta görseline dokun ve “bag” kelimesini tekrar et.",
+      "prompt_en": "Touch the bag and say “bag”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Doğru nesneyi seçer; bag kelimesini söylemeyi dener.",
+      "explanation_tr": "Bag kelimesini yavaşça tekrar et.",
+      "explanation_en": "Try saying the word bag clearly.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q13",
+      "band": "age_6_8",
+      "type": "writing",
+      "activity_pattern": "label_the_object",
+      "prompt_tr": "Üç nesne çiz ve her birinin İngilizce adını yaz.",
+      "prompt_en": "Draw three objects and write each English name.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç nesne çizimi veya uygun görseli etiketler; sözcükleri anlaşılır biçimde yazar.",
+      "explanation_tr": "Nesnenin İngilizce adını yazarken kelime listesinden yararlanabilirsin.",
+      "explanation_en": "Use the vocabulary list to check each object name.",
+      "difficulty": 1
+    },
+    {
+      "id": "OBJ-Q14",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "object_place_match",
+      "prompt_tr": "Nesneleri en sık kullanıldıkları yerle eşleştir.",
+      "prompt_en": "Match each object to a place where it is commonly used.",
+      "pairs": [
+        {
+          "left": "book",
+          "right": "school or home"
+        },
+        {
+          "left": "cup",
+          "right": "kitchen"
+        },
+        {
+          "left": "chair",
+          "right": "home or classroom"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Bazı nesneler birden fazla yerde kullanılabilir; verilen eşleşmeler yaygın örneklerdir.",
+      "explanation_en": "Some objects can be used in more than one place; these are common examples.",
+      "difficulty": 2
+    },
+    {
+      "id": "OBJ-Q15",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "categorization",
+      "prompt_tr": "Verilen nesneleri okul, ev veya kişisel kullanım gruplarına ayır.",
+      "prompt_en": "Sort the objects into school, home, or personal-use groups.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Her nesneyi makul bir kullanım alanına yerleştirir; bir nesnenin birden fazla alanda kullanılabileceğini kabul eder.",
+      "explanation_tr": "Nesneler birden fazla ortamda kullanılabilir; en uygun grubu seç ve gerekçeni açıkla.",
+      "explanation_en": "An object may belong in more than one setting; choose a reasonable group and explain.",
+      "difficulty": 2
+    },
+    {
+      "id": "OBJ-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "context_sentence",
+      "prompt_tr": "Seçtiğin üç nesne hakkında “This is a …” kalıbıyla cümle yaz.",
+      "prompt_en": "Write one “This is a …” sentence for each of three objects.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç nesneyi doğru İngilizce adla tanıtan anlaşılır cümleler yazar.",
+      "explanation_tr": "Tekil bir nesneyi tanıtırken “This is a …” kalıbını kullan.",
+      "explanation_en": "Use “This is a …” to identify one object.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "OBJ-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "dialogue_completion",
+      "prompt_tr": "A: What is this? B: It is a ___. Kitap görseline göre tamamla.",
+      "prompt_en": "Complete the dialogue: A: What is this? B: It is a ___.",
+      "asset_required": "object_book",
+      "asset_alt_text_tr": "Tek bir kapalı kitap; görsel bağlamı destekler.",
+      "answer_key": "book",
+      "explanation_tr": "Book, kitap demektir.",
+      "explanation_en": "The object is a book.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "OBJ-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "everyday_description",
+      "prompt_tr": "Okul çantanda veya çalışma alanında bulunan dört nesneyi İngilizce adlarıyla listele.",
+      "prompt_en": "List four objects in your school bag or workspace using their English names.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Dört uygun nesne adı verir; yazımları anlaşılır ve doğru olur.",
+      "explanation_tr": "Kendi günlük yaşamından örnekler seç.",
+      "explanation_en": "Choose examples from your own daily routine.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "OBJ-Q19",
+      "band": "age_18_plus",
+      "type": "writing",
+      "activity_pattern": "practical_task",
+      "prompt_tr": "Evde veya işte kullandığın beş nesneyi İngilizce adları ve kullanım amaçlarıyla tanıt.",
+      "prompt_en": "Name five objects you use at home or work and state what they are used for.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Beş nesneyi doğru adlandırır; her biri için anlaşılır kullanım açıklaması yazar.",
+      "explanation_tr": "Nesne adını kısa bir kullanım açıklamasıyla birleştir.",
+      "explanation_en": "Combine each object name with a short description of its use.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "OBJ-Q20",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "describe_and_recall",
+      "prompt_tr": "Yakınında bulunan üç nesneyi göstererek İngilizce adlandır.",
+      "prompt_en": "Point to three objects near you and name them in English.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç gerçek nesneyi uygun İngilizce sözcüklerle adlandırır; telaffuz anlaşılır olmalıdır.",
+      "explanation_tr": "Nesneyi göster, adını söyle ve gerekirse tekrar et.",
+      "explanation_en": "Point to the object, say its name, and repeat if needed.",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“What is this?” sorusuna “It is a book.” gibi kısa tam cümlelerle yanıt verme; “This is my …” ve “It is on the table.” kalıplarını bağlam içinde kullanma.",
+    "patterns": [
+      {
+        "en": "What is this?",
+        "tr": "Bu nedir?"
+      },
+      {
+        "en": "It is a book.",
+        "tr": "Bu bir kitap."
+      },
+      {
+        "en": "This is my bag.",
+        "tr": "Bu benim çantam."
+      },
+      {
+        "en": "The book is on the table.",
+        "tr": "Kitap masanın üzerinde."
+      }
+    ],
+    "note_tr": "Tam cümle üretimi ve basit konum ifadesi A1 uzantısıdır; Pre-A1 temel nesne tanıma kazanımlarıyla karıştırılmaz."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Temel nesne sözcüklerinden en az sekizini görselle eşleştirme",
+      "Dinlediği nesne adını doğru görselle eşleştirme",
+      "En az dört nesneyi uygun kullanım alanıyla ilişkilendirme"
+    ],
+    "retry_guidance_tr": "Yanlış yapılan sözcük farklı bir görsel veya gerçek nesneyle yeniden sunulur. Öğrenciye önce anlamı hatırlatılır, sonra yeni örnekle tekrar deneme fırsatı verilir.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Nesneler yalnızca renkle ayırt edilmez; şekil, işlev ve metin etiketi kullanılır.",
+      "Fotoğraflarda arka plan sade, nesne belirgin ve kontrast yeterli olmalıdır.",
+      "Görseller için nesneyi ve ayırt edici özelliğini açıklayan alternatif metin hazırlanır.",
+      "Sesli yönergeler yazılı yönerge ve tekrar seçeneğiyle desteklenir.",
+      "Gerçek nesne kullanımında küçük parçalar, keskin kenarlar ve yaşa uygun olmayan materyaller kullanılmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference; everyday-object vocabulary is an original thematic selection, not a claimed verbatim CEFR descriptor.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
