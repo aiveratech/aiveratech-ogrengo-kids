@@ -4295,7 +4295,18 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
 app.post('/api/auth/parental-consent/verify', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
   if (blockParentalConsentWithoutEmailDelivery(res)) return;
-  const code = sanitizeText(req.body?.code, 12).replace(/\D/g, '');
+  if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
+    sendError(
+      res,
+      503,
+      'PARENTAL_CONSENT_STORAGE_NOT_CONFIGURED',
+      'Persistent parental consent storage is not configured.',
+      'Veli onay kayıt alanı henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+    );
+    return;
+  }
+
+  const code = sanitizeText(req.body?.code, 12).replace(/\\D/g, '');
   if (code.length !== 6) {
     sendError(res, 400, 'INVALID_CODE', 'Enter the 6-digit verification code.', '6 haneli doğrulama kodunu girin.');
     return;
@@ -4305,17 +4316,21 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
   let expiresAtMs = 0;
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
-    const { data: row } = await supabaseAdmin
+    const { data: row, error } = await supabaseAdmin
       .from('parental_controls')
       .select('consent_token_hash, consent_code_expires_at')
       .eq('user_id', auth.userId)
       .maybeSingle();
+    if (error && IS_PROD) {
+      sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not read parental consent request.', 'Veli onay kaydı okunamadı.');
+      return;
+    }
     if (row?.consent_token_hash) {
       expectedHash = row.consent_token_hash as string;
       expiresAtMs = row.consent_code_expires_at ? Date.parse(row.consent_code_expires_at as string) : 0;
     }
   }
-  if (!expectedHash) {
+  if (!expectedHash && !IS_PROD) {
     const cached = consentCodeCache.get(auth.userId);
     if (cached) {
       expectedHash = cached.codeHash;
@@ -4336,8 +4351,6 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     return;
   }
 
-  consentCodeCache.delete(auth.userId);
-
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const up = await supabaseAdmin.from('parental_controls').upsert(
       {
@@ -4349,15 +4362,20 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
       },
       { onConflict: 'user_id' }
     );
-    if (up.error && up.error.code === 'PGRST204') {
-      await supabaseAdmin.from('parental_controls').upsert(
-        {
-          user_id: auth.userId,
-          consent_verified: true,
-          consent_verified_at: new Date().toISOString(),
-        },
-        { onConflict: 'user_id' }
-      );
+    if (up.error) {
+      if (up.error.code === 'PGRST204' && !IS_PROD) {
+        const fallback = await supabaseAdmin.from('parental_controls').upsert(
+          { user_id: auth.userId, consent_verified: true, consent_verified_at: new Date().toISOString() },
+          { onConflict: 'user_id' }
+        );
+        if (fallback.error) {
+          sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent verification.', 'Veli onay doğrulaması kaydedilemedi.');
+          return;
+        }
+      } else {
+        sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent verification.', 'Veli onay doğrulaması kaydedilemedi.');
+        return;
+      }
     }
     await writeAdminAuditLog({
       actorUserId: auth.userId,
@@ -4369,12 +4387,13 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     });
   } else {
     const header = req.headers.authorization || '';
-    const match = /^Bearer\s+(.+)$/i.exec(header);
+    const match = /^Bearer\\s+(.+)$/i.exec(header);
     const verified = match ? verifySignedToken(match[1].trim()) : null;
     const sess = verified ? previewSessions.get(verified.sid) : null;
     if (sess) sess.consentVerified = true;
   }
 
+  consentCodeCache.delete(auth.userId);
   res.json({ ok: true, consentVerified: true });
 });
 
