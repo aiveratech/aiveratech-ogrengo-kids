@@ -142,7 +142,7 @@ function verifySignedToken(token: string): { sid: string; uid: string; exp: numb
 }
 
 function sanitizeAgeGroup(val: unknown): AgeGroup {
-  return val === 'child' || val === 'teen' || val === 'senior' ? val : 'adult';
+  return val === 'child' || val === 'teen' || val === 'adult' || val === 'senior' ? val : 'child';
 }
 
 function sanitizeText(val: unknown, maxLen = 1000): string {
@@ -217,10 +217,10 @@ async function verifySupabaseJwt(token: string): Promise<AuthContext | null> {
     };
     if (!userData.id) return null;
 
-    // Default to least privilege if profile/parental rows are not yet present.
+    // Unknown age must remain in child-safety mode until a profile explicitly establishes otherwise.
     let role: UserRole = 'learner';
     let accountStatus = 'active';
-    let ageGroup: AgeGroup = 'adult';
+    let ageGroup: AgeGroup = 'child';
     let consentVerified = false;
     let tier: SubscriptionTier = 'free';
 
