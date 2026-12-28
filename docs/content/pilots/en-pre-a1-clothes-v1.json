@@ -1,0 +1,607 @@
+{
+  "content_id": "en-pre-a1-clothes-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "clothes",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Clothes",
+    "tr": "Giysiler"
+  },
+  "summary": {
+    "tr": "Öğrenci günlük giysilerle ilgili temel İngilizce sözcükleri tanır; renk ve basit kullanım bağlamlarıyla ilişkilendirir."
+  },
+  "learning_objectives": [
+    {
+      "code": "CLO-PREA1-01",
+      "statement_tr": "En az sekiz temel giysi sözcüğünü görsel veya bağlam desteğiyle tanır.",
+      "evidence": "10 sözcükten en az 8'ini doğru anlam veya görselle eşleştirir."
+    },
+    {
+      "code": "CLO-PREA1-02",
+      "statement_tr": "Giysi sözcüklerini temel kullanım bağlamlarıyla eşleştirir.",
+      "evidence": "En az dört giysi-kullanım eşleştirmesini doğru yapar."
+    },
+    {
+      "code": "CLO-PREA1-03",
+      "statement_tr": "Giysileri tanımlayan kısa ve basit ifadeleri anlar.",
+      "evidence": "Dört kısa ifade veya yönergeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "clothes",
+      "translation_tr": "giysiler",
+      "ipa": "/kloʊðz/",
+      "pronunciation_hint_tr": "klouz",
+      "example_en": "These are my clothes.",
+      "example_tr": "Bunlar benim giysilerim."
+    },
+    {
+      "term": "shirt",
+      "translation_tr": "gömlek",
+      "ipa": "/ʃɝːt/",
+      "pronunciation_hint_tr": "şört",
+      "example_en": "The shirt is blue.",
+      "example_tr": "Gömlek mavi."
+    },
+    {
+      "term": "T-shirt",
+      "translation_tr": "tişört",
+      "ipa": "/ˈtiː.ʃɝːt/",
+      "pronunciation_hint_tr": "tii-şört",
+      "example_en": "I have a T-shirt.",
+      "example_tr": "Bir tişörtüm var."
+    },
+    {
+      "term": "pants",
+      "translation_tr": "pantolon",
+      "ipa": "/pænts/",
+      "pronunciation_hint_tr": "pents",
+      "example_en": "The pants are green.",
+      "example_tr": "Pantolon yeşil."
+    },
+    {
+      "term": "dress",
+      "translation_tr": "elbise",
+      "ipa": "/dres/",
+      "pronunciation_hint_tr": "dres",
+      "example_en": "The dress is red.",
+      "example_tr": "Elbise kırmızı."
+    },
+    {
+      "term": "skirt",
+      "translation_tr": "etek",
+      "ipa": "/skɝːt/",
+      "pronunciation_hint_tr": "skört",
+      "example_en": "The skirt is yellow.",
+      "example_tr": "Etek sarı."
+    },
+    {
+      "term": "shoes",
+      "translation_tr": "ayakkabılar",
+      "ipa": "/ʃuːz/",
+      "pronunciation_hint_tr": "şuuz",
+      "example_en": "My shoes are clean.",
+      "example_tr": "Ayakkabılarım temiz."
+    },
+    {
+      "term": "socks",
+      "translation_tr": "çoraplar",
+      "ipa": "/sɑːks/",
+      "pronunciation_hint_tr": "saks",
+      "example_en": "These socks are white.",
+      "example_tr": "Bu çoraplar beyaz."
+    },
+    {
+      "term": "coat",
+      "translation_tr": "palto",
+      "ipa": "/koʊt/",
+      "pronunciation_hint_tr": "kout",
+      "example_en": "The coat is warm.",
+      "example_tr": "Palto sıcak tutar."
+    },
+    {
+      "term": "hat",
+      "translation_tr": "şapka",
+      "ipa": "/hæt/",
+      "pronunciation_hint_tr": "het",
+      "example_en": "The hat is small.",
+      "example_tr": "Şapka küçük."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Giysileri keşfet",
+      "instruction_tr": "Farklı günlük giysileri gösteren sade ve kapsayıcı çizimleri incele.",
+      "learner_action_tr": "Giysi türlerini görsel ve sözcüklerle ilişkilendirir."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri tanı",
+      "instruction_tr": "İngilizce sözcüğü, Türkçe anlamı ve örnek cümlesiyle incele.",
+      "learner_action_tr": "Temel giysi sözcüklerini anlamlarıyla eşleştirir."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun giysi sözcüğünü seç.",
+      "learner_action_tr": "Duyduğu sözcüğü doğru görsel veya anlamla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Giysi ve kullanımını ilişkilendir",
+      "instruction_tr": "Giysileri genel kullanım örnekleriyle eşleştir.",
+      "learner_action_tr": "Bazı giysilerin temel kullanım bağlamlarını fark eder."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri anla",
+      "instruction_tr": "“My hat is red.” gibi kısa ifadeleri oku, dinle veya tamamla.",
+      "learner_action_tr": "Giysi sözcüklerini basit tanımlama ifadelerinde tanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, eşleştirme ve kısa ifade etkinliklerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı soru biçimlerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade giysi çizimleri, az seçenekli tanıma ve yetişkin eşliğinde kısa sözcük tekrarı.",
+      "avoid_tr": "Çocuğun kendi kıyafetini göstermesini istemek veya giysileri cinsiyetle sınırlamak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Karakter kartları, renkli giysi eşleştirmeleri ve kısa hareketli sözcük oyunları.",
+      "avoid_tr": "Kıyafetleri kız-erkek diye sınıflandırmak veya ekonomik koşulları varsaymak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa karakter metinleri, giysi-renk eşleştirmeleri ve basit okuduğunu anlama.",
+      "avoid_tr": "Gerçek kıyafet fotoğrafı, marka veya fiyat paylaşımı istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Günlük yaşam senaryoları, kısa betimlemeler ve sözcükleri bağlam içinde kullanma.",
+      "avoid_tr": "Beden, görünüş veya moda tercihi üzerinden yargılayıcı dil kullanmak."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük rutin, hava durumu ve kurgusal mağaza senaryolarıyla işlevsel dil pratiği.",
+      "avoid_tr": "Kişisel beden ölçüsü, gelir, marka tercihi veya alışveriş bilgisi varsaymak."
+    }
+  ],
+  "activities": [
+    {
+      "id": "CLO-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“clothes” ne demektir?",
+      "prompt_en": "What does “clothes” mean?",
+      "options": [
+        "Giysiler",
+        "Yiyecekler",
+        "Oyuncaklar"
+      ],
+      "answer_key": "Giysiler",
+      "explanation_tr": "Clothes, giysiler demektir.",
+      "explanation_en": "Clothes are things people wear.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“shirt” hangi anlama gelir?",
+      "prompt_en": "What does “shirt” mean?",
+      "options": [
+        "Gömlek",
+        "Şapka",
+        "Ayakkabı"
+      ],
+      "answer_key": "Gömlek",
+      "explanation_tr": "Shirt, gömlek demektir.",
+      "explanation_en": "A shirt is a piece of clothing.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_translation_match",
+      "prompt_tr": "Sözcükleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the words with their Turkish meanings.",
+      "pairs": [
+        {
+          "left": "T-shirt",
+          "right": "tişört"
+        },
+        {
+          "left": "pants",
+          "right": "pantolon"
+        },
+        {
+          "left": "dress",
+          "right": "elbise"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her sözcüğü doğru anlamıyla eşleştir.",
+      "explanation_en": "Match each word with its meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Tişörtü gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a T-shirt.",
+      "asset_required": "clothes_tshirt_illustration",
+      "asset_alt_text_tr": "Etiketi T-shirt olan sade, cinsiyet çağrışımı yapmayan giysi çizimi.",
+      "answer_key": "clothes_tshirt_illustration",
+      "explanation_tr": "T-shirt, tişört demektir.",
+      "explanation_en": "A T-shirt is a casual top.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun giysi sözcüğünü seç.",
+      "prompt_en": "Listen and choose the clothing word you hear.",
+      "audio_text_en": "Shoes.",
+      "audio_status": "recording_required",
+      "options": [
+        "shoes",
+        "socks",
+        "hat"
+      ],
+      "answer_key": "shoes",
+      "explanation_tr": "Shoes, ayakkabılar demektir.",
+      "explanation_en": "You heard the word shoes.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“coat” ne demektir?",
+      "prompt_en": "What does “coat” mean?",
+      "options": [
+        "Palto",
+        "Etek",
+        "Çorap"
+      ],
+      "answer_key": "Palto",
+      "explanation_tr": "Coat, palto demektir.",
+      "explanation_en": "A coat is worn over other clothes.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_translation_match",
+      "prompt_tr": "Giysi sözcüklerini anlamlarıyla eşleştir.",
+      "prompt_en": "Match the clothing words with their meanings.",
+      "pairs": [
+        {
+          "left": "skirt",
+          "right": "etek"
+        },
+        {
+          "left": "socks",
+          "right": "çoraplar"
+        },
+        {
+          "left": "hat",
+          "right": "şapka"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Sözcükleri doğru Türkçe karşılıklarıyla eşleştir.",
+      "explanation_en": "Match each word with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Şapkayı gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a hat.",
+      "asset_required": "clothes_hat_illustration",
+      "asset_alt_text_tr": "Hat etiketi bulunan sade bir şapka çizimi.",
+      "answer_key": "clothes_hat_illustration",
+      "explanation_tr": "Hat, şapka demektir.",
+      "explanation_en": "A hat is worn on the head.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "listen_repeat",
+      "prompt_tr": "“Shoes” sözcüğünü dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen and try to say “shoes”.",
+      "audio_text_en": "Shoes.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci shoes sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir, anlaşılabilir çaba desteklenir.",
+      "explanation_tr": "Sözcüğü yavaşça tekrar edebilirsin.",
+      "explanation_en": "Try saying the word slowly.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "find_the_item",
+      "prompt_tr": "Görseldeki çorapları bul.",
+      "prompt_en": "Find the socks in the picture.",
+      "asset_required": "clothes_socks_illustration",
+      "asset_alt_text_tr": "Socks etiketiyle gösterilen iki çorap çizimi.",
+      "answer_key": "clothes_socks_illustration",
+      "explanation_tr": "Socks, çoraplar demektir.",
+      "explanation_en": "Socks are worn on the feet.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “My / hat / is / red.”",
+      "prompt_en": "Put the words in order: “My / hat / is / red.”",
+      "words_to_order": [
+        "My",
+        "hat",
+        "is",
+        "red."
+      ],
+      "answer_key": [
+        "My",
+        "hat",
+        "is",
+        "red."
+      ],
+      "explanation_tr": "Doğru cümle: “My hat is red.”",
+      "explanation_en": "The correct sentence is “My hat is red.”",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "clothing_vocabulary_context",
+      "prompt_tr": "“I wear ____ on my feet.” cümlesini tamamla.",
+      "prompt_en": "Complete: “I wear ____ on my feet.”",
+      "options": [
+        "shoes",
+        "hat",
+        "shirt"
+      ],
+      "answer_key": "shoes",
+      "explanation_tr": "Shoes ayaklara giyilir.",
+      "explanation_en": "Shoes are worn on your feet.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "clothing_use_match",
+      "prompt_tr": "Giysileri giyildikleri yerlerle eşleştir.",
+      "prompt_en": "Match the clothes with where they are worn.",
+      "pairs": [
+        {
+          "left": "hat",
+          "right": "head"
+        },
+        {
+          "left": "socks",
+          "right": "feet"
+        },
+        {
+          "left": "shirt",
+          "right": "upper body"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Eşleştirmeler genel kullanım örnekleridir.",
+      "explanation_en": "These are common clothing uses.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "short_reading_comprehension",
+      "prompt_tr": "Metni oku: Sam has a blue T-shirt, black pants and white shoes. What color are Sam's shoes?",
+      "prompt_en": "Read: Sam has a blue T-shirt, black pants and white shoes. What color are Sam's shoes?",
+      "reading_passage": "Sam has a blue T-shirt, black pants and white shoes.",
+      "options": [
+        "White",
+        "Blue",
+        "Black"
+      ],
+      "answer_key": "White",
+      "explanation_tr": "Metinde ayakkabıların beyaz olduğu belirtilir.",
+      "explanation_en": "The text says the shoes are white.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“skirt” hangi giysidir?",
+      "prompt_en": "Which item is a skirt?",
+      "options": [
+        "Etek",
+        "Palto",
+        "Gömlek"
+      ],
+      "answer_key": "Etek",
+      "explanation_tr": "Skirt, etek demektir.",
+      "explanation_en": "A skirt is a type of clothing.",
+      "difficulty": 1
+    },
+    {
+      "id": "CLO-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "meaning_in_context",
+      "prompt_tr": "“The coat is warm.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The coat is warm.”",
+      "options": [
+        "Palto sıcak tutar.",
+        "Şapka küçüktür.",
+        "Ayakkabılar yenidir."
+      ],
+      "answer_key": "Palto sıcak tutar.",
+      "explanation_tr": "Coat palto, warm ise sıcak anlamındadır.",
+      "explanation_en": "The sentence describes a warm coat.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "contextual_vocabulary",
+      "prompt_tr": "“I wear a ____ when it is cold.” cümlesinde uygun giysiyi seç.",
+      "prompt_en": "Complete: “I wear a ____ when it is cold.”",
+      "options": [
+        "coat",
+        "socks",
+        "T-shirt"
+      ],
+      "answer_key": "coat",
+      "explanation_tr": "Soğuk havada palto giyilebilir.",
+      "explanation_en": "A coat can be worn when it is cold.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "fictional_outfit_description",
+      "prompt_tr": "Kurgusal bir karakterin kıyafetini anlatan iki kısa İngilizce cümle yaz.",
+      "prompt_en": "Write two short English sentences describing a fictional character's outfit.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki ünite sözcüğünü uygun kullanır; kişisel görünüş veya kıyafet paylaşımı istenmez.",
+      "explanation_tr": "Kurgusal karakter kullanarak pratik yapabilirsin.",
+      "explanation_en": "You can practise with a fictional character.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "fictional_shopping_dialogue",
+      "prompt_tr": "Kurgusal bir mağaza diyaloğunda bir giysi sor ve rengini belirt.",
+      "prompt_en": "In a fictional shop dialogue, ask for an item of clothing and name its color.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Bir giysi sözcüğünü doğru kullanır ve kısa, anlaşılır bir istek kurar; gerçek satın alma veya bütçe bilgisi gerekmez.",
+      "explanation_tr": "Kısa ve anlaşılır ifadeler yeterlidir.",
+      "explanation_en": "Short and clear expressions are enough.",
+      "difficulty": 2
+    },
+    {
+      "id": "CLO-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “These / are / my / clothes.”",
+      "prompt_en": "Put the words in order: “These / are / my / clothes.”",
+      "words_to_order": [
+        "These",
+        "are",
+        "my",
+        "clothes."
+      ],
+      "answer_key": [
+        "These",
+        "are",
+        "my",
+        "clothes."
+      ],
+      "explanation_tr": "Doğru cümle: “These are my clothes.”",
+      "explanation_en": "The correct sentence is “These are my clothes.”",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Giysiler hakkında basit soru sorma ve yanıt verme; renk, tekil-çoğul ve günlük durumları kısa cümlelerle ifade etme.",
+    "patterns": [
+      {
+        "en": "What are you wearing?",
+        "tr": "Ne giyiyorsun?"
+      },
+      {
+        "en": "I am wearing a blue shirt.",
+        "tr": "Mavi bir gömlek giyiyorum."
+      },
+      {
+        "en": "These are my shoes.",
+        "tr": "Bunlar benim ayakkabılarım."
+      },
+      {
+        "en": "Where is my coat?",
+        "tr": "Paltom nerede?"
+      }
+    ],
+    "note_tr": "Soru-cevap ve genişletilmiş giysi betimlemeleri A1 uzantısıdır; Pre-A1 sözcük tanıma kazanımlarından ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 giysi sözcüğünden en az sekizini doğru tanıma",
+      "En az dört giysi-kullanım eşleştirmesini doğru yapma",
+      "En az üç kısa giysi tanımlama ifadesini anlama"
+    ],
+    "retry_guidance_tr": "Yanlış yanıtta sözcük, anlam ve kurgusal görsel örneği birlikte sunulur. Yeni denemede farklı çizimler kullanılır; öğrenciden kişisel kıyafet veya fotoğraf paylaşması istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Giysiler yalnızca renkle değil, şekil ve metin etiketiyle de ayırt edilir.",
+      "Görseller farklı kültürel ve iklimsel bağlamları saygılı biçimde temsil eder.",
+      "Giysiler herhangi bir cinsiyete özgü olarak sunulmaz.",
+      "Öğrenciden kendi fotoğrafını, beden ölçüsünü, marka veya ekonomik bilgisini paylaşması istenmez.",
+      "Metin ve ses birlikte sunulur; sesli yönergeler tekrar edilebilir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference. Clothing vocabulary is original thematic content, not claimed verbatim CEFR descriptors.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
