@@ -1,0 +1,543 @@
+{
+  "content_id": "en-pre-a1-daily-communication-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "daily-communication",
+  "status": "draft",
+  "title": {
+    "en": "Daily Communication",
+    "tr": "Günlük İletişim"
+  },
+  "summary": {
+    "tr": "Selamlaşma, vedalaşma, teşekkür ve temel nezaket ifadelerini kurgusal kısa diyaloglarla tanıma."
+  },
+  "learning_objectives": [
+    {
+      "code": "DC-01",
+      "statement_tr": "10 temel iletişim ifadesinden en az sekizini tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "DC-02",
+      "statement_tr": "En az altı ifadeyi Türkçe anlamı veya uygun diyalogla eşleştirir.",
+      "evidence": "En az 6 doğru eşleştirme."
+    },
+    {
+      "code": "DC-03",
+      "statement_tr": "Kısa selamlaşma ve nezaket diyaloglarının temel anlamını anlar.",
+      "evidence": "Dört kısa maddeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "hello",
+      "translation_tr": "merhaba",
+      "example_en": "Hello, Sam!",
+      "example_tr": "Merhaba, Sam!"
+    },
+    {
+      "term": "goodbye",
+      "translation_tr": "hoşça kal",
+      "example_en": "Goodbye, Sam!",
+      "example_tr": "Hoşça kal, Sam!"
+    },
+    {
+      "term": "please",
+      "translation_tr": "lütfen",
+      "example_en": "A pencil, please.",
+      "example_tr": "Bir kalem, lütfen."
+    },
+    {
+      "term": "thank you",
+      "translation_tr": "teşekkür ederim",
+      "example_en": "Thank you!",
+      "example_tr": "Teşekkür ederim!"
+    },
+    {
+      "term": "yes",
+      "translation_tr": "evet",
+      "example_en": "Yes, please.",
+      "example_tr": "Evet, lütfen."
+    },
+    {
+      "term": "no",
+      "translation_tr": "hayır",
+      "example_en": "No, thank you.",
+      "example_tr": "Hayır, teşekkür ederim."
+    },
+    {
+      "term": "sorry",
+      "translation_tr": "özür dilerim",
+      "example_en": "Sorry!",
+      "example_tr": "Özür dilerim!"
+    },
+    {
+      "term": "welcome",
+      "translation_tr": "hoş geldin",
+      "example_en": "Welcome!",
+      "example_tr": "Hoş geldin!"
+    },
+    {
+      "term": "good morning",
+      "translation_tr": "günaydın",
+      "example_en": "Good morning, Sam!",
+      "example_tr": "Günaydın, Sam!"
+    },
+    {
+      "term": "good night",
+      "translation_tr": "iyi geceler",
+      "example_en": "Good night!",
+      "example_tr": "İyi geceler!"
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "İletişimi fark et",
+      "instruction_tr": "Kurgusal karakterlerin selamlaşma ve teşekkür etme sahnelerini incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "İfadeleri öğren",
+      "instruction_tr": "İngilizce ifadeleri Türkçe anlamları ve kısa örnekleriyle tanı."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Kısa diyalogları dinleyip duyduğun ifadeyi seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Diyalogları eşleştir",
+      "instruction_tr": "İfadeleri uygun iletişim durumlarıyla eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa diyalog kur",
+      "instruction_tr": "Kurgusal karakterlerle basit selamlaşma ve teşekkür örneklerini incele."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrenmeyi kontrol et",
+      "instruction_tr": "Anlam, eşleştirme, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "activities": [
+    {
+      "id": "DC-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“hello” ne demektir?",
+      "prompt_en": "What does “hello” mean?",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "Merhaba",
+        "Hoşça kal",
+        "Teşekkür ederim"
+      ],
+      "answer_key": "Merhaba"
+    },
+    {
+      "id": "DC-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“thank you” ne demektir?",
+      "prompt_en": "What does “thank you” mean?",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "Lütfen",
+        "Teşekkür ederim",
+        "Özür dilerim"
+      ],
+      "answer_key": "Teşekkür ederim"
+    },
+    {
+      "id": "DC-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Selamlaşma ifadelerini Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the greetings with their Turkish meanings.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "hello",
+          "merhaba"
+        ],
+        [
+          "goodbye",
+          "hoşça kal"
+        ],
+        [
+          "good morning",
+          "günaydın"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DC-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Merhaba diyen iki kurgusal karakterin görselini seç.",
+      "prompt_en": "Choose the picture of two fictional characters saying hello.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "asset_required": "communication_hello_characters",
+      "asset_alt_text_tr": "Birbirini selamlayan iki kurgusal karakter; HELLO etiketi de görünür.",
+      "answer_key": "communication_hello_characters"
+    },
+    {
+      "id": "DC-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun ifadeyi seç.",
+      "prompt_en": "Listen and choose the expression you hear.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "audio_text_en": "Thank you.",
+      "audio_status": "recording_required",
+      "options": [
+        "Thank you.",
+        "Goodbye.",
+        "Sorry."
+      ],
+      "answer_key": "Thank you."
+    },
+    {
+      "id": "DC-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“please” hangi anlama gelir?",
+      "prompt_en": "What does “please” mean?",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "Lütfen",
+        "Evet",
+        "Hayır"
+      ],
+      "answer_key": "Lütfen"
+    },
+    {
+      "id": "DC-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Kibar ifadeleri anlamlarıyla eşleştir.",
+      "prompt_en": "Match the polite expressions with their meanings.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "please",
+          "lütfen"
+        ],
+        [
+          "sorry",
+          "özür dilerim"
+        ],
+        [
+          "welcome",
+          "hoş geldin"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DC-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Teşekkür eden kurgusal karakteri gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a fictional character saying thank you.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "asset_required": "communication_saying_thanks",
+      "asset_alt_text_tr": "Teşekkür eden kurgusal karakter; THANK YOU yazısı da bulunur.",
+      "answer_key": "communication_saying_thanks"
+    },
+    {
+      "id": "DC-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“Hello” kelimesini dinle ve söylemeyi dene.",
+      "prompt_en": "Listen and try saying “hello”.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "audio_text_en": "Hello.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci ifadeyi söylemeyi dener; aksan taklidi zorunlu değildir."
+    },
+    {
+      "id": "DC-Q10",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "Birine gece yatarken hangi ifadeyi söyleyebiliriz?",
+      "prompt_en": "Which expression can we say at bedtime?",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "Good night!",
+        "Good morning!",
+        "Goodbye!"
+      ],
+      "answer_key": "Good night!"
+    },
+    {
+      "id": "DC-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: Thank / you!",
+      "prompt_en": "Put the words in order: Thank / you!",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "words_to_order": [
+        "Thank",
+        "you!"
+      ],
+      "answer_key": [
+        "Thank",
+        "you!"
+      ]
+    },
+    {
+      "id": "DC-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“A book, ____.” (lütfen)",
+      "prompt_en": "“A book, ____.” (please)",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "please",
+        "sorry",
+        "goodbye"
+      ],
+      "answer_key": "please"
+    },
+    {
+      "id": "DC-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Kısa diyalog yanıtlarını eşleştir.",
+      "prompt_en": "Match the short dialogue responses.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "Yes",
+          "Evet"
+        ],
+        [
+          "No",
+          "Hayır"
+        ],
+        [
+          "Sorry",
+          "Özür dilerim"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DC-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Oku: “Hello, Mia. — Hello, Leo.” Karakterler ne yapıyor?",
+      "prompt_en": "Read: “Hello, Mia. — Hello, Leo.” What are the characters doing?",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "reading_passage": "Hello, Mia. — Hello, Leo.",
+      "options": [
+        "Selamlaşıyorlar.",
+        "Vedalaşıyorlar.",
+        "Teşekkür ediyorlar."
+      ],
+      "answer_key": "Selamlaşıyorlar."
+    },
+    {
+      "id": "DC-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“No, thank you.” ifadesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “No, thank you.”",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "options": [
+        "Hayır, teşekkür ederim.",
+        "Evet, lütfen.",
+        "Merhaba, nasılsın?"
+      ],
+      "answer_key": "Hayır, teşekkür ederim."
+    },
+    {
+      "id": "DC-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“Good morning!” ifadesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “Good morning!”",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "options": [
+        "Günaydın!",
+        "İyi geceler!",
+        "Hoşça kal!"
+      ],
+      "answer_key": "Günaydın!"
+    },
+    {
+      "id": "DC-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "“____ for your help.” (teşekkür ederim)",
+      "prompt_en": "“____ for your help.” (Thank)",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "options": [
+        "Thank you",
+        "Good night",
+        "Goodbye"
+      ],
+      "answer_key": "Thank you"
+    },
+    {
+      "id": "DC-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal iki karakter arasında üç satırlık İngilizce selamlaşma diyaloğu yaz.",
+      "prompt_en": "Write a three-line English greeting dialogue between two fictional characters.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "Hello/good morning/goodbye gibi en az iki hedef ifadeyi bağlama uygun kullanır."
+    },
+    {
+      "id": "DC-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "prompt_tr": "Kurgusal bir karşılaşmada selamlaş ve teşekkür et.",
+      "prompt_en": "Greet someone and say thank you in a fictional meeting.",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hedef ifadeyi anlaşılır biçimde kullanır; kişisel bilgi gerekmez."
+    },
+    {
+      "id": "DC-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: Good / morning!",
+      "prompt_en": "Put the words in order: Good / morning!",
+      "explanation_tr": "İfadeyi kurgusal diyalog ve anlamıyla kontrol et.",
+      "explanation_en": "Check the expression using the fictional dialogue and its meaning.",
+      "difficulty": 1,
+      "words_to_order": [
+        "Good",
+        "morning!"
+      ],
+      "answer_key": [
+        "Good",
+        "morning!"
+      ]
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük görseller, kısa sesler ve iki seçenekli selamlaşma oyunları.",
+      "avoid_tr": "Gerçek kişilerle konuşmaya veya ses kaydı paylaşmaya zorlama."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kukla ve kurgusal karakterlerle kısa selamlaşma diyalogları.",
+      "avoid_tr": "Çocuğun kişisel iletişim bilgilerini veya gerçek sosyal çevresini sormak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa çizgi diyalogları ve ifade-anlam eşleştirmeleri.",
+      "avoid_tr": "Gerçek mesajları, kullanıcı adlarını veya özel konuşmaları istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal durumlarda nezaket ifadeleriyle mini diyalog yazma.",
+      "avoid_tr": "Gerçek sohbet ekranı veya kişisel iletişim verisi talep etmek."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük iletişim senaryolarında kısa sözlü ifade pratiği.",
+      "avoid_tr": "Kişisel iletişim bilgisi paylaşımını zorunlu tutmak."
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“How are you?”, “I’m fine, thank you.”, “Nice to meet you.” ve basit tanışma diyaloğu A1 uzantısıdır; Pre-A1 hedef ifadelerinden ayrı değerlendirilir.",
+    "patterns": [
+      {
+        "en": "How are you?",
+        "tr": "Nasılsın?"
+      },
+      {
+        "en": "I'm fine, thank you.",
+        "tr": "İyiyim, teşekkür ederim."
+      },
+      {
+        "en": "Nice to meet you.",
+        "tr": "Tanıştığıma memnun oldum."
+      }
+    ],
+    "note_tr": "Tanışma ve hâl hatır sorma kalıpları A1 uzantısıdır; çocuklardan kişisel bilgi vermeleri istenmez."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 ifadeden en az sekizini tanıma",
+      "En az altı ifadeyi anlam veya diyalogla eşleştirme",
+      "Dört kısa iletişim maddesinden en az üçünü anlama"
+    ],
+    "retry_guidance_tr": "İfadeler farklı kurgusal karakter ve diyaloglarla tekrar sunulur; gerçek iletişim bilgisi veya özel konuşma istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Anlam yalnızca renkle kodlanmaz; yazılı ifade ve alternatif metin bulunur.",
+      "Sesli yönergeler yazılı metinle desteklenir.",
+      "Diyaloglar kurgusaldır; kişisel iletişim bilgisi veya özel mesaj istenmez.",
+      "Telaffuz etkinliklerinde aksan taklidi zorunlu değildir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
