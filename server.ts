@@ -4366,20 +4366,28 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
   }
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
-    const up = await supabaseAdmin.from('parental_controls').upsert(
-      {
-        user_id: auth.userId,
+    // Consume the exact code with a conditional UPDATE. The hash + expiry predicates
+    // make verification single-use even when two correct requests race concurrently.
+    const verifiedAt = new Date().toISOString();
+    const consume = await supabaseAdmin
+      .from('parental_controls')
+      .update({
         consent_verified: true,
-        consent_verified_at: new Date().toISOString(),
+        consent_verified_at: verifiedAt,
         consent_token_hash: null,
         consent_code_expires_at: null,
-      },
-      { onConflict: 'user_id' }
-    );
-    if (up.error) {
-      if (up.error.code === 'PGRST204' && !IS_PROD) {
+      })
+      .eq('user_id', auth.userId)
+      .eq('consent_token_hash', expectedHash)
+      .gt('consent_code_expires_at', verifiedAt)
+      .select('user_id')
+      .maybeSingle();
+
+    if (consume.error) {
+      // Older local preview databases may not yet have migration 006's token columns.
+      if (consume.error.code === 'PGRST204' && !IS_PROD) {
         const fallback = await supabaseAdmin.from('parental_controls').upsert(
-          { user_id: auth.userId, consent_verified: true, consent_verified_at: new Date().toISOString() },
+          { user_id: auth.userId, consent_verified: true, consent_verified_at: verifiedAt },
           { onConflict: 'user_id' }
         );
         if (fallback.error) {
@@ -4390,7 +4398,12 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
         sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent verification.', 'Veli onay doğrulaması kaydedilemedi.');
         return;
       }
+    } else if (!consume.data) {
+      // Another request may already have consumed the code, or it expired meanwhile.
+      sendError(res, 400, 'CODE_EXPIRED_OR_USED', 'Verification code has expired or was already used.', 'Doğrulama kodunun süresi dolmuş veya daha önce kullanılmış.');
+      return;
     }
+
     await writeAdminAuditLog({
       actorUserId: auth.userId,
       actorEmail: auth.email,
