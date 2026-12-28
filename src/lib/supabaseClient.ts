@@ -1,3 +1,4 @@
+import { apiUrl } from './apiUrl';
 import { createClient, type Session, type SupabaseClient, type User } from '@supabase/supabase-js';
 
 export const SUPABASE_PROJECT_ID =
@@ -140,7 +141,7 @@ export async function ensureSupabaseConfigLoaded(): Promise<boolean> {
   if (configLoadPromise) return configLoadPromise;
   configLoadPromise = (async () => {
     try {
-      const res = await fetch('/api/config/public');
+      const res = await fetch(apiUrl('/api/config/public'));
       if (!res.ok) return isSupabaseClientConfigured();
       const cfg = (await res.json()) as {
         supabaseUrl?: string;
