@@ -1,0 +1,6 @@
+{
+  "name": "ÖGRENGO",
+  "description": "ÖGRENGO — AI-powered CEFR-aligned language learning platform. Learn. Speak. Explore.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
