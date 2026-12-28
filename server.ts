@@ -4306,7 +4306,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     return;
   }
 
-  const code = sanitizeText(req.body?.code, 12).replace(/\\D/g, '');
+  const code = sanitizeText(req.body?.code, 12).replace(/\D/g, '');
   if (code.length !== 6) {
     sendError(res, 400, 'INVALID_CODE', 'Enter the 6-digit verification code.', '6 haneli doğrulama kodunu girin.');
     return;
@@ -4387,7 +4387,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     });
   } else {
     const header = req.headers.authorization || '';
-    const match = /^Bearer\\s+(.+)$/i.exec(header);
+    const match = /^Bearer\s+(.+)$/i.exec(header);
     const verified = match ? verifySignedToken(match[1].trim()) : null;
     const sess = verified ? previewSessions.get(verified.sid) : null;
     if (sess) sess.consentVerified = true;
