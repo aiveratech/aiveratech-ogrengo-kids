@@ -4143,9 +4143,43 @@ app.post(
 // In-memory parental consent fallback (when 006 columns are not yet applied in Supabase or local preview)
 const consentCodeCache = new Map<string, { email: string; codeHash: string; expiresAt: number }>();
 
-// Production parental consent must never succeed until a real transactional email provider is wired.
+// Resend is called server-side only. Never log or return the verification code or API key.
+function parentalConsentEmailConfigured(): boolean {
+  return Boolean(process.env.RESEND_API_KEY?.trim() && process.env.PARENTAL_CONSENT_FROM_EMAIL?.trim());
+}
+
+async function sendParentalConsentEmail(to: string, code: string): Promise<void> {
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  const from = process.env.PARENTAL_CONSENT_FROM_EMAIL?.trim();
+  if (!apiKey || !from) throw new Error('Parental consent email provider is not configured.');
+
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from,
+      to: [to],
+      subject: 'ÖğrenGo Kids – Veli onay kodu',
+      text: `ÖğrenGo Kids veli onay kodunuz: ${code}\n\nBu kod 15 dakika geçerlidir. Bu isteği siz başlatmadıysanız bu e-postayı dikkate almayın.`,
+      html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:0 auto;color:#14213d"><h2>ÖğrenGo Kids</h2><p>Veli onay işlemini tamamlamak için aşağıdaki kodu uygulamaya girin:</p><p style="font-size:32px;font-weight:700;letter-spacing:8px;padding:16px;background:#f1f5f9;border-radius:12px;text-align:center">${code}</p><p>Bu kod 15 dakika geçerlidir.</p><p style="font-size:12px;color:#64748b">Bu isteği siz başlatmadıysanız bu e-postayı dikkate almayın.</p></div>`,
+    }),
+    signal: AbortSignal.timeout(10_000),
+  });
+
+  if (!response.ok) {
+    // Keep provider response bodies out of logs: they can contain recipient or account details.
+    console.error(`[parental-consent] Resend delivery failed with HTTP ${response.status}.`);
+    throw new Error('Parental consent email delivery failed.');
+  }
+}
+
+// Production consent requires a real sender and persistent Supabase storage.
 function blockParentalConsentWithoutEmailDelivery(res: Response): boolean {
   if (!IS_PROD) return false;
+  if (parentalConsentEmailConfigured()) return false;
   sendError(
     res,
     503,
