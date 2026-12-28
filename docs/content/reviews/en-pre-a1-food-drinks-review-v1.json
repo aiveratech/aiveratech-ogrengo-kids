@@ -1,0 +1,42 @@
+{
+  "review_id": "en-pre-a1-food-drinks-review-v1",
+  "target": "docs/content/pilots/en-pre-a1-food-drinks-v1.json",
+  "status": "editorial_review_draft",
+  "findings": {
+    "vocabulary_count": 10,
+    "activity_count": 20,
+    "lesson_step_count": 6,
+    "age_band_count": 5,
+    "activity_types": [
+      "multiple_choice",
+      "word_matching",
+      "listening",
+      "image_vocab",
+      "pronunciation",
+      "writing",
+      "fill_blank",
+      "speaking"
+    ],
+    "bilingual_prompts_complete": true,
+    "bilingual_explanations_complete": true,
+    "multiple_choice_answer_keys_valid": true,
+    "listening_and_image_asset_gates_present": true,
+    "a1_extension_marked_activity_ids": [
+      "FD-Q16",
+      "FD-Q17",
+      "FD-Q18",
+      "FD-Q20"
+    ]
+  },
+  "editorial_notes": [
+    "The Food and Drinks unit already exists on the preceding content branch; do not create a duplicate v1 unit.",
+    "The existing draft has 10 vocabulary items, 20 activities, 6 lesson steps and 5 age adaptations.",
+    "A1-marked activities should remain visibly separated from Pre-A1 mastery scoring in the final learning flow.",
+    "Check whether each matching activity's pairs and answer_key shape are supported by the app's activity renderer before publication.",
+    "Verify food vocabulary translations and pronunciation recordings with an English-language editor.",
+    "No learner tasting, dietary disclosure, allergy disclosure, or personal health information should be required."
+  ],
+  "publication_gate": "human_editor_approval_required",
+  "ci_status": "not_run",
+  "production_status": "not_published"
+}

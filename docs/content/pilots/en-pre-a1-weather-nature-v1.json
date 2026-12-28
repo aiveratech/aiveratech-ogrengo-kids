@@ -1,0 +1,572 @@
+{
+  "content_id": "en-pre-a1-weather-nature-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "weather-nature",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Weather and Nature",
+    "tr": "Hava Durumu ve Doğa"
+  },
+  "summary": {
+    "tr": "Temel hava durumu ve doğa sözcüklerini tanıma; sıcak-soğuk gibi basit nitelemeleri kısa ifadelerde anlama."
+  },
+  "learning_objectives": [
+    {
+      "code": "WN-01",
+      "statement_tr": "10 sözcükten en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "WN-02",
+      "statement_tr": "Hava olayları ve doğa öğelerini temel anlamlarıyla ayırt eder.",
+      "evidence": "En az dört sözcüğü doğru eşleştirir."
+    },
+    {
+      "code": "WN-03",
+      "statement_tr": "Hava ve doğa hakkındaki kısa ifadeleri anlar.",
+      "evidence": "Dört ifadeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "weather",
+      "translation_tr": "hava durumu",
+      "example_en": "The weather is nice.",
+      "example_tr": "Hava güzel."
+    },
+    {
+      "term": "sun",
+      "translation_tr": "güneş",
+      "example_en": "The sun is bright.",
+      "example_tr": "Güneş parlak."
+    },
+    {
+      "term": "rain",
+      "translation_tr": "yağmur",
+      "example_en": "I can see rain.",
+      "example_tr": "Yağmur görebiliyorum."
+    },
+    {
+      "term": "cloud",
+      "translation_tr": "bulut",
+      "example_en": "A cloud is white.",
+      "example_tr": "Bir bulut beyazdır."
+    },
+    {
+      "term": "wind",
+      "translation_tr": "rüzgâr",
+      "example_en": "The wind is strong.",
+      "example_tr": "Rüzgâr güçlü."
+    },
+    {
+      "term": "snow",
+      "translation_tr": "kar",
+      "example_en": "Snow is white.",
+      "example_tr": "Kar beyazdır."
+    },
+    {
+      "term": "hot",
+      "translation_tr": "sıcak",
+      "example_en": "It is hot today.",
+      "example_tr": "Bugün hava sıcak."
+    },
+    {
+      "term": "cold",
+      "translation_tr": "soğuk",
+      "example_en": "It is cold today.",
+      "example_tr": "Bugün hava soğuk."
+    },
+    {
+      "term": "tree",
+      "translation_tr": "ağaç",
+      "example_en": "This is a tree.",
+      "example_tr": "Bu bir ağaç."
+    },
+    {
+      "term": "flower",
+      "translation_tr": "çiçek",
+      "example_en": "The flower is small.",
+      "example_tr": "Çiçek küçük."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Hava ve doğayı keşfet",
+      "instruction_tr": "Güneş, yağmur, kar ve bitki çizimlerini incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri tanı",
+      "instruction_tr": "İngilizce sözcüğü Türkçe anlamı ve örnek cümlesiyle öğren."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun sözcüğü seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Sahnelerle eşleştir",
+      "instruction_tr": "Hava sözcüklerini örnek doğa sahneleriyle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri anla",
+      "instruction_tr": "“It is cold today.” gibi cümleleri incele."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, eşleştirme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük çizimler ve iki seçenekli tanıma.",
+      "avoid_tr": "Çocuğu gerçek hava olayına maruz bırakmak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Hava kartları ve sıcak-soğuk eşleştirmeleri.",
+      "avoid_tr": "Tehlikeli hava olaylarını korkutucu sunmak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa hava raporları ve doğa görselleri.",
+      "avoid_tr": "Gerçek konum bilgisi istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal şehirler için kısa hava raporları.",
+      "avoid_tr": "Felaket görselleriyle kaygı oluşturmak."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük yaşamı temsil eden kurgusal hava senaryoları.",
+      "avoid_tr": "Gerçek seyahat planı veya konum istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "WN-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“sun” ne demektir?",
+      "prompt_en": "What does “sun” mean?",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "options": [
+        "Güneş",
+        "Bulut",
+        "Ağaç"
+      ],
+      "answer_key": "Güneş"
+    },
+    {
+      "id": "WN-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“rain” ne demektir?",
+      "prompt_en": "What does “rain” mean?",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "options": [
+        "Yağmur",
+        "Kar",
+        "Rüzgâr"
+      ],
+      "answer_key": "Yağmur"
+    },
+    {
+      "id": "WN-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Sözcükleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the words with their Turkish meanings.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "cloud",
+          "bulut"
+        ],
+        [
+          "wind",
+          "rüzgâr"
+        ],
+        [
+          "snow",
+          "kar"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "WN-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Güneşi gösteren görseli seç.",
+      "prompt_en": "Choose the picture of the sun.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "asset_required": "weather_sun_illustration",
+      "asset_alt_text_tr": "Sun etiketi bulunan güneş çizimi.",
+      "answer_key": "weather_sun_illustration"
+    },
+    {
+      "id": "WN-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listening",
+      "prompt_tr": "Duyduğun sözcüğü seç.",
+      "prompt_en": "Listen and choose the word you hear.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "audio_text_en": "Snow.",
+      "audio_status": "recording_required",
+      "options": [
+        "snow",
+        "wind",
+        "sun"
+      ],
+      "answer_key": "snow"
+    },
+    {
+      "id": "WN-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“tree” ne demektir?",
+      "prompt_en": "What does “tree” mean?",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "options": [
+        "Ağaç",
+        "Çiçek",
+        "Bulut"
+      ],
+      "answer_key": "Ağaç"
+    },
+    {
+      "id": "WN-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Zıt anlamlı sözcükleri eşleştir.",
+      "prompt_en": "Match the opposite words.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "hot",
+          "sıcak"
+        ],
+        [
+          "cold",
+          "soğuk"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "WN-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Bir çiçeği gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a flower.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "asset_required": "nature_flower_illustration",
+      "asset_alt_text_tr": "Flower etiketi bulunan çiçek çizimi.",
+      "answer_key": "nature_flower_illustration"
+    },
+    {
+      "id": "WN-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "pronunciation",
+      "prompt_tr": "“Sun” sözcüğünü dinle ve tekrar et.",
+      "prompt_en": "Listen and repeat “sun”.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "audio_text_en": "Sun.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci sun sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir."
+    },
+    {
+      "id": "WN-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Resimdeki ağacı bul.",
+      "prompt_en": "Find the tree in the picture.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "asset_required": "nature_tree_illustration",
+      "asset_alt_text_tr": "Tree etiketi bulunan tek ağaç çizimi.",
+      "answer_key": "nature_tree_illustration"
+    },
+    {
+      "id": "WN-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / sun / is / hot.",
+      "prompt_en": "Put the words in order: The / sun / is / hot.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "sun",
+        "is",
+        "hot."
+      ],
+      "answer_key": [
+        "The",
+        "sun",
+        "is",
+        "hot."
+      ]
+    },
+    {
+      "id": "WN-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“It is ____ today.” (soğuk)",
+      "prompt_en": "Complete: “It is ____ today.” (cold)",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "options": [
+        "cold",
+        "flower",
+        "tree"
+      ],
+      "answer_key": "cold"
+    },
+    {
+      "id": "WN-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Hava olaylarını sahnelerle eşleştir.",
+      "prompt_en": "Match weather words with scenes.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "rain",
+          "rain falling"
+        ],
+        [
+          "snow",
+          "snow falling"
+        ],
+        [
+          "wind",
+          "leaves moving"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "WN-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "reading",
+      "prompt_tr": "Metni oku: “It is cold. There is snow on the tree.” Hava nasıldır?",
+      "prompt_en": "Read: “It is cold. There is snow on the tree.” What is the weather like?",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "reading_passage": "It is cold. There is snow on the tree.",
+      "options": [
+        "Cold",
+        "Hot",
+        "Windy"
+      ],
+      "answer_key": "Cold"
+    },
+    {
+      "id": "WN-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“flower” ne demektir?",
+      "prompt_en": "What does “flower” mean?",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 1,
+      "options": [
+        "Çiçek",
+        "Ağaç",
+        "Kar"
+      ],
+      "answer_key": "Çiçek"
+    },
+    {
+      "id": "WN-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "translation",
+      "prompt_tr": "“The wind is strong.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The wind is strong.”",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "options": [
+        "Rüzgâr güçlü.",
+        "Güneş parlak.",
+        "Çiçek küçük."
+      ],
+      "answer_key": "Rüzgâr güçlü."
+    },
+    {
+      "id": "WN-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“A ____ is in the garden.” (çiçek)",
+      "prompt_en": "Complete: “A ____ is in the garden.” (flower)",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "options": [
+        "flower",
+        "wind",
+        "cold"
+      ],
+      "answer_key": "flower"
+    },
+    {
+      "id": "WN-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "writing",
+      "prompt_tr": "Kurgusal bir şehir için hava durumunu anlatan iki İngilizce cümle yaz.",
+      "prompt_en": "Write two English sentences about the weather in an imaginary city.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki ünite sözcüğünü kullanır; gerçek konum bilgisi gerekmez."
+    },
+    {
+      "id": "WN-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "speaking",
+      "prompt_tr": "Kurgusal bir yerdeki hava durumunu iki kısa ifadeyle anlat.",
+      "prompt_en": "Describe the weather in an imaginary place using two short phrases.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hava sözcüğünü anlaşılır kullanır; gerçek konum paylaşması beklenmez."
+    },
+    {
+      "id": "WN-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / weather / is / cold.",
+      "prompt_en": "Put the words in order: The / weather / is / cold.",
+      "explanation_tr": "Yanıtı sözcük anlamıyla ilişkilendirerek kontrol et.",
+      "explanation_en": "Check your answer by connecting it to the word meaning.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "weather",
+        "is",
+        "cold."
+      ],
+      "answer_key": [
+        "The",
+        "weather",
+        "is",
+        "cold."
+      ]
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Hava durumunu basit sorularla sorma ve yanıtlama.",
+    "patterns": [
+      {
+        "en": "What is the weather like?",
+        "tr": "Hava nasıl?"
+      },
+      {
+        "en": "It is sunny.",
+        "tr": "Hava güneşli."
+      },
+      {
+        "en": "It is cold and windy.",
+        "tr": "Hava soğuk ve rüzgârlı."
+      }
+    ],
+    "note_tr": "Soru-cevap kalıpları A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 sözcükten en az sekizini tanıma",
+      "En az dört sözcüğü sahneyle eşleştirme",
+      "Üç kısa ifadeyi anlama"
+    ],
+    "retry_guidance_tr": "Yanlış sözcük farklı çizim ve örnekle tekrar sunulur; gerçek konum paylaşımı istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Anlam yalnızca renkle kodlanmaz; metin etiketi ve alternatif metin bulunur.",
+      "Farklı coğrafyalar ve iklimler temsil edilir.",
+      "Gerçek konum veya seyahat bilgisi istenmez.",
+      "Tehlikeli hava olayları korkutucu görsellerle sunulmaz.",
+      "Sesli yönergeler yazılı metinle desteklenir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
