@@ -1,0 +1,603 @@
+{
+  "content_id": "en-pre-a1-daily-routines-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "daily-routines",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Daily Routines",
+    "tr": "Günlük Rutinler"
+  },
+  "summary": {
+    "tr": "Öğrenci günlük yaşamda sık kullanılan temel eylem fiillerini tanır ve bunları sabah, gün içi ve akşam gibi basit zaman bağlamlarıyla ilişkilendirir."
+  },
+  "learning_objectives": [
+    {
+      "code": "DR-PREA1-01",
+      "statement_tr": "En az sekiz temel günlük rutin fiilini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "10 fiilden en az 8'ini doğru anlam veya görselle eşleştirir."
+    },
+    {
+      "code": "DR-PREA1-02",
+      "statement_tr": "Günlük eylemleri basit zaman bağlamlarıyla ilişkilendirir.",
+      "evidence": "En az dört eylem-zaman eşleştirmesini doğru yapar."
+    },
+    {
+      "code": "DR-PREA1-03",
+      "statement_tr": "Günlük rutinleri anlatan kısa ve basit ifadeleri anlar.",
+      "evidence": "Dört kısa ifade veya yönergeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "wake up",
+      "translation_tr": "uyanmak",
+      "ipa": "/weɪk ʌp/",
+      "pronunciation_hint_tr": "veyk ap",
+      "example_en": "I wake up in the morning.",
+      "example_tr": "Sabah uyanırım."
+    },
+    {
+      "term": "get up",
+      "translation_tr": "yataktan kalkmak",
+      "ipa": "/ɡet ʌp/",
+      "pronunciation_hint_tr": "get ap",
+      "example_en": "I get up at seven.",
+      "example_tr": "Saat yedide kalkarım."
+    },
+    {
+      "term": "wash",
+      "translation_tr": "yıkanmak; yıkamak",
+      "ipa": "/wɑːʃ/",
+      "pronunciation_hint_tr": "voş",
+      "example_en": "I wash my hands.",
+      "example_tr": "Ellerimi yıkarım."
+    },
+    {
+      "term": "brush",
+      "translation_tr": "fırçalamak",
+      "ipa": "/brʌʃ/",
+      "pronunciation_hint_tr": "braş",
+      "example_en": "I brush my teeth.",
+      "example_tr": "Dişlerimi fırçalarım."
+    },
+    {
+      "term": "eat",
+      "translation_tr": "yemek yemek",
+      "ipa": "/iːt/",
+      "pronunciation_hint_tr": "iit",
+      "example_en": "I eat breakfast.",
+      "example_tr": "Kahvaltı yaparım."
+    },
+    {
+      "term": "drink",
+      "translation_tr": "içmek",
+      "ipa": "/drɪŋk/",
+      "pronunciation_hint_tr": "drink",
+      "example_en": "I drink water.",
+      "example_tr": "Su içerim."
+    },
+    {
+      "term": "go",
+      "translation_tr": "gitmek",
+      "ipa": "/ɡoʊ/",
+      "pronunciation_hint_tr": "gou",
+      "example_en": "I go to school.",
+      "example_tr": "Okula giderim."
+    },
+    {
+      "term": "study",
+      "translation_tr": "ders çalışmak",
+      "ipa": "/ˈstʌd.i/",
+      "pronunciation_hint_tr": "stad-i",
+      "example_en": "I study English.",
+      "example_tr": "İngilizce çalışırım."
+    },
+    {
+      "term": "play",
+      "translation_tr": "oynamak",
+      "ipa": "/pleɪ/",
+      "pronunciation_hint_tr": "pley",
+      "example_en": "I play a game.",
+      "example_tr": "Oyun oynarım."
+    },
+    {
+      "term": "sleep",
+      "translation_tr": "uyumak",
+      "ipa": "/sliːp/",
+      "pronunciation_hint_tr": "sliip",
+      "example_en": "I sleep at night.",
+      "example_tr": "Gece uyurum."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Günlük eylemleri keşfet",
+      "instruction_tr": "Sabah, gün içi ve akşam rutinlerini gösteren kurgusal karakter çizimlerini incele.",
+      "learner_action_tr": "Günlük yaşam eylemlerini görsellerde fark eder."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Fiilleri tanı",
+      "instruction_tr": "İngilizce fiili, Türkçe anlamı ve örnek cümlesiyle incele.",
+      "learner_action_tr": "Temel rutin fiillerini anlamlarıyla ilişkilendirir."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun eylemi seç.",
+      "learner_action_tr": "Duyduğu fiili doğru anlamla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Eylemleri zamanla ilişkilendir",
+      "instruction_tr": "Örnek rutinleri sabah, gün içi veya akşam bağlamlarıyla eşleştir.",
+      "learner_action_tr": "Bazı günlük eylemlerin yaygın zaman bağlamlarını fark eder."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa rutin cümlelerini anla",
+      "instruction_tr": "“I eat breakfast.” gibi kısa cümleleri oku, dinle veya tamamla.",
+      "learner_action_tr": "Rutin fiillerini basit cümlelerde tanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Fiil, eşleştirme, okuma ve kısa ifade etkinliklerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı etkinlik türlerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade eylem çizimleri, az seçenekli tanıma ve yetişkin eşliğinde kısa sözcük tekrarı.",
+      "avoid_tr": "Çocuğun gerçek uyku, beslenme veya aile programını açıklamasını istemek."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kurgusal karakter kartları, eylem-zaman eşleştirmeleri ve kısa rutin oyunları.",
+      "avoid_tr": "Bütün çocukların aynı saatte uyandığını veya aynı programa sahip olduğunu varsaymak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa karakter metinleri, rutin sıralama ve temel okuduğunu anlama.",
+      "avoid_tr": "Öğrencinin kişisel programını, uyku saatini veya ev koşullarını kıyaslamak."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal günlük programlar, kısa betimlemeler ve fiilleri bağlam içinde kullanma.",
+      "avoid_tr": "Verimlilik, uyku veya çalışma alışkanlıkları üzerinden yargılayıcı dil kullanmak."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "İş, eğitim ve günlük yaşamı temsil eden kurgusal senaryolarla işlevsel dil pratiği.",
+      "avoid_tr": "Gerçek çalışma saatleri, sağlık alışkanlıkları veya özel yaşam ayrıntısı istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "DR-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“wake up” ne demektir?",
+      "prompt_en": "What does “wake up” mean?",
+      "options": [
+        "Uyanmak",
+        "Uyumak",
+        "Oynamak"
+      ],
+      "answer_key": "Uyanmak",
+      "explanation_tr": "Wake up, uyanmak demektir.",
+      "explanation_en": "Wake up means to stop sleeping.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“eat” hangi anlama gelir?",
+      "prompt_en": "What does “eat” mean?",
+      "options": [
+        "Yemek yemek",
+        "İçmek",
+        "Gitmek"
+      ],
+      "answer_key": "Yemek yemek",
+      "explanation_tr": "Eat, yemek yemek demektir.",
+      "explanation_en": "Eat means to have food.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_translation_match",
+      "prompt_tr": "Fiilleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the verbs with their Turkish meanings.",
+      "pairs": [
+        {
+          "left": "drink",
+          "right": "içmek"
+        },
+        {
+          "left": "play",
+          "right": "oynamak"
+        },
+        {
+          "left": "sleep",
+          "right": "uyumak"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her fiili doğru Türkçe anlamıyla eşleştir.",
+      "explanation_en": "Match each verb with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Diş fırçalama eylemini gösteren görseli seç.",
+      "prompt_en": "Choose the picture showing brushing teeth.",
+      "asset_required": "routine_brush_teeth_illustration",
+      "asset_alt_text_tr": "Brush teeth eylemini gösteren, yazılı etiketi bulunan sade günlük rutin çizimi.",
+      "answer_key": "routine_brush_teeth_illustration",
+      "explanation_tr": "Brush my teeth, dişlerimi fırçalamak demektir.",
+      "explanation_en": "Brush my teeth describes cleaning the teeth with a toothbrush.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun günlük rutin fiilini seç.",
+      "prompt_en": "Listen and choose the daily routine verb you hear.",
+      "audio_text_en": "Drink.",
+      "audio_status": "recording_required",
+      "options": [
+        "drink",
+        "sleep",
+        "study"
+      ],
+      "answer_key": "drink",
+      "explanation_tr": "Drink, içmek demektir.",
+      "explanation_en": "You heard the word drink.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“go to school” ne demektir?",
+      "prompt_en": "What does “go to school” mean?",
+      "options": [
+        "Okula gitmek",
+        "Oyun oynamak",
+        "Uyumak"
+      ],
+      "answer_key": "Okula gitmek",
+      "explanation_tr": "Go to school, okula gitmek demektir.",
+      "explanation_en": "Go to school means to travel to school.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "routine_action_match",
+      "prompt_tr": "Fiilleri basit açıklamalarıyla eşleştir.",
+      "prompt_en": "Match the verbs with their simple descriptions.",
+      "pairs": [
+        {
+          "left": "wash",
+          "right": "clean with water"
+        },
+        {
+          "left": "eat",
+          "right": "have food"
+        },
+        {
+          "left": "sleep",
+          "right": "rest at night"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Bu açıklamalar fiillerin temel anlamlarını gösterir.",
+      "explanation_en": "These descriptions show the basic meanings of the verbs.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Uyumayı gösteren görseli seç.",
+      "prompt_en": "Choose the picture showing sleep.",
+      "asset_required": "routine_sleep_illustration",
+      "asset_alt_text_tr": "Sleep etiketi bulunan, yatakta dinlenen kurgusal karakter çizimi.",
+      "answer_key": "routine_sleep_illustration",
+      "explanation_tr": "Sleep, uyumak demektir.",
+      "explanation_en": "Sleep means to rest with your eyes closed.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "listen_repeat",
+      "prompt_tr": "“Play” sözcüğünü dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen and try to say “play”.",
+      "audio_text_en": "Play.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci play sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir ve anlaşılabilir çaba desteklenir.",
+      "explanation_tr": "Sözcüğü yavaşça tekrar edebilirsin.",
+      "explanation_en": "Try saying the word slowly.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "find_the_action",
+      "prompt_tr": "Resimde su içen karakteri bul.",
+      "prompt_en": "Find the character who is drinking water.",
+      "asset_required": "routine_drink_water_illustration",
+      "asset_alt_text_tr": "Drink water eylemini gösteren, etiketli kurgusal karakter çizimi.",
+      "answer_key": "routine_drink_water_illustration",
+      "explanation_tr": "Drink water, su içmek demektir.",
+      "explanation_en": "Drink water means to take water into your mouth.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “I / eat / breakfast.”",
+      "prompt_en": "Put the words in order: “I / eat / breakfast.”",
+      "words_to_order": [
+        "I",
+        "eat",
+        "breakfast."
+      ],
+      "answer_key": [
+        "I",
+        "eat",
+        "breakfast."
+      ],
+      "explanation_tr": "Doğru cümle: “I eat breakfast.”",
+      "explanation_en": "The correct sentence is “I eat breakfast.”",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "routine_vocabulary_context",
+      "prompt_tr": "“I ____ my teeth.” cümlesini tamamla.",
+      "prompt_en": "Complete: “I ____ my teeth.”",
+      "options": [
+        "brush",
+        "drink",
+        "play"
+      ],
+      "answer_key": "brush",
+      "explanation_tr": "Brush my teeth, dişlerimi fırçalamak demektir.",
+      "explanation_en": "We use brush with teeth in this sentence.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "routine_sequence_match",
+      "prompt_tr": "Günlük rutinleri genel zamanlarıyla eşleştir.",
+      "prompt_en": "Match the routines with common times of day.",
+      "pairs": [
+        {
+          "left": "wake up",
+          "right": "morning"
+        },
+        {
+          "left": "go to bed",
+          "right": "night"
+        },
+        {
+          "left": "eat lunch",
+          "right": "afternoon"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Bunlar örnek rutinlerdir; herkesin günlük programı farklı olabilir.",
+      "explanation_en": "These are examples; daily schedules can be different.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "short_reading_comprehension",
+      "prompt_tr": "Metni oku: “Mina wakes up. She eats breakfast and goes to school. In the evening, she studies English.” Mina akşam ne yapar?",
+      "prompt_en": "Read: “Mina wakes up. She eats breakfast and goes to school. In the evening, she studies English.” What does Mina do in the evening?",
+      "reading_passage": "Mina wakes up. She eats breakfast and goes to school. In the evening, she studies English.",
+      "options": [
+        "Studies English",
+        "Goes to school",
+        "Eats breakfast"
+      ],
+      "answer_key": "Studies English",
+      "explanation_tr": "Metinde Mina'nın akşam İngilizce çalıştığı yazıyor.",
+      "explanation_en": "The text says Mina studies English in the evening.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning_or_context",
+      "prompt_tr": "“wash my hands” hangi anlama gelir?",
+      "prompt_en": "What does “wash my hands” mean?",
+      "options": [
+        "Ellerimi yıkamak",
+        "Dişlerimi fırçalamak",
+        "Su içmek"
+      ],
+      "answer_key": "Ellerimi yıkamak",
+      "explanation_tr": "Wash my hands, ellerimi yıkamak demektir.",
+      "explanation_en": "Wash my hands means to clean my hands with water.",
+      "difficulty": 1
+    },
+    {
+      "id": "DR-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "meaning_in_context",
+      "prompt_tr": "“I go to school.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “I go to school.”",
+      "options": [
+        "Okula giderim.",
+        "Uyurum.",
+        "Oyun oynarım."
+      ],
+      "answer_key": "Okula giderim.",
+      "explanation_tr": "Go to school, okula gitmek anlamına gelir.",
+      "explanation_en": "The sentence says that I go to school.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "contextual_vocabulary",
+      "prompt_tr": "“I ____ English after school.” cümlesini tamamla.",
+      "prompt_en": "Complete: “I ____ English after school.”",
+      "options": [
+        "study",
+        "sleep",
+        "wash"
+      ],
+      "answer_key": "study",
+      "explanation_tr": "Study English, İngilizce çalışmak demektir.",
+      "explanation_en": "Study English means to learn or practise English.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "fictional_daily_routine",
+      "prompt_tr": "Kurgusal bir karakterin günlük rutinini anlatan üç kısa İngilizce cümle yaz.",
+      "prompt_en": "Write three short English sentences about a fictional character's daily routine.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç anlaşılır kısa cümle kurar ve en az üç ünite fiilini uygun kullanır; kendi programını açıklaması istenmez.",
+      "explanation_tr": "Kurgusal karakter kullanarak güvenle pratik yapabilirsin.",
+      "explanation_en": "You can practise safely by using a fictional character.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "fictional_routine_description",
+      "prompt_tr": "Kurgusal bir kişinin sabah yaptığı iki şeyi İngilizce anlat.",
+      "prompt_en": "Describe two things a fictional person does in the morning.",
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki rutin fiilini anlaşılır kısa ifadelerde kullanır; gerçek çalışma veya yaşam programını paylaşması beklenmez.",
+      "explanation_tr": "Kısa ve anlaşılır ifadeler yeterlidir.",
+      "explanation_en": "Short and clear expressions are enough.",
+      "difficulty": 2
+    },
+    {
+      "id": "DR-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri sırala: “I / study / English.”",
+      "prompt_en": "Put the words in order: “I / study / English.”",
+      "words_to_order": [
+        "I",
+        "study",
+        "English."
+      ],
+      "answer_key": [
+        "I",
+        "study",
+        "English."
+      ],
+      "explanation_tr": "Doğru cümle: “I study English.”",
+      "explanation_en": "The correct sentence is “I study English.”",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Günlük rutinleri basit şimdiki/geniş zaman ifadeleriyle anlatma; sıklık ve zaman ifadeleriyle kısa soru-cevap kurma.",
+    "patterns": [
+      {
+        "en": "What time do you wake up?",
+        "tr": "Saat kaçta uyanırsın?"
+      },
+      {
+        "en": "I wake up at seven.",
+        "tr": "Saat yedide uyanırım."
+      },
+      {
+        "en": "I usually study in the evening.",
+        "tr": "Genellikle akşam ders çalışırım."
+      },
+      {
+        "en": "What do you do after school?",
+        "tr": "Okuldan sonra ne yaparsın?"
+      }
+    ],
+    "note_tr": "Sıklık zarfları, saat sorma ve geniş zaman soru-cevap üretimi A1 uzantısıdır; Pre-A1 fiil tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 rutin fiilinden en az sekizini doğru tanıma",
+      "En az dört eylem-zaman eşleştirmesini doğru yapma",
+      "En az üç kısa rutin ifadesini anlama"
+    ],
+    "retry_guidance_tr": "Yanlış yanıtta fiil, anlam ve kurgusal görsel örneği birlikte sunulur. Yeni denemede farklı karakterler kullanılır; öğrenciden kişisel rutin veya sağlık bilgisi istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Eylemler yalnızca renkle değil, hareket çizimi ve metin etiketiyle de ayırt edilir.",
+      "Günlük program örnekleri farklı yaşam düzenlerine saygılı biçimde sunulur; tek bir rutin norm kabul edilmez.",
+      "Öğrenciden gerçek uyku, beslenme, çalışma veya sağlık alışkanlıklarını paylaşması istenmez.",
+      "Etkinliklerde kurgusal karakterler kullanılabilir.",
+      "Metin ve ses birlikte sunulur; sesli yönergeler tekrar edilebilir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference. Daily-routine vocabulary is original thematic content, not claimed verbatim CEFR descriptors.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
