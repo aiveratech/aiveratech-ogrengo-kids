@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
+    "content:validate": "node scripts/validate-content.mjs",
     "android:sync": "bun run build && bunx cap sync android",
     "android:add": "bunx cap add android",
     "android:open": "bunx cap open android"
