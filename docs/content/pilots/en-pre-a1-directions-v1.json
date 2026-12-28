@@ -1,0 +1,558 @@
+{
+  "content_id": "en-pre-a1-directions-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "directions",
+  "status": "draft",
+  "title": {
+    "en": "Directions and Positions",
+    "tr": "Yönler ve Konumlar"
+  },
+  "summary": {
+    "tr": "Sol, sağ, düz ve temel konum ifadelerini yalnızca kurgusal harita ve sahneler üzerinden tanıma."
+  },
+  "learning_objectives": [
+    {
+      "code": "DR-01",
+      "statement_tr": "10 yön ve konum ifadesinden en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "DR-02",
+      "statement_tr": "En az altı ifadeyi Türkçe anlamı veya kurgusal harita konumuyla eşleştirir.",
+      "evidence": "En az 6 doğru eşleştirme."
+    },
+    {
+      "code": "DR-03",
+      "statement_tr": "Hedef ifadeleri içeren kısa cümlelerin temel anlamını anlar.",
+      "evidence": "Dört kısa cümleden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "left",
+      "translation_tr": "sol",
+      "example_en": "The park is on the left.",
+      "example_tr": "Park solda."
+    },
+    {
+      "term": "right",
+      "translation_tr": "sağ",
+      "example_en": "The shop is on the right.",
+      "example_tr": "Dükkân sağda."
+    },
+    {
+      "term": "straight",
+      "translation_tr": "düz",
+      "example_en": "Go straight.",
+      "example_tr": "Dümdüz git."
+    },
+    {
+      "term": "near",
+      "translation_tr": "yakın",
+      "example_en": "The school is near.",
+      "example_tr": "Okul yakın."
+    },
+    {
+      "term": "far",
+      "translation_tr": "uzak",
+      "example_en": "The station is far.",
+      "example_tr": "İstasyon uzak."
+    },
+    {
+      "term": "here",
+      "translation_tr": "burada",
+      "example_en": "The library is here.",
+      "example_tr": "Kütüphane burada."
+    },
+    {
+      "term": "there",
+      "translation_tr": "orada",
+      "example_en": "The park is there.",
+      "example_tr": "Park orada."
+    },
+    {
+      "term": "next to",
+      "translation_tr": "yanında",
+      "example_en": "The shop is next to the park.",
+      "example_tr": "Dükkân parkın yanında."
+    },
+    {
+      "term": "behind",
+      "translation_tr": "arkasında",
+      "example_en": "The bus is behind the car.",
+      "example_tr": "Otobüs arabanın arkasında."
+    },
+    {
+      "term": "in front of",
+      "translation_tr": "önünde",
+      "example_en": "The car is in front of the bus.",
+      "example_tr": "Araba otobüsün önünde."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Haritayı incele",
+      "instruction_tr": "Kurgusal kasaba haritasında yerlerin birbirine göre konumunu fark et."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Yönleri öğren",
+      "instruction_tr": "İngilizce yön ve konum ifadelerini Türkçe anlamlarıyla tanı."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Kısa ses kaydında duyduğun yön ifadesini seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Konumları eşleştir",
+      "instruction_tr": "İfadeleri etiketli çizimlerle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Cümlede anla",
+      "instruction_tr": "“The park is on the left.” gibi kısa örnekleri anla."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrenmeyi kontrol et",
+      "instruction_tr": "Anlam, harita, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "activities": [
+    {
+      "id": "DR-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“left” ne demektir?",
+      "prompt_en": "What does “left” mean?",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "options": [
+        "Sol",
+        "Sağ",
+        "Düz"
+      ],
+      "answer_key": "Sol"
+    },
+    {
+      "id": "DR-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“near” ne demektir?",
+      "prompt_en": "What does “near” mean?",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "options": [
+        "Yakın",
+        "Uzak",
+        "Arkasında"
+      ],
+      "answer_key": "Yakın"
+    },
+    {
+      "id": "DR-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Yön ifadelerini Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the direction words with their Turkish meanings.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "left",
+          "sol"
+        ],
+        [
+          "right",
+          "sağ"
+        ],
+        [
+          "straight",
+          "düz"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DR-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Parkın solunda bulunan yeri gösteren kurgusal harita görselini seç.",
+      "prompt_en": "Choose the imaginary map showing a place on the left of the park.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "asset_required": "directions_place_left_of_park",
+      "asset_alt_text_tr": "Parkın solunda bir bina bulunan etiketli, kurgusal harita.",
+      "answer_key": "directions_place_left_of_park"
+    },
+    {
+      "id": "DR-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun yön ifadesini seç.",
+      "prompt_en": "Listen and choose the direction phrase you hear.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "audio_text_en": "Turn left.",
+      "audio_status": "recording_required",
+      "options": [
+        "left",
+        "right",
+        "behind"
+      ],
+      "answer_key": "left"
+    },
+    {
+      "id": "DR-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“behind” ne demektir?",
+      "prompt_en": "What does “behind” mean?",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "options": [
+        "Önünde",
+        "Arkasında",
+        "Yanında"
+      ],
+      "answer_key": "Arkasında"
+    },
+    {
+      "id": "DR-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Yer bildiren ifadeleri eşleştir.",
+      "prompt_en": "Match the location expressions.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "here",
+          "burada"
+        ],
+        [
+          "there",
+          "orada"
+        ],
+        [
+          "far",
+          "uzak"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DR-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Otobüsün arkasındaki arabayı gösteren çizimi seç.",
+      "prompt_en": "Choose the illustration with a car behind the bus.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "asset_required": "directions_car_behind_bus",
+      "asset_alt_text_tr": "Otobüsün arkasında araba bulunan, yönü açık sade çizim.",
+      "answer_key": "directions_car_behind_bus"
+    },
+    {
+      "id": "DR-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“Right” kelimesini dinle ve söylemeyi dene.",
+      "prompt_en": "Listen and try saying “right”.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "audio_text_en": "Right.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci kelimeyi söylemeyi dener; sağ-sol hareketi yapması gerekmez."
+    },
+    {
+      "id": "DR-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "prompt_tr": "“Here” etiketli yeri bul.",
+      "prompt_en": "Find the place labelled “here”.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "asset_required": "directions_here_marker",
+      "asset_alt_text_tr": "Kurgusal haritada HERE yazısıyla işaretlenmiş tek bir yer.",
+      "answer_key": "directions_here_marker"
+    },
+    {
+      "id": "DR-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / park / is / near.",
+      "prompt_en": "Put the words in order: The / park / is / near.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "park",
+        "is",
+        "near."
+      ],
+      "answer_key": [
+        "The",
+        "park",
+        "is",
+        "near."
+      ]
+    },
+    {
+      "id": "DR-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“The shop is ____ to the park.” (yanında)",
+      "prompt_en": "“The shop is ____ to the park.” (next)",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "options": [
+        "next",
+        "behind",
+        "far"
+      ],
+      "answer_key": "next"
+    },
+    {
+      "id": "DR-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Kurgusal haritadaki konumları ifadelerle eşleştir.",
+      "prompt_en": "Match the positions on the imaginary map with the phrases.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "beside the school",
+          "next to"
+        ],
+        [
+          "at this spot",
+          "here"
+        ],
+        [
+          "at a distant spot",
+          "far"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "DR-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Oku: “The library is next to the school. The park is behind the library.” Kütüphane nerededir?",
+      "prompt_en": "Read: “The library is next to the school. The park is behind the library.” Where is the library?",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "reading_passage": "The library is next to the school. The park is behind the library.",
+      "options": [
+        "Next to the school",
+        "Behind the park",
+        "Far from the school"
+      ],
+      "answer_key": "Next to the school"
+    },
+    {
+      "id": "DR-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“in front of” ifadesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “in front of”.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 1,
+      "options": [
+        "Önünde",
+        "Arkasında",
+        "Uzak"
+      ],
+      "answer_key": "Önünde"
+    },
+    {
+      "id": "DR-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“The station is far.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The station is far.”",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "options": [
+        "İstasyon uzak.",
+        "İstasyon yakın.",
+        "İstasyon burada."
+      ],
+      "answer_key": "İstasyon uzak."
+    },
+    {
+      "id": "DR-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "“The bus is ____ the car.” (arabanın arkasında)",
+      "prompt_en": "“The bus is ____ the car.” (behind)",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "options": [
+        "behind",
+        "near",
+        "here"
+      ],
+      "answer_key": "behind"
+    },
+    {
+      "id": "DR-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal bir haritayı anlatan iki kısa İngilizce cümle yaz.",
+      "prompt_en": "Write two short English sentences describing an imaginary map.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hedef yön/konum ifadesini anlamlı ve doğru kullanır."
+    },
+    {
+      "id": "DR-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "prompt_tr": "Kurgusal bir haritada iki yerin konumunu İngilizce anlatmayı dene.",
+      "prompt_en": "Try describing the positions of two places on an imaginary map in English.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hedef ifadeyi anlaşılır biçimde kullanır; gerçek adres veya konum istenmez."
+    },
+    {
+      "id": "DR-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / shop / is / next / to / the / park.",
+      "prompt_en": "Put the words in order: The / shop / is / next / to / the / park.",
+      "explanation_tr": "Kurgusal harita ve örnek cümle üzerinden yön ifadesini kontrol et.",
+      "explanation_en": "Check the direction phrase using the imaginary map and example sentence.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "shop",
+        "is",
+        "next",
+        "to",
+        "the",
+        "park."
+      ],
+      "answer_key": [
+        "The",
+        "shop",
+        "is",
+        "next",
+        "to",
+        "the",
+        "park."
+      ]
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük oklar, iki seçenekli görsel tanıma ve sade konum çizimleri.",
+      "avoid_tr": "Gerçek dünyada yön bulma veya hareket etme zorunluluğu."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kurgusal mini haritalarda sol-sağ ve yanında ifadeleri.",
+      "avoid_tr": "Gerçek ev, okul veya güzergâhı tarif ettirmek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Etiketli hayalî kasaba planında kısa konum cümleleri.",
+      "avoid_tr": "Canlı konum, adres veya seyahat bilgisi istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal haritaları iki-üç cümleyle açıklama.",
+      "avoid_tr": "Gerçek kişilerin konumunu veya günlük hareketini paylaşmak."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Basit harita ve kısa diyaloglarla yön ifadelerini tekrar etme.",
+      "avoid_tr": "Gerçek adres veya konum açıklamasını zorunlu tutmak."
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“Turn left/right”, “Go straight”, “Where is…?” ve “It is next to…” ile basit yön tarifi A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir.",
+    "patterns": [
+      {
+        "en": "Turn left.",
+        "tr": "Sola dön."
+      },
+      {
+        "en": "Go straight.",
+        "tr": "Dümdüz git."
+      },
+      {
+        "en": "Where is the park?",
+        "tr": "Park nerede?"
+      },
+      {
+        "en": "It is next to the school.",
+        "tr": "Okulun yanında."
+      }
+    ],
+    "note_tr": "Adım adım güzergâh tarifi ve soru-cevap kalıpları A1 uzantısıdır."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 ifadeden en az sekizini tanıma",
+      "En az altı ifadeyi anlam veya çizimle eşleştirme",
+      "Dört kısa cümleden en az üçünü anlama"
+    ],
+    "retry_guidance_tr": "Yanlış ifadeler farklı kurgusal harita ve sade çizimlerle yeniden sunulur; gerçek adres veya konum istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Yönler yalnızca renkle gösterilmez; ok, yazılı etiket ve alternatif metin kullanılır.",
+      "Harita çizimleri kurgusaldır ve gerçek adres, okul, ev veya güzergâh içermez.",
+      "Sesli yönergeler yazılı metinle desteklenir.",
+      "Fiziksel hareket veya gerçek dünyada yön bulma görevi zorunlu değildir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
