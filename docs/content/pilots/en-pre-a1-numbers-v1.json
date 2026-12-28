@@ -1,0 +1,522 @@
+{
+  "content_id": "en-pre-a1-numbers-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "numbers",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Numbers",
+    "tr": "Sayılar"
+  },
+  "summary": {
+    "tr": "Öğrenci 1–10 arasındaki temel sayı sözcüklerini tanır, sayma sırasını izler ve görsel gruplardaki nesne miktarını sayıyla eşleştirir."
+  },
+  "learning_objectives": [
+    {
+      "code": "NUM-PREA1-01",
+      "statement_tr": "1–10 arasındaki İngilizce sayı sözcüklerini görsel ve işitsel destekle tanır.",
+      "evidence": "Rakam-sayı sözcüğü eşleştirmesinde en az 8/10 doğru."
+    },
+    {
+      "code": "NUM-PREA1-02",
+      "statement_tr": "1–10 arasındaki sayıları doğru sırada takip eder ve eksik sayıyı belirler.",
+      "evidence": "Sayı dizisi görevlerinde en az 4/5 doğru."
+    },
+    {
+      "code": "NUM-PREA1-03",
+      "statement_tr": "Bir görsel gruptaki nesneleri sayar ve miktarı uygun rakamla eşleştirir.",
+      "evidence": "En az 4/5 nesne grubu doğru sayılır."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "one",
+      "translation_tr": "bir",
+      "ipa": "/wʌn/",
+      "pronunciation_hint_tr": "van",
+      "example_en": "One ball.",
+      "example_tr": "Bir top."
+    },
+    {
+      "term": "two",
+      "translation_tr": "iki",
+      "ipa": "/tuː/",
+      "pronunciation_hint_tr": "tuu",
+      "example_en": "Two books.",
+      "example_tr": "İki kitap."
+    },
+    {
+      "term": "three",
+      "translation_tr": "üç",
+      "ipa": "/θriː/",
+      "pronunciation_hint_tr": "thrii (dil dişlerin arasında)",
+      "example_en": "Three apples.",
+      "example_tr": "Üç elma."
+    },
+    {
+      "term": "four",
+      "translation_tr": "dört",
+      "ipa": "/fɔːr/",
+      "pronunciation_hint_tr": "for",
+      "example_en": "Four pencils.",
+      "example_tr": "Dört kalem."
+    },
+    {
+      "term": "five",
+      "translation_tr": "beş",
+      "ipa": "/faɪv/",
+      "pronunciation_hint_tr": "fayv",
+      "example_en": "Five stars.",
+      "example_tr": "Beş yıldız."
+    },
+    {
+      "term": "six",
+      "translation_tr": "altı",
+      "ipa": "/sɪks/",
+      "pronunciation_hint_tr": "siks",
+      "example_en": "Six blocks.",
+      "example_tr": "Altı blok."
+    },
+    {
+      "term": "seven",
+      "translation_tr": "yedi",
+      "ipa": "/ˈsev.ən/",
+      "pronunciation_hint_tr": "sevın",
+      "example_en": "Seven flowers.",
+      "example_tr": "Yedi çiçek."
+    },
+    {
+      "term": "eight",
+      "translation_tr": "sekiz",
+      "ipa": "/eɪt/",
+      "pronunciation_hint_tr": "eyt",
+      "example_en": "Eight crayons.",
+      "example_tr": "Sekiz boya kalemi."
+    },
+    {
+      "term": "nine",
+      "translation_tr": "dokuz",
+      "ipa": "/naɪn/",
+      "pronunciation_hint_tr": "nayn",
+      "example_en": "Nine cars.",
+      "example_tr": "Dokuz araba."
+    },
+    {
+      "term": "ten",
+      "translation_tr": "on",
+      "ipa": "/ten/",
+      "pronunciation_hint_tr": "ten",
+      "example_en": "Ten fingers.",
+      "example_tr": "On parmak."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Sayıları fark et",
+      "instruction_tr": "1–10 rakamlarını ve yanlarındaki İngilizce sayı adlarını incele.",
+      "learner_action_tr": "Rakam biçimini sayı sözcüğüyle ilişkilendirir."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Sayı adını dinle; duyduğun sayının rakamını seç.",
+      "learner_action_tr": "İşitsel sayı sözcüğünü rakamla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "count",
+      "title_tr": "Say ve eşleştir",
+      "instruction_tr": "Nesneleri tek tek say; toplam miktarı gösteren rakamı seç.",
+      "learner_action_tr": "Nesne-sayı eşleştirmesi yapar."
+    },
+    {
+      "stage": "sequence",
+      "title_tr": "Sırayı tamamla",
+      "instruction_tr": "Sayı dizisindeki eksik sayıyı bul.",
+      "learner_action_tr": "1–10 sayı sırasını takip eder."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Günlük yaşamda kullan",
+      "instruction_tr": "Çevrendeki nesneleri say ve sayıyı İngilizce söyle.",
+      "learner_action_tr": "Sayı sözcüklerini tanıdık bağlamda kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini değerlendir",
+      "instruction_tr": "Eşleştirme, sayma ve sıralama görevlerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı örneklerde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "1–5 ile başlayıp hazır oluşa göre 10'a ilerleyen büyük nesne grupları, parmakla sayma ve iki seçenekli eşleştirme; yetişkin eşliği.",
+      "avoid_tr": "Uzun sayı dizileri, zaman baskısı ve soyut işlem."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "1–10 kartları, nesne sayma, sayı yolu, eksik sayıyı bulma ve kısa yazma görevleri.",
+      "avoid_tr": "Çok adımlı matematik problemleri."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Sınıf/ev envanteri, nesne gruplarını sayma, sayı dizileri ve basit veri tabloları.",
+      "avoid_tr": "Çocuklaştırılmış görsel dil."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Günlük sayılar, spor skoru, alışveriş miktarı ve hızlı sayı-dinleme görevleri.",
+      "avoid_tr": "Yaşa uygun olmayan bebeksi örnekler."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Telefon numarası parçaları, ürün adedi, sıra numarası ve günlük miktar bağlamları; isteğe bağlı ses tekrarı.",
+      "avoid_tr": "Kişisel telefon numarası gibi gerçek kişisel verileri uygulamaya girmeyi istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "NUM-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“one” hangi sayıdır?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_key": "1",
+      "explanation_tr": "One, bir demektir."
+    },
+    {
+      "id": "NUM-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“four” hangi sayıdır?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer_key": "4",
+      "explanation_tr": "Four, dört demektir."
+    },
+    {
+      "id": "NUM-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“seven” hangi sayıdır?",
+      "options": [
+        "6",
+        "7",
+        "8"
+      ],
+      "answer_key": "7",
+      "explanation_tr": "Seven, yedi demektir."
+    },
+    {
+      "id": "NUM-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“nine” hangi sayıdır?",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ],
+      "answer_key": "9",
+      "explanation_tr": "Nine, dokuz demektir."
+    },
+    {
+      "id": "NUM-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“ten” hangi sayıdır?",
+      "options": [
+        "7",
+        "8",
+        "10"
+      ],
+      "answer_key": "10",
+      "explanation_tr": "Ten, on demektir."
+    },
+    {
+      "id": "NUM-Q06",
+      "band": "all",
+      "type": "matching",
+      "prompt_tr": "Sayı sözcüklerini doğru rakamlarla eşleştir.",
+      "pairs": [
+        {
+          "left": "two",
+          "right": "2"
+        },
+        {
+          "left": "five",
+          "right": "5"
+        },
+        {
+          "left": "eight",
+          "right": "8"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Sayı sözcüklerini rakamlarla tekrar et."
+    },
+    {
+      "id": "NUM-Q07",
+      "band": "all",
+      "type": "listening_script",
+      "prompt_tr": "Kayıtta duyduğun sayı sözcüğünün rakamını seç.",
+      "script_en": "Three.",
+      "answer_key": "3",
+      "audio_status": "recording_required"
+    },
+    {
+      "id": "NUM-Q08",
+      "band": "all",
+      "type": "listening_script",
+      "prompt_tr": "Kayıtta duyduğun sayı sözcüğünün rakamını seç.",
+      "script_en": "Six.",
+      "answer_key": "6",
+      "audio_status": "recording_required"
+    },
+    {
+      "id": "NUM-Q09",
+      "band": "all",
+      "type": "image_identification",
+      "prompt_tr": "Üç elmanın bulunduğu görseli seç.",
+      "asset_required": "three_apples",
+      "answer_key": "three_apples"
+    },
+    {
+      "id": "NUM-Q10",
+      "band": "all",
+      "type": "image_identification",
+      "prompt_tr": "Beş yıldızın bulunduğu görseli seç.",
+      "asset_required": "five_stars",
+      "answer_key": "five_stars"
+    },
+    {
+      "id": "NUM-Q11",
+      "band": "age_3_5",
+      "type": "two_choice",
+      "prompt_tr": "İki topun olduğu grubu bul: two.",
+      "options": [
+        "two_balls",
+        "four_balls"
+      ],
+      "answer_key": "two_balls"
+    },
+    {
+      "id": "NUM-Q12",
+      "band": "age_3_5",
+      "type": "tap_and_say",
+      "prompt_tr": "Dört nesneye sırayla dokun ve “four” kelimesini tekrar et.",
+      "expected_response": "spoken_word: four",
+      "rubric": [
+        "Dört nesnenin her birine bir kez dokunur",
+        "Sayı sözcüğünü söylemeyi dener"
+      ]
+    },
+    {
+      "id": "NUM-Q13",
+      "band": "age_6_8",
+      "type": "sequence_order",
+      "prompt_tr": "Eksik sayıyı tamamla: 1, 2, __, 4, 5.",
+      "answer_key": "3",
+      "options": [
+        "3",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "id": "NUM-Q14",
+      "band": "age_6_8",
+      "type": "count_and_select",
+      "prompt_tr": "Altı kalemi say ve doğru rakamı seç.",
+      "asset_required": "six_pencils",
+      "answer_key": "6"
+    },
+    {
+      "id": "NUM-Q15",
+      "band": "age_9_12",
+      "type": "classification",
+      "prompt_tr": "Verilen nesne gruplarını 1–10 arasındaki miktarlarına göre sınıflandır.",
+      "rubric": [
+        "Her gruptaki nesneleri tek tek sayar",
+        "Miktarı doğru rakamla eşleştirir"
+      ]
+    },
+    {
+      "id": "NUM-Q16",
+      "band": "age_9_12",
+      "type": "short_response",
+      "prompt_tr": "Çevrende gördüğün üç nesne grubunu say ve her grubun miktarını İngilizce sayı sözcüğüyle yaz.",
+      "rubric": [
+        "Üç grubu doğru sayar",
+        "İngilizce sayı sözcüklerini doğru yazar"
+      ]
+    },
+    {
+      "id": "NUM-Q17",
+      "band": "age_13_17",
+      "type": "dialogue_completion",
+      "prompt_tr": "A: How many notebooks? B: ___ notebooks. Görseldeki miktarı sayı sözcüğüyle tamamla.",
+      "accepted_answers": [
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "cefr_extension": "A1",
+      "asset_required": "notebook_quantity"
+    },
+    {
+      "id": "NUM-Q18",
+      "band": "age_13_17",
+      "type": "description",
+      "prompt_tr": "Bir görseldeki nesne miktarını İngilizce sayı sözcüğüyle ve nesne adıyla ifade et.",
+      "rubric": [
+        "Sayı sözcüğü doğru",
+        "Nesne adı anlaşılır",
+        "Miktar ile nesne sayısı tutarlı"
+      ],
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "NUM-Q19",
+      "band": "age_18_plus",
+      "type": "real_life_task",
+      "prompt_tr": "Bir alışveriş listesindeki ürün adetlerini İngilizce sayı sözcükleriyle ifade et.",
+      "rubric": [
+        "Ürün miktarları doğru sayılır",
+        "Sayı sözcükleri doğru kullanılır"
+      ],
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "NUM-Q20",
+      "band": "age_18_plus",
+      "type": "recall",
+      "prompt_tr": "Günlük yaşamında karşılaştığın beş farklı miktarı 1–10 arasındaki İngilizce sayı sözcükleriyle yaz.",
+      "rubric": [
+        "Beş örnek sunar",
+        "Sayı sözcükleri doğru yazılır"
+      ]
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "11–20 arasındaki sayı adlarını tanıma ve “How many…?” sorusuna basit miktar ifadesiyle yanıt verme.",
+    "vocabulary": [
+      {
+        "term": "eleven",
+        "translation_tr": "on bir",
+        "ipa": "/ɪˈlev.ən/"
+      },
+      {
+        "term": "twelve",
+        "translation_tr": "on iki",
+        "ipa": "/twelv/"
+      },
+      {
+        "term": "thirteen",
+        "translation_tr": "on üç",
+        "ipa": "/ˌθɝːˈtiːn/"
+      },
+      {
+        "term": "fourteen",
+        "translation_tr": "on dört",
+        "ipa": "/ˌfɔːrˈtiːn/"
+      },
+      {
+        "term": "fifteen",
+        "translation_tr": "on beş",
+        "ipa": "/ˌfɪfˈtiːn/"
+      },
+      {
+        "term": "sixteen",
+        "translation_tr": "on altı",
+        "ipa": "/ˌsɪkˈstiːn/"
+      },
+      {
+        "term": "seventeen",
+        "translation_tr": "on yedi",
+        "ipa": "/ˌsev.ənˈtiːn/"
+      },
+      {
+        "term": "eighteen",
+        "translation_tr": "on sekiz",
+        "ipa": "/ˌeɪˈtiːn/"
+      },
+      {
+        "term": "nineteen",
+        "translation_tr": "on dokuz",
+        "ipa": "/ˌnaɪnˈtiːn/"
+      },
+      {
+        "term": "twenty",
+        "translation_tr": "yirmi",
+        "ipa": "/ˈtwen.ti/"
+      }
+    ],
+    "patterns": [
+      {
+        "en": "How many apples?",
+        "tr": "Kaç elma?"
+      },
+      {
+        "en": "Three apples.",
+        "tr": "Üç elma."
+      },
+      {
+        "en": "There are five books.",
+        "tr": "Beş kitap var."
+      }
+    ],
+    "note_tr": "11–20 ve How many/There are kalıpları Pre-A1 temel kazanımlarından ayrı tutulur; A1 uzantısı olarak sunulur."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "1–10 sayı sözcüklerini rakamlarla en az 8/10 doğrulukla eşleştirme",
+      "1–10 sayı sırasını izleme ve eksik sayıyı bulma",
+      "Görseldeki nesne miktarını en az 4/5 doğrulukla belirleme"
+    ],
+    "retry_guidance_tr": "Yanlış yapılan sayı önce rakam, sözcük ve nesne miktarı birlikte gösterilerek tekrar sunulur. Sonraki denemede farklı nesneler kullanılır; yalnızca aynı soruyu ezberletmekten kaçınılır.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Nesne grupları sayılırken nesneler net aralıklarla gösterilir; sayı yalnızca renkle kodlanmaz.",
+      "Görsellerde nesnelerin sayılmasını zorlaştıran üst üste binme ve dekoratif kalabalık kullanılmaz.",
+      "Ekran okuyucu için görselin nesne türü ve sayısını açıklayan alternatif metin hazırlanır.",
+      "Sesli sayı görevlerinde yazılı tekrar ve yeniden dinleme olanağı bulunur.",
+      "Zaman baskısı temel kazanım ölçümünün parçası yapılmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), Pre-A1 and A1 illustrative descriptors",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
