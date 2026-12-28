@@ -1,0 +1,576 @@
+{
+  "content_id": "en-pre-a1-toys-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "toys",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Toys and Play",
+    "tr": "Oyuncaklar ve Oyun"
+  },
+  "summary": {
+    "tr": "Temel oyuncak adlarını tanıma, görsel ve kısa ifadelerle anlamlandırma; oyun yoluyla sözcük dağarcığını geliştirme."
+  },
+  "learning_objectives": [
+    {
+      "code": "TY-01",
+      "statement_tr": "10 oyuncak sözcüğünden en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "TY-02",
+      "statement_tr": "Temel oyuncak adlarını uygun çizim ve oyun sahneleriyle eşleştirir.",
+      "evidence": "En az dört sözcüğü doğru eşleştirir."
+    },
+    {
+      "code": "TY-03",
+      "statement_tr": "Oyuncakları tanıtan kısa ifadelerin temel anlamını anlar.",
+      "evidence": "Dört ifadeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "ball",
+      "translation_tr": "top",
+      "example_en": "This is a ball.",
+      "example_tr": "Bu bir top."
+    },
+    {
+      "term": "doll",
+      "translation_tr": "oyuncak bebek",
+      "example_en": "The doll is small.",
+      "example_tr": "Oyuncak bebek küçük."
+    },
+    {
+      "term": "teddy bear",
+      "translation_tr": "oyuncak ayı",
+      "example_en": "The teddy bear is soft.",
+      "example_tr": "Oyuncak ayı yumuşak."
+    },
+    {
+      "term": "toy car",
+      "translation_tr": "oyuncak araba",
+      "example_en": "I have a toy car.",
+      "example_tr": "Oyuncak arabam var."
+    },
+    {
+      "term": "kite",
+      "translation_tr": "uçurtma",
+      "example_en": "The kite is high.",
+      "example_tr": "Uçurtma yüksekte."
+    },
+    {
+      "term": "puzzle",
+      "translation_tr": "yapboz",
+      "example_en": "This puzzle is fun.",
+      "example_tr": "Bu yapboz eğlenceli."
+    },
+    {
+      "term": "blocks",
+      "translation_tr": "oyun blokları",
+      "example_en": "The blocks are red.",
+      "example_tr": "Bloklar kırmızı."
+    },
+    {
+      "term": "robot",
+      "translation_tr": "robot",
+      "example_en": "The robot can move.",
+      "example_tr": "Robot hareket edebilir."
+    },
+    {
+      "term": "train set",
+      "translation_tr": "oyuncak tren seti",
+      "example_en": "The train set is new.",
+      "example_tr": "Oyuncak tren seti yeni."
+    },
+    {
+      "term": "yo-yo",
+      "translation_tr": "yoyo",
+      "example_en": "The yo-yo is blue.",
+      "example_tr": "Yoyo mavi."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Oyuncakları keşfet",
+      "instruction_tr": "Top, oyuncak ayı, robot ve diğer oyuncakların sade çizimlerini incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri tanı",
+      "instruction_tr": "İngilizce sözcüğü Türkçe anlamı ve örnek cümlesiyle öğren."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun oyuncak adını seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Eşleştir ve keşfet",
+      "instruction_tr": "Oyuncak adlarını uygun çizim ve kurgusal oyun sahneleriyle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri anla",
+      "instruction_tr": "“The ball is red.” gibi kısa cümleleri incele."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, eşleştirme, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade oyuncak çizimleri, kısa dinleme ve iki seçenekli tanıma.",
+      "avoid_tr": "Küçük parçalı oyuncaklarla gerçek uygulama veya güvenli olmayan oyun."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Oyuncak kartları, basit oyun sahnesi eşleştirmeleri ve kısa cümleler.",
+      "avoid_tr": "Oyuncak sahibi olmayı veya ailelerin satın alma gücünü karşılaştırmak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa okuma parçaları ve hayalî oyun odası senaryoları.",
+      "avoid_tr": "Öğrencilerden evlerinin veya özel eşyalarının fotoğrafını istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal oyun alanı ve oyuncak tanıtımlarıyla kısa yazma etkinlikleri.",
+      "avoid_tr": "Yaşa uygun olmayan oyuncak görselleri veya ticari yönlendirme."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Oyuncak mağazası ve oyun tasarımı gibi kurgusal bağlamlarda sözcük kullanımı.",
+      "avoid_tr": "Kişisel satın alma, gelir veya çocukluk deneyimi paylaşımını zorunlu tutmak."
+    }
+  ],
+  "activities": [
+    {
+      "id": "TY-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“ball” ne demektir?",
+      "prompt_en": "What does “ball” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Top",
+        "Robot",
+        "Yapboz"
+      ],
+      "answer_key": "Top"
+    },
+    {
+      "id": "TY-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“doll” ne demektir?",
+      "prompt_en": "What does “doll” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Oyuncak bebek",
+        "Uçurtma",
+        "Yoyo"
+      ],
+      "answer_key": "Oyuncak bebek"
+    },
+    {
+      "id": "TY-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Oyuncakları Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the toys with their Turkish meanings.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "teddy bear",
+          "oyuncak ayı"
+        ],
+        [
+          "kite",
+          "uçurtma"
+        ],
+        [
+          "puzzle",
+          "yapboz"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TY-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Topu gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a ball.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "toys_ball_illustration",
+      "asset_alt_text_tr": "Tek bir topu gösteren, etiketli sade çizim.",
+      "answer_key": "toys_ball_illustration"
+    },
+    {
+      "id": "TY-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listening",
+      "prompt_tr": "Duyduğun oyuncak adını seç.",
+      "prompt_en": "Listen and choose the toy you hear.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "audio_text_en": "Robot.",
+      "audio_status": "recording_required",
+      "options": [
+        "robot",
+        "doll",
+        "kite"
+      ],
+      "answer_key": "robot"
+    },
+    {
+      "id": "TY-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“blocks” ne demektir?",
+      "prompt_en": "What does “blocks” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Oyun blokları",
+        "Oyuncak tren seti",
+        "Oyuncak araba"
+      ],
+      "answer_key": "Oyun blokları"
+    },
+    {
+      "id": "TY-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Oyuncakları Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match the toys with their Turkish meanings.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "toy car",
+          "oyuncak araba"
+        ],
+        [
+          "train set",
+          "oyuncak tren seti"
+        ],
+        [
+          "yo-yo",
+          "yoyo"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TY-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Oyuncak ayıyı gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a teddy bear.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "toys_teddy_bear_illustration",
+      "asset_alt_text_tr": "Oyuncak ayıyı gösteren, etiketli sade çizim.",
+      "answer_key": "toys_teddy_bear_illustration"
+    },
+    {
+      "id": "TY-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "pronunciation",
+      "prompt_tr": "“Ball” sözcüğünü dinle ve tekrar et.",
+      "prompt_en": "Listen and repeat “ball”.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "audio_text_en": "Ball.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci ball sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir."
+    },
+    {
+      "id": "TY-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Resimdeki robotu bul.",
+      "prompt_en": "Find the robot in the picture.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "toys_robot_illustration",
+      "asset_alt_text_tr": "Tek bir sevimli robot oyuncağı gösteren sade çizim.",
+      "answer_key": "toys_robot_illustration"
+    },
+    {
+      "id": "TY-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / ball / is / red.",
+      "prompt_en": "Put the words in order: The / ball / is / red.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "ball",
+        "is",
+        "red."
+      ],
+      "answer_key": [
+        "The",
+        "ball",
+        "is",
+        "red."
+      ]
+    },
+    {
+      "id": "TY-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“I have a ____.” (oyuncak araba)",
+      "prompt_en": "Complete: “I have a ____.” (toy car)",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "toy car",
+        "flower",
+        "school"
+      ],
+      "answer_key": "toy car"
+    },
+    {
+      "id": "TY-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Oyuncakları uygun oyun sahneleriyle eşleştir.",
+      "prompt_en": "Match the toys with suitable play scenes.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "kite",
+          "outdoors"
+        ],
+        [
+          "puzzle",
+          "table"
+        ],
+        [
+          "blocks",
+          "building"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "TY-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "reading",
+      "prompt_tr": "Metni oku: “The teddy bear is soft. It is brown.” Hangi oyuncaktan söz ediliyor?",
+      "prompt_en": "Read: “The teddy bear is soft. It is brown.” Which toy is mentioned?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "reading_passage": "The teddy bear is soft. It is brown.",
+      "options": [
+        "Teddy bear",
+        "Yo-yo",
+        "Train set"
+      ],
+      "answer_key": "Teddy bear"
+    },
+    {
+      "id": "TY-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“puzzle” ne demektir?",
+      "prompt_en": "What does “puzzle” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Yapboz",
+        "Top",
+        "Robot"
+      ],
+      "answer_key": "Yapboz"
+    },
+    {
+      "id": "TY-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "translation",
+      "prompt_tr": "“The kite is high.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The kite is high.”",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "options": [
+        "Uçurtma yüksekte.",
+        "Top kırmızı.",
+        "Robot küçük."
+      ],
+      "answer_key": "Uçurtma yüksekte."
+    },
+    {
+      "id": "TY-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“The ____ can move.” (robot)",
+      "prompt_en": "Complete: “The ____ can move.” (robot)",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "options": [
+        "robot",
+        "puzzle",
+        "doll"
+      ],
+      "answer_key": "robot"
+    },
+    {
+      "id": "TY-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "writing",
+      "prompt_tr": "Kurgusal bir oyun odasındaki iki oyuncağı anlatan iki İngilizce cümle yaz.",
+      "prompt_en": "Write two English sentences about two toys in an imaginary playroom.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki ünite sözcüğünü doğru kullanır; sahip olunan oyuncaklar hakkında kişisel bilgi istenmez."
+    },
+    {
+      "id": "TY-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "speaking",
+      "prompt_tr": "Kurgusal bir oyuncak dükkânındaki iki oyuncağı iki kısa ifadeyle tanıt.",
+      "prompt_en": "Describe two toys in an imaginary toy shop using two short phrases.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki oyuncak sözcüğünü anlaşılır biçimde kullanır; kişisel satın alma veya gelir bilgisi beklenmez."
+    },
+    {
+      "id": "TY-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / robot / is / small.",
+      "prompt_en": "Put the words in order: The / robot / is / small.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "robot",
+        "is",
+        "small."
+      ],
+      "answer_key": [
+        "The",
+        "robot",
+        "is",
+        "small."
+      ]
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Oyuncaklarla ilgili basit soru-cevap, beğeni ve yetenek ifadelerine giriş.",
+    "patterns": [
+      {
+        "en": "What is this?",
+        "tr": "Bu nedir?"
+      },
+      {
+        "en": "It is a robot.",
+        "tr": "O bir robot."
+      },
+      {
+        "en": "I like this puzzle.",
+        "tr": "Bu yapbozu beğeniyorum."
+      }
+    ],
+    "note_tr": "Beğeni ve genişletilmiş soru-cevap kalıpları A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 sözcükten en az sekizini tanıma",
+      "En az dört oyuncak adını görsel veya sahneyle eşleştirme",
+      "Üç kısa ifadeyi anlama"
+    ],
+    "retry_guidance_tr": "Yanlış sözcük farklı çizim ve örnekle tekrar sunulur; kişisel oyuncak sahipliği veya ev fotoğrafı istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Anlam yalnızca renkle kodlanmaz; metin etiketi ve alternatif metin bulunur.",
+      "Oyuncak çizimleri sade, yaşa uygun ve kültürel açıdan kapsayıcıdır.",
+      "Gerçek ev, kişisel eşya veya oyuncak fotoğrafı istenmez.",
+      "Küçük parçalarla uygulamalı oyun veya güvenli olmayan fiziksel görev önerilmez.",
+      "Sesli yönergeler yazılı metinle desteklenir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
