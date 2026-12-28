@@ -1,0 +1,575 @@
+{
+  "content_id": "en-pre-a1-places-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "places",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Places Around Us",
+    "tr": "Çevremizdeki Yerler"
+  },
+  "summary": {
+    "tr": "Günlük yaşamda karşılaşılan temel yer adlarını tanıma ve kısa, basit ifadelerde anlama."
+  },
+  "learning_objectives": [
+    {
+      "code": "PL-01",
+      "statement_tr": "10 yer sözcüğünden en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "PL-02",
+      "statement_tr": "Temel yer adlarını uygun çizim ve sahnelerle eşleştirir.",
+      "evidence": "En az dört sözcüğü doğru eşleştirir."
+    },
+    {
+      "code": "PL-03",
+      "statement_tr": "Yerleri tanıtan kısa ifadelerin temel anlamını anlar.",
+      "evidence": "Dört ifadeden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "home",
+      "translation_tr": "ev",
+      "example_en": "This is my home.",
+      "example_tr": "Bu benim evim."
+    },
+    {
+      "term": "school",
+      "translation_tr": "okul",
+      "example_en": "This is a school.",
+      "example_tr": "Bu bir okul."
+    },
+    {
+      "term": "park",
+      "translation_tr": "park",
+      "example_en": "The park is big.",
+      "example_tr": "Park büyük."
+    },
+    {
+      "term": "shop",
+      "translation_tr": "dükkân",
+      "example_en": "The shop is open.",
+      "example_tr": "Dükkân açık."
+    },
+    {
+      "term": "hospital",
+      "translation_tr": "hastane",
+      "example_en": "This is a hospital.",
+      "example_tr": "Bu bir hastane."
+    },
+    {
+      "term": "library",
+      "translation_tr": "kütüphane",
+      "example_en": "The library is quiet.",
+      "example_tr": "Kütüphane sessiz."
+    },
+    {
+      "term": "station",
+      "translation_tr": "istasyon",
+      "example_en": "The station is busy.",
+      "example_tr": "İstasyon kalabalık."
+    },
+    {
+      "term": "street",
+      "translation_tr": "sokak",
+      "example_en": "The street is long.",
+      "example_tr": "Sokak uzun."
+    },
+    {
+      "term": "restaurant",
+      "translation_tr": "restoran",
+      "example_en": "The restaurant is small.",
+      "example_tr": "Restoran küçük."
+    },
+    {
+      "term": "market",
+      "translation_tr": "market",
+      "example_en": "The market is near.",
+      "example_tr": "Market yakın."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Yerleri keşfet",
+      "instruction_tr": "Ev, okul, park ve diğer yerlerin sade çizimlerini incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri tanı",
+      "instruction_tr": "İngilizce sözcüğü Türkçe anlamı ve örnek cümlesiyle öğren."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinle ve duyduğun yer adını seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Sahnelerle eşleştir",
+      "instruction_tr": "Yer adlarını uygun çizim ve günlük yaşam sahneleriyle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Kısa ifadeleri anla",
+      "instruction_tr": "“This is a park.” gibi kısa cümleleri incele."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, eşleştirme, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade çizimler, iki seçenekli tanıma.",
+      "avoid_tr": "Çocuğun gerçek evini veya okulunu göstermesini istemek."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Kurgu kasaba kartları ve basit eşleştirmeler.",
+      "avoid_tr": "Gerçek adres veya güzergâh sormak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa metinler ve kurgusal mahalle çizimleri.",
+      "avoid_tr": "Öğrencinin okulunu veya yaşadığı yeri açıklamasını istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Hayalî şehir planı üzerinden kısa tanıtımlar.",
+      "avoid_tr": "Gerçek konum ve günlük hareket bilgisi toplamak."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük yaşamı temsil eden kurgusal şehir senaryoları.",
+      "avoid_tr": "Gerçek adres, seyahat planı veya canlı konum istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "PL-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“home” ne demektir?",
+      "prompt_en": "What does “home” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Ev",
+        "Okul",
+        "Park"
+      ],
+      "answer_key": "Ev"
+    },
+    {
+      "id": "PL-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“library” ne demektir?",
+      "prompt_en": "What does “library” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Kütüphane",
+        "Hastane",
+        "Market"
+      ],
+      "answer_key": "Kütüphane"
+    },
+    {
+      "id": "PL-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Sözcükleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the words with their Turkish meanings.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "school",
+          "okul"
+        ],
+        [
+          "park",
+          "park"
+        ],
+        [
+          "shop",
+          "dükkân"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "PL-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Bir hastane çizimini seç.",
+      "prompt_en": "Choose the picture of a hospital.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "places_hospital_illustration",
+      "asset_alt_text_tr": "Hastane binasını gösteren, etiketli sade çizim.",
+      "answer_key": "places_hospital_illustration"
+    },
+    {
+      "id": "PL-Q05",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listening",
+      "prompt_tr": "Duyduğun sözcüğü seç.",
+      "prompt_en": "Listen and choose the word you hear.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "audio_text_en": "Station.",
+      "audio_status": "recording_required",
+      "options": [
+        "station",
+        "street",
+        "school"
+      ],
+      "answer_key": "station"
+    },
+    {
+      "id": "PL-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“restaurant” ne demektir?",
+      "prompt_en": "What does “restaurant” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Restoran",
+        "İstasyon",
+        "Ev"
+      ],
+      "answer_key": "Restoran"
+    },
+    {
+      "id": "PL-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Yerleri anlamlarıyla eşleştir.",
+      "prompt_en": "Match the places with their meanings.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "hospital",
+          "hastane"
+        ],
+        [
+          "market",
+          "market"
+        ],
+        [
+          "library",
+          "kütüphane"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "PL-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Parkı gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a park.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "places_park_illustration",
+      "asset_alt_text_tr": "Ağaç ve bank bulunan, parkı gösteren etiketli çizim.",
+      "answer_key": "places_park_illustration"
+    },
+    {
+      "id": "PL-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "pronunciation",
+      "prompt_tr": "“Home” sözcüğünü dinle ve tekrar et.",
+      "prompt_en": "Listen and repeat “home”.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "audio_text_en": "Home.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci home sözcüğünü söylemeyi dener; aksan taklidi zorunlu değildir."
+    },
+    {
+      "id": "PL-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "image_vocab",
+      "prompt_tr": "Resimdeki okulu bul.",
+      "prompt_en": "Find the school in the picture.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "asset_required": "places_school_illustration",
+      "asset_alt_text_tr": "Tek bir okul binasını gösteren sade çizim.",
+      "answer_key": "places_school_illustration"
+    },
+    {
+      "id": "PL-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: This / is / a / park.",
+      "prompt_en": "Put the words in order: This / is / a / park.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "This",
+        "is",
+        "a",
+        "park."
+      ],
+      "answer_key": [
+        "This",
+        "is",
+        "a",
+        "park."
+      ]
+    },
+    {
+      "id": "PL-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“This is a ____.” (okul)",
+      "prompt_en": "Complete: “This is a ____.” (school)",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "school",
+        "rain",
+        "apple"
+      ],
+      "answer_key": "school"
+    },
+    {
+      "id": "PL-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "word_matching",
+      "prompt_tr": "Yerleri uygun sahnelerle eşleştir.",
+      "prompt_en": "Match places with suitable scenes.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "library",
+          "bookshelves"
+        ],
+        [
+          "hospital",
+          "care building"
+        ],
+        [
+          "restaurant",
+          "tables and chairs"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "PL-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "reading",
+      "prompt_tr": "Metni oku: “This is a library. It is quiet.” Burası neresidir?",
+      "prompt_en": "Read: “This is a library. It is quiet.” What place is it?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "reading_passage": "This is a library. It is quiet.",
+      "options": [
+        "A library",
+        "A station",
+        "A shop"
+      ],
+      "answer_key": "A library"
+    },
+    {
+      "id": "PL-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "multiple_choice",
+      "prompt_tr": "“street” ne demektir?",
+      "prompt_en": "What does “street” mean?",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 1,
+      "options": [
+        "Sokak",
+        "Hastane",
+        "Restoran"
+      ],
+      "answer_key": "Sokak"
+    },
+    {
+      "id": "PL-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "translation",
+      "prompt_tr": "“The shop is open.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The shop is open.”",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "options": [
+        "Dükkân açık.",
+        "Park büyük.",
+        "Ev küçük."
+      ],
+      "answer_key": "Dükkân açık."
+    },
+    {
+      "id": "PL-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "fill_blank",
+      "prompt_tr": "“The ____ is quiet.” (kütüphane)",
+      "prompt_en": "Complete: “The ____ is quiet.” (library)",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "options": [
+        "library",
+        "station",
+        "street"
+      ],
+      "answer_key": "library"
+    },
+    {
+      "id": "PL-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "writing",
+      "prompt_tr": "Kurgusal bir kasabadaki iki yeri tanıtan iki İngilizce cümle yaz.",
+      "prompt_en": "Write two English sentences about two places in an imaginary town.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki ünite sözcüğünü doğru kullanır; gerçek yer adı gerekmez."
+    },
+    {
+      "id": "PL-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "speaking",
+      "prompt_tr": "Kurgusal bir şehirdeki iki yeri iki kısa ifadeyle tanıt.",
+      "prompt_en": "Describe two places in an imaginary city using two short phrases.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki yer sözcüğünü anlaşılır biçimde kullanır; gerçek adres veya konum paylaşması beklenmez."
+    },
+    {
+      "id": "PL-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / market / is / small.",
+      "prompt_en": "Put the words in order: The / market / is / small.",
+      "explanation_tr": "Yanıtını sözcüğün anlamı ve örnek bağlamıyla kontrol et.",
+      "explanation_en": "Check your answer using the word meaning and example context.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "market",
+        "is",
+        "small."
+      ],
+      "answer_key": [
+        "The",
+        "market",
+        "is",
+        "small."
+      ]
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Bir yerin konumunu basit soru-cevap kalıplarıyla ifade etmeye giriş.",
+    "patterns": [
+      {
+        "en": "Where is the park?",
+        "tr": "Park nerede?"
+      },
+      {
+        "en": "It is near the school.",
+        "tr": "Okulun yakınında."
+      },
+      {
+        "en": "The shop is next to the library.",
+        "tr": "Dükkân kütüphanenin yanında."
+      }
+    ],
+    "note_tr": "Konum bildiren soru ve edatlar A1 uzantısıdır; Pre-A1 sözcük tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 sözcükten en az sekizini tanıma",
+      "En az dört yer adını sahneyle eşleştirme",
+      "Üç kısa ifadeyi anlama"
+    ],
+    "retry_guidance_tr": "Yanlış sözcük farklı çizim ve örnekle tekrar sunulur; gerçek adres veya konum paylaşımı istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Anlam yalnızca renkle kodlanmaz; metin etiketi ve alternatif metin bulunur.",
+      "Çizimler sade, yaşa uygun ve kültürel açıdan kapsayıcıdır.",
+      "Gerçek ev, okul, adres, güzergâh veya canlı konum bilgisi istenmez.",
+      "Sesli yönergeler yazılı metinle desteklenir."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
