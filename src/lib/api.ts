@@ -1,3 +1,4 @@
+import { apiUrl } from './apiUrl';
 import type { AgeGroup, CEFRLevel, LearningGoal, TeacherId, UILanguage } from '../types';
 
 export interface TeacherChatResponse {
@@ -74,7 +75,7 @@ async function ensureBearerToken(): Promise<string> {
   if (pendingSessionPromise) return pendingSessionPromise;
 
   pendingSessionPromise = (async () => {
-    const res = await fetch('/api/auth/session', {
+    const res = await fetch(apiUrl('/api/auth/session'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -113,7 +114,7 @@ async function authenticatedRequest<T>(
   allowRetry = true
 ): Promise<T> {
   const token = await ensureBearerToken();
-  const res = await fetch(url, {
+  const res = await fetch(apiUrl(url), {
     method: options.method,
     headers: {
       'Content-Type': 'application/json',
@@ -358,7 +359,7 @@ export function trackProductEvent(
   if (memorySessionToken) {
     headers.Authorization = `Bearer ${memorySessionToken}`;
   }
-  void fetch('/api/telemetry/event', {
+  void fetch(apiUrl('/api/telemetry/event'), {
     method: 'POST',
     headers,
     body: JSON.stringify({ eventName, anonymousId: anonId, properties: properties || {} }),
@@ -375,7 +376,7 @@ export async function checkBackendHealth(): Promise<{
   stripeConfigured?: boolean;
 }> {
   try {
-    const res = await fetch('/api/health');
+    const res = await fetch(apiUrl('/api/health'));
     if (!res.ok) return { ok: false, aiConfigured: false, supabaseConfigured: false };
     return (await res.json()) as {
       ok: boolean;
