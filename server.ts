@@ -4143,8 +4143,22 @@ app.post(
 // In-memory parental consent fallback (when 006 columns are not yet applied in Supabase or local preview)
 const consentCodeCache = new Map<string, { email: string; codeHash: string; expiresAt: number }>();
 
+// Production parental consent must never succeed until a real transactional email provider is wired.
+function blockParentalConsentWithoutEmailDelivery(res: Response): boolean {
+  if (!IS_PROD) return false;
+  sendError(
+    res,
+    503,
+    'PARENTAL_EMAIL_NOT_CONFIGURED',
+    'Parental consent email delivery is not configured on this server.',
+    'Veli onay e-postası gönderimi henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+  );
+  return true;
+}
+
 app.post('/api/auth/parental-consent/request', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  if (blockParentalConsentWithoutEmailDelivery(res)) return;
   const parentEmail = sanitizeText(req.body?.parentEmail, 254).toLowerCase();
   if (!isValidEmail(parentEmail)) {
     sendError(res, 400, 'INVALID_PARENT_EMAIL', 'Please enter a valid parent email address.', 'Lütfen geçerli bir ebeveyn e-posta adresi girin.');
@@ -4205,6 +4219,7 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
 
 app.post('/api/auth/parental-consent/verify', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  if (blockParentalConsentWithoutEmailDelivery(res)) return;
   const code = sanitizeText(req.body?.code, 12).replace(/\D/g, '');
   if (code.length !== 6) {
     sendError(res, 400, 'INVALID_CODE', 'Enter the 6-digit verification code.', '6 haneli doğrulama kodunu girin.');
