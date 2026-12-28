@@ -1,0 +1,549 @@
+{
+  "content_id": "en-pre-a1-actions-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "actions",
+  "status": "draft",
+  "title": {
+    "en": "Actions and Verbs",
+    "tr": "Eylemler ve Fiiller"
+  },
+  "summary": {
+    "tr": "Günlük hayatta sık kullanılan temel eylem fiillerini kurgusal karakterler ve kısa cümlelerle tanıma."
+  },
+  "learning_objectives": [
+    {
+      "code": "AC-01",
+      "statement_tr": "10 temel fiilden en az sekizini görsel veya bağlam desteğiyle tanır.",
+      "evidence": "En az 8/10 doğru."
+    },
+    {
+      "code": "AC-02",
+      "statement_tr": "En az altı fiili Türkçe anlamı veya uygun eylem çizimiyle eşleştirir.",
+      "evidence": "En az 6 doğru eşleştirme."
+    },
+    {
+      "code": "AC-03",
+      "statement_tr": "Can + fiil yapısındaki kısa cümlelerin temel anlamını anlar.",
+      "evidence": "Dört cümleden en az üçünü doğru yorumlar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "run",
+      "translation_tr": "koşmak",
+      "example_en": "The rabbit can run.",
+      "example_tr": "Tavşan koşabilir."
+    },
+    {
+      "term": "walk",
+      "translation_tr": "yürümek",
+      "example_en": "The bear can walk.",
+      "example_tr": "Ayı yürüyebilir."
+    },
+    {
+      "term": "jump",
+      "translation_tr": "zıplamak",
+      "example_en": "The frog can jump.",
+      "example_tr": "Kurbağa zıplayabilir."
+    },
+    {
+      "term": "sit",
+      "translation_tr": "oturmak",
+      "example_en": "The cat can sit.",
+      "example_tr": "Kedi oturabilir."
+    },
+    {
+      "term": "stand",
+      "translation_tr": "ayakta durmak",
+      "example_en": "The dog can stand.",
+      "example_tr": "Köpek ayakta durabilir."
+    },
+    {
+      "term": "read",
+      "translation_tr": "okumak",
+      "example_en": "The child can read.",
+      "example_tr": "Çocuk okuyabilir."
+    },
+    {
+      "term": "write",
+      "translation_tr": "yazmak",
+      "example_en": "The student can write.",
+      "example_tr": "Öğrenci yazabilir."
+    },
+    {
+      "term": "eat",
+      "translation_tr": "yemek",
+      "example_en": "The bird can eat.",
+      "example_tr": "Kuş yemek yiyebilir."
+    },
+    {
+      "term": "drink",
+      "translation_tr": "içmek",
+      "example_en": "The puppy can drink.",
+      "example_tr": "Yavru köpek su içebilir."
+    },
+    {
+      "term": "sleep",
+      "translation_tr": "uyumak",
+      "example_en": "The baby can sleep.",
+      "example_tr": "Bebek uyuyabilir."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Eylemi fark et",
+      "instruction_tr": "Kurgusal karakterlerin yaptığı basit eylemleri çizimlerden incele."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Fiili öğren",
+      "instruction_tr": "İngilizce fiili Türkçe anlamı ve örnek cümlesiyle öğren."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Ses kaydını dinleyerek duyduğun fiili seç.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "connect",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "Fiilleri kurgusal karakterlerin eylem çizimleriyle eşleştir."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Cümlede kullan",
+      "instruction_tr": "“The cat can sit.” gibi kısa cümleleri anla."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrenmeyi kontrol et",
+      "instruction_tr": "Fiil tanıma, eşleştirme, dinleme, okuma ve ifade etkinliklerini tamamla."
+    }
+  ],
+  "activities": [
+    {
+      "id": "AC-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“run” ne demektir?",
+      "prompt_en": "What does “run” mean?",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "options": [
+        "Koşmak",
+        "Uyumak",
+        "Okumak"
+      ],
+      "answer_key": "Koşmak"
+    },
+    {
+      "id": "AC-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“drink” ne demektir?",
+      "prompt_en": "What does “drink” mean?",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "options": [
+        "İçmek",
+        "Yazmak",
+        "Oturmak"
+      ],
+      "answer_key": "İçmek"
+    },
+    {
+      "id": "AC-Q03",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Fiilleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the verbs with their Turkish meanings.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "walk",
+          "yürümek"
+        ],
+        [
+          "jump",
+          "zıplamak"
+        ],
+        [
+          "sleep",
+          "uyumak"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "AC-Q04",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Zıplayan kurbağanın çizimini seç.",
+      "prompt_en": "Choose the illustration of the jumping frog.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "asset_required": "actions_jumping_frog",
+      "asset_alt_text_tr": "Zıplama hareketindeki kurgusal kurbağa; hareket metinle de belirtilir.",
+      "answer_key": "actions_jumping_frog"
+    },
+    {
+      "id": "AC-Q05",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun fiili seç.",
+      "prompt_en": "Listen and choose the verb you hear.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "audio_text_en": "Read.",
+      "audio_status": "recording_required",
+      "options": [
+        "read",
+        "run",
+        "eat"
+      ],
+      "answer_key": "read"
+    },
+    {
+      "id": "AC-Q06",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“write” ne demektir?",
+      "prompt_en": "What does “write” mean?",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "options": [
+        "Yazmak",
+        "Yemek",
+        "Ayakta durmak"
+      ],
+      "answer_key": "Yazmak"
+    },
+    {
+      "id": "AC-Q07",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Fiilleri uygun Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match the verbs with their Turkish meanings.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "sit",
+          "oturmak"
+        ],
+        [
+          "stand",
+          "ayakta durmak"
+        ],
+        [
+          "eat",
+          "yemek"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "AC-Q08",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Kitap okuyan karakterin çizimini seç.",
+      "prompt_en": "Choose the illustration of a character reading a book.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "asset_required": "actions_reading_character",
+      "asset_alt_text_tr": "Kitap okuyan kurgusal karakter; eylem metinle de belirtilir.",
+      "answer_key": "actions_reading_character"
+    },
+    {
+      "id": "AC-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“Jump” kelimesini dinle ve söylemeyi dene.",
+      "prompt_en": "Listen and try saying “jump”.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "audio_text_en": "Jump.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci kelimeyi söylemeyi dener; fiziksel zıplama zorunlu değildir."
+    },
+    {
+      "id": "AC-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "prompt_tr": "Uyuyan hayvan çizimini bul.",
+      "prompt_en": "Find the illustration of a sleeping animal.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "asset_required": "actions_sleeping_animal",
+      "asset_alt_text_tr": "Uyuyan kurgusal hayvan çizimi; eylem yazıyla da sunulur.",
+      "answer_key": "actions_sleeping_animal"
+    },
+    {
+      "id": "AC-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / cat / can / sit.",
+      "prompt_en": "Put the words in order: The / cat / can / sit.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "cat",
+        "can",
+        "sit."
+      ],
+      "answer_key": [
+        "The",
+        "cat",
+        "can",
+        "sit."
+      ]
+    },
+    {
+      "id": "AC-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "“The frog can ____.” (zıplamak)",
+      "prompt_en": "Complete: “The frog can ____.” (jump)",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "options": [
+        "jump",
+        "read",
+        "sleep"
+      ],
+      "answer_key": "jump"
+    },
+    {
+      "id": "AC-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Kurgusal karakterleri yaptıkları eylemlerle eşleştir.",
+      "prompt_en": "Match the fictional characters with their actions.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "rabbit moving fast",
+          "run"
+        ],
+        [
+          "bear on a chair",
+          "sit"
+        ],
+        [
+          "bird having food",
+          "eat"
+        ]
+      ],
+      "answer_key": "all_pairs"
+    },
+    {
+      "id": "AC-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "prompt_tr": "Metni oku: “The dog can run. The cat can sleep.” Hangi hayvan koşabilir?",
+      "prompt_en": "Read: “The dog can run. The cat can sleep.” Which animal can run?",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "reading_passage": "The dog can run. The cat can sleep.",
+      "options": [
+        "The dog",
+        "The cat",
+        "The bird"
+      ],
+      "answer_key": "The dog"
+    },
+    {
+      "id": "AC-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "“stand” fiilinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “stand”.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 1,
+      "options": [
+        "Ayakta durmak",
+        "Yürümek",
+        "İçmek"
+      ],
+      "answer_key": "Ayakta durmak"
+    },
+    {
+      "id": "AC-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "prompt_tr": "“The child can read.” cümlesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “The child can read.”",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "options": [
+        "Çocuk okuyabilir.",
+        "Çocuk uyuyabilir.",
+        "Çocuk koşabilir."
+      ],
+      "answer_key": "Çocuk okuyabilir."
+    },
+    {
+      "id": "AC-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "“The student can ____.” (yazmak)",
+      "prompt_en": "Complete: “The student can ____.” (write)",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "options": [
+        "write",
+        "drink",
+        "jump"
+      ],
+      "answer_key": "write"
+    },
+    {
+      "id": "AC-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Kurgusal bir karakterin yapabildiği iki eylemi İngilizce yaz.",
+      "prompt_en": "Write two English sentences about actions a fictional character can do.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "İki anlaşılır cümle kurar ve en az iki hedef fiili doğru kullanır."
+    },
+    {
+      "id": "AC-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "prompt_tr": "Kurgusal bir karakterin günlük eylemlerini iki kısa İngilizce ifadeyle anlat.",
+      "prompt_en": "Describe a fictional character's everyday actions in two short English phrases.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az iki hedef fiili anlaşılır biçimde kullanır; kişisel rutin bilgisi istenmez."
+    },
+    {
+      "id": "AC-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: The / puppy / can / drink.",
+      "prompt_en": "Put the words in order: The / puppy / can / drink.",
+      "explanation_tr": "Fiili cümle ve kurgusal örnekle kontrol et.",
+      "explanation_en": "Check the verb using the sentence and fictional example.",
+      "difficulty": 2,
+      "words_to_order": [
+        "The",
+        "puppy",
+        "can",
+        "drink."
+      ],
+      "answer_key": [
+        "The",
+        "puppy",
+        "can",
+        "drink."
+      ]
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade eylem çizimleri, kısa sesler ve iki seçenekli tanıma.",
+      "avoid_tr": "Koşma, zıplama veya başka fiziksel hareketleri yapmayı zorunlu tutmak."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Fiil kartları, kurgusal karakter eşleştirmeleri ve kısa can cümleleri.",
+      "avoid_tr": "Çocuğun fiziksel becerisini veya hızını karşılaştırmak."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kısa okuma parçalarında eylem-fiil ilişkisini bulma.",
+      "avoid_tr": "Gerçek yaşam rutini veya ev içi görevleri açıklamasını istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Kurgusal karakterler için can + fiil kalıbıyla kısa cümle yazma.",
+      "avoid_tr": "Kişisel performans veya fiziksel yeterlilik değerlendirmesi."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Kurgusal günlük sahneleri kısa sözlü ifadelerle anlatma.",
+      "avoid_tr": "Kişisel alışkanlık veya sağlık bilgisi paylaşımını zorunlu tutmak."
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Can/can't ile olumlu-olumsuz ifadeler ve basit soru-cevap; Pre-A1 fiil tanımadan ayrı tutulur.",
+    "patterns": [
+      {
+        "en": "I can read.",
+        "tr": "Okuyabilirim."
+      },
+      {
+        "en": "The bird can fly.",
+        "tr": "Kuş uçabilir."
+      },
+      {
+        "en": "Can the dog run?",
+        "tr": "Köpek koşabilir mi?"
+      }
+    ],
+    "note_tr": "Can/can't karşıtlığı ve soru kalıpları A1 uzantısıdır; bu ünitedeki hedef fiil tanımadan ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 fiilden en az sekizini tanıma",
+      "En az altı fiili anlam veya çizimle eşleştirme",
+      "Dört kısa cümleden en az üçünü anlama"
+    ],
+    "retry_guidance_tr": "Fiil farklı kurgusal karakter ve cümleyle tekrar sunulur; fiziksel hareketi yapma veya kişisel rutinini açıklama istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Eylemler yalnızca renklerle kodlanmaz; yazılı etiket ve alternatif metin bulunur.",
+      "Hareket çizimleri güvenli, sade ve farklı fiziksel yeterlilikleri dışlamayan biçimde hazırlanır.",
+      "Fiziksel eylemleri gerçek hayatta uygulama zorunluluğu yoktur.",
+      "Sesli yönergeler yazılı metinle desteklenir.",
+      "Kişisel rutin, sağlık veya ev içi sorumluluk bilgisi istenmez."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "CEFR Companion Volume (2020) is used as a proficiency reference; vocabulary is original thematic content, not a verbatim CEFR list.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
