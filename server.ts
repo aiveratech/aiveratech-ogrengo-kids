@@ -100,6 +100,7 @@ const previewSessions = new Map<string, SessionStateRecord>();
 const userBurstMap = new Map<string, number[]>();
 const userDailyQuotaMap = new Map<string, { date: string; textCalls: number; ttsCalls: number }>();
 const ipSessionBurstMap = new Map<string, number[]>();
+const parentalConsentIpBurstMap = new Map<string, number[]>();
 
 const DAILY_QUOTAS: Record<SubscriptionTier, { text: number; tts: number }> = {
   free: { text: 60, tts: 25 },
@@ -4194,6 +4195,14 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
   const auth = req.auth!;
   res.setHeader('Cache-Control', 'no-store');
   if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  // Apply a second limit per source IP to reduce email abuse across multiple accounts.
+  // Store only a keyed hash of the IP address in memory.
+  const ipLimit = checkWindowRate(parentalConsentIpBurstMap, hashIp(req.ip || 'unknown'), 5);
+  if (!ipLimit.allowed) {
+    res.setHeader('Retry-After', String(ipLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_IP_RATE_LIMITED', 'Too many parental consent requests from this network.', 'Bu ağdan çok fazla veli onay isteği gönderildi. Lütfen bekleyin.');
+    return;
+  }
   const requestLimit = checkWindowRate(userBurstMap, `${auth.userId}:parental-consent-request`, 3);
   if (!requestLimit.allowed) {
     res.setHeader('Retry-After', String(requestLimit.retryAfterSec));
