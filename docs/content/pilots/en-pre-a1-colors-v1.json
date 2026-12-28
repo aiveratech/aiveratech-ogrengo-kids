@@ -414,22 +414,31 @@
       "band": "age_6_8",
       "type": "word_matching",
       "prompt_tr": "Renk adlarını doğru renk kutularına sürükle.",
-      "items": [
-        "red",
-        "blue",
-        "yellow"
-      ],
-      "answer_key": "match_by_color",
+      "answer_key": "all_pairs",
       "activity_pattern": "drag_drop",
       "prompt_en": "Drag each colour word to its matching colour card.",
       "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
       "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
-      "difficulty": 1
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "red",
+          "right": "kırmızı"
+        },
+        {
+          "left": "blue",
+          "right": "mavi"
+        },
+        {
+          "left": "yellow",
+          "right": "sarı"
+        }
+      ]
     },
     {
       "id": "COL-Q15",
       "band": "age_9_12",
-      "type": "word_matching",
+      "type": "writing",
       "prompt_tr": "Sınıfındaki beş nesneyi renklerine göre sınıflandır ve İngilizce etiketle.",
       "rubric": [
         "En az 3 doğru renk etiketi",
@@ -439,7 +448,9 @@
       "prompt_en": "Sort five classroom objects by colour and label them in English.",
       "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
       "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
-      "difficulty": 1
+      "difficulty": 1,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az 3 doğru renk etiketi; Nesne-renk eşleşmesi tutarlı"
     },
     {
       "id": "COL-Q16",
@@ -462,22 +473,13 @@
       "id": "COL-Q17",
       "band": "age_13_17",
       "type": "fill_blank",
-      "prompt_tr": "A: What color is your bag? B: It is ___. Bir renk kelimesiyle tamamla.",
+      "prompt_tr": "A: What color is the sky? B: It is ___. Diyaloğu tamamla.",
       "accepted_answers": [
-        "red",
-        "blue",
-        "black",
-        "white",
-        "green",
-        "yellow",
-        "orange",
-        "purple",
-        "pink",
-        "brown"
+        "blue"
       ],
       "cefr_extension": "A1",
       "activity_pattern": "dialogue_completion",
-      "prompt_en": "Complete the dialogue with a colour word.",
+      "prompt_en": "Complete the dialogue: A: What color is the sky? B: It is ___.",
       "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
       "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
       "difficulty": 2,
