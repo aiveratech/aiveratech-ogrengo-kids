@@ -3,6 +3,7 @@ name: Android Debug Build
 on:
   push:
     branches:
+      - main
       - feat/android-capacitor-foundation
   pull_request:
     branches:
