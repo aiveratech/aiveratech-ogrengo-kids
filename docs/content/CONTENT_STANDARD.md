@@ -12,16 +12,17 @@
 
 ## İçerik ilkeleri
 1. Her ders ölçülebilir öğrenme kazanımlarıyla başlar.
-2. Her kelime kaydı İngilizce biçim, Türkçe anlam, telaffuz desteği ve bağlam örneği taşır.
+2. Her kelime kaydı İngilizce biçim, Türkçe anlam, IPA telaffuzu, seçilmiş İngilizce varyantı (en-US/en-GB) ve bağlam örneği taşır.
 3. Pre-A1'de tek kelime/kalıp, tekrar, görsel destek ve tanıdık bağlam önceliklidir. Daha uzun cümle üretimi A1'e geçiş etkinliği olarak etiketlenir.
 4. Aynı kazanım farklı yaş bantlarında farklı görsel, metin uzunluğu, yönerge ve bağlamla sunulur; yaş bandı CEFR seviyesini otomatik değiştirmez.
 5. Dinleme etkinliklerinde ses dosyası yoksa metin yalnızca kayıt senaryosudur; gerçek ses varmış gibi gösterilmez.
-6. Her kapalı uçlu sorunun tek doğrulanabilir cevabı bulunur. Açık uçlu konuşma/yazma görevleri rubrikle değerlendirilir.
-7. İçerik taslağı otomatik olarak yayımlanmaz. Dil, pedagojik uygunluk, yaş uygunluğu, cevap anahtarı ve kaynak kontrolleri tamamlanır.
-8. Öğrenci ilerlemesiyle ilişkili kayıtlar silinmez; içerik kaldırma işlemi arşivleme/yeni sürüm mantığıyla yapılır.
+6. Renk temelli etkinliklerde renk tek başına doğru cevabı kodlamaz; metin etiketi, şekil/desen veya ses gibi renk dışı ipuçları da sağlanır. Görsel varlıklar alternatif metin gerektirir.
+7. Her kapalı uçlu sorunun tek doğrulanabilir cevabı bulunur. Açık uçlu konuşma/yazma görevleri rubrikle değerlendirilir.
+8. İçerik taslağı otomatik olarak yayımlanmaz. Dil, pedagojik uygunluk, yaş uygunluğu, cevap anahtarı ve kaynak kontrolleri tamamlanır.
+9. Öğrenci ilerlemesiyle ilişkili kayıtlar silinmez; içerik kaldırma işlemi arşivleme/yeni sürüm mantığıyla yapılır.
 
 ## Zorunlu içerik alanları
-- content_id, language_code, cefr_level, audience_band
+- content_id, language_code, cefr_level, audience_band, pronunciation_variant, accessibility
 - title, summary, learning_objectives
 - vocabulary (term, translation, pronunciation, example)
 - lesson_steps (stage, instruction, learner_action, feedback)
