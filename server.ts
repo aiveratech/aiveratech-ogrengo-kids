@@ -4192,7 +4192,14 @@ function blockParentalConsentWithoutEmailDelivery(res: Response): boolean {
 
 app.post('/api/auth/parental-consent/request', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  res.setHeader('Cache-Control', 'no-store');
   if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  const requestLimit = checkWindowRate(userBurstMap, `${auth.userId}:parental-consent-request`, 3);
+  if (!requestLimit.allowed) {
+    res.setHeader('Retry-After', String(requestLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_RATE_LIMITED', 'Too many parental consent requests.', 'Çok fazla veli onay isteği gönderildi. Lütfen bekleyin.');
+    return;
+  }
   if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
     sendError(
       res,
@@ -4288,13 +4295,20 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
     devPreviewCode: !IS_PROD ? code : undefined,
     messageTr: !IS_PROD
       ? `6 haneli önizleme doğrulama kodu oluşturuldu (${code}).`
-      : 'Veli onay kodu e-posta adresine gönderildi.',
+      : 'Veli onay e-postası gönderim sağlayıcısı tarafından kabul edildi.',
   });
 });
 
 app.post('/api/auth/parental-consent/verify', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  res.setHeader('Cache-Control', 'no-store');
   if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  const verifyLimit = checkWindowRate(userBurstMap, `${auth.userId}:parental-consent-verify`, 5);
+  if (!verifyLimit.allowed) {
+    res.setHeader('Retry-After', String(verifyLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_RATE_LIMITED', 'Too many parental consent verification attempts.', 'Çok fazla doğrulama denemesi yapıldı. Lütfen bekleyin.');
+    return;
+  }
   if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
     sendError(
       res,
