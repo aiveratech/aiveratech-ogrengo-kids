@@ -1,0 +1,48 @@
+{
+  "review_id": "en-pre-a1-clothes-review-v1",
+  "content_id": "en-pre-a1-clothes-v1",
+  "status": "draft_editorial_review",
+  "review_scope": [
+    "Pre-A1 vocabulary appropriateness",
+    "US pronunciation and IPA consistency",
+    "Age-band suitability and inclusivity",
+    "Activity answer-key and renderer compatibility",
+    "Audio recording and illustration asset completion"
+  ],
+  "findings": [
+    {
+      "area": "vocabulary",
+      "status": "editor_review_required",
+      "note_tr": "Mevcut 10 kelime çekirdek giysi söz varlığını kapsıyor. clothes başlığı ve diğer 9 öğe arasında toplam 10 sözcük sayısı korunmalı."
+    },
+    {
+      "area": "regional_english",
+      "status": "editor_review_required",
+      "note_tr": "pants Amerikan İngilizcesinde pantolon anlamındadır; en-US telaffuz varyantıyla tutarlıdır. İngiliz İngilizcesi seçeneği ileride düşünülürse trousers varyantı ayrıca ele alınmalıdır."
+    },
+    {
+      "area": "pronunciation",
+      "status": "editor_review_required",
+      "note_tr": "IPA ve Türkçe yaklaşık okunuşlar uzman dil editörü tarafından doğrulanmalıdır; Türkçe okunuş ipuçları fonetik transkripsiyon yerine geçmez."
+    },
+    {
+      "area": "activities",
+      "status": "renderer_contract_check_required",
+      "note_tr": "word_matching etkinliklerinde pairs alanı nesne biçimindedir; mevcut uygulama şemasıyla uyumu doğrulanmalıdır. Etkinlik pattern alanları da desteklenen tiplerle eşleştirilmelidir."
+    },
+    {
+      "area": "media",
+      "status": "assets_missing",
+      "note_tr": "Görsel ve ses dosyaları henüz eklenmemiştir. Alt metinler ve kayıt metinleri hazır olsa da gerçek medya üretimi gereklidir."
+    },
+    {
+      "area": "pedagogy",
+      "status": "editor_review_required",
+      "note_tr": "Kişisel beden ölçüsü, görünüş, marka ve ekonomik durum bilgisi istenmemesi olumlu; yaş gruplarına göre dil yükü ayrıca gözden geçirilmelidir."
+    }
+  ],
+  "publication_gate": "human_editor_approval_required",
+  "ci_status": "not_run",
+  "app_integration_status": "not_verified",
+  "no_merge_or_deploy_without_explicit_approval": true
+}
