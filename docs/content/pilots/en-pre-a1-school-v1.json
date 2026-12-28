@@ -1,0 +1,599 @@
+{
+  "content_id": "en-pre-a1-school-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "school",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "At School",
+    "tr": "Okulda"
+  },
+  "summary": {
+    "tr": "Öğrenci okul ve sınıf ortamında sık karşılaşılan temel sözcükleri tanır; okul nesnelerini işlevleriyle ilişkilendirir ve kısa sınıf yönergelerini takip eder."
+  },
+  "learning_objectives": [
+    {
+      "code": "SCH-PREA1-01",
+      "statement_tr": "En az sekiz temel okul sözcüğünü görsel veya gerçek nesne desteğiyle tanır.",
+      "evidence": "10 sözcükten en az 8'ini doğru görsel veya nesneyle eşleştirir."
+    },
+    {
+      "code": "SCH-PREA1-02",
+      "statement_tr": "Temel okul nesnelerini işlevleriyle ilişkilendirir.",
+      "evidence": "En az dört nesneyi uygun kullanım amacıyla eşleştirir."
+    },
+    {
+      "code": "SCH-PREA1-03",
+      "statement_tr": "Kısa ve tanıdık sınıf yönergelerinden en az üçünü bağlam içinde anlar.",
+      "evidence": "Gösterilen dört yönergeden en az üçünü doğru eylemle eşleştirir."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "school",
+      "translation_tr": "okul",
+      "ipa": "/skuːl/",
+      "pronunciation_hint_tr": "skuul",
+      "example_en": "This is my school.",
+      "example_tr": "Bu benim okulum."
+    },
+    {
+      "term": "classroom",
+      "translation_tr": "sınıf",
+      "ipa": "/ˈklæs.ruːm/",
+      "pronunciation_hint_tr": "kles-ruum",
+      "example_en": "We are in the classroom.",
+      "example_tr": "Sınıftayız."
+    },
+    {
+      "term": "teacher",
+      "translation_tr": "öğretmen",
+      "ipa": "/ˈtiː.tʃər/",
+      "pronunciation_hint_tr": "tii-çır",
+      "example_en": "The teacher is here.",
+      "example_tr": "Öğretmen burada."
+    },
+    {
+      "term": "student",
+      "translation_tr": "öğrenci",
+      "ipa": "/ˈstuː.dənt/",
+      "pronunciation_hint_tr": "stuu-dınt",
+      "example_en": "I am a student.",
+      "example_tr": "Ben öğrenciyim."
+    },
+    {
+      "term": "desk",
+      "translation_tr": "öğrenci sırası / çalışma masası",
+      "ipa": "/desk/",
+      "pronunciation_hint_tr": "desk",
+      "example_en": "My book is on the desk.",
+      "example_tr": "Kitabım sıranın üzerinde."
+    },
+    {
+      "term": "board",
+      "translation_tr": "tahta",
+      "ipa": "/bɔːrd/",
+      "pronunciation_hint_tr": "bord",
+      "example_en": "Look at the board.",
+      "example_tr": "Tahtaya bak."
+    },
+    {
+      "term": "book",
+      "translation_tr": "kitap",
+      "ipa": "/bʊk/",
+      "pronunciation_hint_tr": "buk",
+      "example_en": "Open your book.",
+      "example_tr": "Kitabını aç."
+    },
+    {
+      "term": "notebook",
+      "translation_tr": "defter",
+      "ipa": "/ˈnoʊt.bʊk/",
+      "pronunciation_hint_tr": "nout-buk",
+      "example_en": "This is my notebook.",
+      "example_tr": "Bu benim defterim."
+    },
+    {
+      "term": "pencil",
+      "translation_tr": "kurşun kalem",
+      "ipa": "/ˈpen.səl/",
+      "pronunciation_hint_tr": "pen-sıl",
+      "example_en": "I write with a pencil.",
+      "example_tr": "Kurşun kalemle yazarım."
+    },
+    {
+      "term": "eraser",
+      "translation_tr": "silgi",
+      "ipa": "/ɪˈreɪ.sər/",
+      "pronunciation_hint_tr": "i-rey-sır",
+      "example_en": "I need an eraser.",
+      "example_tr": "Bir silgiye ihtiyacım var."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Okul ortamını keşfet",
+      "instruction_tr": "Okul ve sınıf görsellerini incele. Bildiğin nesneleri göster.",
+      "learner_action_tr": "Okul ortamındaki kişi, yer ve nesneleri fark eder."
+    },
+    {
+      "stage": "learn",
+      "title_tr": "Sözcükleri tanı",
+      "instruction_tr": "İngilizce sözcüğü, Türkçe anlamı ve görseliyle birlikte incele.",
+      "learner_action_tr": "Temel okul sözcüklerini anlamlarıyla ilişkilendirir."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve bul",
+      "instruction_tr": "Kaydı dinle ve duyduğun okul sözcüğünü seç.",
+      "learner_action_tr": "Duyduğu sözcüğü doğru nesne veya görselle eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "use",
+      "title_tr": "Nesne ve işlevi eşleştir",
+      "instruction_tr": "Okul nesnelerini ne işe yaradıklarıyla eşleştir.",
+      "learner_action_tr": "Nesne adlarını günlük okul işlevleriyle bağdaştırır."
+    },
+    {
+      "stage": "act",
+      "title_tr": "Sınıf yönergelerini uygula",
+      "instruction_tr": "Kısa yönergeyi oku veya dinle; uygun eylemi seç.",
+      "learner_action_tr": "Tanıdık ve kısa sınıf yönergelerini takip eder."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Öğrendiklerini göster",
+      "instruction_tr": "Sözcük, işlev ve yönerge etkinliklerini tamamla.",
+      "learner_action_tr": "Kazanımlarını farklı soru biçimlerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük ve sade gerçek nesne fotoğrafları; iki seçenekli göster-bul; yetişkin eşliğinde kısa tekrar.",
+      "avoid_tr": "Uzun yazılı yönergeler, küçük parçalarla etkinlik ve okul başarısı baskısı."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Sınıf nesnesi avı, resim-sözcük eşleştirme ve tek adımlı yönergeler.",
+      "avoid_tr": "Aynı oturumda çok sayıda yeni sözcük ve uzun kopyalama görevleri."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Nesne-işlev eşleştirme, sınıf düzeni senaryoları ve kısa yönerge takibi.",
+      "avoid_tr": "Aşırı bebeksi görseller ve gerçek okul çeşitliliğini yok sayan örnekler."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Ders çalışma, not alma ve sınıf iletişimi bağlamında sözcük kullanımı; kısa gerçek yaşam görevleri.",
+      "avoid_tr": "Çocuklaştırılmış senaryolar ve gereksiz rekabetçi puanlama."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Eğitim, kurs ve yetişkin öğrenme ortamlarından örnekler; sade arayüz ve isteğe bağlı tekrar.",
+      "avoid_tr": "Yalnızca çocuk okul yaşantısını varsayan görevler."
+    }
+  ],
+  "activities": [
+    {
+      "id": "SCH-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning",
+      "prompt_tr": "“school” ne demektir?",
+      "prompt_en": "What does “school” mean?",
+      "options": [
+        "Okul",
+        "Defter",
+        "Silgi"
+      ],
+      "answer_key": "Okul",
+      "explanation_tr": "School, okul demektir.",
+      "explanation_en": "A school is a place where people learn.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning",
+      "prompt_tr": "“teacher” kimdir?",
+      "prompt_en": "Who is a teacher?",
+      "options": [
+        "Öğretmen",
+        "Öğrenci",
+        "Kitap"
+      ],
+      "answer_key": "Öğretmen",
+      "explanation_tr": "Teacher, öğretmen demektir.",
+      "explanation_en": "A teacher helps students learn.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "word_meaning",
+      "prompt_tr": "“notebook” hangi nesnedir?",
+      "prompt_en": "Which object is a notebook?",
+      "options": [
+        "Defter",
+        "Tahta",
+        "Sıra"
+      ],
+      "answer_key": "Defter",
+      "explanation_tr": "Notebook, defter demektir.",
+      "explanation_en": "A notebook is used for writing notes.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q04",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_translation_match",
+      "prompt_tr": "İngilizce sözcükleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match each English word with its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "book",
+          "right": "kitap"
+        },
+        {
+          "left": "pencil",
+          "right": "kurşun kalem"
+        },
+        {
+          "left": "eraser",
+          "right": "silgi"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her sözcüğü doğru Türkçe anlamıyla eşleştir.",
+      "explanation_en": "Match each school word to its meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q05",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Sınıf tahtasını gösteren görseli seç.",
+      "prompt_en": "Choose the picture of a classroom board.",
+      "asset_required": "school_board",
+      "asset_alt_text_tr": "Sınıfın önünde bulunan, üzerinde yazı olmayan düz öğretim tahtası.",
+      "answer_key": "school_board",
+      "explanation_tr": "Board, sınıf tahtasıdır.",
+      "explanation_en": "A board is used to show or write information in class.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q06",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun okul sözcüğünü seç.",
+      "prompt_en": "Listen and choose the school word you hear.",
+      "audio_text_en": "Pencil.",
+      "audio_status": "recording_required",
+      "options": [
+        "pencil",
+        "teacher",
+        "classroom"
+      ],
+      "answer_key": "pencil",
+      "explanation_tr": "Pencil, kurşun kalem demektir.",
+      "explanation_en": "You heard the word pencil.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q07",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "function_match",
+      "prompt_tr": "Hangisi yazı yazmak için kullanılır?",
+      "prompt_en": "Which one do you use to write?",
+      "options": [
+        "Pencil",
+        "Board",
+        "Classroom"
+      ],
+      "answer_key": "Pencil",
+      "explanation_tr": "Pencil ile yazı yazabiliriz.",
+      "explanation_en": "A pencil is used for writing.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q08",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "function_match",
+      "prompt_tr": "Hangisi yazıların silinmesine yardımcı olur?",
+      "prompt_en": "Which object helps you erase writing?",
+      "options": [
+        "Eraser",
+        "Book",
+        "Teacher"
+      ],
+      "answer_key": "Eraser",
+      "explanation_tr": "Eraser, silgi demektir.",
+      "explanation_en": "An eraser removes pencil marks.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q09",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "listen_repeat",
+      "prompt_tr": "“Book” sözcüğünü dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen and try to say “book”.",
+      "audio_text_en": "Book.",
+      "audio_status": "recording_required",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci book sözcüğünü anlaşılır biçimde söylemeyi dener; aksan taklidi zorunlu tutulmaz.",
+      "explanation_tr": "Book sözcüğünü yavaşça tekrar edebilirsin.",
+      "explanation_en": "Try saying book slowly and clearly.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q10",
+      "band": "age_3_5",
+      "type": "image_vocab",
+      "activity_pattern": "find_the_object",
+      "prompt_tr": "Kurşun kalem görselini bul.",
+      "prompt_en": "Find the pencil.",
+      "asset_required": "school_pencil",
+      "asset_alt_text_tr": "Ucu açılmış, tek bir kurşun kalem; yanında başka yazı aracı bulunmuyor.",
+      "answer_key": "school_pencil",
+      "explanation_tr": "Pencil, kurşun kalemdir.",
+      "explanation_en": "This is a pencil.",
+      "difficulty": 1
+    },
+    {
+      "id": "SCH-Q11",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "activity_pattern": "simple_sentence_order",
+      "prompt_tr": "Kelimeleri doğru sıraya koy: “This / is / a / book.”",
+      "prompt_en": "Put the words in order: “This / is / a / book.”",
+      "words_to_order": [
+        "This",
+        "is",
+        "a",
+        "book."
+      ],
+      "answer_key": [
+        "This",
+        "is",
+        "a",
+        "book."
+      ],
+      "explanation_tr": "İngilizcede bu kısa cümle “This is a book.” şeklinde kurulur.",
+      "explanation_en": "The correct sentence is “This is a book.”",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q12",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "activity_pattern": "classroom_instruction",
+      "prompt_tr": "“Open your ____.” cümlesini uygun okul sözcüğüyle tamamla.",
+      "prompt_en": "Complete: “Open your ____.”",
+      "options": [
+        "book",
+        "eraser",
+        "teacher"
+      ],
+      "answer_key": "book",
+      "explanation_tr": "“Open your book.”, “Kitabını aç.” demektir.",
+      "explanation_en": "We can open a book.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "object_function_match",
+      "prompt_tr": "Nesneleri kullanım amaçlarıyla eşleştir.",
+      "prompt_en": "Match each object with what we use it for.",
+      "pairs": [
+        {
+          "left": "pencil",
+          "right": "write"
+        },
+        {
+          "left": "eraser",
+          "right": "erase"
+        },
+        {
+          "left": "book",
+          "right": "read"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Kurşun kalemle yazar, silgiyle siler, kitap okuruz.",
+      "explanation_en": "We write with a pencil, erase with an eraser, and read a book.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q14",
+      "band": "age_9_12",
+      "type": "reading",
+      "activity_pattern": "short_reading_comprehension",
+      "prompt_tr": "Metni oku ve soruyu yanıtla.",
+      "prompt_en": "Read the text and answer the question.",
+      "reading_passage": "Mina is in the classroom. Her book is on the desk. She writes in her notebook with a pencil.",
+      "options": [
+        "In the classroom",
+        "At the park",
+        "At the shop"
+      ],
+      "answer_key": "In the classroom",
+      "explanation_tr": "Metnin ilk cümlesinde Mina'nın sınıfta olduğu söylenir.",
+      "explanation_en": "The first sentence tells us that Mina is in the classroom.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "activity_pattern": "instruction_comprehension",
+      "prompt_tr": "“Look at the board.” yönergesinde ne yapmalısın?",
+      "prompt_en": "What should you do when you hear “Look at the board”?",
+      "options": [
+        "Tahtaya bakmalısın",
+        "Kitabı kapatmalısın",
+        "Sınıftan çıkmalısın"
+      ],
+      "answer_key": "Tahtaya bakmalısın",
+      "explanation_tr": "Look at, “bak” anlamındadır; board ise tahtadır.",
+      "explanation_en": "Look at the board means direct your eyes to the board.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q16",
+      "band": "age_9_12",
+      "type": "translation",
+      "activity_pattern": "meaning_in_context",
+      "prompt_tr": "“I am a student.” cümlesinin Türkçe karşılığını seç.",
+      "prompt_en": "Choose the Turkish meaning of “I am a student.”",
+      "options": [
+        "Ben öğrenciyim.",
+        "Ben öğretmenim.",
+        "Ben okuldayım."
+      ],
+      "answer_key": "Ben öğrenciyim.",
+      "explanation_tr": "Student, öğrenci demektir.",
+      "explanation_en": "The sentence means “I am a student.”",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "contextual_vocabulary",
+      "prompt_tr": "“I write my notes in a ____.” cümlesini tamamla.",
+      "prompt_en": "Complete: “I write my notes in a ____.”",
+      "options": [
+        "notebook",
+        "board",
+        "classroom"
+      ],
+      "answer_key": "notebook",
+      "explanation_tr": "Notlar deftere yazılır; notebook defter demektir.",
+      "explanation_en": "A notebook is used to write notes.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "personalized_sentence",
+      "prompt_tr": "Okulda kullandığın iki nesneyi İngilizce adlarıyla yaz ve birini kısa cümlede kullan.",
+      "prompt_en": "Write the English names of two objects you use at school. Use one in a short sentence.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki okul nesnesini doğru adlandırır; en az birini anlaşılır ve temel düzeyde İngilizce cümlede kullanır. Yazım hataları anlamı bozmadıkça yapıcı geribildirim verilir.",
+      "explanation_tr": "Kendi okul yaşamından örnek vermen sözcükleri hatırlamana yardımcı olur.",
+      "explanation_en": "Using examples from your school day helps you remember the words.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q19",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "real_life_roleplay",
+      "prompt_tr": "Bir dil kursunda öğrenci olduğunu düşün. Kendini tanıt ve sınıfta kullandığın bir nesneyi söyle.",
+      "prompt_en": "Imagine you are a student in a language class. Introduce yourself and name one object you use in class.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Öğrenci kendisini basit bir ifadeyle tanıtır ve en az bir okul nesnesini doğru adlandırır. Akıcılık yerine anlaşılabilirlik ve görevi tamamlama değerlendirilir.",
+      "explanation_tr": "Kısa ve anlaşılır ifadeler kullanman yeterlidir.",
+      "explanation_en": "Short and clear expressions are enough for this task.",
+      "difficulty": 2
+    },
+    {
+      "id": "SCH-Q20",
+      "band": "age_18_plus",
+      "type": "sentence_ordering",
+      "activity_pattern": "instruction_sentence_order",
+      "prompt_tr": "Kelimeleri doğru sıraya koy: “Open / your / book.”",
+      "prompt_en": "Put the words in order: “Open / your / book.”",
+      "words_to_order": [
+        "Open",
+        "your",
+        "book."
+      ],
+      "answer_key": [
+        "Open",
+        "your",
+        "book."
+      ],
+      "explanation_tr": "Bu bir sınıf yönergesidir: “Open your book.”",
+      "explanation_en": "This is a classroom instruction: “Open your book.”",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“What is this?” ve “What do you use?” gibi sorulara kısa tam cümlelerle yanıt verme; sınıf nesnelerini ve basit sınıf yönergelerini kısa diyaloglarda kullanma.",
+    "patterns": [
+      {
+        "en": "What is this?",
+        "tr": "Bu nedir?"
+      },
+      {
+        "en": "It is a notebook.",
+        "tr": "Bu bir defter."
+      },
+      {
+        "en": "What do you use to write?",
+        "tr": "Yazmak için ne kullanırsın?"
+      },
+      {
+        "en": "I use a pencil.",
+        "tr": "Kurşun kalem kullanırım."
+      }
+    ],
+    "note_tr": "Tam soru-cevap kalıpları ve kısa diyalog üretimi A1 uzantısıdır; Pre-A1 temel sözcük tanıma kazanımlarından ayrı değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 temel okul sözcüğünden en az sekizini doğru tanıma",
+      "En az dört okul nesnesini kullanım amacıyla eşleştirme",
+      "En az üç kısa sınıf yönergesini doğru eylemle ilişkilendirme"
+    ],
+    "retry_guidance_tr": "Yanlış yanıtta önce sözcük, anlam ve işlev birlikte gösterilir. Sonraki denemede aynı soru ezberletilmez; farklı görsel veya bağlamla yeniden sorulur.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Nesne ve kişiler renk dışında biçim, işlev ve metin etiketiyle de ayırt edilir.",
+      "Fotoğraflar sade arka planlı ve yeterli kontrastta hazırlanır.",
+      "Her görsel için nesneyi ve işlevini açıklayan Türkçe alternatif metin sağlanır.",
+      "Sesli yönergeler yazılı metin ve tekrar seçeneğiyle desteklenir.",
+      "Çocuklardan kişisel bilgi, okul adı, adres veya fotoğraf paylaşmaları istenmez."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference. School vocabulary and classroom instruction examples are original thematic content, not claimed verbatim CEFR descriptors.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
