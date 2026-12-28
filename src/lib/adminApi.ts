@@ -1,3 +1,4 @@
+import { apiUrl } from './apiUrl';
 import type { UserRole } from '../types';
 import { getActiveSupabaseSession } from './supabaseClient';
 import { ApiClientError } from './api';
@@ -205,7 +206,7 @@ async function adminFetch<T>(
       ? { 'Content-Type': 'application/json' }
       : await getBearerHeader();
 
-  const res = await fetch(url, {
+  const res = await fetch(apiUrl(url), {
     method: options.method || 'GET',
     headers,
     body: options.body !== undefined ? JSON.stringify(options.body) : undefined,
