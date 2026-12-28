@@ -398,15 +398,15 @@
       "band": "age_6_8",
       "type": "fill_blank",
       "activity_pattern": "family_vocabulary_context",
-      "prompt_tr": "“My ____ is kind.” cümlesini “mother” veya “father” sözcüklerinden uygun olanla tamamla.",
-      "prompt_en": "Complete: “My ____ is kind.” Choose “mother” or “father”.",
+      "prompt_tr": "“My ____ is a female parent.” cümlesini tamamla.",
+      "prompt_en": "Complete: “My ____ is a female parent.”",
       "options": [
         "mother",
         "father"
       ],
       "answer_key": "mother",
-      "explanation_tr": "Bu örnek cümlede mother kullanılmıştır; father da başka bir doğru örnek cümlede kullanılabilir.",
-      "explanation_en": "This example uses mother. Father can also make a correct sentence in another context.",
+      "explanation_tr": "Mother, anne demektir; father ise baba demektir.",
+      "explanation_en": "Mother means a female parent; father means a male parent.",
       "difficulty": 1
     },
     {
