@@ -5,10 +5,12 @@ on:
     branches:
       - engineering/canonical-content-schema-v1
       - engineering/canonical-content-adapter-v1
+      - feature/listening-engine-v1
   pull_request:
     branches:
       - engineering/canonical-content-schema-v1
       - engineering/canonical-content-adapter-v1
+      - feature/listening-engine-v1
   workflow_dispatch:
 
 permissions:

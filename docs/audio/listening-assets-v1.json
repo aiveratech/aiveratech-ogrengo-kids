@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Editorial and production manifest for the first four listening activities currently present in the Kids Supabase project.",
+  "storage": {
+    "provider": "Supabase Storage",
+    "bucket_id": "ogrengo-learning-audio",
+    "bucket_status": "not_created",
+    "recommended_access": "public_read_only_for_non_personalized_curriculum_audio",
+    "note": "This is a proposed bucket identifier only. No bucket, object, or Storage policy has been created."
+  },
+  "default_audio_profile": {
+    "locale": "en-US",
+    "voice_profile_id": "narrator-en-us-clear-v1",
+    "voice_direction": "Adult native English narrator; warm, clear, child-friendly, neutral US pronunciation; natural rhythm; no exaggerated character acting.",
+    "master_format": "WAV PCM 24-bit, 48 kHz, mono",
+    "delivery_format": "MP3, 128 kbps CBR, 44.1 kHz, mono",
+    "loudness_target": "-16 LUFS integrated, maximum -1 dBTP",
+    "music_and_effects": "none"
+  },
+  "assets": [
+    {
+      "asset_id": "listen-pre-a1-hello-book-v1",
+      "exercise_id": "0bb2b4f3-9a0b-48b8-982a-dfdd72ed1143",
+      "lesson_slug": "l_pre_1_1",
+      "cefr_level": "Pre-A1",
+      "status": "planned",
+      "locale": "en-US",
+      "transcript": "Hello! This is my book.",
+      "storage_path": "en-US/pre-a1/listen-pre-a1-hello-book-v1.mp3",
+      "target_duration_seconds": "2-3",
+      "delivery_notes": "Friendly everyday speech. Short natural pause after 'Hello'. Give 'book' a clear but natural final stress.",
+      "tts_fallback": true,
+      "editorial_status": "pending_audio_review"
+    },
+    {
+      "asset_id": "listen-a1-spelling-sound-v1",
+      "exercise_id": "67ca1cc4-ae5f-4a9a-9623-c1190c36c746",
+      "lesson_slug": "l_a1_1_1",
+      "cefr_level": "A1",
+      "status": "blocked",
+      "locale": "en-US",
+      "transcript": "Please spell the word sound.",
+      "proposed_editorial_transcript": "Sound.",
+      "storage_path": "en-US/a1/listen-a1-spelling-sound-v1.mp3",
+      "target_duration_seconds": "1-2",
+      "delivery_notes": "Do not record until the content editor resolves the mismatch between the instruction ('choose the word you hear') and the current sentence, which directly gives away the target word. Proposed minimal stimulus is 'Sound.'",
+      "tts_fallback": false,
+      "editorial_status": "blocked_content_mismatch"
+    },
+    {
+      "asset_id": "listen-a1-room-chair-v1",
+      "exercise_id": "b9051943-46aa-42aa-b9c6-643239b79f9f",
+      "lesson_slug": "l_a1_8_1",
+      "cefr_level": "A1",
+      "status": "planned",
+      "locale": "en-US",
+      "transcript": "There is a chair by the desk.",
+      "storage_path": "en-US/a1/listen-a1-room-chair-v1.mp3",
+      "target_duration_seconds": "3-4",
+      "delivery_notes": "Clear neutral pace. Keep 'chair' and 'desk' distinct; no unnatural word-by-word pauses.",
+      "tts_fallback": true,
+      "editorial_status": "pending_audio_review"
+    },
+    {
+      "asset_id": "listen-a1-directions-left-v1",
+      "exercise_id": "104b9120-1a1d-431b-8105-3dbfdfffd139",
+      "lesson_slug": "l_a1_11_1",
+      "cefr_level": "A1",
+      "status": "planned",
+      "locale": "en-US",
+      "transcript": "Go straight for two blocks and turn left.",
+      "storage_path": "en-US/a1/listen-a1-directions-left-v1.mp3",
+      "target_duration_seconds": "4-5",
+      "delivery_notes": "Natural instructional intonation. Make 'straight', 'two blocks' and 'turn left' intelligible without over-emphasis.",
+      "tts_fallback": true,
+      "editorial_status": "pending_audio_review"
+    }
+  ]
+}
