@@ -289,7 +289,8 @@
       "unit_id": "u_a1_1",
       "lesson_id": "l_a1_1_1",
       "exercise_id": "ex_a1_1_3",
-      "action": "reuse_existing_canonical_exercise"
+      "action": "reuse_existing_canonical_exercise_after_distractor_decoding_review",
+      "notes": "Keep the selected sound/round/sand options unless review approves a change; confirm the written distractors are decodable or explicitly previewed for the learner group."
     },
     {
       "activity_id": "a1-listen-005",
