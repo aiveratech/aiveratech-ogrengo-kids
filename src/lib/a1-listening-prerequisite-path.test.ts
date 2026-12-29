@@ -60,7 +60,7 @@ test('existing Sound and chair listening exercises are reused, not duplicated', 
   assert.equal(sound?.exercise_id, 'ex_a1_1_3');
   assert.equal(chair?.exercise_id, 'ex_a1_8_3');
   assert.equal(sound?.action, 'reuse_existing_canonical_exercise_after_distractor_decoding_review');
-  assert.equal(chair?.action, 'reuse_existing_canonical_exercise');
+  assert.equal(chair?.action, 'reuse_existing_canonical_exercise_after_by_and_desk_prerequisite_review');
 });
 
 test('path defines explicit publication gates and remains a proposal', () => {
