@@ -105,7 +105,7 @@ export class SupabaseLearnerRepository implements LearnerRepository {
         dailyGoalXp: row?.daily_goal_xp ?? cached.profile.dailyGoalXp,
         preferredTeacher: row?.preferred_teacher || cached.profile.preferredTeacher,
         supportTurkish: row?.support_turkish ?? cached.profile.supportTurkish,
-        onboardingCompleted: row?.onboarding_completed ?? cached.profile.onboardingCompleted,
+        onboardingCompleted: row ? Boolean(row.onboarding_completed) : false,
       },
       parentalControls: parentalRes.data
         ? {
