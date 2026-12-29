@@ -7,6 +7,7 @@ const root = new URL('../../docs/curriculum/', import.meta.url);
 const colors = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-colors-lesson-v1.json', root)), 'utf8')) as any;
 const animals = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-animals-lesson-v1.json', root)), 'utf8')) as any;
 const actions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-actions-lesson-v1.json', root)), 'utf8')) as any;
+const feelings = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-feelings-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
 
@@ -95,5 +96,25 @@ test('actions lesson teaches action vocabulary and affirmative present-continuou
   assert.deepEqual(
     new Set(pathActions.target_words.map((word: any) => word.en)),
     new Set(actions.target_vocabulary.map((word: any) => word.en))
+  );
+});
+
+
+test('feelings lesson teaches all three target words and I am statements before listening assessment', () => {
+  assertLessonShape(feelings, 'a1-prelisten-feelings-01', ['hungry', 'sleepy', 'happy']);
+  assert.ok(feelings.language_focus.model_sentences.some((item: any) => item.en === 'I am hungry.'));
+  assert.ok(feelings.language_focus.model_sentences.some((item: any) => item.en === 'I am sleepy.'));
+  assert.ok(feelings.language_focus.model_sentences.some((item: any) => item.en === 'I am happy.'));
+  assert.ok(feelings.assessment_gate.before_unlock.includes('a1-listen-008'));
+  const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-008');
+  assert.ok(activity);
+  assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  const pathFeelings = path.lessons.find((item: any) => item.lesson_id === feelings.lesson_id);
+  assert.ok(pathFeelings);
+  assert.equal(pathFeelings.detailed_lesson_file, 'a1-prelisten-feelings-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathFeelings.target_words.map((word: any) => word.en)),
+    new Set(feelings.target_vocabulary.map((word: any) => word.en))
   );
 });
