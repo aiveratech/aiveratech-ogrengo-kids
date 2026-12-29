@@ -79,6 +79,10 @@
       {
         "en": "The ball is blue.",
         "tr": "Top mavi."
+      },
+      {
+        "en": "The ball is red.",
+        "tr": "Top kırmızı."
       }
     ],
     "grammar_note": "Use the phrases as listening chunks. Do not turn this lesson into a formal adjective-order or article grammar lesson."
@@ -123,14 +127,15 @@
         "tr": "Birlikte kullan"
       },
       "teacher_script": {
-        "en": "A red ball. The ball is blue.",
-        "tr": "A red ball. The ball is blue."
+        "en": "A red ball. The ball is blue. The ball is red.",
+        "tr": "A red ball. The ball is blue. The ball is red."
       },
       "learner_action": "Choose the scene that matches the spoken color + object phrase.",
       "items": [
         "red",
         "blue",
-        "ball"
+        "ball",
+        "The ball is red."
       ]
     },
     {
@@ -268,7 +273,7 @@
         "en": "Listen and choose the picture.",
         "tr": "Dinle ve resmi seç."
       },
-      "audio_text": "A red ball.",
+      "audio_text": "The ball is red.",
       "options": [
         {
           "label": "red ball",
@@ -300,7 +305,8 @@
       "Ball.",
       "It's red.",
       "A red ball.",
-      "The ball is blue."
+      "The ball is blue.",
+      "The ball is red."
     ],
     "background_music": false,
     "sound_effects": false,
@@ -333,7 +339,8 @@
     "Pedagogy reviewer confirms task load and age suitability once the intended age band is specified.",
     "Visual reviewer checks equal salience and accessibility.",
     "All distractor labels have been introduced before use.",
-    "Audio assets are recorded and QA verified before any publication."
+    "Audio assets are recorded and QA verified before any publication.",
+    "The exact assessment sentence The ball is red. is modelled and practised before a1-listen-011; do not assume transfer from The ball is blue. alone."
   ],
   "dependencies": {
     "unlocks": [
