@@ -86,7 +86,8 @@
         "status": "planned",
         "asset_id": "a1-listen-001-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
       },
       "options": [
         {
@@ -107,8 +108,8 @@
       ],
       "answer_key": "Apple",
       "feedback": {
-        "en": "Correct! Apple.",
-        "tr": "Doğru! Apple."
+        "en": "Great! Apple.",
+        "tr": "Harika! Apple, elma demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -137,7 +138,8 @@
         "status": "planned",
         "asset_id": "a1-listen-002-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
       },
       "options": [
         {
@@ -158,8 +160,8 @@
       ],
       "answer_key": "Blue",
       "feedback": {
-        "en": "Correct! Blue.",
-        "tr": "Doğru! Blue."
+        "en": "Well done! Blue.",
+        "tr": "Aferin! Blue, mavi demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -188,7 +190,8 @@
         "status": "planned",
         "asset_id": "a1-listen-003-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
       },
       "options": [
         {
@@ -209,8 +212,8 @@
       ],
       "answer_key": "Elephant",
       "feedback": {
-        "en": "Correct! Elephant.",
-        "tr": "Doğru! Elephant."
+        "en": "That's right! Elephant.",
+        "tr": "Doğru! Elephant, fil demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -239,7 +242,8 @@
         "status": "planned",
         "asset_id": "a1-listen-004-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
       },
       "options": [
         {
@@ -260,8 +264,8 @@
       ],
       "answer_key": "sound",
       "feedback": {
-        "en": "Correct! sound.",
-        "tr": "Doğru! sound."
+        "en": "Correct! You heard the word sound.",
+        "tr": "Doğru! Duyduğun kelime sound."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -290,7 +294,8 @@
         "status": "planned",
         "asset_id": "a1-listen-005-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
       },
       "options": [
         {
@@ -311,8 +316,8 @@
       ],
       "answer_key": "Good morning!",
       "feedback": {
-        "en": "Correct! Good morning!.",
-        "tr": "Doğru! Good morning!."
+        "en": "Good morning is a greeting we use in the morning.",
+        "tr": "Good morning, sabahları kullanılan bir selamlaşmadır."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -341,7 +346,8 @@
         "status": "planned",
         "asset_id": "a1-listen-006-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
       },
       "options": [
         {
@@ -362,8 +368,8 @@
       ],
       "answer_key": "Anna",
       "feedback": {
-        "en": "Correct! Anna.",
-        "tr": "Doğru! Anna."
+        "en": "The speaker's name is Anna.",
+        "tr": "Konuşanın adı Anna."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -392,7 +398,8 @@
         "status": "planned",
         "asset_id": "a1-listen-007-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
       },
       "options": [
         {
@@ -413,8 +420,8 @@
       ],
       "answer_key": "I'm fine, thank you.",
       "feedback": {
-        "en": "Correct! I'm fine, thank you..",
-        "tr": "Doğru! I'm fine, thank you.."
+        "en": "We can answer: I'm fine, thank you.",
+        "tr": "Bu soruya 'I'm fine, thank you.' diye cevap verebiliriz."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -443,7 +450,8 @@
         "status": "planned",
         "asset_id": "a1-listen-008-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
       },
       "options": [
         {
@@ -464,8 +472,8 @@
       ],
       "answer_key": "Hungry",
       "feedback": {
-        "en": "Correct! Hungry.",
-        "tr": "Doğru! Hungry."
+        "en": "Hungry means you want to eat.",
+        "tr": "Hungry, acıkmış olmak demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -494,7 +502,8 @@
         "status": "planned",
         "asset_id": "a1-listen-009-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -515,8 +524,8 @@
       ],
       "answer_key": "Sleeping cat",
       "feedback": {
-        "en": "Correct! Sleeping cat.",
-        "tr": "Doğru! Sleeping cat."
+        "en": "The cat is sleeping.",
+        "tr": "Kedi uyuyor."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -545,7 +554,8 @@
         "status": "planned",
         "asset_id": "a1-listen-010-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -566,8 +576,8 @@
       ],
       "answer_key": "Chair beside the desk",
       "feedback": {
-        "en": "Correct! Chair beside the desk.",
-        "tr": "Doğru! Chair beside the desk."
+        "en": "The chair is by the desk.",
+        "tr": "Sandalye masanın yanında."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -596,7 +606,8 @@
         "status": "planned",
         "asset_id": "a1-listen-011-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -617,8 +628,8 @@
       ],
       "answer_key": "Red ball",
       "feedback": {
-        "en": "Correct! Red ball.",
-        "tr": "Doğru! Red ball."
+        "en": "The ball is red.",
+        "tr": "Top kırmızı."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -647,7 +658,8 @@
         "status": "planned",
         "asset_id": "a1-listen-012-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -668,8 +680,8 @@
       ],
       "answer_key": "Running",
       "feedback": {
-        "en": "Correct! Running.",
-        "tr": "Doğru! Running."
+        "en": "The boy is running.",
+        "tr": "Çocuk koşuyor."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -698,7 +710,8 @@
         "status": "planned",
         "asset_id": "a1-listen-013-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -719,8 +732,8 @@
       ],
       "answer_key": "Open your book",
       "feedback": {
-        "en": "Correct! Open your book.",
-        "tr": "Doğru! Open your book."
+        "en": "Open your book means open the pages.",
+        "tr": "Open your book, kitabını aç demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -749,7 +762,8 @@
         "status": "planned",
         "asset_id": "a1-listen-014-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
       },
       "options": [
         {
@@ -770,8 +784,8 @@
       ],
       "answer_key": "Touch your nose",
       "feedback": {
-        "en": "Correct! Touch your nose.",
-        "tr": "Doğru! Touch your nose."
+        "en": "Touch your nose means put your finger on your nose.",
+        "tr": "Touch your nose, burnuna dokun demektir."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -800,7 +814,8 @@
         "status": "planned",
         "asset_id": "a1-listen-015-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "3-5"
       },
       "options": [
         {
@@ -821,8 +836,8 @@
       ],
       "answer_key": "On the table",
       "feedback": {
-        "en": "Correct! On the table.",
-        "tr": "Doğru! On the table."
+        "en": "The pencil is on the table.",
+        "tr": "Kalem masanın üzerinde."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -851,7 +866,8 @@
         "status": "planned",
         "asset_id": "a1-listen-016-audio-v1",
         "pronunciation_review": "pending",
-        "recording_review": "pending"
+        "recording_review": "pending",
+        "target_duration_seconds": "3-5"
       },
       "options": [
         {
@@ -872,8 +888,8 @@
       ],
       "answer_key": "Apples",
       "feedback": {
-        "en": "Correct! Apples.",
-        "tr": "Doğru! Apples."
+        "en": "The speaker likes apples.",
+        "tr": "Konuşan elmayı sevdiğini söylüyor."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -884,5 +900,13 @@
       },
       "integration_status": "proposed_not_integrated"
     }
-  ]
+  ],
+  "audio_profile": {
+    "voice_profile_id": "narrator-en-us-clear-v1",
+    "direction": "Natural, warm, clear child-friendly adult voice; neutral US English; avoid exaggerated acting and unnaturally slow word-by-word delivery.",
+    "master_format": "WAV PCM, 24-bit, 48 kHz, mono",
+    "delivery_format": "MP3, 128-192 kbps, mono",
+    "music_and_effects": "none",
+    "release_requirement": "No audio may be marked verified until the delivered file passes listening QA and SHA-256 verification."
+  }
 }
