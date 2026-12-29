@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-classroom-01",
+  "title": {
+    "en": "Classroom Objects and Instructions",
+    "tr": "Sınıf Eşyaları ve Yönergeler"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 9,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize the spoken word pencil and recall the familiar word book.",
+      "tr": "Pencil kelimesini duyduğunda tanır ve önceden öğrendiği book kelimesini hatırlar."
+    },
+    {
+      "en": "Understand and follow the one-step instructions Open your book, Close your book and Pick up your pencil.",
+      "tr": "Open your book, Close your book ve Pick up your pencil yönergelerini anlar ve uygular."
+    },
+    {
+      "en": "Distinguish the actions open, close and pick up using the same classroom objects.",
+      "tr": "Aynı sınıf eşyaları üzerinden open, close ve pick up hareketlerini birbirinden ayırt eder."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "The learner has previously met book in Pre-A1 (v_book); this lesson reactivates it and does not claim to introduce it as new vocabulary.",
+    "The learner can listen to a short prompt and select or perform one clear action.",
+    "No prior knowledge of pencil, open, close or the instruction chunk pick up is assumed."
+  ],
+  "known_prerequisites": [
+    {
+      "en": "book",
+      "tr": "kitap",
+      "source": "Pre-A1 vocabulary bank (v_book)",
+      "note": "Previously introduced; briefly reactivate with a familiar book visual before teaching the new action chunks."
+    }
+  ],
+  "target_vocabulary": [
+    {
+      "id": "pencil",
+      "en": "pencil",
+      "tr": "kurşun kalem",
+      "audio_prompt": "Pencil.",
+      "visual": "One familiar, clearly identifiable pencil shown alone on a plain desk; avoid adding other writing tools."
+    },
+    {
+      "id": "open",
+      "en": "open",
+      "tr": "açmak",
+      "audio_prompt": "Open.",
+      "visual": "The same closed book changes to an open book with its pages clearly visible."
+    },
+    {
+      "id": "close",
+      "en": "close",
+      "tr": "kapatmak",
+      "audio_prompt": "Close.",
+      "visual": "The same open book changes to a fully closed book; keep angle and framing consistent."
+    },
+    {
+      "id": "pick-up",
+      "en": "pick up",
+      "tr": "elini uzatıp almak / yerden veya yüzeyden kaldırmak",
+      "audio_prompt": "Pick up.",
+      "meaning_note": "Teach pick up as one two-word action chunk, not as two separate vocabulary items.",
+      "visual": "A hand lifts the same pencil from the desk; the action and object remain fully visible."
+    },
+    {
+      "id": "table",
+      "en": "table",
+      "tr": "masa",
+      "audio_prompt": "Table.",
+      "visual": "A simple classroom table with no extra objects that could act as answer clues."
+    }
+  ],
+  "language_focus": {
+    "pattern": "Imperative verb + your + familiar object (Open your book. / Close your book.) and phrasal verb chunk + your + object (Pick up your pencil.).",
+    "model_sentences": [
+      {
+        "en": "Open your book.",
+        "tr": "Kitabını aç."
+      },
+      {
+        "en": "Close your book.",
+        "tr": "Kitabını kapat."
+      },
+      {
+        "en": "Pick up your pencil.",
+        "tr": "Kalemini eline al."
+      }
+    ],
+    "grammar_note": "Present commands as meaningful classroom chunks. Do not introduce grammatical terminology, multi-step directions, please, negatives or additional classroom commands as assessed content. Keep the object reference clear and consistent."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the classroom objects",
+        "tr": "Sınıf eşyalarıyla tanış"
+      },
+      "teacher_script": {
+        "en": "Book. Pencil. Table.",
+        "tr": "Book. Pencil. Table."
+      },
+      "learner_action": "Briefly reactivate the familiar book, then introduce pencil and table one at a time using uncluttered images. Invite the learner to point to each object.",
+      "items": [
+        "book",
+        "pencil",
+        "table"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Open and close",
+        "tr": "Aç ve kapat"
+      },
+      "teacher_script": {
+        "en": "Open. Close. Open your book. Close your book.",
+        "tr": "Open. Close. Open your book. Close your book."
+      },
+      "learner_action": "Use one identical book and camera angle. Demonstrate opening, return to the starting state, then closing. The learner imitates each action before listening without a demonstration.",
+      "items": [
+        "open",
+        "close",
+        "Open your book.",
+        "Close your book."
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Pick up the pencil",
+        "tr": "Kalemi eline al"
+      },
+      "teacher_script": {
+        "en": "Pencil. Pick up your pencil.",
+        "tr": "Pencil. Pick up your pencil."
+      },
+      "learner_action": "Show the pencil resting on the table, then show a hand lifting it. Teach pick up as one complete chunk and let the learner perform the movement.",
+      "items": [
+        "pencil",
+        "table",
+        "pick up",
+        "Pick up your pencil."
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Listen and do",
+        "tr": "Dinle ve yap"
+      },
+      "teacher_script": {
+        "en": "Listen. Open your book. Close your book. Pick up your pencil.",
+        "tr": "Dinle. Open your book. Close your book. Pick up your pencil."
+      },
+      "learner_action": "Play one instruction at a time. Allow replay. The learner performs the action with real or illustrated objects; do not show the correct movement before the response.",
+      "items": [
+        "Open your book.",
+        "Close your book.",
+        "Pick up your pencil."
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Mix and review",
+        "tr": "Karıştır ve tekrar et"
+      },
+      "teacher_script": {
+        "en": "Open your book. Pick up your pencil. Close your book.",
+        "tr": "Open your book. Pick up your pencil. Close your book."
+      },
+      "learner_action": "Present the three commands in a varied order with equal response time. Check understanding with fresh but visually equivalent scenes.",
+      "items": [
+        "Open your book.",
+        "Close your book.",
+        "Pick up your pencil."
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "classroom-practice-01",
+      "type": "listen_and_select_object",
+      "prompt": {
+        "en": "Listen and choose the object.",
+        "tr": "Dinle ve nesneyi seç."
+      },
+      "audio_text": "Pencil.",
+      "options": [
+        {
+          "label": "book",
+          "correct": false
+        },
+        {
+          "label": "pencil",
+          "correct": true
+        },
+        {
+          "label": "table",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Pencil. A pencil is used for writing.",
+        "tr": "Pencil. Kalem yazı yazmak için kullanılır."
+      }
+    },
+    {
+      "id": "classroom-practice-02",
+      "type": "listen_and_select_action",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve hareketi seç."
+      },
+      "audio_text": "Open your book.",
+      "options": [
+        {
+          "label": "Open your book",
+          "correct": true
+        },
+        {
+          "label": "Close your book",
+          "correct": false
+        },
+        {
+          "label": "Pick up your pencil",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Open your book means move the covers apart so the pages can be seen.",
+        "tr": "Open your book, kitabının kapağını açıp sayfalarını görünür hâle getir demektir."
+      }
+    },
+    {
+      "id": "classroom-practice-03",
+      "type": "listen_and_select_action",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve hareketi seç."
+      },
+      "audio_text": "Close your book.",
+      "options": [
+        {
+          "label": "Pick up your pencil",
+          "correct": false
+        },
+        {
+          "label": "Close your book",
+          "correct": true
+        },
+        {
+          "label": "Open your book",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Close your book means bring the covers together.",
+        "tr": "Close your book, kitabının kapaklarını bir araya getirip kapat demektir."
+      }
+    },
+    {
+      "id": "classroom-practice-04",
+      "type": "listen_and_select_action",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve hareketi seç."
+      },
+      "audio_text": "Pick up your pencil.",
+      "options": [
+        {
+          "label": "Close your book",
+          "correct": false
+        },
+        {
+          "label": "Open your book",
+          "correct": false
+        },
+        {
+          "label": "Pick up your pencil",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Pick up your pencil means lift the pencil with your hand.",
+        "tr": "Pick up your pencil, kalemini elinle alıp kaldır demektir."
+      }
+    },
+    {
+      "id": "classroom-practice-05",
+      "type": "listen_and_perform",
+      "prompt": {
+        "en": "Listen and do the action.",
+        "tr": "Dinle ve hareketi yap."
+      },
+      "audio_text": "Pick up your pencil.",
+      "options": [
+        {
+          "label": "Open your book",
+          "correct": false
+        },
+        {
+          "label": "Pick up your pencil",
+          "correct": true
+        },
+        {
+          "label": "Close your book",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "You picked up your pencil. Well done.",
+        "tr": "Kalemini eline aldın. Aferin."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record each word and command as a separate clean utterance. Use natural classroom intonation, clear word boundaries and an age-appropriate pace. Do not over-emphasize the correct action.",
+    "scripts": [
+      "Pencil.",
+      "Open.",
+      "Close.",
+      "Pick up.",
+      "Table.",
+      "Open your book.",
+      "Close your book.",
+      "Pick up your pencil."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches the approved script exactly.",
+      "Open and close are clearly distinguished; the final consonants are audible without unnatural emphasis.",
+      "Pick up is spoken as a natural connected phrase, not as two isolated commands.",
+      "Your is audible in all three command sentences.",
+      "No music, effects or answer-revealing audio cues are present.",
+      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector scenes consistent with the ÖğrenGo Kids visual system.",
+    "scene_continuity": "Use the same desk, book, pencil, hand/child character, camera angle and lighting across all action scenes.",
+    "action_clarity": "Open: closed book becomes open. Close: open book becomes closed. Pick up: hand lifts pencil from table. Show one action per frame.",
+    "ambiguity_controls": [
+      "Keep the book identical in open and closed scenes; change only its state.",
+      "Keep the pencil clearly visible and separate from the book.",
+      "For pick up, show the hand lifting the pencil, not merely pointing at it.",
+      "Do not use arrows, motion effects, highlights or labels that reveal the answer during assessment."
+    ],
+    "accessibility": [
+      "During teaching, pair words with written labels and demonstrations; remove labels during listening checks.",
+      "Keep all response options equally sized, salient and framed.",
+      "Use high contrast and clear object silhouettes; do not rely on color alone.",
+      "Allow learner-controlled replay and accept a safe physical action or an equivalent tap response."
+    ]
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including one correct isolated object item and successful recognition of each of the three command types. This is a proposal pending validation with the intended age band and pilot data.",
+    "before_unlock": "Do not unlock a1-listen-013 until pencil, open, close and the complete pick up chunk have been explicitly taught and practised; reactivate the previously taught book vocabulary. The learner must understand each full one-step command.",
+    "retry": "Replay the command, demonstrate the movement during teaching, then ask the learner to perform or select it again. During assessment, do not pre-show the correct action.",
+    "scope_limit": "This lesson assesses three affirmative one-step classroom commands only. It does not assess multi-step directions, polite requests, negatives, additional classroom objects or spatial prepositions."
+  },
+  "review_checklist": [
+    "English-language editor approves naturalness, pronunciation and the three imperative chunks.",
+    "Pedagogy reviewer validates physical action demands and task load once the intended age band is specified.",
+    "Visual reviewer confirms open, close and pick up are unambiguous and equally salient.",
+    "Book is treated as previously introduced Pre-A1 vocabulary, not new vocabulary.",
+    "All words used in correct answers and distractors are taught or reactivated before assessment.",
+    "Audio is recorded and checksum-verified before publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-013"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [],
+    "not_runtime_integrated": true
+  }
+}
