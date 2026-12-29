@@ -172,7 +172,7 @@ test('body parts lesson teaches all target words and three safe one-step touch c
 const positions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-positions-lesson-v1.json', root)), 'utf8')) as any;
 
 test('positions lesson teaches bag, all three location words and the complete pencil question-answer exchange before activity 15', () => {
-  assertLessonShape(positions, 'a1-prelisten-positions-01', ['bag', 'on', 'under', 'in', 'Where is my pencil?', 'It is on the table.']);
+  assertLessonShape(positions, 'a1-prelisten-positions-01', ['bag', 'on', 'under', 'in', 'where is my pencil?', 'it is on the table.']);
   assert.deepEqual(positions.known_prerequisites.map((item: any) => item.en), ['pencil', 'table', 'book']);
   for (const sentence of [
     'The pencil is on the table.',
