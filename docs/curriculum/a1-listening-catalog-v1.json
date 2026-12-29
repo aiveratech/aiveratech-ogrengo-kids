@@ -17,7 +17,8 @@
     "audio_policy": "Use a natural, clear en-US voice. No music or sound effects. Real recordings remain unverified until checksum-backed assets pass QA.",
     "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation.",
     "cefr_note": "CEFR descriptors do not prescribe a fixed children's vocabulary list. A1 is a provisional design label and each activity must be checked against the learner's taught curriculum, age band and listening conditions; this catalogue is not CEFR-certified.",
-    "prerequisite_rule": "Do not assess a word, structure or semantic contrast before it has been taught and practised. Activities marked content_gap must not be published until prerequisite lessons are added or the activity is revised."
+    "prerequisite_rule": "Do not assess a word, structure or semantic contrast before it has been taught and practised. Activities marked content_gap must not be published until prerequisite lessons are added or the activity is revised.",
+    "curriculum_audit_note": "The existing curriculum was inspected by unit, vocabulary ID and lesson/exercise content. This alignment map supersedes the earlier broad keyword-only prerequisite classification. Existing exercises are identified to avoid duplicate parallel content."
   },
   "modules": [
     {
@@ -122,13 +123,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_found",
+        "status": "vocabulary_exists_practice_gap",
         "items": [
           "v_apple"
         ],
-        "evidence": "A1 vocabulary bank contains v_apple; an existing Pre-A1 image-vocabulary item also uses apple, banana and orange."
+        "evidence": "Apple exists in the food unit; verify the lesson teaches and practises the word before this listening check."
       },
-      "publication_readiness": "needs_lesson_sequence_and_review"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-001",
+        "unit": "u_a1_7",
+        "lesson": "l_a1_7_1",
+        "evidence": [
+          "v_apple"
+        ],
+        "status": "vocabulary_exists_practice_gap",
+        "note": "Apple exists in the food unit; verify the lesson teaches and practises the word before this listening check."
+      }
     },
     {
       "activity_id": "a1-listen-002",
@@ -182,15 +193,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_required",
         "items": [
           "blue",
           "red",
           "yellow"
         ],
-        "evidence": "No matching color vocabulary entries were found in the inspected vocabulary bank; teach and verify colors before this listening check."
+        "evidence": "Blue, red and yellow are not in the inspected vocabulary bank; add a color lesson before assessment."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-002",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_required",
+        "note": "Blue, red and yellow are not in the inspected vocabulary bank; add a color lesson before assessment."
+      }
     },
     {
       "activity_id": "a1-listen-003",
@@ -244,15 +263,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_required",
         "items": [
           "elephant",
           "lion",
           "giraffe"
         ],
-        "evidence": "No matching animal vocabulary entries were found in the inspected vocabulary bank; introduce the animal words before assessment."
+        "evidence": "Elephant, lion and giraffe are not in the inspected vocabulary bank; add an animal lesson before assessment."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-003",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_required",
+        "note": "Elephant, lion and giraffe are not in the inspected vocabulary bank; add an animal lesson before assessment."
+      }
     },
     {
       "activity_id": "a1-listen-004",
@@ -306,13 +333,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_partial",
+        "status": "existing_activity_overlap",
         "items": [
           "v_sound"
         ],
-        "evidence": "v_sound exists, but the /aʊ/ contrast and the written distractors round/sand need explicit teaching or prior exposure."
+        "evidence": "A1 Unit 1 already has a listening exercise with transcript Sound. and options sound/round/sand. The new catalogue item duplicates it; use one canonical source, do not create a second parallel question."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "reuse_existing_canonical_exercise_after_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-004",
+        "unit": "u_a1_1",
+        "lesson": "l_a1_1_1",
+        "exercise": "existing listening exercise",
+        "evidence": [
+          "v_sound"
+        ],
+        "status": "existing_activity_overlap",
+        "note": "A1 Unit 1 already has a listening exercise with transcript Sound. and options sound/round/sand. The new catalogue item duplicates it; use one canonical source, do not create a second parallel question."
+      }
     },
     {
       "activity_id": "a1-listen-005",
@@ -366,13 +404,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_found",
+        "status": "existing_content_aligned",
         "items": [
           "v_morning"
         ],
-        "evidence": "A1 vocabulary bank contains v_morning."
+        "evidence": "Good morning is taught and assessed in the greetings unit."
       },
-      "publication_readiness": "needs_lesson_sequence_and_review"
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-005",
+        "unit": "u_a1_2",
+        "lesson": "l_a1_2_1",
+        "exercise": "ex_a1_2_1",
+        "evidence": [
+          "v_morning"
+        ],
+        "status": "existing_content_aligned",
+        "note": "Good morning is taught and assessed in the greetings unit."
+      }
     },
     {
       "activity_id": "a1-listen-006",
@@ -426,13 +475,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_partial",
+        "status": "minor_alignment_revision",
         "items": [
           "v_name"
         ],
-        "evidence": "v_name exists and the curriculum includes personal-introduction language; the names Anna, Emma and Lily are assessment tokens, not assumed vocabulary targets."
+        "evidence": "Name and personal introductions are taught. Prefer the existing example name Deniz in the audio and choices; current Anna example is not aligned to the canonical example."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-006",
+        "unit": "u_a1_3",
+        "lesson": "l_a1_3_1",
+        "evidence": [
+          "v_name"
+        ],
+        "status": "minor_alignment_revision",
+        "note": "Name and personal introductions are taught. Prefer the existing example name Deniz in the audio and choices; current Anna example is not aligned to the canonical example."
+      }
     },
     {
       "activity_id": "a1-listen-007",
@@ -486,14 +545,25 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_found",
+        "status": "partial_structure_alignment",
         "items": [
           "v_morning",
           "v_thanks"
         ],
-        "evidence": "The greetings unit includes 'How are you?' and 'I am fine, thank you.' in its grammar examples."
+        "evidence": "How are you? and I'm fine, thank you. appear in grammar examples/lesson work; verify they are explicitly taught and practised before listening assessment."
       },
-      "publication_readiness": "needs_lesson_sequence_and_review"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-007",
+        "unit": "u_a1_2",
+        "lesson": "l_a1_2_1",
+        "evidence": [
+          "v_morning",
+          "v_thanks"
+        ],
+        "status": "partial_structure_alignment",
+        "note": "How are you? and I'm fine, thank you. appear in grammar examples/lesson work; verify they are explicitly taught and practised before listening assessment."
+      }
     },
     {
       "activity_id": "a1-listen-008",
@@ -547,15 +617,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_required",
         "items": [
           "hungry",
           "sleepy",
           "happy"
         ],
-        "evidence": "These need/feeling words were not found as vocabulary entries in the inspected bank; teach them before this activity."
+        "evidence": "Hungry, sleepy and happy are not in the inspected vocabulary bank; add feelings/needs vocabulary."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-008",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_required",
+        "note": "Hungry, sleepy and happy are not in the inspected vocabulary bank; add feelings/needs vocabulary."
+      }
     },
     {
       "activity_id": "a1-listen-009",
@@ -609,16 +687,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_and_grammar_required",
         "items": [
           "cat",
           "sleeping",
           "running",
           "eating"
         ],
-        "evidence": "The target animal/action vocabulary needs a taught vocabulary set and a lesson sequence before assessment."
+        "evidence": "Cat, sleeping, running and eating are not established in the inspected A1 vocabulary; present continuous also needs a defined teaching sequence."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-009",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_and_grammar_required",
+        "note": "Cat, sleeping, running and eating are not established in the inspected A1 vocabulary; present continuous also needs a defined teaching sequence."
+      }
     },
     {
       "activity_id": "a1-listen-010",
@@ -672,13 +758,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_content_partial",
+        "status": "existing_activity_overlap",
         "items": [
           "v_chair"
         ],
-        "evidence": "v_chair and the sentence 'There is a chair by the desk.' exist; verify desk and the spatial meaning of by have been explicitly taught."
+        "evidence": "A1 Unit 8 already contains the exact audio sentence There is a chair by the desk. and a listening item. The new catalogue item duplicates it; link to or replace the canonical item rather than duplicating."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "reuse_existing_canonical_exercise_after_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-010",
+        "unit": "u_a1_8",
+        "lesson": "l_a1_8_1",
+        "exercise": "existing listening exercise",
+        "evidence": [
+          "v_chair"
+        ],
+        "status": "existing_activity_overlap",
+        "note": "A1 Unit 8 already contains the exact audio sentence There is a chair by the desk. and a listening item. The new catalogue item duplicates it; link to or replace the canonical item rather than duplicating."
+      }
     },
     {
       "activity_id": "a1-listen-011",
@@ -732,16 +829,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_required",
         "items": [
           "ball",
           "red",
           "blue",
           "yellow"
         ],
-        "evidence": "The inspected bank does not establish this object-and-color set as taught content."
+        "evidence": "Ball and the red/blue/yellow adjective set are not established as a taught set in the inspected curriculum."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-011",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_required",
+        "note": "Ball and the red/blue/yellow adjective set are not established as a taught set in the inspected curriculum."
+      }
     },
     {
       "activity_id": "a1-listen-012",
@@ -795,16 +900,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_and_grammar_required",
         "items": [
           "boy",
           "run",
           "sleep",
           "read"
         ],
-        "evidence": "The action vocabulary and present-continuous pattern need explicit teaching and a prerequisite check."
+        "evidence": "Boy, run, sleep and read are not established as this taught action set; present continuous requires a planned prerequisite lesson."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-012",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_and_grammar_required",
+        "note": "Boy, run, sleep and read are not established as this taught action set; present continuous requires a planned prerequisite lesson."
+      }
     },
     {
       "activity_id": "a1-listen-013",
@@ -858,14 +971,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "partial_vocabulary_alignment",
         "items": [
           "book",
           "open"
         ],
-        "evidence": "Book appears in Pre-A1 vocabulary; the imperative verb open was not established in the inspected vocabulary bank."
+        "evidence": "Book exists at Pre-A1; the imperative open your book and close your book require explicit teaching before the listening assessment."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-013",
+        "unit": "u_pre_1",
+        "lesson": "l_pre_1_1",
+        "evidence": [
+          "v_book"
+        ],
+        "status": "partial_vocabulary_alignment",
+        "note": "Book exists at Pre-A1; the imperative open your book and close your book require explicit teaching before the listening assessment."
+      }
     },
     {
       "activity_id": "a1-listen-014",
@@ -919,16 +1042,24 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_and_instruction_required",
         "items": [
           "nose",
           "ears",
           "head",
           "touch"
         ],
-        "evidence": "The body-part vocabulary and touch instruction need prior teaching."
+        "evidence": "Nose, ears, head and the verb touch are not established in the inspected vocabulary bank; add body vocabulary and instruction practice."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-014",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "new_vocabulary_and_instruction_required",
+        "note": "Nose, ears, head and the verb touch are not established in the inspected vocabulary bank; add body vocabulary and instruction practice."
+      }
     },
     {
       "activity_id": "a1-listen-015",
@@ -982,7 +1113,7 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_vocabulary_and_preposition_required",
         "items": [
           "pencil",
           "on",
@@ -990,9 +1121,19 @@
           "in",
           "table"
         ],
-        "evidence": "The inspected bank does not establish pencil or the full set of location phrases as taught prerequisites."
+        "evidence": "A1 Unit 8 covers chair and there is/are; pencil, table and on/under/in location phrases are not established as taught prerequisites."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-015",
+        "unit": "u_a1_8",
+        "lesson": "l_a1_8_1",
+        "evidence": [
+          "v_chair"
+        ],
+        "status": "new_vocabulary_and_preposition_required",
+        "note": "A1 Unit 8 covers chair and there is/are; pencil, table and on/under/in location phrases are not established as taught prerequisites."
+      }
     },
     {
       "activity_id": "a1-listen-016",
@@ -1046,16 +1187,26 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "content_gap",
+        "status": "new_grammar_and_vocabulary_required",
         "items": [
           "like",
           "apples",
           "bananas",
           "oranges"
         ],
-        "evidence": "Apple exists, but the preference question/answer pattern and complete fruit comparison set require prior teaching."
+        "evidence": "Apple exists, but banana/orange and the Do you like...? / Yes, I do. exchange need explicit prior teaching."
       },
-      "publication_readiness": "blocked_until_prerequisites_taught"
+      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "curriculum_alignment": {
+        "id": "a1-listen-016",
+        "unit": "u_a1_7",
+        "lesson": "l_a1_7_1",
+        "evidence": [
+          "v_apple"
+        ],
+        "status": "new_grammar_and_vocabulary_required",
+        "note": "Apple exists, but banana/orange and the Do you like...? / Yes, I do. exchange need explicit prior teaching."
+      }
     }
   ],
   "audio_profile": {
