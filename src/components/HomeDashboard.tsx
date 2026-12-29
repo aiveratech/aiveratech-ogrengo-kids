@@ -38,9 +38,13 @@ export function HomeDashboard({
   const t = UI_COPY[state.profile.uiLang];
 
   const allLessons = getAllLessons();
+  const preferredLessons = state.profile.ageGroup === 'child'
+    ? allLessons.filter((lesson) => CURRICULUM_UNITS.find((unit) => unit.id === lesson.unitId)?.cefr === 'Pre-A1')
+    : allLessons.filter((lesson) => CURRICULUM_UNITS.find((unit) => unit.id === lesson.unitId)?.cefr === state.profile.currentLevel);
+  const lessonPool = preferredLessons.length > 0 ? preferredLessons : allLessons;
   const nextLesson =
-    allLessons.find((l) => state.lessonProgress[l.id]?.status !== 'completed') || allLessons[0];
-  const nextUnit = CURRICULUM_UNITS.find((u) => u.id === nextLesson.unitId) || CURRICULUM_UNITS[0];
+    lessonPool.find((lesson) => state.lessonProgress[lesson.id]?.status !== 'completed') || lessonPool[0];
+  const nextUnit = CURRICULUM_UNITS.find((unit) => unit.id === nextLesson.unitId) || CURRICULUM_UNITS[0];
 
   const completedCount = allLessons.filter(
     (l) => state.lessonProgress[l.id]?.status === 'completed'
@@ -89,7 +93,7 @@ export function HomeDashboard({
             <span>{state.totalXp} XP</span>
           </button>
           <span className="text-[#DCE6F5]" aria-hidden="true">|</span>
-          <span className="text-[#52678E] whitespace-nowrap">{state.profile.currentLevel}</span>
+          <span className="text-[#52678E] whitespace-nowrap">{nextUnit.cefr}</span>
         </div>
       </div>
 
