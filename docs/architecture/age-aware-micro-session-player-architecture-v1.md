@@ -1,6 +1,6 @@
 # Age-Aware Micro-Session Player — Architecture Proposal v1
 
-**Status:** architecture proposal; not implemented  
+**Status:** isolated prototype implemented; application routing and persistence remain disabled  
 **Parent baseline:** `feature/a1-listening-catalog-v1`  
 **Scope:** isolate the 5–7 micro-session experience without changing the existing learner flow.
 
@@ -33,18 +33,22 @@ A future schema change must be delivered as a reviewed migration with safe backf
 
 ## 3. Component boundary
 
-Introduce a separate component, tentatively:
+A separate component has now been added as an isolated prototype:
 
-`AgeAwareMicroSessionPlayer`
+`src/components/AgeAwareMicroSessionPlayer.tsx`
 
 Responsibilities:
 
-- Render a short, scripted learning session from a validated lesson/session definition.
+- Render the first colors micro-session from a runtime-validated script.
+- Use a deterministic state machine in `src/lib/microSessionPlayerState.ts` for start, guided choice, review prompts, retry, pause/resume and completion.
+- Use device-local en-US speech synthesis only as an explicitly labelled prototype fallback; this is not a recorded or QA-approved teacher voice.
 - Own only transient session UI state: current step, selected option, replay state, pause/resume and completion presentation.
 - Render OGO with authored state/message and without random interactive captions during teaching.
 - Enforce the child-mode interaction contract: no heart loss, XP loss, countdown, speed ranking, punitive error state, forced reading, forced speaking or forced writing.
 - Support audio replay and a non-audio visual fallback where the lesson definition allows it.
 - Emit a normalized completion payload to the parent application; never write to Supabase or award XP directly.
+
+The component is not imported by `App.tsx` and is not reachable through production routing.
 
 Non-responsibilities:
 
@@ -74,14 +78,14 @@ Do not infer age band from CEFR level, onboarding ageGroup, name, school grade, 
 
 The first proof of concept should consume the editorial script `docs/curriculum/colors-01-ogo-teacher-script-v1.json` through a typed adapter. It must not import arbitrary JSON directly into rendering code.
 
-The adapter should validate:
+The validator in `src/lib/microSessionScript.ts` currently checks:
 
-- stable lesson and session IDs;
+- stable lesson and session IDs and localized titles;
 - ordered timeline steps and non-negative durations;
 - declared session duration equals the sum of step durations;
 - every target is modelled before a guided check;
 - guided checks use only previously modelled targets;
-- three-choice review occurs only after all relevant targets are taught;
+- three-choice review occurs only after all relevant targets are taught, with an explicit ordered `review_targets` prompt list;
 - no forbidden penalty or forced-output interaction is declared;
 - all referenced audio/visual assets are either verified or explicitly marked unavailable.
 
@@ -135,16 +139,16 @@ Until those decisions are approved, the component may emit local UI completion b
 1. Confirm the intended age bands and guardian-facing wording.
 2. Approve the data contract and migration plan; keep migration unapplied until separately authorized.
 3. Implement and test a pure age-band resolver with safe fallback.
-4. Implement the typed script adapter and schema validation.
-5. Implement the isolated player component without application routing.
-6. Add component tests for sequence order, replay, pause/resume, fallback, accessibility invariants and no-penalty behavior.
+4. Implement the typed script adapter and schema validation. (prototype complete)
+5. Implement the isolated player component without application routing. (prototype complete)
+6. Add state-machine tests for sequence order, replay/retry, pause/resume and no-penalty behavior. (initial coverage complete; manual UX/audio review remains)
 7. Integrate with the parent application's existing progress callback only after session-to-lesson completion semantics are approved.
 8. Run unit tests, TypeScript validation, production build and manual child-UX review.
 9. Keep the PR draft until pedagogical, privacy, accessibility and product approvals are complete.
 
 ## 10. Explicit non-actions
 
-This proposal does not:
+This prototype does not:
 
 - modify `LessonPlayer` or existing learner behavior;
 - add the new player to production routing;
