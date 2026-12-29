@@ -79,6 +79,31 @@ test('adapter preserves pair object structure', () => {
   assert.deepEqual(adapted.exercise.pairs, [{ left: 'A', right: 'Bir' }, { left: 'B', right: 'İki' }]);
 });
 
+test('audio asset metadata is projected to the renderer without losing verification fields', () => {
+  const activity = {
+    ...validByType[4],
+    audio: {
+      asset_id: 'listen-one',
+      status: 'verified' as const,
+      locale: 'en-GB' as const,
+      transcript: 'Hello there.',
+      uri: 'https://cdn.example.test/audio/listen-one.mp3',
+      tts_fallback: true,
+      checksum_sha256: 'a'.repeat(64),
+    },
+  };
+  const adapted = adaptCanonicalActivity(activity);
+  assert.deepEqual(adapted.exercise.audioAsset, {
+    assetId: 'listen-one',
+    status: 'verified',
+    locale: 'en-GB',
+    transcript: 'Hello there.',
+    uri: 'https://cdn.example.test/audio/listen-one.mp3',
+    ttsFallback: true,
+    checksumSha256: 'a'.repeat(64),
+  });
+});
+
 test('media status is retained and non-verified media is reported', () => {
   const adapted = adaptCanonicalActivity(validByType[4]);
   assert.equal(adapted.source.audio?.status, 'required');
