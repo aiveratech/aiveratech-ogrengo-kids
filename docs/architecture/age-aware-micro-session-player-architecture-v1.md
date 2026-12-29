@@ -1,0 +1,165 @@
+# Age-Aware Micro-Session Player — Architecture Proposal v1
+
+**Status:** architecture proposal; not implemented  
+**Parent baseline:** `feature/a1-listening-catalog-v1`  
+**Scope:** isolate the 5–7 micro-session experience without changing the existing learner flow.
+
+## 1. Verified baseline
+
+Repository inspection at the parent branch confirmed:
+
+- `UserProfile.ageGroup` is currently one of `child | teen | adult | senior`. There is no numeric age or child age-band field.
+- The onboarding flow currently assigns `ageGroup: 'child'`; the existing age step communicates child-first safety but does not capture a 5–6 / 6–7 distinction.
+- `LearnerState.lessonProgress` stores lesson status, best score, attempts and completion timestamp keyed by lesson ID.
+- Local persistence is implemented by `localLearnerRepository`; authenticated progress is hydrated from Supabase and authoritative learning writes are routed through `learningSync` and server endpoints.
+- `LessonPlayer` is the shared legacy player. It includes hearts, writing/speaking paths, generic answer feedback and XP-oriented completion. It must not be globally changed as part of this work.
+- `OgoCharacter` supports authored state and message props, but `interactive` can replace the authored caption with a random tap caption. Instructional OGO instances must not enable that behavior.
+
+These observations are implementation facts, not assumptions about a learner's exact age.
+
+## 2. Product and safety decision
+
+The 5–7 micro-session mode must not be enabled solely because `ageGroup === 'child'`.
+
+Before routing a learner into a specific age-designed experience, the product needs a guardian-selected, minimal age-band value. Do not collect a child's full date of birth for this purpose.
+
+Proposed profile field:
+
+- `childAgeBand: '5-6' | '6-7' | '8-9' | '10-12' | null`
+
+The exact supported bands and their product mapping require owner approval. The first implementation target can remain 5–7, but the current data model cannot reliably distinguish 5–6 from 6–7. If no valid band is available, preserve the existing player and do not silently infer an age.
+
+A future schema change must be delivered as a reviewed migration with safe backfill semantics. Do not apply it to Supabase as part of this proposal.
+
+## 3. Component boundary
+
+Introduce a separate component, tentatively:
+
+`AgeAwareMicroSessionPlayer`
+
+Responsibilities:
+
+- Render a short, scripted learning session from a validated lesson/session definition.
+- Own only transient session UI state: current step, selected option, replay state, pause/resume and completion presentation.
+- Render OGO with authored state/message and without random interactive captions during teaching.
+- Enforce the child-mode interaction contract: no heart loss, XP loss, countdown, speed ranking, punitive error state, forced reading, forced speaking or forced writing.
+- Support audio replay and a non-audio visual fallback where the lesson definition allows it.
+- Emit a normalized completion payload to the parent application; never write to Supabase or award XP directly.
+
+Non-responsibilities:
+
+- Authentication, parent consent, age-band collection or profile mutation.
+- Direct localStorage or Supabase writes.
+- XP calculation, streak mutation, achievement awards or authoritative progress.
+- AI-generated child-facing instructions during the fixed scripted lesson.
+- Recording or retaining raw child voice by default.
+
+## 4. Routing contract
+
+Keep the current `LessonPlayer` as the default for all existing lesson IDs.
+
+Route to the micro-session player only when all conditions are true:
+
+1. The learner profile contains an explicitly selected and valid age band.
+2. The requested lesson ID resolves to an approved micro-session definition.
+3. The definition passes runtime schema validation.
+4. Required content assets are available or the definition explicitly supports a safe fallback.
+5. The learner is not in an unsupported account or safety state.
+
+If any condition fails, do not guess. Keep the existing lesson route or show a safe unavailable state.
+
+Do not infer age band from CEFR level, onboarding ageGroup, name, school grade, device, or learning performance.
+
+## 5. Content contract
+
+The first proof of concept should consume the editorial script `docs/curriculum/colors-01-ogo-teacher-script-v1.json` through a typed adapter. It must not import arbitrary JSON directly into rendering code.
+
+The adapter should validate:
+
+- stable lesson and session IDs;
+- ordered timeline steps and non-negative durations;
+- declared session duration equals the sum of step durations;
+- every target is modelled before a guided check;
+- guided checks use only previously modelled targets;
+- three-choice review occurs only after all relevant targets are taught;
+- no forbidden penalty or forced-output interaction is declared;
+- all referenced audio/visual assets are either verified or explicitly marked unavailable.
+
+Editorial drafts remain non-publishable until language, pedagogy, accessibility, visual and audio QA approvals are recorded.
+
+## 6. State and persistence integration
+
+The component should receive a narrow callback interface, not a repository object:
+
+- `onExit()`
+- `onSessionStarted(sessionId)`
+- `onSessionCompleted({ lessonId, sessionId, outcome })`
+
+The parent application maps a completed micro-session to the existing canonical lesson-progress workflow only after product rules define whether a micro-session completion is equivalent to a lesson completion.
+
+Do not map every micro-session to a completed canonical lesson by default. A session may be a segment of a lesson, not a full lesson.
+
+Progress semantics to settle before implementation:
+
+- whether partial session position is resumable;
+- whether session completion alone updates lesson progress;
+- what score means in a non-punitive practice mode;
+- whether XP is awarded, and if so, by the existing server-authoritative route;
+- how duplicate completion submissions are idempotently handled.
+
+Until those decisions are approved, the component may emit local UI completion but must not mutate authoritative progress or XP.
+
+## 7. Accessibility and child interaction requirements
+
+- Minimum touch target: 56 × 56 CSS px for primary child controls.
+- No timer or forced pace; pause, exit and replay are learner-controlled.
+- No independent reading requirement in the first 5–7 path.
+- Model each new spoken target before asking the learner to identify it.
+- Use two-choice guided practice before any three-choice review.
+- Never use color alone as the only cue where accessible shape, icon or spoken label can be added.
+- Do not make OGO's gaze, placement, animation or visual emphasis reveal the correct answer.
+- Respect reduced-motion preferences.
+- Audio failure must not trap the learner; provide a clear retry and a defined non-audio fallback when pedagogically valid.
+
+## 8. Privacy and guardian controls
+
+- Do not add full date of birth to the profile for age routing.
+- Store only the minimum age-band value needed for experience selection.
+- Do not retain raw child audio or speech transcripts by default.
+- Do not enable voice recording or AI speaking from this component.
+- Respect existing parent-consent gates; this player does not grant or infer consent.
+- Any analytics event must be minimized, non-content-bearing and reviewed before collection.
+
+## 9. Delivery sequence
+
+1. Confirm the intended age bands and guardian-facing wording.
+2. Approve the data contract and migration plan; keep migration unapplied until separately authorized.
+3. Implement and test a pure age-band resolver with safe fallback.
+4. Implement the typed script adapter and schema validation.
+5. Implement the isolated player component without application routing.
+6. Add component tests for sequence order, replay, pause/resume, fallback, accessibility invariants and no-penalty behavior.
+7. Integrate with the parent application's existing progress callback only after session-to-lesson completion semantics are approved.
+8. Run unit tests, TypeScript validation, production build and manual child-UX review.
+9. Keep the PR draft until pedagogical, privacy, accessibility and product approvals are complete.
+
+## 10. Explicit non-actions
+
+This proposal does not:
+
+- modify `LessonPlayer` or existing learner behavior;
+- add the new player to production routing;
+- alter `UserProfile`, database schema or migrations;
+- change Supabase data, Storage or RLS;
+- generate, upload or publish audio or visual assets;
+- enable AI voice features;
+- merge, deploy or publish the application.
+
+## 11. Acceptance criteria for implementation
+
+- Existing lesson IDs continue to use the existing player unless explicitly allowlisted.
+- Missing or invalid age-band data never routes a learner into the 5–7 player.
+- The micro-session component has no direct database, XP or localStorage dependency.
+- Completion is emitted once per session attempt and is safe against duplicate parent callbacks.
+- Replay, pause and exit never reduce progress or rewards.
+- No new child voice data is collected or retained.
+- All automated checks pass and the PR remains draft pending specialist review.
