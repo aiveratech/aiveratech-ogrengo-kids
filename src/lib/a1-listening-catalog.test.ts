@@ -1,0 +1,82 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import test from 'node:test';
+
+const catalogPath = fileURLToPath(new URL('../../docs/curriculum/a1-listening-catalog-v1.json', import.meta.url));
+const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
+  schema_version: string;
+  catalog_id: string;
+  cefr_level: string;
+  status: string;
+  modules: Array<{ module_id: string; activity_ids: string[] }>;
+  activities: Array<{
+    activity_id: string;
+    module_id: string;
+    cefr_level: string;
+    learning_objective: string;
+    skill_type: string;
+    instruction: { en: string; tr: string };
+    audio: { locale: string; transcript: string; status: string; asset_id: string };
+    options: Array<{ option_id: string; label: string; is_correct: boolean }>;
+    answer_key: string;
+    feedback: { en: string; tr: string };
+    visual_requirement: string;
+    integration_status: string;
+  }>;
+};
+
+test('A1 listening catalogue contains four modules and sixteen unique activities', () => {
+  assert.equal(catalog.cefr_level, 'A1');
+  assert.equal(catalog.modules.length, 4);
+  assert.equal(catalog.activities.length, 16);
+  assert.equal(new Set(catalog.activities.map((item) => item.activity_id)).size, 16);
+  assert.deepEqual(catalog.modules.map((module) => module.activity_ids.length), [4, 4, 4, 4]);
+  const moduleActivityIds = catalog.modules.flatMap((module) => module.activity_ids);
+  assert.equal(new Set(moduleActivityIds).size, 16);
+  assert.deepEqual(new Set(moduleActivityIds), new Set(catalog.activities.map((item) => item.activity_id)));
+});
+
+test('every activity has complete bilingual instructions, feedback, audio and visual requirements', () => {
+  for (const activity of catalog.activities) {
+    assert.equal(activity.cefr_level, 'A1');
+    assert.ok(activity.learning_objective.trim().length > 0, activity.activity_id);
+    assert.ok(activity.instruction.en.trim().length > 0, activity.activity_id);
+    assert.ok(activity.instruction.tr.trim().length > 0, activity.activity_id);
+    assert.ok(activity.audio.transcript.trim().length > 0, activity.activity_id);
+    assert.equal(activity.audio.locale, 'en-US');
+    assert.ok(activity.audio.asset_id.trim().length > 0, activity.activity_id);
+    assert.ok(activity.feedback.en.trim().length > 0, activity.activity_id);
+    assert.ok(activity.feedback.tr.trim().length > 0, activity.activity_id);
+    assert.ok(activity.visual_requirement.trim().length > 0, activity.activity_id);
+  }
+});
+
+test('every multiple-choice activity has three unique options and exactly one correct answer', () => {
+  for (const activity of catalog.activities) {
+    assert.equal(activity.options.length, 3, activity.activity_id);
+    assert.equal(new Set(activity.options.map((option) => option.option_id)).size, 3, activity.activity_id);
+    assert.equal(new Set(activity.options.map((option) => option.label.toLowerCase())).size, 3, activity.activity_id);
+    assert.equal(activity.options.filter((option) => option.is_correct).length, 1, activity.activity_id);
+    assert.equal(activity.options.find((option) => option.is_correct)?.label, activity.answer_key, activity.activity_id);
+  }
+});
+
+test('catalogue remains editorial-only and does not claim live integration or recorded audio', () => {
+  assert.equal(catalog.status, 'editorial_review');
+  for (const activity of catalog.activities) {
+    assert.equal(activity.integration_status, 'proposed_not_integrated', activity.activity_id);
+    assert.equal(activity.audio.status, 'planned', activity.activity_id);
+  }
+});
+
+test('A1 sound activity preserves the selected spoken-word recognition task', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-004');
+  assert.ok(activity);
+  assert.equal(activity.audio.transcript, 'Sound.');
+  assert.equal(activity.instruction.en, 'Listen and choose the word you hear.');
+  assert.equal(activity.instruction.tr, 'Dinle ve duyduğun kelimeyi seç.');
+  assert.deepEqual(activity.options.map((option) => option.label), ['sound', 'round', 'sand']);
+  assert.equal(activity.answer_key, 'sound');
+  assert.equal(activity.skill_type, 'spoken_word_recognition');
+});
