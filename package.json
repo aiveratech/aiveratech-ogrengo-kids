@@ -12,7 +12,8 @@
     "lint": "tsc --noEmit",
     "android:sync": "bun run build && bunx cap sync android",
     "android:add": "bunx cap add android",
-    "android:open": "bunx cap open android"
+    "android:open": "bunx cap open android",
+    "curriculum:validate": "node scripts/validate-curriculum.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
