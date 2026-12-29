@@ -8,6 +8,8 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
   schema_version: string;
   catalog_id: string;
   cefr_level: string;
+  age_band: string;
+  age_adaptation: { standard_file: string; status: string; independent_reading_required: boolean; response_mode: string; max_new_spoken_targets_per_micro_session: number };
   status: string;
   modules: Array<{ module_id: string; activity_ids: string[] }>;
   activities: Array<{
@@ -27,6 +29,7 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
     prerequisite_content: { status: string; evidence: string };
     publication_readiness: string;
     curriculum_alignment: { status: string; note: string; exercise_id?: string };
+    age_review: { target_age_band: string; status: string; disposition: string; independent_reading_required: boolean; response_mode: string; review_requirements: string[] };
   }>;
 };
 
@@ -166,4 +169,20 @@ test('chair-by-desk activity is marked as a review of the existing canonical exe
   assert.equal(chair?.curriculum_alignment.exercise_id, 'ex_a1_8_3');
   assert.equal(chair?.curriculum_alignment.status, 'content_gap');
   assert.equal(chair?.publication_readiness, 'blocked_until_by_and_desk_explicitly_taught');
+});
+
+
+test('catalogue declares 5-7 age adaptation and does not mark activities age-approved prematurely', () => {
+  assert.equal(catalog.age_band, '5-7');
+  assert.equal(catalog.age_adaptation.standard_file, 'age-5-7-pedagogy-standard-v1.json');
+  assert.equal(catalog.age_adaptation.independent_reading_required, false);
+  assert.equal(catalog.age_adaptation.max_new_spoken_targets_per_micro_session, 3);
+  for (const activity of catalog.activities) {
+    assert.equal(activity.age_review.target_age_band, '5-7', activity.activity_id);
+    assert.equal(activity.age_review.status, 'pending_age_specific_adaptation', activity.activity_id);
+    assert.equal(activity.age_review.independent_reading_required, false, activity.activity_id);
+    assert.ok(activity.age_review.review_requirements.length >= 4, activity.activity_id);
+  }
+  assert.equal(catalog.activities.find((item) => item.activity_id === 'a1-listen-004')?.age_review.disposition, 'defer_until_phonics_readiness_review');
+  assert.equal(catalog.activities.find((item) => item.activity_id === 'a1-listen-010')?.age_review.disposition, 'blocked_pending_prerequisite_and_age_review');
 });
