@@ -6,8 +6,10 @@ DO $$
 DECLARE
   v_lesson_id UUID;
   v_exercise_id UUID;
+  v_exercise_count INTEGER;
   v_option_count INTEGER;
   v_distinct_option_count INTEGER;
+  v_expected_option_count INTEGER;
   v_updated_count INTEGER;
 BEGIN
   SELECT id
@@ -19,6 +21,18 @@ BEGIN
     RAISE EXCEPTION 'Expected lesson l_a1_1_1 was not found; refusing to update content.';
   END IF;
 
+  SELECT COUNT(*)
+    INTO v_exercise_count
+    FROM public.exercises
+   WHERE lesson_id = v_lesson_id
+     AND exercise_order = 3
+     AND exercise_type = 'listening'
+     AND answer_key = 'sound';
+
+  IF v_exercise_count <> 1 THEN
+    RAISE EXCEPTION 'Expected exactly one A1 sound listening exercise; found %.', v_exercise_count;
+  END IF;
+
   SELECT id
     INTO v_exercise_id
     FROM public.exercises
@@ -27,19 +41,15 @@ BEGIN
      AND exercise_type = 'listening'
      AND answer_key = 'sound';
 
-  IF v_exercise_id IS NULL THEN
-    RAISE EXCEPTION 'Expected A1 sound listening exercise was not found; refusing to update content.';
-  END IF;
-
-  SELECT COUNT(*), COUNT(DISTINCT label)
-    INTO v_option_count, v_distinct_option_count
+  SELECT COUNT(*), COUNT(DISTINCT label),
+         COUNT(*) FILTER (WHERE label IN ('sound', 'round', 'sand'))
+    INTO v_option_count, v_distinct_option_count, v_expected_option_count
     FROM public.exercise_options
-   WHERE exercise_id = v_exercise_id
-     AND label IN ('sound', 'round', 'sand');
+   WHERE exercise_id = v_exercise_id;
 
-  IF v_option_count <> 3 OR v_distinct_option_count <> 3 THEN
-    RAISE EXCEPTION 'Expected exactly the options sound, round, sand; found % rows and % distinct labels.',
-      v_option_count, v_distinct_option_count;
+  IF v_option_count <> 3 OR v_distinct_option_count <> 3 OR v_expected_option_count <> 3 THEN
+    RAISE EXCEPTION 'Expected exactly three distinct options (sound, round, sand); found % rows, % distinct labels, and % expected labels.',
+      v_option_count, v_distinct_option_count, v_expected_option_count;
   END IF;
 
   UPDATE public.exercises
