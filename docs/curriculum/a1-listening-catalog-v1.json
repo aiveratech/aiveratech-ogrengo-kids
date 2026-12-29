@@ -193,15 +193,15 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "blue",
           "red",
           "yellow"
         ],
-        "evidence": "Blue, red and yellow are not in the inspected vocabulary bank; add a color lesson before assessment."
+        "evidence": "The detailed Basic Colors editorial draft teaches red, blue and yellow through spoken-word recognition and guided practice before this assessment. It remains outside runtime and requires English-language, child-pedagogy and visual review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-002",
         "unit": null,
@@ -263,15 +263,15 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "elephant",
           "lion",
           "giraffe"
         ],
-        "evidence": "Elephant, lion and giraffe are not in the inspected vocabulary bank; add an animal lesson before assessment."
+        "evidence": "The detailed Familiar Animals editorial draft teaches elephant, lion and giraffe (alongside cat) through spoken-word recognition and guided practice before this assessment. It remains outside runtime and requires English-language, child-pedagogy and visual review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-003",
         "unit": null,
@@ -832,16 +832,16 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "ball",
           "red",
           "blue",
           "yellow"
         ],
-        "evidence": "Ball and the red/blue/yellow adjective set are not established as a taught set in the inspected curriculum."
+        "evidence": "The detailed Basic Colors editorial draft teaches ball and supported color + object phrases, including A red ball and The ball is blue. It remains outside runtime and requires English-language, child-pedagogy and visual review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-011",
         "unit": null,
