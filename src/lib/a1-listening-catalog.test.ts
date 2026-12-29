@@ -12,6 +12,7 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
   modules: Array<{ module_id: string; activity_ids: string[] }>;
   activities: Array<{
     activity_id: string;
+    title: string;
     module_id: string;
     cefr_level: string;
     learning_objective: string;
