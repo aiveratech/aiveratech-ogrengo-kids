@@ -110,12 +110,8 @@ export function adaptCanonicalActivity(
       detail: 'No answer_key or accepted_answers is available for the legacy projection.',
     });
   }
-  if (activity.accepted_answers?.length) {
-    issues.push({
-      code: 'accepted_answers_not_supported_by_renderer',
-      detail: 'All accepted answers are retained in source; the current renderer uses one answerKey.',
-    });
-  }
+  // accepted_answers are projected into ExerciseItem and consumed by the
+  // current answer evaluator for supported objective/free-text exercise types.
   if (activity.type === 'fill_blank' && !activity.options?.length) {
     issues.push({
       code: 'fill_blank_requires_options',
