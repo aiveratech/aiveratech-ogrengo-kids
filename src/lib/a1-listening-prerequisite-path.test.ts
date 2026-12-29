@@ -10,6 +10,9 @@ const catalogue = JSON.parse(readFileSync(cataloguePath, 'utf8')) as {
 };
 const path = JSON.parse(readFileSync(prerequisitePath, 'utf8')) as {
   status: string;
+  age_band: string;
+  pedagogy_standard_file: string;
+  design_rules: string[];
   lessons: Array<{
     sequence: number;
     lesson_id: string;
@@ -78,4 +81,13 @@ test('prerequisite path includes vocabulary used in correct answers and distract
   }
   const food = path.lessons.find((lesson) => lesson.lesson_id === 'a1-prelisten-preferences-01');
   assert.deepEqual(food?.activities_unlocked, ['a1-listen-016']);
+});
+
+
+test('prerequisite path is explicitly scoped to ages 5-7 and short non-reader micro-sessions', () => {
+  assert.equal(path.age_band, '5-7');
+  assert.equal(path.pedagogy_standard_file, 'age-5-7-pedagogy-standard-v1.json');
+  assert.ok(path.design_rules.some((rule) => rule.includes('4–6 minute')));
+  assert.ok(path.design_rules.some((rule) => rule.includes('independent reading')));
+  assert.ok(path.release_gates.some((gate) => gate.includes('5–7 child-pedagogy review')));
 });
