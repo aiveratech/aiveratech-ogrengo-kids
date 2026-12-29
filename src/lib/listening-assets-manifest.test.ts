@@ -23,12 +23,13 @@ test('first listening batch maps four distinct existing exercises', () => {
   assert.ok(manifest.assets.every((asset) => asset.transcript.trim().length > 0));
 });
 
-test('content mismatch remains blocked and cannot silently fall back to TTS', () => {
-  const blocked = manifest.assets.find((asset) => asset.asset_id === 'listen-a1-spelling-sound-v1');
-  assert.ok(blocked);
-  assert.equal(blocked.status, 'blocked');
-  assert.equal(blocked.tts_fallback, false);
-  assert.equal(blocked.editorial_status, 'blocked_content_mismatch');
+test('A1 sound recognition asset has the approved single-word transcript', () => {
+  const asset = manifest.assets.find((item) => item.asset_id === 'listen-a1-spelling-sound-v1');
+  assert.ok(asset);
+  assert.equal(asset.status, 'planned');
+  assert.equal(asset.transcript, 'Sound.');
+  assert.equal(asset.tts_fallback, true);
+  assert.equal(asset.editorial_status, 'approved_for_recording_pending_audio_review');
 });
 
 test('manifest does not claim a Storage bucket has been provisioned', () => {
