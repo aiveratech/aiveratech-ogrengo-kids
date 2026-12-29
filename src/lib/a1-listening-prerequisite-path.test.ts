@@ -58,7 +58,7 @@ test('existing Sound and chair listening exercises are reused, not duplicated', 
   const chair = path.existing_curriculum_reuse.find((item) => item.activity_id === 'a1-listen-010');
   assert.equal(sound?.exercise_id, 'ex_a1_1_3');
   assert.equal(chair?.exercise_id, 'ex_a1_8_3');
-  assert.equal(sound?.action, 'reuse_existing_canonical_exercise');
+  assert.equal(sound?.action, 'reuse_existing_canonical_exercise_after_distractor_decoding_review');
   assert.equal(chair?.action, 'reuse_existing_canonical_exercise');
 });
 
