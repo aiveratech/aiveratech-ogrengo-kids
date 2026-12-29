@@ -9,6 +9,7 @@ const animals = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-anim
 const actions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-actions-lesson-v1.json', root)), 'utf8')) as any;
 const feelings = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-feelings-lesson-v1.json', root)), 'utf8')) as any;
 const classroom = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-classroom-lesson-v1.json', root)), 'utf8')) as any;
+const bodyParts = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-body-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
 
@@ -141,4 +142,28 @@ test('classroom lesson teaches the three one-step commands before the classroom 
     new Set(classroom.target_vocabulary.map((word: any) => word.en).concat(['book']))
   );
   assert.ok(classroom.listening_recording_plan.scripts.includes('Pick up your pencil.'));
+});
+
+
+test('body parts lesson teaches all target words and three safe one-step touch commands before listening assessment', () => {
+  assertLessonShape(bodyParts, 'a1-prelisten-body-01', ['nose', 'ears', 'head', 'touch']);
+  assert.ok(bodyParts.language_focus.model_sentences.some((item: any) => item.en === 'Touch your nose.'));
+  assert.ok(bodyParts.language_focus.model_sentences.some((item: any) => item.en === 'Touch your ears.'));
+  assert.ok(bodyParts.language_focus.model_sentences.some((item: any) => item.en === 'Touch your head.'));
+  assert.ok(bodyParts.assessment_gate.before_unlock.includes('a1-listen-014'));
+  assert.ok(bodyParts.visual_design.accessibility.some((item: string) => item.includes('self-touch')));
+  assert.ok(bodyParts.visual_design.accessibility.some((item: string) => item.includes('on-screen')));
+  const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-014');
+  assert.ok(activity);
+  assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  const pathBody = path.lessons.find((item: any) => item.lesson_id === bodyParts.lesson_id);
+  assert.ok(pathBody);
+  assert.equal(pathBody.status, 'editorial_draft_not_in_runtime');
+  assert.equal(pathBody.detailed_lesson_file, 'a1-prelisten-body-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathBody.target_words.map((word: any) => word.en)),
+    new Set(bodyParts.target_vocabulary.map((word: any) => word.en))
+  );
+  assert.ok(bodyParts.listening_recording_plan.scripts.includes('Touch your ears.'));
 });
