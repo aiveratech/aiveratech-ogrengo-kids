@@ -18,9 +18,9 @@ const IS_PROD = process.env.NODE_ENV === 'production';
 // Read server-side signing secret with in-memory CSPRNG fallback for local preview.
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 
-const SUPABASE_PROJECT_ID = (process.env.VITE_SUPABASE_PROJECT_ID || 'trqpkjmcyrmqqbnhceat').trim();
-const SUPABASE_REGION = (process.env.SUPABASE_REGION || 'eu-central-1').trim();
-const SUPABASE_URL = (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || '').trim().replace(/\/+$/, '');
+const SUPABASE_PROJECT_ID = (process.env.VITE_SUPABASE_PROJECT_ID || 'yburocjpnfdctqhhcfmr').trim();
+const SUPABASE_REGION = (process.env.SUPABASE_REGION || 'eu-north-1').trim();
+const SUPABASE_URL = (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || `https://yburocjpnfdctqhhcfmr.supabase.co`).trim().replace(/\/+$/, '');
 const SUPABASE_ANON_KEY = (process.env.SUPABASE_ANON_KEY || process.env.VITE_SUPABASE_ANON_KEY || '').trim();
 const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
 const INITIAL_SUPER_ADMIN_EMAIL = (
