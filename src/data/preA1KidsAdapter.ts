@@ -228,16 +228,16 @@ function buildDraftUnit(draft: Draft, unitNumber: number): CurriculumUnit {
 }
 
 const drafts = [
-  actionsDraft,
-  bodyDraft,
-  familyDraft,
+  colorsDraft,
+  animalsDraft,
   numbersDraft,
   shapesDraft,
+  bodyDraft,
+  familyDraft,
   foodDraft,
   clothesDraft,
   toysDraft,
-  colorsDraft,
-  animalsDraft,
+  actionsDraft,
 ] as unknown as Draft[];
 
 export const PRE_A1_KIDS_UNITS: CurriculumUnit[] = drafts.map((draft, index) =>
