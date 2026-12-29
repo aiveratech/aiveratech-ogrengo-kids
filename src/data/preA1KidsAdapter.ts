@@ -240,6 +240,8 @@ const drafts = [
   actionsDraft,
 ] as unknown as Draft[];
 
+export // The legacy Pre-A1 starter unit already occupies unit_number 1 in this course.
+// Start the ten Kids units at 2 to satisfy UNIQUE(course_id, unit_number).
 export const PRE_A1_KIDS_UNITS: CurriculumUnit[] = drafts.map((draft, index) =>
-  buildDraftUnit(draft, index + 1),
+  buildDraftUnit(draft, index + 2),
 );
