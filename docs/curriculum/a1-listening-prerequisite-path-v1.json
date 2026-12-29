@@ -196,7 +196,7 @@
       "lesson_id": "a1-prelisten-body-01",
       "title_en": "Body Parts and Actions",
       "title_tr": "Vücut Bölümleri ve Hareketler",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "nose",
@@ -221,7 +221,8 @@
       "activities_unlocked": [
         "a1-listen-014"
       ],
-      "notes": "Use consistent character pose and avoid ambiguous hand placement."
+      "notes": "nose, ears, head and touch are not present in the inspected curriculum vocabulary bank; teach all four before assessment. Teach ears as the plural target form and all three complete one-step commands. Accept a safe self-touch gesture or an equivalent on-screen selection; never require touching another person.",
+      "detailed_lesson_file": "a1-prelisten-body-lesson-v1.json"
     },
     {
       "sequence": 7,
