@@ -78,10 +78,9 @@
       "teaching_example": "A cat.",
       "guided_practice": "Listen to each animal name and choose its picture; practise all words before using them as distractors.",
       "activities_unlocked": [
-        "a1-listen-003",
-        "a1-listen-009"
+        "a1-listen-003"
       ],
-      "notes": "The cat action activity additionally depends on the action and sentence lesson below."
+      "notes": "The cat action activity also depends on the later Actions and Present Continuous lesson (sequence 3); the animal lesson alone does not unlock a1-listen-009."
     },
     {
       "sequence": 3,
