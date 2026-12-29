@@ -69,7 +69,7 @@ test('adapter preserves canonical answers, media and rubric in source', () => {
   assert.deepEqual(adapted.source.accepted_answers, ['cat', 'a cat']);
   assert.equal(adapted.exercise.answerKey, 'cat');
   assert.deepEqual(adapted.exercise.acceptedAnswers, ['cat', 'a cat']);
-  assert.ok(adapted.issues.some((issue) => issue.code === 'accepted_answers_not_supported_by_renderer'));
+  assert.ok(!adapted.issues.some((issue) => issue.code === 'accepted_answers_not_supported_by_renderer'));
 });
 
 test('adapter preserves pair object structure', () => {
