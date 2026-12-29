@@ -1,0 +1,1467 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "ogrengo-kids-a1-listening-v1",
+  "title": "ÖğrenGo Kids A1 Listening Content Catalogue",
+  "locale": "en-US",
+  "cefr_level": "A1",
+  "audience": "children",
+  "status": "editorial_review",
+  "purpose": "Editorial source of truth for a proposed 16-activity A1 listening sequence. This catalogue is not yet integrated into runtime curriculum or Supabase.",
+  "editorial_policy": {
+    "one_primary_skill_per_activity": true,
+    "exactly_one_correct_option": true,
+    "audio_must_not_reveal_answer": true,
+    "visuals_must_not_give_away_answer_before_listening": true,
+    "distractors_must_be_plausible_but_unambiguous": true,
+    "replay_policy": "Allow a learner-controlled replay; record first-attempt and replay outcomes separately.",
+    "audio_policy": "Use a natural, clear en-US voice. No music or sound effects. Real recordings remain unverified until checksum-backed assets pass QA.",
+    "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation.",
+    "cefr_note": "CEFR descriptors do not prescribe a fixed children's vocabulary list. A1 is a provisional design label and each activity must be checked against the learner's taught curriculum, age band and listening conditions; this catalogue is not CEFR-certified.",
+    "prerequisite_rule": "Do not assess a word, structure or semantic contrast before it has been taught and practised. Activities marked content_gap must not be published until prerequisite lessons are added or the activity is revised.",
+    "curriculum_audit_note": "The existing curriculum was inspected by unit, vocabulary ID and lesson/exercise content. This alignment map supersedes the earlier broad keyword-only prerequisite classification. Existing exercises are identified to avoid duplicate parallel content.",
+    "age_band": "5-7",
+    "age_adaptation_note": "This catalogue is not automatically age-approved. Follow docs/curriculum/age-5-7-pedagogy-standard-v1.json; adapt to non-reader interactions and short micro-sessions before release."
+  },
+  "modules": [
+    {
+      "module_id": "a1-listening-m1",
+      "title_en": "Word Recognition",
+      "title_tr": "Kelime Tanıma",
+      "objective_en": "Recognize familiar everyday words when spoken clearly and in isolation.",
+      "activity_ids": [
+        "a1-listen-001",
+        "a1-listen-002",
+        "a1-listen-003",
+        "a1-listen-004"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m2",
+      "title_en": "Everyday Expressions",
+      "title_tr": "Günlük İfadeler",
+      "objective_en": "Understand familiar greetings, personal information, and simple everyday expressions.",
+      "activity_ids": [
+        "a1-listen-005",
+        "a1-listen-006",
+        "a1-listen-007",
+        "a1-listen-008"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m3",
+      "title_en": "Listening with Visuals",
+      "title_tr": "Görselle Dinleme",
+      "objective_en": "Identify key information in short, simple sentences with visual support.",
+      "activity_ids": [
+        "a1-listen-009",
+        "a1-listen-010",
+        "a1-listen-011",
+        "a1-listen-012"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m4",
+      "title_en": "Instructions and Short Dialogues",
+      "title_tr": "Yönergeler ve Kısa Diyaloglar",
+      "objective_en": "Understand simple familiar instructions and short, clearly spoken exchanges.",
+      "activity_ids": [
+        "a1-listen-013",
+        "a1-listen-014",
+        "a1-listen-015",
+        "a1-listen-016"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "a1-listen-001",
+      "module_id": "a1-listening-m1",
+      "title": "Apple",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar food word spoken in isolation.",
+      "skill_type": "food_vocabulary",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Apple.",
+        "status": "planned",
+        "asset_id": "a1-listen-001-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Apple",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Bread",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Tea",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Apple",
+      "feedback": {
+        "en": "Great! Apple.",
+        "tr": "Harika! Apple, elma demektir."
+      },
+      "visual_requirement": "Show one clear whole-apple, bread-loaf and tea-cup illustration on three equal cards. Keep scale, lighting, background and visual prominence consistent; do not add labels, highlighting or decorative clues that favour one option.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_aligned",
+        "items": [
+          "v_apple",
+          "v_bread",
+          "v_tea"
+        ],
+        "evidence": "A1 Unit 7 (Food and Drinks) includes apple, bread and tea in its vocabulary bank and a matching exercise explicitly practises all three. The listening activity adds a new listening modality without introducing untaught distractor vocabulary."
+      },
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-001",
+        "unit": "u_a1_7",
+        "lesson": "l_a1_7_1",
+        "evidence": [
+          "v_apple",
+          "v_bread",
+          "v_tea",
+          "ex_a1_7_2"
+        ],
+        "status": "existing_content_aligned",
+        "note": "Apple, bread and tea are taught and practised in the existing A1 Unit 7 matching exercise. Use these familiar food words as the three listening options; no dependency on the later banana/orange lesson is required."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-002",
+      "module_id": "a1-listening-m1",
+      "title": "Blue",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar basic color word.",
+      "skill_type": "colors",
+      "instruction": {
+        "en": "Listen and choose the color.",
+        "tr": "Dinle ve rengi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Blue.",
+        "status": "planned",
+        "asset_id": "a1-listen-002-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Blue",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Red",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Yellow",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Blue",
+      "feedback": {
+        "en": "Well done! Blue.",
+        "tr": "Aferin! Blue, mavi demektir."
+      },
+      "visual_requirement": "Show blue, red and yellow color fields as equal-sized cards with identical shape, texture, lighting and background. Do not add objects, text labels, outlines or visual emphasis that reveals the spoken color; include a non-color-only accessibility review before release.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "blue",
+          "red",
+          "yellow"
+        ],
+        "evidence": "The detailed Basic Colors editorial draft teaches red, blue and yellow through spoken-word recognition and guided practice before this assessment. It remains outside runtime and requires English-language, child-pedagogy and visual review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-002",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "Basic Colors editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-003",
+      "module_id": "a1-listening-m1",
+      "title": "Elephant",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar animal name spoken clearly.",
+      "skill_type": "animals",
+      "instruction": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Elephant.",
+        "status": "planned",
+        "asset_id": "a1-listen-003-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Elephant",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Lion",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Giraffe",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Elephant",
+      "feedback": {
+        "en": "That's right! Elephant.",
+        "tr": "Doğru! Elephant, fil demektir."
+      },
+      "visual_requirement": "Show elephant, lion and giraffe as clear, child-friendly illustrations on equal cards. Keep scale, framing, background and detail level comparable; avoid distinctive scenery, labels or gestures that reveal the answer.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "elephant",
+          "lion",
+          "giraffe"
+        ],
+        "evidence": "The detailed Familiar Animals editorial draft teaches elephant, lion and giraffe (alongside cat) through spoken-word recognition and guided practice before this assessment. It remains outside runtime and requires English-language, child-pedagogy and visual review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-003",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "Familiar Animals editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-004",
+      "module_id": "a1-listening-m1",
+      "title": "Sound",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize the spoken word and distinguish it from two similar written options.",
+      "skill_type": "spoken_word_recognition",
+      "instruction": {
+        "en": "Listen and choose the word you hear.",
+        "tr": "Dinle ve duyduğun kelimeyi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Sound.",
+        "status": "planned",
+        "asset_id": "a1-listen-004-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-2"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "sound",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "round",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "sand",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "sound",
+      "feedback": {
+        "en": "Correct! You heard the word sound.",
+        "tr": "Doğru! Duyduğun kelime sound."
+      },
+      "visual_requirement": "Use three identical text cards reading sound, round and sand in the same font, size, case and position. No pictures, phonetic highlighting, letter animation or visual emphasis; the audio must be the only source of the target word.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_activity_overlap",
+        "items": [
+          "v_sound"
+        ],
+        "evidence": "Existing Unit 1 listening exercise and v_sound are present. The distractor words round and sand are not in the inspected vocabulary bank; confirm decoding readiness or teach/preview them without changing the user's selected word-recognition task."
+      },
+      "publication_readiness": "review_distractor_decoding_and_audio_qa",
+      "curriculum_alignment": {
+        "id": "a1-listen-004",
+        "unit": "u_a1_1",
+        "lesson": "l_a1_1_1",
+        "exercise": "existing listening exercise",
+        "evidence": [
+          "v_sound"
+        ],
+        "status": "existing_activity_overlap",
+        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item. Review whether the written distractors round and sand have been introduced or are decodable for this learner group; preserve the selected sound/round/sand contrast unless pedagogical review approves a change.",
+        "exercise_id": "ex_a1_1_3"
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "defer_until_phonics_readiness_review",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-005",
+      "module_id": "a1-listening-m2",
+      "title": "Good morning",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar greeting used in the morning.",
+      "skill_type": "greetings",
+      "instruction": {
+        "en": "Listen and choose the correct greeting.",
+        "tr": "Dinle ve doğru selamlaşmayı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Good morning!",
+        "status": "planned",
+        "asset_id": "a1-listen-005-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Good morning!",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Hello!",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Goodbye!",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Good morning!",
+      "feedback": {
+        "en": "Good morning is a greeting we use in the morning.",
+        "tr": "Good morning, sabahları kullanılan bir selamlaşmadır."
+      },
+      "visual_requirement": "Use three identical text cards for Good morning!, Hello! and Goodbye! Keep typography and layout equal; avoid clocks, sunrise/sunset scenes, character gestures or other contextual cues that disclose the greeting.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_aligned",
+        "items": [
+          "v_morning"
+        ],
+        "evidence": "Good morning is taught and assessed in the greetings unit."
+      },
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-005",
+        "unit": "u_a1_2",
+        "lesson": "l_a1_2_1",
+        "exercise": "ex_a1_2_1",
+        "evidence": [
+          "v_morning"
+        ],
+        "status": "existing_content_aligned",
+        "note": "Good morning is taught and assessed in the greetings unit."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-006",
+      "module_id": "a1-listening-m2",
+      "title": "My name is Deniz",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a name explicitly stated in a short personal introduction.",
+      "skill_type": "personal_information",
+      "instruction": {
+        "en": "Listen and choose the name.",
+        "tr": "Dinle ve ismi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "My name is Deniz.",
+        "status": "planned",
+        "asset_id": "a1-listen-006-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Deniz",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Maya",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Ali",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Deniz",
+      "feedback": {
+        "en": "The speaker's name is Deniz.",
+        "tr": "Konuşanın adı Deniz."
+      },
+      "visual_requirement": "Use three neutral, visually identical name cards for Deniz, Maya and Ali. Do not attach names to distinctive flags, clothing, gender cues, portraits or other hints; audio alone identifies the speaker's name.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_aligned",
+        "items": [
+          "v_name"
+        ],
+        "evidence": "The canonical A1 Unit 3 vocabulary entry v_name uses the exact example sentence My name is Deniz. The listening transcript and answer option now match that established example."
+      },
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-006",
+        "unit": "u_a1_3",
+        "lesson": "l_a1_3_1",
+        "evidence": [
+          "v_name"
+        ],
+        "status": "existing_content_aligned",
+        "note": "The audio transcript and correct answer use the exact canonical v_name example, My name is Deniz. No additional prerequisite content is required."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-007",
+      "module_id": "a1-listening-m2",
+      "title": "How are you?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a conventional response to a familiar everyday question.",
+      "skill_type": "question_response",
+      "instruction": {
+        "en": "Listen and choose the best answer.",
+        "tr": "Dinle ve en uygun cevabı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "How are you?",
+        "status": "planned",
+        "asset_id": "a1-listen-007-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "I am fine, thank you.",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "My name is Deniz.",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Goodbye.",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "I am fine, thank you.",
+      "feedback": {
+        "en": "We can answer: I am fine, thank you.",
+        "tr": "Bu soruya 'I am fine, thank you.' diye cevap verebiliriz."
+      },
+      "visual_requirement": "Use three equal text cards for I am fine, thank you., My name is Deniz. and Goodbye. Keep typography identical and avoid character facial expressions or dialogue illustrations that reveal the appropriate response.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_aligned",
+        "items": [
+          "v_morning",
+          "v_thanks",
+          "ex_a1_2_2"
+        ],
+        "evidence": "A1 Unit 2 grammar examples explicitly model Good morning! How are you? and I am fine, thank you. Exercise ex_a1_2_2 also builds the exact response I am fine, thank you. Use the full taught form, not the unintroduced contraction I'm."
+      },
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
+      "curriculum_alignment": {
+        "id": "a1-listen-007",
+        "unit": "u_a1_2",
+        "lesson": "l_a1_2_1",
+        "evidence": [
+          "v_morning",
+          "v_thanks"
+        ],
+        "status": "existing_content_aligned",
+        "note": "The exact question and full response are modelled in A1 Unit 2; ex_a1_2_2 explicitly practises I am fine, thank you. The response option uses the full taught form, not the contraction I'm."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-008",
+      "module_id": "a1-listening-m2",
+      "title": "I am hungry",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Understand a simple statement about a basic need.",
+      "skill_type": "needs_and_feelings",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "I am hungry.",
+        "status": "planned",
+        "asset_id": "a1-listen-008-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "1-3"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Hungry",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Sleepy",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Happy",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Hungry",
+      "feedback": {
+        "en": "Hungry means you want to eat.",
+        "tr": "Hungry, acıkmış olmak demektir."
+      },
+      "visual_requirement": "Show the same child character in three equally framed, equally clear expressions representing hungry, sleepy and happy. Keep clothing, camera, scale and background constant; do not use food, beds, toys or reward props as answer clues.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "hungry",
+          "sleepy",
+          "happy"
+        ],
+        "evidence": "The detailed Feelings and Needs draft teaches hungry, sleepy and happy and models I am + feeling statements. The lesson remains editorial-only, not runtime-integrated, and requires language, child-pedagogy and visual review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-008",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The detailed Feelings and Needs draft teaches hungry, sleepy and happy and models I am + feeling statements. The lesson remains editorial-only, not runtime-integrated, and requires language, child-pedagogy and visual review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-009",
+      "module_id": "a1-listening-m3",
+      "title": "The cat is sleeping",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar action described in a short present-continuous sentence.",
+      "skill_type": "animals_and_actions",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The cat is sleeping.",
+        "status": "planned",
+        "asset_id": "a1-listen-009-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Sleeping cat",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Running cat",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Eating cat",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Sleeping cat",
+      "feedback": {
+        "en": "The cat is sleeping.",
+        "tr": "Kedi uyuyor."
+      },
+      "visual_requirement": "Show the same cat in three equal-sized scenes: sleeping, running and eating. Keep the cat's appearance, scale, camera and background consistent; use only the action pose to distinguish the scenes and avoid answer-revealing labels.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "cat",
+          "sleeping",
+          "running",
+          "eating"
+        ],
+        "evidence": "The word cat is introduced in the preceding Familiar Animals lesson. The Actions and Present Continuous draft teaches sleep, run, eat and affirmative subject + is + verb-ing forms; both drafts remain outside runtime and require editorial review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-009",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The word cat is introduced in the preceding Familiar Animals lesson. The Actions and Present Continuous draft teaches sleep, run, eat and affirmative subject + is + verb-ing forms; both drafts remain outside runtime and require editorial review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-010",
+      "module_id": "a1-listening-m3",
+      "title": "A chair by the desk",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar object and its location in a short sentence.",
+      "skill_type": "objects_and_position",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "There is a chair by the desk.",
+        "status": "planned",
+        "asset_id": "a1-listen-010-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Chair beside the desk",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Chair on the desk",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Chair under the desk",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Chair beside the desk",
+      "feedback": {
+        "en": "The chair is by the desk.",
+        "tr": "Sandalye masanın yanında."
+      },
+      "visual_requirement": "For the canonical chair/desk item, use the same chair, desk, camera angle, scale and room in all three options; change only the chair's location (by, on or under the desk). Ensure the spatial relation is visually unambiguous and no arrows, labels or highlights reveal the answer.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "v_chair",
+          "desk",
+          "by"
+        ],
+        "evidence": "The canonical exercise exists, but desk appears only inside a grammar example and by appears in the listening transcript; neither is established as explicitly taught and practised vocabulary/position language before this assessment. Add a clear teaching and guided-practice step for desk and by, or revise the listening item to use only explicitly taught language."
+      },
+      "publication_readiness": "blocked_until_by_and_desk_explicitly_taught",
+      "curriculum_alignment": {
+        "id": "a1-listen-010",
+        "unit": "u_a1_8",
+        "lesson": "l_a1_8_1",
+        "exercise": "existing listening exercise",
+        "evidence": [
+          "v_chair"
+        ],
+        "status": "content_gap",
+        "note": "Reuse the existing canonical exercise ex_a1_8_3 rather than duplicating it, but do not publish it until desk and the spatial meaning of by are explicitly taught and practised. The current canonical distractors also need review against the taught word bank.",
+        "exercise_id": "ex_a1_8_3",
+        "action": "review_and_replace_existing_canonical_exercise"
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "blocked_pending_prerequisite_and_age_review",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-011",
+      "module_id": "a1-listening-m3",
+      "title": "The ball is red",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify an object using a familiar color adjective.",
+      "skill_type": "objects_and_colors",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The ball is red.",
+        "status": "planned",
+        "asset_id": "a1-listen-011-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Red ball",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Blue ball",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Yellow ball",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Red ball",
+      "feedback": {
+        "en": "The ball is red.",
+        "tr": "Top kırmızı."
+      },
+      "visual_requirement": "Show the same ball with red, blue and yellow color variants on identical cards. Keep size, lighting, texture, background and position fixed; avoid extra objects or labels that make the correct color more salient.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "ball",
+          "red",
+          "blue",
+          "yellow"
+        ],
+        "evidence": "The detailed Basic Colors editorial draft teaches red, blue and yellow, ball, A red ball, The ball is blue, and the exact assessment sentence The ball is red. It remains outside runtime and requires English-language, child-pedagogy and visual review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-011",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The Basic Colors prerequisite now explicitly models and practises the exact listening sentence The ball is red. before this assessment; all color and object choices are taught in the draft."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-012",
+      "module_id": "a1-listening-m3",
+      "title": "The boy is running",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar action in a short simple sentence.",
+      "skill_type": "actions",
+      "instruction": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve yapılan hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The boy is running.",
+        "status": "planned",
+        "asset_id": "a1-listen-012-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Running",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Sleeping",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Reading",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Running",
+      "feedback": {
+        "en": "The boy is running.",
+        "tr": "Çocuk koşuyor."
+      },
+      "visual_requirement": "Show the same boy character in three equally framed action scenes: running, sleeping and reading. Keep clothing, scale, camera and background constant; make each action clear without captions, props that favour one option or decorative answer cues.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "boy",
+          "run",
+          "sleep",
+          "read"
+        ],
+        "evidence": "The Actions and Present Continuous draft teaches boy, run, sleep, read and affirmative subject + is + verb-ing forms. The prerequisite lesson remains outside runtime and requires editorial review."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-012",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The Actions and Present Continuous draft teaches boy, run, sleep, read and affirmative subject + is + verb-ing forms. The prerequisite lesson remains outside runtime and requires editorial review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-013",
+      "module_id": "a1-listening-m4",
+      "title": "Open your book",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Follow a familiar, single-step classroom instruction.",
+      "skill_type": "classroom_instructions",
+      "instruction": {
+        "en": "Listen and choose the correct action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Open your book.",
+        "status": "planned",
+        "asset_id": "a1-listen-013-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Open your book",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Close your book",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Pick up your pencil",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Open your book",
+      "feedback": {
+        "en": "Open your book means open the pages.",
+        "tr": "Open your book, kitabını aç demektir."
+      },
+      "visual_requirement": "Use one consistent classroom scene with the same book, pencil, desk and learner hand/character across options. Depict opening the book, closing the book and picking up the pencil as clear single actions; do not add captions, arrows or extra objects that reveal the answer.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "pencil",
+          "open",
+          "close",
+          "pick up"
+        ],
+        "evidence": "Book is already present in the Pre-A1 vocabulary bank (v_book) and is reactivated. The new classroom prerequisite draft explicitly teaches pencil, open, close and the complete pick up chunk, plus the one-step commands Open your book, Close your book and Pick up your pencil. The draft is editorial-only and not runtime-integrated."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-013",
+        "unit": "u_pre_1",
+        "lesson": "l_pre_1_1",
+        "evidence": [
+          "v_book"
+        ],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The book vocabulary is reused from Pre-A1 (v_book). A detailed editorial prerequisite draft now teaches pencil and the three one-step classroom command chunks; it remains outside runtime pending review and integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-014",
+      "module_id": "a1-listening-m4",
+      "title": "Touch your nose",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Follow a familiar, single-step instruction using basic body vocabulary.",
+      "skill_type": "body_and_instructions",
+      "instruction": {
+        "en": "Listen and choose the correct action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Touch your nose.",
+        "status": "planned",
+        "asset_id": "a1-listen-014-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "2-4"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Touch your nose",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Touch your ears",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Touch your head",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Touch your nose",
+      "feedback": {
+        "en": "Touch your nose means put your finger on your nose.",
+        "tr": "Touch your nose, burnuna dokun demektir."
+      },
+      "visual_requirement": "Show the same child character and portrait framing for touching nose, ears and head. The gesture must be gentle self-touch only; keep clothing, scale and background consistent and do not require camera access or physical movement from the learner.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "nose",
+          "ears",
+          "head",
+          "touch"
+        ],
+        "evidence": "A detailed editorial prerequisite draft teaches nose, ears (plural), head and touch, then models all three one-step commands Touch your nose, Touch your ears and Touch your head. It offers safe self-touch or equivalent on-screen selection and is not runtime-integrated."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-014",
+        "unit": null,
+        "lesson": null,
+        "evidence": [],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The inspected curriculum vocabulary bank did not contain nose, ears, head or touch. A detailed editorial prerequisite draft now teaches all four and all three command chunks; it remains outside runtime pending review and integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-015",
+      "module_id": "a1-listening-m4",
+      "title": "Where is my pencil?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify the location of a familiar object in a short question-and-answer exchange.",
+      "skill_type": "objects_and_position",
+      "instruction": {
+        "en": "Listen and find the pencil.",
+        "tr": "Dinle ve kalemin yerini bul."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Where is my pencil? It is on the table.",
+        "status": "planned",
+        "asset_id": "a1-listen-015-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "3-5"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "On the table",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Under the table",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "In the bag",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "On the table",
+      "feedback": {
+        "en": "The pencil is on the table.",
+        "tr": "Kalem masanın üzerinde."
+      },
+      "visual_requirement": "Use the same pencil, table, bag, camera angle, scale and lighting in all options. Change only the pencil's location (on the table, under the table or in the bag); ensure each relation is unmistakable and avoid arrows, labels or answer highlighting.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "pencil",
+          "table",
+          "bag",
+          "on",
+          "under",
+          "in",
+          "Where is my pencil?",
+          "It is ... location answers"
+        ],
+        "evidence": "Pencil and table appear in the preceding classroom prerequisite draft (not runtime-integrated). This positions lesson explicitly teaches bag, on/under/in, all three complete location statements, and the Where is my pencil? question-answer exchange before assessment."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-015",
+        "unit": "u_a1_8",
+        "lesson": "l_a1_8_1",
+        "evidence": [
+          "a1-prelisten-classroom-01 editorial prerequisite draft for pencil and table",
+          "a1-prelisten-positions-01 detailed editorial draft for bag, on/under/in and Where is my pencil? question-answer pattern"
+        ],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "A1 Unit 8 currently establishes chair and a sentence using by the desk; it does not establish pencil/table/bag as runtime-taught prerequisites or teach on/under/in. Pencil and table are only reactivated from the preceding editorial draft. The new positions lesson teaches all required location language and the exact question-answer structure; runtime integration and editorial approval remain pending."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    },
+    {
+      "activity_id": "a1-listen-016",
+      "module_id": "a1-listening-m4",
+      "title": "Do you like apples?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a stated preference in a short, clearly spoken exchange.",
+      "skill_type": "food_and_preferences",
+      "instruction": {
+        "en": "Listen and choose what the speaker likes.",
+        "tr": "Dinle ve konuşanın sevdiği yiyeceği seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Do you like apples? Yes, I do.",
+        "status": "planned",
+        "asset_id": "a1-listen-016-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending",
+        "target_duration_seconds": "3-5"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Apples",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Bananas",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Oranges",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Apples",
+      "feedback": {
+        "en": "The speaker likes apples.",
+        "tr": "Konuşan elmayı sevdiğini söylüyor."
+      },
+      "visual_requirement": "Show equal-sized groups of apples, bananas and oranges with two or three identical fruits per group. Keep count, scale, lighting and background comparable; do not use facial expressions, pointing, plate position or written labels to reveal the fruit named in the dialogue.",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "prerequisite_draft_authored_not_runtime",
+        "items": [
+          "apple",
+          "banana",
+          "orange",
+          "apples",
+          "bananas",
+          "oranges",
+          "Do you like ...?",
+          "Yes, I do."
+        ],
+        "evidence": "Apple is established in A1 Unit 7 (v_apple) and is reactivated. Banana and orange appear only as labels in a Pre-A1 distractor set, not as established taught vocabulary-bank items; this prerequisite explicitly teaches both, their plural forms, the preference question and affirmative answer before assessment."
+      },
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
+      "curriculum_alignment": {
+        "id": "a1-listen-016",
+        "unit": "u_a1_7",
+        "lesson": "l_a1_7_1",
+        "evidence": [
+          "v_apple in A1 Unit 7 vocabulary bank",
+          "a1-prelisten-preferences-01 detailed editorial draft for banana/orange, plural fruit forms and the preference question-answer pattern"
+        ],
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "A1 Unit 7 currently establishes apple, bread and tea and teaches I would like for polite orders; it does not establish banana/orange as taught vocabulary-bank items or teach Do you like ...? / Yes, I do. Apple is reactivated; the new preference lesson teaches all missing fruit vocabulary and the complete affirmative exchange. Runtime integration and editorial approval remain pending."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
+      }
+    }
+  ],
+  "audio_profile": {
+    "voice_profile_id": "narrator-en-us-clear-v1",
+    "direction": "Natural, warm, clear child-friendly adult voice; neutral US English; avoid exaggerated acting and unnaturally slow word-by-word delivery.",
+    "master_format": "WAV PCM, 24-bit, 48 kHz, mono",
+    "delivery_format": "MP3, 128-192 kbps, mono",
+    "music_and_effects": "none",
+    "release_requirement": "No audio may be marked verified until the delivered file passes listening QA and SHA-256 verification."
+  },
+  "age_band": "5-7",
+  "age_adaptation": {
+    "standard_file": "age-5-7-pedagogy-standard-v1.json",
+    "status": "requires_age_specific_adaptation_and_review",
+    "independent_reading_required": false,
+    "response_mode": "image_or_audio_supported_tap",
+    "micro_session_minutes": {
+      "recommended_min": 4,
+      "recommended_max": 6,
+      "hard_max": 7
+    },
+    "max_new_spoken_targets_per_micro_session": 3,
+    "choice_progression": "Two-choice guided practice for newly introduced content; three-choice assessment only after all three options have been explicitly taught.",
+    "publication_rule": "No activity is approved for 5–7-year-olds until child-pedagogy, non-reader interaction, visual, audio and prerequisite reviews are complete."
+  }
+}

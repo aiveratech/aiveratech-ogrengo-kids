@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "standard_id": "ogrengo-kids-age-5-7-pedagogy-v1",
+  "title": "ÖğrenGo Kids 5–7 Yaş Pedagojik Tasarım Standardı",
+  "status": "proposed_editorial_standard_pending_child_pedagogy_review_and_pilot",
+  "target_age_band": {
+    "min": 5,
+    "max": 7,
+    "label": "5–7 yaş"
+  },
+  "scope": "İlk hedef kullanıcı grubu için İngilizce başlangıç deneyimi. Bu standart mevcut A1 etiketini otomatik olarak yaşa uygun veya CEFR onaylı hâle getirmez.",
+  "design_principles": [
+    "Öğretim somut, tanıdık ve çocuğun günlük dünyasından seçilen nesne, eylem, kişi ve durumlarla başlar.",
+    "İlk öğrenme deneyiminde dinleme, görsel eşleştirme, hareket/oyun ve sözlü tekrar temel kanallardır; bağımsız okuma ve yazma ön koşul değildir.",
+    "Dil bilgisi terimleri öğretilmez; işlevsel kalıplar kısa, anlamlı ve tekrarlı bağlamlarda bütün olarak sunulur.",
+    "Beş yaşındaki ve yedi yaşındaki çocukların gelişimsel farklılıkları gözetilir; tek bir hız, okuma becerisi veya dikkat süresi varsayılmaz.",
+    "Hata cezalandırılmaz. Kısa yeniden öğretim, modelleme, ipucu azaltma ve tekrar fırsatı sağlanır."
+  ],
+  "micro_lesson_design": {
+    "max_minutes_per_session": 7,
+    "recommended_minutes_per_session": {
+      "min": 4,
+      "max": 6
+    },
+    "max_new_spoken_targets_per_session": 3,
+    "delivery_model": "Uzun ders taslakları, 4–6 dakikalık kısa oturumlara bölünür; hiçbir oturum 7 dakikayı aşacak şekilde tasarlanmamalıdır. Bu süreler ilk tasarım varsayımıdır ve pilot gözlemle doğrulanmalıdır.",
+    "sequence": [
+      "Dinle ve gör",
+      "Birlikte dene",
+      "Oyunla tekrar et",
+      "Kısa ve baskısız kontrol"
+    ],
+    "transitions": "Her mikro oturum tek bir küçük öğrenme hedefine odaklanır; aynı oturumda çok sayıda yeni kelime, dil kalıbı ve görev türü birleştirilmez."
+  },
+  "vocabulary_and_language": {
+    "new_spoken_targets_per_micro_session": "En fazla 2–3; daha azı gerektiğinde tercih edilir.",
+    "cumulative_review": "Yeni kelimeler sonraki oturumlarda aralıklı ve anlamlı biçimde yeniden kullanılır.",
+    "chunks": "Kısa günlük ifadeler bütün kalıp olarak öğretilir; açıklama için dil bilgisi terminolojisi kullanılmaz.",
+    "prerequisite_rule": "Bir kelime, telaffuz karşıtlığı, soru-cevap kalıbı veya yönerge değerlendirilmeden önce açıkça modellenmeli ve rehberli pratikte denenmelidir."
+  },
+  "audio": {
+    "locale": "en-US",
+    "voice": "Sıcak, sakin, doğal, net ve tutarlı çocuklara yönelik anlatım; yapay bebeksi ton veya abartılı telaffuz yok.",
+    "delivery": "Kısa tek ifade/tek yönerge; doğal bağlantılı konuşma, uygun duraklama, net vurgu; kelimeler hecelere yapay biçimde ayrılmaz.",
+    "replay": "Çocuğun kontrolünde tekrar dinleme; ilk yanıt ve tekrar sonrası yanıt ayrı değerlendirilir.",
+    "sound_design": "Öğretim hedefini maskeleyen müzik veya efekt kullanılmaz; ses efekti doğru cevabı açığa çıkaramaz.",
+    "verification": "Gerçek kayıt, telaffuz editör onayı, ses seviyesi/sessizlik kontrolü ve checksum doğrulaması olmadan yayınlanmış sayılmaz."
+  },
+  "interaction_and_visuals": {
+    "response": "Dokunarak resim seçme, sürükleme/eşleştirme veya güvenli basit hareket. Konuşma tanıma, kamera, fiziksel hareket veya okuma zorunlu değildir.",
+    "choice_progression": "Yeni içerik ilk tanıtılırken iki seçenekli rehberli seçim tercih edilir; üç seçenekli bağımsız kontrol yalnızca seçeneklerin tamamı öğretildikten sonra kullanılır.",
+    "reading": "Yazılı etiketler öğretim sırasında destek olabilir; dinleme değerlendirmesinde çocuk doğru yanıtı okumak zorunda kalmamalıdır. Metin kartları resim/ses desteği olmadan tek başına cevap seçeneği olamaz.",
+    "visuals": "Büyük, sade, tanıdık, tutarlı ve eşit görsel ağırlıkta resimler; küçük ayrıntı, karmaşık arka plan ve cevabı ele veren jest/renk/konum ipuçları yok.",
+    "accessibility": "Yüksek kontrast, büyük dokunma alanları, renk dışı görsel ipuçları ve eşdeğer dokunmatik yanıt yolu."
+  },
+  "assessment": {
+    "stakes": "Biçimlendirici ve baskısız; sıralama, puan kaybı veya başarısızlık etiketi yok.",
+    "mastery": "Mevcut 4/5 gibi eşikler yalnızca öneridir; yaş grubu pilotu ve öğrenme verisi olmadan kesin başarı standardı yapılmaz.",
+    "retry": "Yanlış yanıtta doğru içerik kısa ve olumlu biçimde yeniden modellenir; ardından farklı örnekle tekrar denenir.",
+    "evidence": "Yayın kararı yalnızca toplam puana değil, her hedef kelime/kalıp için rehberli pratik kanıtına dayanır."
+  },
+  "existing_catalog_disposition": {
+    "statement": "Mevcut 16 etkinliklik A1 Listening kataloğu 5–7 yaş için otomatik olarak onaylanmış değildir. Her etkinlik görsel, seçenek biçimi, dil yükü, ön koşul, ses ve görev anlaşılırlığı bakımından yeniden incelenmelidir.",
+    "blocked_or_deferred": [
+      {
+        "activity_id": "a1-listen-004",
+        "reason": "Sound/round/sand yazılı biçim karşılaştırması; çocukların okuma ve fonolojik farkındalık düzeyi kanıtlanmadan 5–7 yaşa uygun kabul edilmemeli. Şimdilik bloklu."
+      },
+      {
+        "activity_id": "a1-listen-010",
+        "reason": "Desk ve by öğretim ön koşulları eksik; ayrıca soyut mekânsal dil ve çeldiriciler yaşa özel gözden geçirme gerektiriyor. Şimdilik bloklu."
+      }
+    ],
+    "no_claim": "Bu standart, mevcut etkinliklerin tamamının 5–7 yaş için uygun olduğunu veya CEFR A1 sertifikasyonu taşıdığını iddia etmez."
+  },
+  "review_gates": [
+    "5–7 yaş çocuk gelişimi ve erken dil öğrenimi uzmanı incelemesi.",
+    "5–6 ve 6–7 yaş alt gruplarında yönerge anlaşılırlığı ve görev bağımsızlığı kontrolü.",
+    "Her oturumun 4–6 dakika hedefi ve en fazla 7 dakika sınırıyla mikro oturumlara ayrılması.",
+    "Her mikro oturumda en fazla 2–3 yeni sözlü hedef bulunması.",
+    "Okuma gerektirmeyen resim/dokunma yanıtlarının doğrulanması.",
+    "Tüm seçeneklerin önceden öğretilmiş ve görsel olarak ayırt edilebilir olması.",
+    "Gerçek ses kayıtları, dil editörlüğü, görsel QA ve çocuklarla etik pilot doğrulaması.",
+    "Ebeveyn/öğretmen gözetimi ve çocuk güvenliği ilkelerinin ürün akışında doğrulanması."
+  ],
+  "validation_note": "Bu belge uzman onayı veya çocuklarla pilot yapılmış olduğu anlamına gelmez. Süre, kelime yükü ve başarı ölçütleri başlangıç tasarım varsayımlarıdır; gözlem ve pilot verisiyle güncellenmelidir."
+}

@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-actions-01",
+  "title": {
+    "en": "Actions and Present Continuous",
+    "tr": "Eylemler ve Şimdiki Zaman"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "5-7"
+  },
+  "estimated_minutes": 10,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize the action words sleep, run, eat and read when spoken.",
+      "tr": "Sleep, run, eat ve read eylem kelimelerini duyduğunda tanır."
+    },
+    {
+      "en": "Understand short subject + is + verb-ing sentences about a familiar cat and a boy.",
+      "tr": "Tanıdık bir kedi ve erkek çocuk hakkında kurulan özne + is + fiil-ing yapısındaki kısa cümleleri anlar."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "The learner has completed the Familiar Animals lesson and has been taught the spoken word cat.",
+    "No prior knowledge of the action words or the present-continuous pattern is assumed.",
+    "The learner can select one of three familiar pictures after hearing a short prompt."
+  ],
+  "known_prerequisites": [
+    {
+      "en": "cat",
+      "tr": "kedi",
+      "source_lesson_id": "a1-prelisten-animals-01",
+      "note": "Reused as a familiar subject; do not count it as new vocabulary in this lesson."
+    }
+  ],
+  "target_vocabulary": [
+    {
+      "id": "boy",
+      "en": "boy",
+      "tr": "erkek çocuk",
+      "phoneme_note": "One syllable; diphthong /ɔɪ/ in many English accents.",
+      "visual": "One consistent child character shown in clear, distinct actions.",
+      "audio_prompt": "Boy."
+    },
+    {
+      "id": "sleep",
+      "en": "sleep",
+      "tr": "uyumak",
+      "phoneme_note": "One syllable; initial /sl/ cluster and long /iː/ vowel.",
+      "visual": "The familiar cat resting with closed eyes in a clearly readable sleeping pose.",
+      "audio_prompt": "Sleep."
+    },
+    {
+      "id": "run",
+      "en": "run",
+      "tr": "koşmak",
+      "phoneme_note": "One syllable; short /ʌ/ vowel.",
+      "visual": "The same boy character in a clear running pose; show movement direction without motion blur.",
+      "audio_prompt": "Run."
+    },
+    {
+      "id": "eat",
+      "en": "eat",
+      "tr": "yemek yemek",
+      "phoneme_note": "One syllable; long /iː/ vowel.",
+      "visual": "The same cat visibly eating from a simple bowl; avoid confusing the image with drinking.",
+      "audio_prompt": "Eat."
+    },
+    {
+      "id": "read",
+      "en": "read",
+      "tr": "okumak",
+      "phoneme_note": "Base-form read is pronounced /riːd/; distinguish from past-tense read only if it arises later.",
+      "visual": "The same boy holding an open book and looking at its pages.",
+      "audio_prompt": "Read."
+    }
+  ],
+  "language_focus": {
+    "recognition": "sleep / run / eat / read; boy",
+    "form": "subject + is + verb-ing",
+    "spelling_changes": [
+      {
+        "base": "sleep",
+        "ing": "sleeping",
+        "rule": "Add -ing."
+      },
+      {
+        "base": "run",
+        "ing": "running",
+        "rule": "Double the final consonant after the short stressed vowel: run → running."
+      },
+      {
+        "base": "eat",
+        "ing": "eating",
+        "rule": "Remove no letters; add -ing."
+      },
+      {
+        "base": "read",
+        "ing": "reading",
+        "rule": "Add -ing."
+      }
+    ],
+    "model_sentences": [
+      {
+        "en": "The cat is sleeping.",
+        "tr": "Kedi uyuyor."
+      },
+      {
+        "en": "The cat is eating.",
+        "tr": "Kedi yemek yiyor."
+      },
+      {
+        "en": "The boy is running.",
+        "tr": "Erkek çocuk koşuyor."
+      },
+      {
+        "en": "The boy is reading.",
+        "tr": "Erkek çocuk kitap okuyor."
+      }
+    ],
+    "grammar_note": "Teach the pattern as a meaningful listening chunk. Model is + verb-ing consistently. Do not introduce a full tense paradigm, negatives, questions or spelling-rule terminology as assessed objectives."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the actions",
+        "tr": "Eylemlerle tanış"
+      },
+      "teacher_script": {
+        "en": "Sleep. Run. Eat. Read.",
+        "tr": "Sleep. Run. Eat. Read."
+      },
+      "learner_action": "Listen to each base verb and match it to a short, clear action animation. Present one action at a time before mixing the choices.",
+      "items": [
+        "sleep",
+        "run",
+        "eat",
+        "read"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Meet the character",
+        "tr": "Karakterle tanış"
+      },
+      "teacher_script": {
+        "en": "Boy. The boy.",
+        "tr": "Boy. The boy."
+      },
+      "learner_action": "Listen and select the same boy character shown in the action scenes. Revisit cat briefly as already-known vocabulary.",
+      "items": [
+        "boy",
+        "cat"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Watch the action",
+        "tr": "Eylemi izle"
+      },
+      "teacher_script": {
+        "en": "The cat is sleeping. The cat is eating.",
+        "tr": "The cat is sleeping. The cat is eating."
+      },
+      "learner_action": "Watch the familiar cat perform one action, then listen to the complete sentence and choose the matching scene.",
+      "items": [
+        "cat",
+        "sleeping",
+        "eating"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Listen to the boy",
+        "tr": "Erkek çocuğu dinle"
+      },
+      "teacher_script": {
+        "en": "The boy is running. The boy is reading.",
+        "tr": "The boy is running. The boy is reading."
+      },
+      "learner_action": "Compare two clearly different scenes. Keep the same character, clothing and background so the action is the main changing feature.",
+      "items": [
+        "boy",
+        "running",
+        "reading"
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Review the whole sentence",
+        "tr": "Cümleyi tekrar et"
+      },
+      "teacher_script": {
+        "en": "Listen. The cat is sleeping. Listen. The boy is running.",
+        "tr": "Dinle. The cat is sleeping. Dinle. The boy is running."
+      },
+      "learner_action": "Complete a short guided review with replay available; first identify the subject, then the action.",
+      "items": [
+        "cat",
+        "boy",
+        "sleeping",
+        "running"
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "actions-practice-01",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve eylemi seç."
+      },
+      "audio_text": "Sleep.",
+      "options": [
+        {
+          "label": "sleep",
+          "correct": true
+        },
+        {
+          "label": "run",
+          "correct": false
+        },
+        {
+          "label": "read",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Sleep. The action is sleep.",
+        "tr": "Sleep. Eylem uyumak."
+      }
+    },
+    {
+      "id": "actions-practice-02",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve eylemi seç."
+      },
+      "audio_text": "Eat.",
+      "options": [
+        {
+          "label": "run",
+          "correct": false
+        },
+        {
+          "label": "eat",
+          "correct": true
+        },
+        {
+          "label": "sleep",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Eat. The action is eat.",
+        "tr": "Eat. Eylem yemek yemek."
+      }
+    },
+    {
+      "id": "actions-practice-03",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "The cat is sleeping.",
+      "options": [
+        {
+          "label": "cat sleeping",
+          "correct": true
+        },
+        {
+          "label": "cat eating",
+          "correct": false
+        },
+        {
+          "label": "boy running",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "The cat is sleeping. The cat is asleep.",
+        "tr": "The cat is sleeping. Kedi uyuyor."
+      }
+    },
+    {
+      "id": "actions-practice-04",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "The boy is running.",
+      "options": [
+        {
+          "label": "boy reading",
+          "correct": false
+        },
+        {
+          "label": "cat sleeping",
+          "correct": false
+        },
+        {
+          "label": "boy running",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "The boy is running. You matched the boy and the action.",
+        "tr": "The boy is running. Erkek çocuğu ve yaptığı eylemi doğru eşleştirdin."
+      }
+    },
+    {
+      "id": "actions-practice-05",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "The boy is reading.",
+      "options": [
+        {
+          "label": "boy eating",
+          "correct": false
+        },
+        {
+          "label": "boy reading",
+          "correct": true
+        },
+        {
+          "label": "cat eating",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "The boy is reading. He is looking at a book.",
+        "tr": "The boy is reading. Erkek çocuk kitap okuyor."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record each word and sentence as a separate clean utterance. Use natural connected speech and clear sentence stress; do not artificially separate is from the -ing verb.",
+    "scripts": [
+      "Boy.",
+      "Sleep.",
+      "Run.",
+      "Eat.",
+      "Read.",
+      "The cat is sleeping.",
+      "The cat is eating.",
+      "The boy is running.",
+      "The boy is reading."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches exactly, including contractions if any are approved later.",
+      "The base verb and -ing form are pronounced naturally and distinctly.",
+      "The final consonant doubling in running is represented in the transcript and spelling, not exaggerated in audio.",
+      "No sound effect or animation cue reveals the answer before the learner responds.",
+      "Volume and silence boundaries are normalized.",
+      "Audio checksum is recorded after final mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector scenes consistent with the ÖğrenGo Kids visual system.",
+    "layout": "Use the same cat and the same boy character across scenes. Keep card dimensions, character scale, background and camera angle consistent; vary only the action needed to distinguish the answer.",
+    "accessibility": [
+      "Pair each action animation with a written label during teaching; remove labels only during listening checks.",
+      "Use clear body posture and object interaction; do not rely on motion blur or tiny details.",
+      "Provide replay and an equivalent non-audio visual practice route where appropriate.",
+      "Keep text contrast high and avoid color-only meaning."
+    ],
+    "no_answer_cues": "All options use identical framing and visual prominence. Do not animate the correct option before the response. Randomize answer position in runtime rather than fixing it in the authored item."
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, with at least one successful response on each sentence-level item. This is a proposed rule only; validate against the intended age band, attention span and pilot data before adoption.",
+    "before_unlock": "Do not unlock a1-listen-009 until the learner has completed the animal prerequisite, recognized sleep/run/eat, and understood the cat + is + verb-ing sentence pattern. Do not unlock a1-listen-012 until boy, run, sleep and read have been taught and practised in short sentences.",
+    "retry": "Reteach the missed action with a new scene using the same familiar character. If the learner misses a sentence, replay it and guide attention to the subject and action separately; do not penalize an unfamiliar word.",
+    "scope_limit": "This lesson introduces affirmative present-continuous listening only. Do not infer mastery of negatives, questions, other subjects or broader tense use."
+  },
+  "review_checklist": [
+    "English-language editor approves naturalness, pronunciation and the subject + is + verb-ing examples.",
+    "Pedagogy reviewer confirms the sequence and task load once the intended age band is specified.",
+    "Visual reviewer confirms the action poses are unambiguous and equally salient.",
+    "The word cat is confirmed as completed prerequisite content, not newly assessed vocabulary.",
+    "All distractor actions and labels are introduced before use.",
+    "Audio assets are recorded and QA verified before any publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-009",
+      "a1-listen-012"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [
+      "a1-prelisten-animals-01"
+    ],
+    "not_runtime_integrated": true
+  },
+  "age_adaptation": {
+    "standard_file": "age-5-7-pedagogy-standard-v1.json",
+    "status": "requires_detailed_micro_session_segmentation_and_child_pedagogy_review",
+    "planned_minimum_micro_sessions": 2,
+    "recommended_minutes_per_micro_session": {
+      "min": 4,
+      "max": 6
+    },
+    "hard_max_minutes_per_micro_session": 7,
+    "max_new_spoken_targets_per_micro_session": 3,
+    "independent_reading_required": false,
+    "response_mode": "image_or_audio_supported_tap",
+    "choice_progression": "Two-choice guided practice for new targets; three-choice checks only after all options have been explicitly taught.",
+    "mastery_status": "existing_mastery_rule_is_provisional_and_requires_age_specific_pilot_validation",
+    "note": "The existing estimated_minutes describes the whole editorial lesson draft, not a single 5–7-year-old session. Segment the lesson into the planned micro-sessions before runtime integration; do not simply shorten the recording or omit teaching steps."
+  }
+}

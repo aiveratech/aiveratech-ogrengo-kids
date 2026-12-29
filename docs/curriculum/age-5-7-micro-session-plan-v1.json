@@ -1,0 +1,831 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "ogrengo-kids-age-5-7-micro-session-plan-v1",
+  "title": "ÖğrenGo Kids 5–7 Yaş Ön Koşul Dersleri Mikro Oturum Planı",
+  "status": "editorial_plan_pending_child_pedagogy_review_and_pilot",
+  "target_age_band": "5-7",
+  "pedagogy_standard_file": "age-5-7-pedagogy-standard-v1.json",
+  "source_path_file": "a1-listening-prerequisite-path-v1.json",
+  "purpose": "Convert the eight existing long prerequisite lesson drafts into short, teachable 5–7 age-band micro-sessions without deleting or silently simplifying their learning targets.",
+  "session_rules": {
+    "recommended_minutes": {
+      "min": 4,
+      "max": 6
+    },
+    "hard_max_minutes": 7,
+    "max_new_spoken_targets": 3,
+    "count_rule": "A new word, fixed phrase, command, question frame or answer frame each counts as one spoken target. Previously taught vocabulary explicitly listed as review does not count as new.",
+    "response_modes": [
+      "tap a large picture",
+      "match audio to a picture",
+      "optional safe self-action with equivalent on-screen tap"
+    ],
+    "independent_reading_required": false,
+    "first_exposure": "Model one target at a time with its meaning and visual before mixing options.",
+    "assessment": "No scored three-choice check until all three options have been explicitly taught. Use guided two-choice practice for newly introduced content.",
+    "replay": "Learner-controlled replay; no penalty for replay. Re-teach before a retry after an error.",
+    "duration_note": "Session durations are planning estimates, not measured child attention data. Validate separately with 5–6 and 6–7 year old learners and qualified child-pedagogy reviewers."
+  },
+  "lesson_plans": [
+    {
+      "lesson_id": "a1-prelisten-colors-01",
+      "title_tr": "Temel Renkler",
+      "sessions": [
+        {
+          "session_id": "colors-01",
+          "title_tr": "Üç temel renkle tanış",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "red",
+            "blue",
+            "yellow"
+          ],
+          "review_targets": [],
+          "teacher_language": [
+            "Red.",
+            "Blue.",
+            "Yellow."
+          ],
+          "learner_action": "Her rengi ayrı ayrı dinler ve aynı biçimde sunulan büyük renk kartına dokunur; sonra öğretmen eşliğinde iki seçenek arasında bulur.",
+          "practice": "Her renk için tek tek modelleme ve iki seçenekli rehberli eşleştirme.",
+          "exit_check": "Üç rengi karışık sırada, iki seçenekli görsel eşleştirmeyle tanır."
+        },
+        {
+          "session_id": "colors-02",
+          "title_tr": "Topu tanı",
+          "minutes": 4,
+          "new_spoken_targets": [
+            "ball"
+          ],
+          "review_targets": [
+            "red",
+            "blue",
+            "yellow"
+          ],
+          "teacher_language": [
+            "Ball.",
+            "A ball."
+          ],
+          "learner_action": "Nötr renkte tek bir top görselini dinleyerek bulur; daha önce öğrenilen renk kartlarını kısa aralıklarla hatırlar.",
+          "practice": "Topu kitap ve elma gibi tanıdık/önceden öğretilmiş görseller arasından bulur; ilk tanıtımda iki seçenek kullanılır.",
+          "exit_check": "Ball kelimesini resimden bağımsız olarak sesle eşleştirir."
+        },
+        {
+          "session_id": "colors-03",
+          "title_tr": "Renk ve nesneyi birleştir",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "A red ball.",
+            "The ball is blue.",
+            "The ball is red."
+          ],
+          "review_targets": [
+            "red",
+            "blue",
+            "yellow",
+            "ball"
+          ],
+          "teacher_language": [
+            "A red ball.",
+            "The ball is blue.",
+            "The ball is red."
+          ],
+          "learner_action": "Aynı topun yalnızca renginin değiştiği sade sahneler arasından dinlediği ifadeye dokunur.",
+          "practice": "Önce iki sahneyle rehberli çalışma; üçlü seçim ancak tüm seçenekler öğretildikten sonra.",
+          "exit_check": "The ball is red. ifadesini daha önce görmediği eşdeğer bir sahnede anlar."
+        },
+        {
+          "session_id": "colors-04",
+          "title_tr": "Renkleri ve topu tekrar et",
+          "minutes": 4,
+          "new_spoken_targets": [],
+          "review_targets": [
+            "red",
+            "blue",
+            "yellow",
+            "ball",
+            "A red ball.",
+            "The ball is blue.",
+            "The ball is red."
+          ],
+          "teacher_language": [
+            "Find yellow.",
+            "Find a blue ball.",
+            "The ball is red."
+          ],
+          "learner_action": "Kısa, karışık dinleme oyunu oynar; tekrar dinleme serbesttir.",
+          "practice": "Öğrenilmiş tüm hedeflerle kısa biçimlendirici kontrol.",
+          "exit_check": "Yanlışta puan kaybı yok; zorlanılan hedef yeniden modellenir."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-animals-01",
+      "title_tr": "Tanıdık Hayvanlar",
+      "sessions": [
+        {
+          "session_id": "animals-01",
+          "title_tr": "Kedi ve fil",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "cat",
+            "elephant"
+          ],
+          "review_targets": [],
+          "teacher_language": [
+            "Cat.",
+            "Elephant."
+          ],
+          "learner_action": "İki hayvanı tek tek dinler ve büyük, net tam-vücut resmini seçer.",
+          "practice": "Önce tek resimle tanıtım, ardından iki seçenekli rehberli bulma.",
+          "exit_check": "Cat ve elephant kelimelerini resimlerle eşleştirir."
+        },
+        {
+          "session_id": "animals-02",
+          "title_tr": "Aslan ve zürafa",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "lion",
+            "giraffe"
+          ],
+          "review_targets": [
+            "cat",
+            "elephant"
+          ],
+          "teacher_language": [
+            "Lion.",
+            "Giraffe."
+          ],
+          "learner_action": "Yeni iki hayvanı öğrenir; sonra önceki iki hayvanla kısa hatırlama yapar.",
+          "practice": "Yeni kelimeler ayrı ayrı modellenir, sonra öğretilmiş seçeneklerle iki seçenekli eşleştirme.",
+          "exit_check": "Dört hayvanın her birini öğretim sırasında doğru görselle eşleştirir."
+        },
+        {
+          "session_id": "animals-03",
+          "title_tr": "Hayvan adlarını kısa ifadelerde duy",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "It's a cat.",
+            "I see an elephant."
+          ],
+          "review_targets": [
+            "cat",
+            "elephant",
+            "lion",
+            "giraffe"
+          ],
+          "teacher_language": [
+            "It's a cat.",
+            "I see an elephant."
+          ],
+          "learner_action": "Tanıdığı hayvan görselleriyle iki kısa ifadeyi dinler; metin okumadan sahneyi seçer.",
+          "practice": "İki öğretilmiş hayvan arasında görsel eşleştirme.",
+          "exit_check": "Cümlede adı geçen hayvanı sesli ifadeden bulur."
+        },
+        {
+          "session_id": "animals-04",
+          "title_tr": "Diğer hayvan ifadeleri ve tekrar",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "It's a lion.",
+            "I see a giraffe."
+          ],
+          "review_targets": [
+            "cat",
+            "elephant",
+            "lion",
+            "giraffe",
+            "It's a cat.",
+            "I see an elephant."
+          ],
+          "teacher_language": [
+            "It's a lion.",
+            "I see a giraffe."
+          ],
+          "learner_action": "İki yeni ifadeyi öğrenir, ardından dört hayvanı karışık sırada dinler.",
+          "practice": "Önce iki seçenekli rehberli eşleştirme; tüm dört hayvan ve ifadeler öğretildikten sonra kısa karışık kontrol.",
+          "exit_check": "Her hayvan adı için en az bir rehberli doğru eşleştirme gözlemlenir."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-actions-01",
+      "title_tr": "Eylemler ve Şimdiki Zaman",
+      "sessions": [
+        {
+          "session_id": "actions-01",
+          "title_tr": "Uyumak ve koşmak",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "sleep",
+            "run"
+          ],
+          "review_targets": [
+            "cat"
+          ],
+          "teacher_language": [
+            "Sleep.",
+            "Run."
+          ],
+          "learner_action": "Bir eylem animasyonunu tek başına izler, dinler ve dokunarak eşleştirir; kedi önceki dersten hatırlatılır.",
+          "practice": "İki eylem ayrı ayrı modellenir, sonra iki seçenekli bulma.",
+          "exit_check": "Sleep ve run eylemlerini görsel hareketle eşleştirir."
+        },
+        {
+          "session_id": "actions-02",
+          "title_tr": "Yemek ve okumak",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "eat",
+            "read"
+          ],
+          "review_targets": [
+            "sleep",
+            "run",
+            "cat"
+          ],
+          "teacher_language": [
+            "Eat.",
+            "Read."
+          ],
+          "learner_action": "Yeni eylemleri aynı görsel tarzda öğrenir; önceki iki eylemi kısa hatırlar.",
+          "practice": "Her yeni eylem ayrı modellenir; sonra yalnızca öğretilmiş eylemler karıştırılır.",
+          "exit_check": "Dört eylemi öğretim sırasında doğru hareketle eşleştirir."
+        },
+        {
+          "session_id": "actions-03",
+          "title_tr": "Kedinin yaptığı eylemler",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "The cat is sleeping.",
+            "The cat is eating."
+          ],
+          "review_targets": [
+            "cat",
+            "sleep",
+            "eat"
+          ],
+          "teacher_language": [
+            "The cat is sleeping.",
+            "The cat is eating."
+          ],
+          "learner_action": "Aynı kedi karakterinin iki eylemini dinler; sadece eylem değişir.",
+          "practice": "İki sahne arasında sesli cümleyi doğru sahneyle eşleştirir.",
+          "exit_check": "Sleeping ve eating içeren iki cümleyi görselden ayırt eder."
+        },
+        {
+          "session_id": "actions-04",
+          "title_tr": "Çocuk karakter ve eylemleri",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "boy",
+            "The boy is running.",
+            "The boy is reading."
+          ],
+          "review_targets": [
+            "run",
+            "read",
+            "The cat is sleeping.",
+            "The cat is eating."
+          ],
+          "teacher_language": [
+            "Boy.",
+            "The boy is running.",
+            "The boy is reading."
+          ],
+          "learner_action": "Aynı çocuk karakterini tanır; iki farklı eylemi dinleyip sahneyle eşleştirir.",
+          "practice": "Önce boy kelimesi ayrı tanıtılır; sonra iki kısa cümle modellenir.",
+          "exit_check": "Boy, running ve reading hedeflerini sesli ifadelerle eşleştirir."
+        },
+        {
+          "session_id": "actions-05",
+          "title_tr": "Eylemleri tekrar et",
+          "minutes": 4,
+          "new_spoken_targets": [],
+          "review_targets": [
+            "sleep",
+            "run",
+            "eat",
+            "read",
+            "The cat is sleeping.",
+            "The cat is eating.",
+            "The boy is running.",
+            "The boy is reading."
+          ],
+          "teacher_language": [
+            "The cat is sleeping.",
+            "The boy is running."
+          ],
+          "learner_action": "Kedi ve çocuk sahneleri arasında karışık dinleme oyunu oynar.",
+          "practice": "İlk olarak iki seçenekli hatırlama; bütün sahneler öğrenildikten sonra üçlü kontrol.",
+          "exit_check": "Her cümle için rehberli eşleştirme gözlemlenir; yanlışlarda yeniden öğretim yapılır."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-feelings-01",
+      "title_tr": "Duygular ve İhtiyaçlar",
+      "sessions": [
+        {
+          "session_id": "feelings-01",
+          "title_tr": "Hungry ve sleepy",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "hungry",
+            "sleepy"
+          ],
+          "review_targets": [],
+          "teacher_language": [
+            "Hungry.",
+            "Sleepy."
+          ],
+          "learner_action": "Aynı karakterin iki farklı yüz ve beden ipucunu görür; yiyecek veya yatak gibi cevabı ele veren nesneler kullanılmaz.",
+          "practice": "Önce tek tek modelleme, sonra iki sahne arasında dinleyerek seçim.",
+          "exit_check": "İki kelimeyi farklı görsel ipuçlarıyla eşleştirir."
+        },
+        {
+          "session_id": "feelings-02",
+          "title_tr": "Happy ve I am kalıbı",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "happy",
+            "I am happy."
+          ],
+          "review_targets": [
+            "hungry",
+            "sleepy"
+          ],
+          "teacher_language": [
+            "Happy.",
+            "I am happy."
+          ],
+          "learner_action": "Happy kelimesini ve tanıdık I am kalıbıyla tam ifadeyi aynı karakter üzerinden öğrenir.",
+          "practice": "İlk önce happy tek başına; sonra I am happy. cümlesi iki görsel arasından seçilir.",
+          "exit_check": "Happy kelimesini ve I am happy. ifadesini tanır."
+        },
+        {
+          "session_id": "feelings-03",
+          "title_tr": "I am hungry ve I am sleepy",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "I am hungry.",
+            "I am sleepy."
+          ],
+          "review_targets": [
+            "hungry",
+            "sleepy",
+            "happy",
+            "I am happy."
+          ],
+          "teacher_language": [
+            "I am hungry.",
+            "I am sleepy."
+          ],
+          "learner_action": "Aynı I am kalıbı korunur, yalnızca duygu kelimesi değişir.",
+          "practice": "İki tam cümle sesli olarak modellenir ve sahnelerle eşleştirilir.",
+          "exit_check": "Üç duygu kelimesini ve üç I am cümlesini öğretim içinde ayırt eder."
+        },
+        {
+          "session_id": "feelings-04",
+          "title_tr": "Duyguları tekrar et",
+          "minutes": 4,
+          "new_spoken_targets": [],
+          "review_targets": [
+            "hungry",
+            "sleepy",
+            "happy",
+            "I am hungry.",
+            "I am sleepy.",
+            "I am happy."
+          ],
+          "teacher_language": [
+            "I am hungry.",
+            "I am sleepy.",
+            "I am happy."
+          ],
+          "learner_action": "Yeni çizimler üzerinden kelime ve cümleleri tekrar dinler; yüz ifadesi tek ipucu olmaz.",
+          "practice": "Kısa biçimlendirici kontrol; tekrar serbest.",
+          "exit_check": "Yanlış anlaşılan duygu yeniden öğretilir; puan veya başarısızlık etiketi kullanılmaz."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-classroom-01",
+      "title_tr": "Sınıf Eşyaları ve Yönergeler",
+      "sessions": [
+        {
+          "session_id": "classroom-01",
+          "title_tr": "Kalem ve masa",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "pencil",
+            "table"
+          ],
+          "review_targets": [
+            "book"
+          ],
+          "teacher_language": [
+            "Book.",
+            "Pencil.",
+            "Table."
+          ],
+          "learner_action": "Book kelimesi kısa hatırlatılır; pencil ve table ayrı görsellerle tanıtılır.",
+          "practice": "İlk sunumda tek nesne, ardından iki seçenekli bulma.",
+          "exit_check": "Pencil ve table kelimelerini görselden tanır."
+        },
+        {
+          "session_id": "classroom-02",
+          "title_tr": "Open ve close",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "open",
+            "close"
+          ],
+          "review_targets": [
+            "book"
+          ],
+          "teacher_language": [
+            "Open.",
+            "Close."
+          ],
+          "learner_action": "Aynı kitap bir kez açılır, başlangıç hâline döner ve kapatılır; çocuk hareketi taklit edebilir veya ekrana dokunabilir.",
+          "practice": "İki hareket ayrı modellenir; sonra iki seçenekli eşleştirme.",
+          "exit_check": "Open ve close hareketlerini birbirinden ayırır."
+        },
+        {
+          "session_id": "classroom-03",
+          "title_tr": "Kitabını aç ve kapat",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "Open your book.",
+            "Close your book."
+          ],
+          "review_targets": [
+            "open",
+            "close",
+            "book"
+          ],
+          "teacher_language": [
+            "Open your book.",
+            "Close your book."
+          ],
+          "learner_action": "İki tek adımlı yönergeyi önce öğretmen modellemesiyle, sonra model olmadan dinler.",
+          "practice": "Yönergeler tek tek verilir; çocuk gerçek kitapla veya eşdeğer ekran etkileşimiyle yanıtlar.",
+          "exit_check": "Her iki komutu güvenli biçimde yapar veya ekranda doğru eylemi seçer."
+        },
+        {
+          "session_id": "classroom-04",
+          "title_tr": "Kalemini eline al",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "pick up",
+            "Pick up your pencil."
+          ],
+          "review_targets": [
+            "pencil",
+            "table"
+          ],
+          "teacher_language": [
+            "Pick up.",
+            "Pick up your pencil."
+          ],
+          "learner_action": "Pick up tek bir bütün ifade olarak öğretilir; kalem masadan kaldırılır.",
+          "practice": "Önce eylem gösterilerek öğretim, sonra sesli yönergeyle dokunma veya güvenli hareket.",
+          "exit_check": "Pick up your pencil. yönergesini tek adım olarak anlar."
+        },
+        {
+          "session_id": "classroom-05",
+          "title_tr": "Sınıf yönergelerini tekrar et",
+          "minutes": 4,
+          "new_spoken_targets": [],
+          "review_targets": [
+            "Open your book.",
+            "Close your book.",
+            "Pick up your pencil."
+          ],
+          "teacher_language": [
+            "Open your book.",
+            "Pick up your pencil.",
+            "Close your book."
+          ],
+          "learner_action": "Üç yönergeyi karışık sırada dinler; öğretim sırasında gösterilmeyen eşdeğer sahnelerde yanıt verir.",
+          "practice": "Üç komutun tamamı öğretilmiş olduğundan kısa üç seçenekli kontrol yapılabilir.",
+          "exit_check": "Her komut için rehberli doğru yanıt gözlemlenir."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-body-01",
+      "title_tr": "Vücut Bölümleri ve Hareketler",
+      "sessions": [
+        {
+          "session_id": "body-01",
+          "title_tr": "Burun, kulaklar ve baş",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "nose",
+            "ears",
+            "head"
+          ],
+          "review_targets": [],
+          "teacher_language": [
+            "Nose.",
+            "Ears.",
+            "Head."
+          ],
+          "learner_action": "Aynı karakterde her vücut bölümü ayrı tanıtılır; ears için iki kulak birlikte gösterilir.",
+          "practice": "Her hedef tek tek modellenir, sonra iki seçenekli resim eşleştirme.",
+          "exit_check": "Üç kelimeyi görselden tanır."
+        },
+        {
+          "session_id": "body-02",
+          "title_tr": "Touch your nose ve touch your ears",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "touch",
+            "Touch your nose.",
+            "Touch your ears."
+          ],
+          "review_targets": [
+            "nose",
+            "ears",
+            "head"
+          ],
+          "teacher_language": [
+            "Touch.",
+            "Touch your nose.",
+            "Touch your ears."
+          ],
+          "learner_action": "Kendi vücuduna nazikçe dokunma örneği gösterilir; çocuk isterse kendisi yapar veya ekrandaki resmi seçer.",
+          "practice": "Her komut tek tek öğretilir; fiziksel hareket zorunlu değildir.",
+          "exit_check": "İki komutu güvenli hareketle veya dokunmatik seçimle anlar."
+        },
+        {
+          "session_id": "body-03",
+          "title_tr": "Touch your head ve tekrar",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "Touch your head."
+          ],
+          "review_targets": [
+            "Touch your nose.",
+            "Touch your ears.",
+            "nose",
+            "ears",
+            "head"
+          ],
+          "teacher_language": [
+            "Touch your head.",
+            "Touch your nose.",
+            "Touch your ears."
+          ],
+          "learner_action": "Son komut öğretilir; ardından üç komut karışık sırada yeniden dinlenir.",
+          "practice": "Üç komutun tamamı öğretildikten sonra iki ve üç seçenekli görsel kontroller.",
+          "exit_check": "Her komut için en az bir rehberli doğru yanıt gözlemlenir."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-positions-01",
+      "title_tr": "Nesneler ve Temel Konumlar",
+      "sessions": [
+        {
+          "session_id": "positions-01",
+          "title_tr": "Çanta ve üstünde",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "bag",
+            "on",
+            "The pencil is on the table."
+          ],
+          "review_targets": [
+            "pencil",
+            "table"
+          ],
+          "teacher_language": [
+            "Bag.",
+            "On.",
+            "The pencil is on the table."
+          ],
+          "learner_action": "Kalem ve masa hatırlatılır; çanta tanıtılır; kalem masanın üstünde gösterilir.",
+          "practice": "Önce nesneler tek tek, sonra tek konum cümlesi modellenir.",
+          "exit_check": "Bag ve on kelimelerini ilgili sahneyle eşleştirir."
+        },
+        {
+          "session_id": "positions-02",
+          "title_tr": "Altında",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "under",
+            "The pencil is under the table."
+          ],
+          "review_targets": [
+            "pencil",
+            "table",
+            "on",
+            "The pencil is on the table."
+          ],
+          "teacher_language": [
+            "Under.",
+            "The pencil is under the table."
+          ],
+          "learner_action": "Aynı masa ve kalem korunur; yalnızca kalemin konumu değiştirilir.",
+          "practice": "Önce under ayrı öğretilir; ardından on/under karşılaştırması yapılır.",
+          "exit_check": "Under kelimesini ve tam cümleyi sahneyle eşleştirir."
+        },
+        {
+          "session_id": "positions-03",
+          "title_tr": "Çantanın içinde",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "in",
+            "The pencil is in the bag."
+          ],
+          "review_targets": [
+            "bag",
+            "on",
+            "under"
+          ],
+          "teacher_language": [
+            "In.",
+            "The pencil is in the bag."
+          ],
+          "learner_action": "Kalem açık çantanın içinde tamamen görünür biçimde gösterilir.",
+          "practice": "In ayrı öğretilir, sonra üç konumun anlamı karşılaştırılır.",
+          "exit_check": "In kelimesini ve cümleyi belirsiz olmayan görselle eşleştirir."
+        },
+        {
+          "session_id": "positions-04",
+          "title_tr": "Kalem nerede? İlk cevap",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "Where is my pencil?",
+            "It is on the table."
+          ],
+          "review_targets": [
+            "pencil",
+            "table",
+            "bag",
+            "on",
+            "under",
+            "in"
+          ],
+          "teacher_language": [
+            "Where is my pencil?",
+            "It is on the table."
+          ],
+          "learner_action": "Soru kalıbı nötr sahnede tanıtılır; ardından ilk tam cevap modellenir.",
+          "practice": "Soru ve cevap iki ayrı kısa ses parçası olarak dinletilir, sonra birleştirilir.",
+          "exit_check": "Sorunun nesnenin yerini sorduğunu ve ilk cevabı anlar."
+        },
+        {
+          "session_id": "positions-05",
+          "title_tr": "Diğer konum cevapları ve tekrar",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "It is under the table.",
+            "It is in the bag."
+          ],
+          "review_targets": [
+            "Where is my pencil?",
+            "It is on the table.",
+            "on",
+            "under",
+            "in"
+          ],
+          "teacher_language": [
+            "It is under the table.",
+            "It is in the bag."
+          ],
+          "learner_action": "Aynı soru korunur, cevap değiştikçe tek nesnenin yeri değişir.",
+          "practice": "Üç cevap da öğretildikten sonra aynı sahne düzeninde dinleme eşleştirmesi.",
+          "exit_check": "Üç konumun her biri için rehberli doğru eşleştirme gözlemlenir."
+        }
+      ]
+    },
+    {
+      "lesson_id": "a1-prelisten-preferences-01",
+      "title_tr": "Yiyecek Tercihleri",
+      "sessions": [
+        {
+          "session_id": "preferences-01",
+          "title_tr": "Elma, muz ve portakal",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "banana",
+            "orange"
+          ],
+          "review_targets": [
+            "apple"
+          ],
+          "teacher_language": [
+            "Apple.",
+            "Banana.",
+            "Orange."
+          ],
+          "learner_action": "Apple hatırlatılır; banana ve orange tek tek net resimlerle tanıtılır.",
+          "practice": "Önce iki seçenekli eşleştirme; üçlü seçim ancak üç meyve de öğretildikten sonra.",
+          "exit_check": "Üç meyve adını sesli kelimeyle eşleştirir."
+        },
+        {
+          "session_id": "preferences-02",
+          "title_tr": "Bir tane ve birden fazla",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "apples",
+            "bananas",
+            "oranges"
+          ],
+          "review_targets": [
+            "apple",
+            "banana",
+            "orange"
+          ],
+          "teacher_language": [
+            "Apple. Apples.",
+            "Banana. Bananas.",
+            "Orange. Oranges."
+          ],
+          "learner_action": "Her meyvenin tekil ve çoğul görseli yan yana sunulur; yazım kuralı terimleri kullanılmaz.",
+          "practice": "Önce her tekil/çoğul çifti ayrı, sonra öğretilmiş üç çift karışık dinletilir.",
+          "exit_check": "Çoğul ses biçimini iki veya üç aynı meyvenin görseliyle eşleştirir."
+        },
+        {
+          "session_id": "preferences-03",
+          "title_tr": "Do you like? sorusu",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "Do you like apples?",
+            "Do you like bananas?",
+            "Do you like oranges?"
+          ],
+          "review_targets": [
+            "apples",
+            "bananas",
+            "oranges"
+          ],
+          "teacher_language": [
+            "Do you like apples?",
+            "Do you like bananas?",
+            "Do you like oranges?"
+          ],
+          "learner_action": "Aynı doğal soru kalıbı üç meyveyle modellenir; iki karakter sabit konuşmacı rolleriyle gösterilir.",
+          "practice": "Soruda adı geçen meyveyi bulur; cevap henüz eklenmez.",
+          "exit_check": "Üç soruda da hangi meyvenin sorulduğunu anlar."
+        },
+        {
+          "session_id": "preferences-04",
+          "title_tr": "Yes, I do cevabı",
+          "minutes": 5,
+          "new_spoken_targets": [
+            "Yes, I do."
+          ],
+          "review_targets": [
+            "Do you like apples?",
+            "Do you like bananas?",
+            "Do you like oranges?"
+          ],
+          "teacher_language": [
+            "Yes, I do."
+          ],
+          "learner_action": "İkinci konuşmacı aynı olumlu yanıt kalıbını üç soruya da doğal şekilde verir.",
+          "practice": "Önce tek cevap kalıbı, sonra bir soru-cevap örneği.",
+          "exit_check": "Yes, I do. ifadesini olumlu cevap olarak tanır."
+        },
+        {
+          "session_id": "preferences-05",
+          "title_tr": "Meyve konuşmalarını dinle",
+          "minutes": 5,
+          "new_spoken_targets": [],
+          "review_targets": [
+            "Do you like apples? Yes, I do.",
+            "Do you like bananas? Yes, I do.",
+            "Do you like oranges? Yes, I do."
+          ],
+          "teacher_language": [
+            "Do you like apples? Yes, I do.",
+            "Do you like bananas? Yes, I do.",
+            "Do you like oranges? Yes, I do."
+          ],
+          "learner_action": "İki konuşmacının kısa konuşmalarını dinler ve adı geçen meyveyi resimden seçer.",
+          "practice": "Tüm seçenekler öğretildiği için üç seçenekli kısa biçimlendirici kontrol.",
+          "exit_check": "Her meyve konuşması için doğru eşleştirme gözlemlenir; yanlışta konuşma yeniden modellenir."
+        }
+      ]
+    }
+  ],
+  "validation_requirements": [
+    "Her oturum 4–6 dakika planlanmalı ve 7 dakikayı aşmamalı.",
+    "Her oturumda en fazla üç yeni sözlü hedef olmalı; tekrar hedefleri ayrı listelenmeli.",
+    "Yeni kelime, sabit ifade, yönerge, soru kalıbı ve cevap kalıbı ayrı hedef olarak sayılmalı.",
+    "İlk kez öğretilen hedeflerde bağımsız üç seçenekli test kullanılmamalı.",
+    "Çocuk doğru cevabı okuyarak bulmak zorunda olmamalı.",
+    "Her oturum için görsel, ses ve çocuk pedagojisi incelemesi yapılmalı.",
+    "5–6 ve 6–7 yaş alt gruplarıyla gözlem/pilot yapılmadan süre ve ustalık eşikleri kesinleştirilmemeli."
+  ],
+  "non_claims": [
+    "Bu plan uzman onayı veya çocuklarla pilot yapılmış olduğu anlamına gelmez.",
+    "Bu plan runtime entegrasyonu, gerçek ses kaydı veya görsel üretimi değildir.",
+    "CEFR A1 etiketi yaş uygunluğu ya da resmî sertifikasyon anlamına gelmez."
+  ]
+}
