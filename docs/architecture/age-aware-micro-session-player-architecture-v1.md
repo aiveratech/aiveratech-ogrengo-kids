@@ -9,7 +9,7 @@
 Repository inspection at the parent branch confirmed:
 
 - `UserProfile.ageGroup` is currently one of `child | teen | adult | senior`. There is no numeric age or child age-band field.
-- The onboarding flow assigns `ageGroup: 'child'`; its age step now records the guardian-selected first-release `5-7` band and a separate self-attestation flag. This is still not a verified consent record.
+- The onboarding flow assigns `ageGroup: 'child'`; its age step now records the guardian-selected first-release `5-7` band and a separate self-attestation flag. After email verification, sign-in reads `user_profiles.onboarding_completed` and sends incomplete accounts back through profile and guardian age selection. This is still not a verified consent record.
 - `LearnerState.lessonProgress` stores lesson status, best score, attempts and completion timestamp keyed by lesson ID.
 - Local persistence is implemented by `localLearnerRepository`; authenticated progress is hydrated from Supabase and authoritative learning writes are routed through `learningSync` and server endpoints.
 - `LessonPlayer` is the shared legacy player. It includes hearts, writing/speaking paths, generic answer feedback and XP-oriented completion. It must not be globally changed as part of this work.
@@ -139,13 +139,14 @@ Until those decisions are approved, the component may emit local UI completion b
 
 1. Confirmed: the first-release target age is 5–7.
 2. Implement guardian-facing age-band selection and the local-only profile contract. (implemented; no remote schema change)
-3. Implement and test a pure age-band resolver with safe fallback. (implemented; still not connected to player routing)
-4. Implement the typed script adapter and schema validation. (prototype complete)
-5. Implement the isolated player component without application routing. (prototype complete)
-6. Add state-machine tests for sequence order, replay/retry, pause/resume and no-penalty behavior. (initial coverage complete; manual UX/audio review remains)
-7. Integrate with the parent application's existing progress callback only after session-to-lesson completion semantics are approved.
-8. Run unit tests, TypeScript validation, production build and manual child-UX review.
-9. Keep the PR draft until pedagogical, privacy, accessibility and product approvals are complete.
+3. Ensure email-verified accounts that have not completed onboarding return to the guardian age-selection step. (implemented with a read-only profile status check)
+4. Implement and test a pure age-band resolver with safe fallback. (implemented; still not connected to player routing)
+5. Implement the typed script adapter and schema validation. (prototype complete)
+6. Implement the isolated player component without application routing. (prototype complete)
+7. Add state-machine tests for sequence order, replay/retry, pause/resume and no-penalty behavior. (initial coverage complete; manual UX/audio review remains)
+8. Integrate with the parent application's existing progress callback only after session-to-lesson completion semantics are approved.
+9. Run unit tests, TypeScript validation, production build and manual child-UX review.
+10. Keep the PR draft until pedagogical, privacy, accessibility and product approvals are complete.
 
 ## 10. Explicit non-actions
 
