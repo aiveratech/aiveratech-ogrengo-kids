@@ -33,6 +33,10 @@
         {
           "en": "yellow",
           "tr": "sarı"
+        },
+        {
+          "en": "ball",
+          "tr": "top"
         }
       ],
       "language_pattern": null,
@@ -44,7 +48,7 @@
       "also_supports": [
         "a1-listen-011"
       ],
-      "notes": "Activity 11 also requires the word ball and recognition of a color adjective in a noun phrase."
+      "notes": "Activity 11 also requires the word ball and recognition of a color adjective in a noun phrase. Teach all three colors and ball before assessment."
     },
     {
       "sequence": 2,
@@ -53,6 +57,10 @@
       "title_tr": "Tanıdık Hayvanlar",
       "status": "new_content_required",
       "target_words": [
+        {
+          "en": "cat",
+          "tr": "kedi"
+        },
         {
           "en": "cat",
           "tr": "kedi"
@@ -101,6 +109,10 @@
         {
           "en": "read",
           "tr": "okumak"
+        },
+        {
+          "en": "boy",
+          "tr": "erkek çocuk"
         }
       ],
       "language_pattern": "The cat is sleeping. / The boy is running.",
@@ -110,7 +122,7 @@
         "a1-listen-009",
         "a1-listen-012"
       ],
-      "notes": "Do not assess present continuous before the structure and relevant action vocabulary have been taught."
+      "notes": "Teach the nouns cat and boy, action verbs, and present-continuous forms before assessing the two sentence items."
     },
     {
       "sequence": 4,
@@ -166,6 +178,10 @@
         {
           "en": "pick up",
           "tr": "almak"
+        },
+        {
+          "en": "table",
+          "tr": "masa"
         }
       ],
       "language_pattern": "Open your book. / Close your book. / Pick up your pencil.",
@@ -175,7 +191,7 @@
         "a1-listen-013",
         "a1-listen-015"
       ],
-      "notes": "Book exists in Pre-A1; pencil and the imperative verbs need explicit teaching. Activity 15 also requires table and location phrases."
+      "notes": "Book exists in Pre-A1; pencil, table and the imperative verbs need explicit teaching. Activity 15 also requires location phrases and bag."
     },
     {
       "sequence": 6,
@@ -223,6 +239,10 @@
         {
           "en": "pencil",
           "tr": "kalem"
+        },
+        {
+          "en": "bag",
+          "tr": "çanta"
         }
       ],
       "language_pattern": "on the table / under the table / in the bag",
@@ -231,7 +251,7 @@
       "activities_unlocked": [
         "a1-listen-015"
       ],
-      "notes": "Chair and the sentence by the desk already exist in A1 Unit 8. Do not duplicate that listening item."
+      "notes": "Teach pencil, table, bag and on/under/in location phrases before assessment. Chair and the sentence by the desk already exist in A1 Unit 8."
     },
     {
       "sequence": 8,
@@ -257,9 +277,10 @@
       "teaching_example": "Do you like apples? Yes, I do.",
       "guided_practice": "Teach fruit names first, then model the question and short affirmative answer with varied examples.",
       "activities_unlocked": [
+        "a1-listen-001",
         "a1-listen-016"
       ],
-      "notes": "Apple exists in A1 Unit 7; banana, orange and the question-response pattern need to be taught and practised."
+      "notes": "Apple exists in A1 Unit 7; banana and orange and the question-response pattern need to be taught and practised. Activity 1 also uses banana and orange as distractors, so it must follow this prerequisite lesson or use already taught distractors."
     }
   ],
   "existing_curriculum_reuse": [
