@@ -1,0 +1,228 @@
+{
+  "audit_id": "ogrengo-exercise-schema-contract-v1",
+  "repository": "aiveratech/aiveratech-ogrengo-kids",
+  "reviewed_ref": "main",
+  "reviewed_files": [
+    {
+      "path": "src/types.ts",
+      "blob_sha": "c3aa263e2657d54dbefba7b4f78a0c60ab16c71e"
+    },
+    {
+      "path": "src/components/LessonPlayer.tsx",
+      "blob_sha": "a9028fa9cfa43f12b1dd57e2286c1ac79be715b7"
+    },
+    {
+      "path": "src/data/curriculum.ts",
+      "blob_sha": "e7c1cb74350da3e2fbdc0457f037ff6c189a37de"
+    },
+    {
+      "path": "package.json",
+      "blob_sha": "8ec36238fd2604d8c89e122b5f50142d4c7cfd2b"
+    }
+  ],
+  "scope_tr": "Mevcut main dalındaki TypeScript tipleri, ders oynatıcı ve örnek müfredat statik olarak incelendi. Pilot JSON yükleme/adapter yolu doğrulanmadı. CI/build/test çalıştırılmadı.",
+  "summary": {
+    "severity": "high",
+    "finding_tr": "Pilot JSON şeması ile uygulamanın ExerciseItem sözleşmesi doğrudan uyumlu değil. Aynı etkinlik türü adlarının bulunması entegrasyon kanıtı değildir.",
+    "recommendation_tr": "Tek sürümlü canonical schema ve runtime doğrulamalı adapter oluşturulmalı. Pilot JSON doğrudan uygulama tipine cast edilmemeli."
+  },
+  "application_contract": {
+    "exercise_types": [
+      "multiple_choice",
+      "word_matching",
+      "sentence_ordering",
+      "fill_blank",
+      "listening",
+      "image_vocab",
+      "translation",
+      "spelling",
+      "pronunciation",
+      "reading",
+      "writing",
+      "speaking"
+    ],
+    "fields": [
+      "id",
+      "type",
+      "promptEn",
+      "promptTr",
+      "displayText?",
+      "audioText?",
+      "readingPassage?",
+      "emojiHint?",
+      "options?",
+      "pairs?",
+      "wordsToOrder?",
+      "answerKey",
+      "explanationEn",
+      "explanationTr",
+      "assessmentCriteria?",
+      "difficulty"
+    ],
+    "match_pair": {
+      "left": "string",
+      "right": "string"
+    },
+    "age_group": [
+      "child",
+      "teen",
+      "adult",
+      "senior"
+    ]
+  },
+  "findings": [
+    {
+      "severity": "critical",
+      "id": "SCHEMA-01",
+      "area": "Pilot/app integration",
+      "finding_tr": "Pilot alanları snake_case (prompt_en, answer_key, words_to_order, audio_text_en); uygulama camelCase (promptEn, answerKey, wordsToOrder, audioText). Pilot JSON adapter/import yolu main dalında doğrulanmadı.",
+      "action_tr": "Versioned parser/adapter ve runtime schema validation ekle; eksik alan ve bilinmeyen enum değerlerini reddet."
+    },
+    {
+      "severity": "critical",
+      "id": "SCHEMA-02",
+      "area": "word_matching",
+      "finding_tr": "Questions & Answers pilot pairs alanında [left,right] ikilileri var. Uygulama MatchPair[] içinde {left,right} nesneleri bekliyor.",
+      "impact_tr": "Renderer p.left/p.right okuduğu için dizi biçimi eşleşmeleri bozar.",
+      "action_tr": "Tek canonical çift şeması belirle ve dönüştürme/validasyon testi ekle."
+    },
+    {
+      "severity": "critical",
+      "id": "SCHEMA-03",
+      "area": "fill_blank",
+      "finding_tr": "LessonPlayer fill_blank için seçenekleri selectedOption üzerinden kontrol ediyor; ayrı metin girişi render etmiyor. Simple Sentence Patterns SEN-Q13/SEN-Q19 accepted_answers var ama options yok.",
+      "impact_tr": "Bu etkinliklerde yanıt kontrolü için kullanıcı arayüzü oluşmaz; canCheck false kalır.",
+      "action_tr": "Şimdilik seçenekli fill_blank kullan veya typed fill_blank ve accepted_answers normalizasyonunu renderer'a ekle."
+    },
+    {
+      "severity": "high",
+      "id": "SCHEMA-04",
+      "area": "sentence_ordering",
+      "finding_tr": "Pilot words_to_order, uygulama wordsToOrder bekliyor. Uygulama answerKey'i string bekleyip kelimeleri birleştirerek noktalama boşluklarını normalize ediyor.",
+      "action_tr": "Alan adlarını adapter ile eşle; yinelenen tokenlar için index tabanlı UI key ve alternatif noktalama testleri ekle."
+    },
+    {
+      "severity": "high",
+      "id": "SCHEMA-05",
+      "area": "listening",
+      "finding_tr": "Uygulama audioText alanını speakEnglish ile seslendiriyor. Pilot audio_text_en/audio_status alanları doğrudan desteklenmiyor; recording_required gerçek kayıt dosyası demek değildir.",
+      "action_tr": "audio_asset_id, locale, transcript ve TTS fallback politikasını ayır; gerçek medya dosyası doğrulaması ekle."
+    },
+    {
+      "severity": "high",
+      "id": "SCHEMA-06",
+      "area": "image_vocab",
+      "finding_tr": "Uygulama görseli yalnızca emojiHint === 'APPLE' için gösteriyor. Pilot asset_required ve asset_alt_text_tr alanları renderer'da kullanılmıyor.",
+      "action_tr": "asset_id/uri/alt_text alanlarını bağla; eksik medya için yayın öncesi kontrol koy."
+    },
+    {
+      "severity": "high",
+      "id": "SCHEMA-07",
+      "area": "age bands",
+      "finding_tr": "Pilot age_3_5, age_6_8, age_9_12, age_13_17, age_18_plus kullanıyor; uygulama AgeGroup sadece child, teen, adult, senior.",
+      "action_tr": "Kesin yaş bandını ayrı alan olarak koru; ürün segmenti ageGroup ile karıştırma ve sınır yaş testleri ekle."
+    },
+    {
+      "severity": "high",
+      "id": "SCHEMA-08",
+      "area": "speaking/pronunciation",
+      "finding_tr": "LessonPlayer transcript/metin üzerinden computeWordMatchClarity çalıştırıyor ve acousticAvailable false kaydediyor. Bu fonem veya akustik telaffuz puanlaması değil.",
+      "action_tr": "Bunu transcript lexical match olarak adlandır; akustik değerlendirme iddiası gerçek sağlayıcı ve doğrulama gelene kadar yapılmamalı."
+    },
+    {
+      "severity": "medium",
+      "id": "SCHEMA-09",
+      "area": "writing",
+      "finding_tr": "Pilot rubrik dizileri uygulama ExerciseItem tipinde yapılandırılmış alan değil; yalnızca assessmentCriteria string var. Rubriklerin AI değerlendirmeye aktarımı doğrulanmadı.",
+      "action_tr": "Ağırlıklı yapılandırılmış rubrik tanımla ve değerlendirme isteğine açıkça aktar."
+    },
+    {
+      "severity": "medium",
+      "id": "SCHEMA-10",
+      "area": "word matching scoring",
+      "finding_tr": "Uygulama eşleşme kaydını yalnızca doğru eş seçilince tutuyor; yanlış denemeler state'e yazılmıyor ve kontrol yalnızca tamamlanan çift sayısını inceliyor.",
+      "action_tr": "Kısmi doğruluk ve yanlış deneme ölçümü/feedback tasarla."
+    },
+    {
+      "severity": "medium",
+      "id": "SCHEMA-11",
+      "area": "unit and lesson",
+      "finding_tr": "Pilot lesson_steps/vocabulary alanları mevcut CurriculumUnit/LessonItem modelinde aynı biçimde yok; pilot vocab nesneleri VocabItem sözleşmesiyle aynı değil.",
+      "action_tr": "Unit/lesson/vocab/activity mapping tablosu ve kayıpsız adapter testleri ekle."
+    },
+    {
+      "severity": "medium",
+      "id": "SCHEMA-12",
+      "area": "test",
+      "finding_tr": "package.json içinde lint ve build scriptleri var; ayrı test script'i görünmüyor. CI workflow çalıştırması bu incelemede yapılmadı.",
+      "action_tr": "Schema contract testlerini ekle ve CI'da lint/build ile birlikte çalıştır."
+    }
+  ],
+  "recommended_contract": {
+    "version": "1.0.0",
+    "principles": [
+      "Canonical JSON schema veya açık versioned adapter.",
+      "Eksik zorunlu alanları sessizce dönüştürme; reddet.",
+      "İçerik medya ihtiyacını gerçek medya varlığından ayrı tut.",
+      "age_band ile profile age_group ayrı olsun.",
+      "Rubrik ve kabul edilen cevaplar import sırasında kaybolmasın."
+    ],
+    "type_fields": {
+      "multiple_choice": [
+        "options",
+        "answer_key"
+      ],
+      "word_matching": [
+        "pairs:[{left,right}]"
+      ],
+      "sentence_ordering": [
+        "words_to_order",
+        "answer_key"
+      ],
+      "fill_blank": [
+        "input_mode",
+        "accepted_answers or options"
+      ],
+      "listening": [
+        "audio_asset_id or tts_policy",
+        "transcript",
+        "options",
+        "answer_key"
+      ],
+      "image_vocab": [
+        "asset_id",
+        "alt_text_tr",
+        "options",
+        "answer_key"
+      ],
+      "pronunciation": [
+        "target_text",
+        "scoring_method",
+        "rubric"
+      ],
+      "speaking": [
+        "target_text?",
+        "scoring_method",
+        "rubric"
+      ],
+      "writing": [
+        "rubric:[{criterion,weight,description}]",
+        "privacy_policy"
+      ]
+    }
+  },
+  "next_steps": [
+    "Main dalın tamamında pilot JSON loader/adapter var mı kontrol et.",
+    "Canonical JSON Schema veya Zod şeması tasarla.",
+    "Tüm 12 etkinlik türü için adapter ve contract fixture testleri yaz.",
+    "Yaş bandı eşlemesi ve çocuk gizliliği kontrollerini ekle.",
+    "Lint/build/CI çalıştır ve gerçek sonuçları raporla.",
+    "Ancak bundan sonra seçilmiş Pre-A1 pilotlarını uygulamaya bağla."
+  ],
+  "status": "draft",
+  "ci_run": false,
+  "build_run": false,
+  "runtime_adapter_verified": false,
+  "human_review_required": true,
+  "publication_approved": false
+}
