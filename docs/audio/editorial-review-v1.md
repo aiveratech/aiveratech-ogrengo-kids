@@ -29,18 +29,20 @@
 - **Optional distractor refinement for editor review:** “Goodbye! This is my book.” This isolates greeting recognition while preserving the rest of the sentence. Do not change the live option without approval.
 - **Decision:** Transcript can proceed to language/audio review. Option refinement is optional, not a blocker.
 
-### 2. A1 — Spelling & Vowel Sounds
+### 2. A1 — Spelling & Vowel Sounds: sound recognition decision
 
 - Exercise ID: `67ca1cc4-ae5f-4a9a-9623-c1190c36c746`
-- Current instruction: “Listen and choose the word you hear.”
-- Current transcript: “Please spell the word sound.”
-- Correct option: “sound”; distractors: “round”, “sand”.
-- **Assessment:** The current spoken sentence names the answer explicitly and does not match the word-recognition instruction. The title also implies spelling, while the current interaction asks learners to recognize a spoken word. These are two separate alignment issues.
-- **Recording script proposal:** “Sound.”
-- **Pronunciation target:** /saʊnd/ in neutral US English. Speak once, clearly and naturally; do not spell the letters aloud.
-- **Delivery:** Approximate target 1–2 seconds, with clean onset and ending.
-- **Editor decision required:** Confirm whether the learning objective is (A) recognize the spoken word “sound”, or (B) hear a word and spell it. If A, retain the current instruction/options and consider changing the lesson/activity title so it does not promise a spelling task. If B, redesign the prompt, response interaction, answer key, and distractors as a spelling task before recording.
-- **Decision:** BLOCKED. Do not record or enable TTS until the editor selects A or B and approves the complete item.
+- Selected objective: recognize a spoken English word and distinguish it from two similar-sounding options. This is **word recognition**, not spelling.
+- Instruction (English): “Listen and choose the word you hear.”
+- Instruction (Turkish): “Dinle ve duyduğun kelimeyi seç.”
+- Recording transcript: “Sound.”
+- Correct option: “sound”
+- Distractors: “round”, “sand”
+- **Assessment:** The previous transcript “Please spell the word sound.” named the answer and measured neither clean word recognition nor a learner spelling response. It is removed. The revised single-word stimulus no longer gives the answer away.
+- **Distractor rationale:** “round” shares the /aʊnd/ ending but begins with /r/; “sand” shares the initial /s/ but has a different vowel sound. The three choices are short, single words and require attention to the spoken form.
+- **Pronunciation target:** /saʊnd/ in neutral US English. Say the word once; do not spell the letters or add an instruction to the recording.
+- **Delivery:** Approximate target 1–2 seconds, with a clean onset and ending.
+- **Decision:** Objective, instruction, transcript, answer, and options are aligned for recording. Audio recording and final audio QA remain pending. TTS fallback is permitted only as an explicitly identified fallback until a verified recording is attached.
 
 ### 3. A1 — Rooms & Furniture
 
@@ -73,7 +75,7 @@
 | Order | Exercise | Proposed script | Gate |
 |---|---|---|---|
 | 1 | Hello & Everyday Words | “Hello! This is my book.” | Language/audio review |
-| 2 | Spelling & Vowel Sounds | “Sound.” | Blocked — editor must choose recognition vs spelling |
+| 2 | Spelling & Vowel Sounds | “Sound.” | Script approved; recording and audio QA pending |
 | 3 | Rooms & Furniture | “There is a chair by the desk.” | Language/audio review |
 | 4 | Finding Your Way | “Go straight for two blocks and turn left.” | Language/audio review |
 
@@ -81,11 +83,11 @@
 
 - [ ] English language editor approves every transcript and pronunciation.
 - [ ] Pedagogy reviewer approves the objective, instruction, correct answer, and distractors as one complete item.
-- [ ] Content editor resolves the A1 “sound” activity: word recognition or spelling.
+- [x] Content editor selects word recognition for the A1 “sound” activity; spelling is not the target.
 - [ ] Content editor approves or rejects the optional distractor refinements.
 - [ ] Audio producer confirms voice, pacing, recording format, and quality targets in `README.md`.
 
-**No recording is authorized by this document.** Once the item-level sign-offs are complete, the approved scripts can be recorded, reviewed, hashed, and attached to canonical content through the separately gated Storage workflow.
+**The content owner has selected and approved the word-recognition direction and script for review.** No audio file has been recorded, uploaded, or verified. Formal language/pedagogy review and audio QA remain release gates before the asset can be published.
 
 
 ## Reviewer sign-off record
@@ -95,7 +97,7 @@ Use this section during formal review; blank fields mean approval has not been g
 | Exercise | English editor / date | Pedagogy reviewer / date | Audio reviewer / date | Final status |
 |---|---|---|---|---|
 | Hello & Everyday Words | Pending | Pending | Pending | Not approved |
-| Spelling & Vowel Sounds | Pending | Pending | Pending | Blocked |
+| Spelling & Vowel Sounds | Pending | Pending | Pending | Script aligned; formal review and audio QA pending |
 | Rooms & Furniture | Pending | Pending | Pending | Not approved |
 | Finding Your Way | Pending | Pending | Pending | Not approved |
 

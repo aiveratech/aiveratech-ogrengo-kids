@@ -11,16 +11,23 @@
 
 The machine-readable source of truth is [listening-assets-v1.json](./listening-assets-v1.json).
 
-| Exercise | Level | Current transcript | Production status |
+| Exercise | Level | Approved / planned script | Production status |
 |---|---|---|---|
 | Hello & Everyday Words | Pre-A1 | Hello! This is my book. | Planned |
-| Spelling & Vowel Sounds | A1 | Please spell the word sound. | Blocked — editorial mismatch |
+| Spelling & Vowel Sounds | A1 | Sound. | Script aligned for word recognition; recording and audio QA pending |
 | Rooms & Furniture | A1 | There is a chair by the desk. | Planned |
 | Finding Your Way | A1 | Go straight for two blocks and turn left. | Planned |
 
-### Editorial issue requiring resolution
+### A1 “sound” editorial decision
 
-The Spelling & Vowel Sounds item asks the learner to listen and choose the word heard, but its current transcript says “Please spell the word sound.” This gives away the target and tests an instruction rather than cleanly testing recognition of the word. The manifest proposes “Sound.” as a minimal stimulus, but this is a proposal only. Do not produce or publish this clip until a language/content editor approves the corrected prompt, options, answer key, and transcript together.
+The content owner selected **spoken-word recognition**, not spelling, for this activity. The approved content direction is:
+
+- Instruction: “Listen and choose the word you hear.” / “Dinle ve duyduğun kelimeyi seç.”
+- Recording transcript: “Sound.”
+- Correct answer: “sound”
+- Distractors: “round” and “sand”
+
+The previous transcript “Please spell the word sound.” has been removed because it revealed the answer and conflicted with the task. The three short options provide useful contrasts: “round” shares the final /aʊnd/ sound but begins with /r/; “sand” shares the initial /s/ but has a different vowel. The script is aligned for recording review; final language/pedagogy sign-off, recording, and audio QA are still pending. The corresponding Supabase update is staged in migration `005_align_a1_sound_word_recognition.sql` and has **not** been applied to the connected database.
 
 ## Recording direction
 
