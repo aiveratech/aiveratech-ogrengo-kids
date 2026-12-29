@@ -80,6 +80,12 @@ test('actions lesson teaches action vocabulary and affirmative present-continuou
   assert.ok(actions.dependencies.unlocks.includes('a1-listen-009'));
   assert.ok(actions.dependencies.unlocks.includes('a1-listen-012'));
   assert.ok(actions.assessment_gate.before_unlock.includes('a1-listen-009'));
+  for (const activityId of ['a1-listen-009', 'a1-listen-012']) {
+    const activity = catalog.activities.find((item: any) => item.activity_id === activityId);
+    assert.ok(activity);
+    assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+    assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  }
   assert.ok(actions.language_focus.spelling_changes.some((item: any) => item.base === 'run' && item.ing === 'running'));
   assert.ok(actions.language_focus.model_sentences.some((item: any) => item.en === 'The cat is sleeping.'));
   assert.ok(actions.language_focus.model_sentences.some((item: any) => item.en === 'The boy is reading.'));
