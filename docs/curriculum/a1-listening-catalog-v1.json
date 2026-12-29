@@ -432,7 +432,7 @@
     {
       "activity_id": "a1-listen-006",
       "module_id": "a1-listening-m2",
-      "title": "My name is Anna",
+      "title": "My name is Deniz",
       "cefr_level": "A1",
       "difficulty": 1,
       "learning_objective": "Identify a name explicitly stated in a short personal introduction.",
@@ -481,13 +481,13 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "minor_alignment_revision",
+        "status": "existing_content_aligned",
         "items": [
           "v_name"
         ],
-        "evidence": "Name and personal introductions are taught. Prefer the existing example name Deniz in the audio and choices; current Anna example is not aligned to the canonical example."
+        "evidence": "The canonical A1 Unit 3 vocabulary entry v_name uses the exact example sentence My name is Deniz. The listening transcript and answer option now match that established example."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
       "curriculum_alignment": {
         "id": "a1-listen-006",
         "unit": "u_a1_3",
@@ -495,8 +495,8 @@
         "evidence": [
           "v_name"
         ],
-        "status": "minor_alignment_revision",
-        "note": "Name and personal introductions are taught. The existing vocabulary example uses Deniz; align this listening item to that established example."
+        "status": "existing_content_aligned",
+        "note": "The audio transcript and correct answer use the exact canonical v_name example, My name is Deniz. No additional prerequisite content is required."
       }
     },
     {
@@ -523,7 +523,7 @@
       "options": [
         {
           "option_id": "a",
-          "label": "I'm fine, thank you.",
+          "label": "I am fine, thank you.",
           "is_correct": true
         },
         {
@@ -537,10 +537,10 @@
           "is_correct": false
         }
       ],
-      "answer_key": "I'm fine, thank you.",
+      "answer_key": "I am fine, thank you.",
       "feedback": {
-        "en": "We can answer: I'm fine, thank you.",
-        "tr": "Bu soruya 'I'm fine, thank you.' diye cevap verebiliriz."
+        "en": "We can answer: I am fine, thank you.",
+        "tr": "Bu soruya 'I am fine, thank you.' diye cevap verebiliriz."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -551,14 +551,15 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "partial_structure_alignment",
+        "status": "existing_content_aligned",
         "items": [
           "v_morning",
-          "v_thanks"
+          "v_thanks",
+          "ex_a1_2_2"
         ],
-        "evidence": "How are you? and I'm fine, thank you. appear in grammar examples/lesson work; verify they are explicitly taught and practised before listening assessment."
+        "evidence": "A1 Unit 2 grammar examples explicitly model Good morning! How are you? and I am fine, thank you. Exercise ex_a1_2_2 also builds the exact response I am fine, thank you. Use the full taught form, not the unintroduced contraction I'm."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
       "curriculum_alignment": {
         "id": "a1-listen-007",
         "unit": "u_a1_2",
@@ -567,8 +568,8 @@
           "v_morning",
           "v_thanks"
         ],
-        "status": "partial_structure_alignment",
-        "note": "How are you? and I'm fine, thank you. appear in grammar examples/lesson work; verify they are explicitly taught and practised before listening assessment."
+        "status": "existing_content_aligned",
+        "note": "The exact question and full response are modelled in A1 Unit 2; ex_a1_2_2 explicitly practises I am fine, thank you. The response option uses the full taught form, not the contraction I'm."
       }
     },
     {
@@ -764,13 +765,15 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "existing_activity_overlap",
+        "status": "content_gap",
         "items": [
-          "v_chair"
+          "v_chair",
+          "desk",
+          "by"
         ],
-        "evidence": "A1 Unit 8 already contains the exact audio sentence There is a chair by the desk. and a listening item. The new catalogue item duplicates it; link to or replace the canonical item rather than duplicating."
+        "evidence": "The canonical exercise exists, but desk appears only inside a grammar example and by appears in the listening transcript; neither is established as explicitly taught and practised vocabulary/position language before this assessment. Add a clear teaching and guided-practice step for desk and by, or revise the listening item to use only explicitly taught language."
       },
-      "publication_readiness": "review_existing_canonical_exercise_and_replace_distractors",
+      "publication_readiness": "blocked_until_by_and_desk_explicitly_taught",
       "curriculum_alignment": {
         "id": "a1-listen-010",
         "unit": "u_a1_8",
@@ -779,8 +782,8 @@
         "evidence": [
           "v_chair"
         ],
-        "status": "existing_activity_overlap",
-        "note": "The sentence duplicates ex_a1_8_3. Review the existing distractors ('Two beds in the kitchen', 'A station near the park') because some vocabulary may not have been taught; replace options in the single canonical exercise after review rather than adding a second exercise.",
+        "status": "content_gap",
+        "note": "Reuse the existing canonical exercise ex_a1_8_3 rather than duplicating it, but do not publish it until desk and the spatial meaning of by are explicitly taught and practised. The current canonical distractors also need review against the taught word bank.",
         "exercise_id": "ex_a1_8_3",
         "action": "review_and_replace_existing_canonical_exercise"
       }
