@@ -249,14 +249,14 @@
         "en": "Listen and choose the action.",
         "tr": "Dinle ve eylemi seç."
       },
-      "audio_text": "Run.",
+      "audio_text": "Eat.",
       "options": [
         {
-          "label": "eat",
+          "label": "run",
           "correct": false
         },
         {
-          "label": "run",
+          "label": "eat",
           "correct": true
         },
         {
@@ -265,8 +265,8 @@
         }
       ],
       "feedback": {
-        "en": "Run. The action is run.",
-        "tr": "Run. Eylem koşmak."
+        "en": "Eat. The action is eat.",
+        "tr": "Eat. Eylem yemek yemek."
       }
     },
     {
