@@ -382,7 +382,7 @@
         },
         {
           "option_id": "b",
-          "label": "Good night!",
+          "label": "Hello!",
           "is_correct": false
         },
         {
@@ -523,12 +523,12 @@
         },
         {
           "option_id": "b",
-          "label": "My name is Tom.",
+          "label": "My name is Deniz.",
           "is_correct": false
         },
         {
           "option_id": "c",
-          "label": "It's a blue bag.",
+          "label": "Goodbye.",
           "is_correct": false
         }
       ],
@@ -765,7 +765,7 @@
         ],
         "evidence": "A1 Unit 8 already contains the exact audio sentence There is a chair by the desk. and a listening item. The new catalogue item duplicates it; link to or replace the canonical item rather than duplicating."
       },
-      "publication_readiness": "reuse_existing_canonical_exercise_after_review",
+      "publication_readiness": "review_existing_canonical_exercise_and_replace_distractors",
       "curriculum_alignment": {
         "id": "a1-listen-010",
         "unit": "u_a1_8",
@@ -775,8 +775,9 @@
           "v_chair"
         ],
         "status": "existing_activity_overlap",
-        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item.",
-        "exercise_id": "ex_a1_8_3"
+        "note": "The sentence duplicates ex_a1_8_3. Review the existing distractors ('Two beds in the kitchen', 'A station near the park') because some vocabulary may not have been taught; replace options in the single canonical exercise after review rather than adding a second exercise.",
+        "exercise_id": "ex_a1_8_3",
+        "action": "review_and_replace_existing_canonical_exercise"
       }
     },
     {
