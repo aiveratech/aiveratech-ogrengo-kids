@@ -90,7 +90,7 @@ export function LessonPlayer({
   const [lastPronunciation, setLastPronunciation] = useState<Omit<PronunciationRecord, 'id' | 'createdAt'> | undefined>(undefined);
   const [submittingComplete, setSubmittingComplete] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
-  const [audioPlaybackStatus, setAudioPlaybackStatus] = useState<'idle' | 'loading' | 'complete' | 'error'>('idle');
+  const [audioPlaybackStatus, setAudioPlaybackStatus] = useState<'idle' | 'loading' | 'playing' | 'complete' | 'error'>('idle');
   const [audioPlaybackSource, setAudioPlaybackSource] = useState<'recording' | 'gemini' | 'browser' | null>(null);
   const [audioPlaybackMessage, setAudioPlaybackMessage] = useState<string | null>(null);
   const [wrongFeedbackStage, setWrongFeedbackStage] = useState<'thinking' | 'encouraging'>('thinking');
@@ -98,7 +98,12 @@ export function LessonPlayer({
   const completeGuardRef = useRef(false);
 
   useEffect(() => {
-    return subscribeSpeakingState(setIsSpeaking);
+    return subscribeSpeakingState((speaking) => {
+      setIsSpeaking(speaking);
+      if (speaking) {
+        setAudioPlaybackStatus((current) => current === 'loading' ? 'playing' : current);
+      }
+    });
   }, []);
 
   useEffect(() => {
@@ -604,7 +609,7 @@ export function LessonPlayer({
         {(exercise.type === 'listening' || exercise.audioText) && (
           <div className="flex flex-col items-center gap-2">
             <button
-              disabled={audioPlaybackStatus === 'loading'}
+              disabled={audioPlaybackStatus === 'loading' || audioPlaybackStatus === 'playing'}
               onClick={async () => {
                 setAudioPlaybackStatus('loading');
                 setAudioPlaybackSource(null);
@@ -631,15 +636,19 @@ export function LessonPlayer({
               {audioPlaybackStatus === 'loading'
                 ? <Loader2 className="w-5 h-5 animate-spin text-[#287CF5]" />
                 : <Volume2 className="w-5 h-5 text-[#287CF5]" />}
-              {audioPlaybackStatus === 'loading'
-                ? isTr ? 'Ses hazırlanıyor…' : 'Preparing audio…'
+              {audioPlaybackStatus === 'loading' || audioPlaybackStatus === 'playing'
+                ? audioPlaybackStatus === 'playing'
+                  ? isTr ? 'Ses oynatılıyor…' : 'Playing audio…'
+                  : isTr ? 'Ses hazırlanıyor…' : 'Preparing audio…'
                 : audioPlaybackStatus === 'complete'
                   ? isTr ? 'Tekrar Dinle' : 'Listen Again'
                   : isTr ? 'Sesli Dinle' : 'Listen'}
             </button>
             <p className="text-xs text-[#52678E]" role="status" aria-live="polite">
-              {audioPlaybackStatus === 'loading'
-                ? isTr ? 'Ses kaynağı kontrol ediliyor.' : 'Checking audio source.'
+              {audioPlaybackStatus === 'loading' || audioPlaybackStatus === 'playing'
+                ? audioPlaybackStatus === 'playing'
+                  ? isTr ? 'Dinlemeye devam et.' : 'Keep listening.'
+                  : isTr ? 'Ses kaynağı kontrol ediliyor.' : 'Checking audio source.'
                 : audioPlaybackStatus === 'complete'
                   ? audioPlaybackSource === 'recording'
                     ? isTr ? 'Doğrulanmış ses kaydı oynatıldı.' : 'Verified audio recording played.'
