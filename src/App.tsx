@@ -153,8 +153,15 @@ export default function App() {
           dailyGoalXp: snapshot.profile?.dailyGoalXp ?? prev.profile.dailyGoalXp,
           preferredTeacher: snapshot.profile?.preferredTeacher || prev.profile.preferredTeacher,
           supportTurkish: snapshot.profile?.supportTurkish ?? prev.profile.supportTurkish,
-          onboardingCompleted:
-            Boolean(snapshot.profile?.onboardingCompleted) || prev.profile.onboardingCompleted,
+          childAgeBand:
+            snapshot.userId && prev.profile.id === snapshot.userId
+              ? prev.profile.childAgeBand ?? null
+              : null,
+          guardianAgeBandSelectionAttested:
+            snapshot.userId && prev.profile.id === snapshot.userId
+              ? Boolean(prev.profile.guardianAgeBandSelectionAttested)
+              : false,
+          onboardingCompleted: Boolean(snapshot.profile?.onboardingCompleted),
         },
         parentalControls: snapshot.parentalControls || prev.parentalControls,
       };
