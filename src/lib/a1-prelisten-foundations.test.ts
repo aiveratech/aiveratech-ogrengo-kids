@@ -8,6 +8,7 @@ const colors = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-color
 const animals = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-animals-lesson-v1.json', root)), 'utf8')) as any;
 const actions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-actions-lesson-v1.json', root)), 'utf8')) as any;
 const feelings = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-feelings-lesson-v1.json', root)), 'utf8')) as any;
+const classroom = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-classroom-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
 
@@ -117,4 +118,27 @@ test('feelings lesson teaches all three target words and I am statements before 
     new Set(pathFeelings.target_words.map((word: any) => word.en)),
     new Set(feelings.target_vocabulary.map((word: any) => word.en))
   );
+});
+
+
+test('classroom lesson teaches the three one-step commands before the classroom listening assessment', () => {
+  assertLessonShape(classroom, 'a1-prelisten-classroom-01', ['pencil', 'open', 'close', 'pick up', 'table']);
+  assert.deepEqual(classroom.known_prerequisites.map((item: any) => item.en), ['book']);
+  assert.ok(classroom.language_focus.model_sentences.some((item: any) => item.en === 'Open your book.'));
+  assert.ok(classroom.language_focus.model_sentences.some((item: any) => item.en === 'Close your book.'));
+  assert.ok(classroom.language_focus.model_sentences.some((item: any) => item.en === 'Pick up your pencil.'));
+  assert.ok(classroom.assessment_gate.before_unlock.includes('a1-listen-013'));
+  const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-013');
+  assert.ok(activity);
+  assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  const pathClassroom = path.lessons.find((item: any) => item.lesson_id === classroom.lesson_id);
+  assert.ok(pathClassroom);
+  assert.equal(pathClassroom.status, 'editorial_draft_not_in_runtime');
+  assert.equal(pathClassroom.detailed_lesson_file, 'a1-prelisten-classroom-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathClassroom.target_words.map((word: any) => word.en)),
+    new Set(classroom.target_vocabulary.map((word: any) => word.en).concat(['book']))
+  );
+  assert.ok(classroom.listening_recording_plan.scripts.includes('Pick up your pencil.'));
 });
