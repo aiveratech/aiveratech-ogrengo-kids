@@ -48,6 +48,9 @@ test('colors lesson teaches all listening targets before the color listening ass
     assert.equal(activity?.curriculum_alignment.status, 'prerequisite_draft_authored_not_runtime');
   }
   assert.ok(colors.assessment_gate.before_unlock.includes('a1-listen-002'));
+  assert.ok(colors.language_focus.model_sentences.some((item: any) => item.en === 'The ball is red.'));
+  assert.ok(colors.teaching_sequence.some((step: any) => step.teacher_script.en.includes('The ball is red.')));
+  assert.ok(colors.listening_recording_plan.scripts.includes('The ball is red.'));
 });
 
 test('animal lesson teaches all four animal names before the animal listening assessment', () => {
