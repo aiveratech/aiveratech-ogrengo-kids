@@ -71,6 +71,7 @@ export function LessonPlayer({
   const [orderedWords, setOrderedWords] = useState<string[]>([]);
   const [matchedLeft, setMatchedLeft] = useState<string | null>(null);
   const [matchedPairs, setMatchedPairs] = useState<Record<string, string>>({});
+  const [matchFeedback, setMatchFeedback] = useState<string | null>(null);
 
   // Check feedback
   const [checked, setChecked] = useState(false);
@@ -130,6 +131,7 @@ export function LessonPlayer({
     setOrderedWords([]);
     setMatchedLeft(null);
     setMatchedPairs({});
+    setMatchFeedback(null);
     setChecked(false);
     setIsCorrect(false);
     setEvalLoading(false);
@@ -688,8 +690,10 @@ export function LessonPlayer({
                         const targetPair = exercise.pairs?.find((x) => x.left === matchedLeft);
                         if (targetPair && targetPair.right === p.right) {
                           setMatchedPairs((prev) => ({ ...prev, [matchedLeft]: p.right }));
+                          setMatchFeedback(isTr ? 'Doğru eşleştirme! Devam edebilirsin.' : 'Correct match! Keep going.');
                           setMatchedLeft(null);
                         } else {
+                          setMatchFeedback(isTr ? 'Bu eşleştirme doğru değil. Tekrar dene.' : 'That is not a match. Try again.');
                           setMatchedLeft(null);
                         }
                       }}
@@ -704,6 +708,11 @@ export function LessonPlayer({
                   );
                 })}
             </div>
+            {matchFeedback && (
+              <p aria-live="polite" role="status" className="text-xs font-semibold text-[#52678E]">
+                {matchFeedback}
+              </p>
+            )}
           </div>
         )}
 
