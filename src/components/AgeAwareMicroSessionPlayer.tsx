@@ -105,7 +105,9 @@ export function AgeAwareMicroSessionPlayer({
   onSessionCompleted,
 }: AgeAwareMicroSessionPlayerProps) {
   const validation = validateMicroSessionScript(rawScript);
-  const script: MicroSessionScript | null = validation.ok ? validation.script : null;
+  const script: MicroSessionScript | null = validation.ok && validation.script.session_id === 'colors-01'
+    ? validation.script
+    : null;
   const [runtime, dispatch] = useReducer(
     (_state: ReturnType<typeof createMicroSessionRuntimeState>, action: { type: string; option?: string }) => {
       if (!script) return _state;
