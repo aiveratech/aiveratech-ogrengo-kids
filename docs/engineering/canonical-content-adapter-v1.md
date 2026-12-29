@@ -52,15 +52,28 @@ For safety, `renderableByCurrentLessonPlayer` remains false while the adapter
 has not been exercised in runtime contract tests. Do not use this flag as a
 publication approval.
 
+## Validation implementation added
+
+- Ajv 8 is declared as a direct dependency and present in the Bun lockfile.
+- A Draft 2020-12 validator factory is provided in
+  `src/lib/canonical-content-validator.ts`.
+- Node test-runner tests (via `tsx --test`) cover all 12 activity types,
+  tuple-vs-object matching pairs, fill-blank answer variants, missing `type`,
+  media status preservation, and the five age bands.
+- Conditional schema branches explicitly require `type`, preventing unrelated
+  branches from being activated when the discriminator is absent.
+
+These tests have been authored but have **not yet been executed** in a CI or
+local runtime in this work session.
+
 ## Next gates
 
-1. Add JSON Schema Draft 2020-12 validation using a deliberately selected and
-   locked validator dependency.
-2. Add tests for all 12 activity types and malformed/type-specific cases.
-3. Extend the app exercise/evaluation contract so accepted answers and rubric
+1. Run the test, TypeScript lint, and build commands in a compatible Bun/Node
+   environment and fix any failures.
+2. Extend the app exercise/evaluation contract so accepted answers and rubric
    semantics are consumed, not merely retained.
-4. Add renderer integration tests for each activity type.
-5. Only then consider a controlled single-pilot migration.
+3. Add renderer integration tests for each activity type.
+4. Only then consider a controlled single-pilot migration.
 
 No content is published by this adapter. No database, deployment, or production
 content changes are included.
