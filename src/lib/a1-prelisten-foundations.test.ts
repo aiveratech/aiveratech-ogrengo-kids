@@ -40,6 +40,13 @@ test('colors lesson teaches all listening targets before the color listening ass
   assertLessonShape(colors, 'a1-prelisten-colors-01', ['red', 'blue', 'yellow', 'ball']);
   assert.ok(colors.dependencies.unlocks.includes('a1-listen-002'));
   assert.ok(colors.dependencies.also_supports.includes('a1-listen-011'));
+  const colorPath = path.lessons.find((item: any) => item.lesson_id === colors.lesson_id);
+  assert.ok(colorPath?.activities_unlocked.includes('a1-listen-011'));
+  for (const activityId of ['a1-listen-002', 'a1-listen-011']) {
+    const activity = catalog.activities.find((item: any) => item.activity_id === activityId);
+    assert.equal(activity?.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+    assert.equal(activity?.curriculum_alignment.status, 'prerequisite_draft_authored_not_runtime');
+  }
   assert.ok(colors.assessment_gate.before_unlock.includes('a1-listen-002'));
 });
 
