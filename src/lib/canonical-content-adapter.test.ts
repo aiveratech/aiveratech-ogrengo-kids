@@ -50,10 +50,12 @@ test('word matching rejects tuple arrays and accepts left/right objects', () => 
   assert.equal(validateActivity(validByType[1]).valid, true);
 });
 
-test('fill_blank requires options plus answer_key or accepted_answers', () => {
+test('fill_blank accepts option-based or free-text answer configurations', () => {
   assert.equal(validateActivity(base('fill_blank')).valid, false);
   assert.equal(validateActivity({ ...base('fill_blank'), options: ['A', 'B'], answer_key: 'A' }).valid, true);
   assert.equal(validateActivity({ ...base('fill_blank'), accepted_answers: ['A'] }).valid, true);
+  const adapted = adaptCanonicalActivity({ ...base('fill_blank'), accepted_answers: ['A'] });
+  assert.ok(!adapted.issues.some((issue) => issue.code === 'fill_blank_requires_options'));
 });
 
 test('missing activity type does not activate unrelated conditional branches', () => {
