@@ -450,7 +450,6 @@ export function LessonPlayer({
   const canCheck =
     (exercise.type === 'multiple_choice' ||
       exercise.type === 'image_vocab' ||
-      exercise.type === 'fill_blank' ||
       exercise.type === 'listening' ||
       exercise.type === 'reading' ||
       exercise.type === 'translation')
@@ -459,11 +458,11 @@ export function LessonPlayer({
         ? exercise.options?.length ? Boolean(selectedOption) : typedAnswer.trim().length > 0
         : exercise.type === 'spelling' || exercise.type === 'writing'
           ? typedAnswer.trim().length > 0
-        : exercise.type === 'sentence_ordering'
-          ? orderedWords.length > 0
-          : exercise.type === 'word_matching'
-            ? Object.keys(matchedPairs).length === (exercise.pairs?.length || 0)
-            : Boolean(spokenText.trim() || typedAnswer.trim());
+          : exercise.type === 'sentence_ordering'
+            ? orderedWords.length > 0
+            : exercise.type === 'word_matching'
+              ? Object.keys(matchedPairs).length === (exercise.pairs?.length || 0)
+              : Boolean(spokenText.trim() || typedAnswer.trim());
 
   return (
     <div className="max-w-2xl mx-auto space-y-5">
@@ -610,8 +609,11 @@ export function LessonPlayer({
             {exercise.options.map((opt) => {
               const selected = selectedOption === opt;
               let classes = 'border-[#DCE6F5] bg-white text-[#0D2B6B] hover:bg-[#F4F8FD]';
+              const isAcceptedAnswer = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+                .filter(Boolean)
+                .some((answer) => answer.trim().toLocaleLowerCase('en-US') === opt.trim().toLocaleLowerCase('en-US'));
               if (checked) {
-                if (opt === exercise.answerKey) {
+                if (isAcceptedAnswer) {
                   classes = 'border-[#16A34A] bg-[#DCFCE7] text-[#14532D] lesson-answer-success';
                 } else if (selected && !isCorrect) {
                   classes = 'border-[#DC2626] bg-[#FEE2E2] text-[#7F1D1D] lesson-answer-shake';
@@ -627,7 +629,7 @@ export function LessonPlayer({
                   className={`w-full min-h-[54px] px-5 rounded-2xl border-2 text-left font-semibold text-sm flex items-center justify-between transition-colors cursor-pointer ${classes}`}
                 >
                   <span>{opt}</span>
-                  {checked && opt === exercise.answerKey && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
+                  {checked && isAcceptedAnswer && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
                 </button>
               );
             })}
