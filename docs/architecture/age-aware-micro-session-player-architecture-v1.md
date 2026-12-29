@@ -26,7 +26,7 @@ Before routing a learner into a specific age-designed experience, the product ne
 Initial-release profile data contract:
 
 - `childAgeBand?: '5-7' | null`
-- `guardianAgeBandSelectionConfirmed?: boolean`
+- `guardianAgeBandSelectionAttested?: boolean`
 
 The onboarding screen now presents the 5–7 first-release band and requires a parent/guardian self-attestation before continuing. This is an age-band selection acknowledgement only; it is not identity verification, verified legal consent or permission to enable voice features.
 
