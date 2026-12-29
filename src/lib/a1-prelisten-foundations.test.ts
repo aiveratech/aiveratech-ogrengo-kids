@@ -167,3 +167,39 @@ test('body parts lesson teaches all target words and three safe one-step touch c
   );
   assert.ok(bodyParts.listening_recording_plan.scripts.includes('Touch your ears.'));
 });
+
+
+const positions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-positions-lesson-v1.json', root)), 'utf8')) as any;
+
+test('positions lesson teaches bag, all three location words and the complete pencil question-answer exchange before activity 15', () => {
+  assertLessonShape(positions, 'a1-prelisten-positions-01', ['bag', 'on', 'under', 'in', 'Where is my pencil?', 'It is on the table.']);
+  assert.deepEqual(positions.known_prerequisites.map((item: any) => item.en), ['pencil', 'table', 'book']);
+  for (const sentence of [
+    'The pencil is on the table.',
+    'The pencil is under the table.',
+    'The pencil is in the bag.',
+    'Where is my pencil?',
+    'It is on the table.',
+    'It is under the table.',
+    'It is in the bag.'
+  ]) {
+    assert.ok(positions.language_focus.model_sentences.some((item: any) => item.en === sentence), sentence);
+    assert.ok(positions.listening_recording_plan.scripts.includes(sentence), sentence);
+  }
+  assert.ok(positions.assessment_gate.before_unlock.includes('a1-listen-015'));
+  const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-015');
+  assert.ok(activity);
+  assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  assert.ok(activity.prerequisite_content.items.includes('Where is my pencil?'));
+  const pathPositions = path.lessons.find((item: any) => item.lesson_id === positions.lesson_id);
+  assert.ok(pathPositions);
+  assert.equal(pathPositions.status, 'editorial_draft_not_in_runtime');
+  assert.equal(pathPositions.detailed_lesson_file, 'a1-prelisten-positions-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathPositions.target_words.map((word: any) => word.en)),
+    new Set(positions.target_vocabulary.map((word: any) => word.en))
+  );
+  assert.ok(positions.listening_recording_plan.scripts.includes('Where is my pencil? It is on the table.'));
+  assert.ok(positions.practice_items.every((item: any) => item.options.length === 3 && item.options.filter((option: any) => option.correct).length === 1));
+});
