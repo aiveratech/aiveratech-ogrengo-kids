@@ -168,6 +168,7 @@ export function adaptCanonicalActivity(
     pairs,
     wordsToOrder: activity.words_to_order ? [...activity.words_to_order] : undefined,
     answerKey: firstAnswer(activity),
+    acceptedAnswers: activity.accepted_answers ? [...activity.accepted_answers] : undefined,
     explanationEn: activity.explanation.en,
     explanationTr: activity.explanation.tr,
     assessmentCriteria: activity.rubric
