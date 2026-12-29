@@ -65,6 +65,13 @@ test('every multiple-choice activity has three unique options and exactly one co
   }
 });
 
+test('all activities have actionable visual specifications rather than pending placeholders', () => {
+  for (const activity of catalog.activities) {
+    assert.ok(activity.visual_requirement.trim().length >= 80, activity.activity_id);
+    assert.notEqual(activity.visual_requirement.toLowerCase(), 'pending', activity.activity_id);
+  }
+});
+
 test('catalogue remains editorial-only and does not claim live integration or recorded audio', () => {
   assert.equal(catalog.status, 'editorial_review');
   for (const activity of catalog.activities) {
