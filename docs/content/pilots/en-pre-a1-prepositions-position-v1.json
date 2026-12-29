@@ -1,0 +1,591 @@
+{
+  "content_id": "en-pre-a1-prepositions-position-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "prepositions-position",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Prepositions of Place",
+    "tr": "Yer Bildiren Edatlar"
+  },
+  "summary": {
+    "tr": "Öğrenci nesnelerin konumunu basit görseller üzerinden in, on, under, next to gibi temel İngilizce ifadelerle tanır ve söyler."
+  },
+  "learning_objectives": [
+    {
+      "code": "POS-PREA1-01",
+      "statement_tr": "Temel yer bildiren İngilizce sözcük ve ifadeleri görsel bağlamda tanır.",
+      "evidence": "Hedef ifadeleri görsel eşleştirmede en az 8/10 doğru tanır."
+    },
+    {
+      "code": "POS-PREA1-02",
+      "statement_tr": "Bir nesnenin konumunu basit bir İngilizce ifade ile belirtir.",
+      "evidence": "En az 4/5 görsel konum sorusunu doğru yanıtlar."
+    },
+    {
+      "code": "POS-PREA1-03",
+      "statement_tr": "Kısa yönergelerdeki temel konum ifadelerini takip eder.",
+      "evidence": "En az 4/5 konum yönergesini doğru görselle eşleştirir."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "in",
+      "translation_tr": "içinde",
+      "ipa": "/ɪn/",
+      "pronunciation_hint_tr": "in",
+      "example_en": "The ball is in the box.",
+      "example_tr": "Top kutunun içinde."
+    },
+    {
+      "term": "on",
+      "translation_tr": "üstünde",
+      "ipa": "/ɑːn/",
+      "pronunciation_hint_tr": "an",
+      "example_en": "The book is on the table.",
+      "example_tr": "Kitap masanın üstünde."
+    },
+    {
+      "term": "under",
+      "translation_tr": "altında",
+      "ipa": "/ˈʌn.dɚ/",
+      "pronunciation_hint_tr": "andır",
+      "example_en": "The cat is under the chair.",
+      "example_tr": "Kedi sandalyenin altında."
+    },
+    {
+      "term": "next to",
+      "translation_tr": "yanında",
+      "ipa": "/ˈnekst tuː/",
+      "pronunciation_hint_tr": "nekst tuu",
+      "example_en": "The bag is next to the desk.",
+      "example_tr": "Çanta sıranın yanında."
+    },
+    {
+      "term": "behind",
+      "translation_tr": "arkasında",
+      "ipa": "/bɪˈhaɪnd/",
+      "pronunciation_hint_tr": "bihaynd",
+      "example_en": "The tree is behind the house.",
+      "example_tr": "Ağaç evin arkasında."
+    },
+    {
+      "term": "in front of",
+      "translation_tr": "önünde",
+      "ipa": "/ɪn ˈfrʌnt əv/",
+      "pronunciation_hint_tr": "in front ov",
+      "example_en": "The bus is in front of the school.",
+      "example_tr": "Otobüs okulun önünde."
+    },
+    {
+      "term": "between",
+      "translation_tr": "arasında",
+      "ipa": "/bɪˈtwiːn/",
+      "pronunciation_hint_tr": "bitwiin",
+      "example_en": "The ball is between the boxes.",
+      "example_tr": "Top kutuların arasında."
+    },
+    {
+      "term": "above",
+      "translation_tr": "yukarısında",
+      "ipa": "/əˈbʌv/",
+      "pronunciation_hint_tr": "ıbav",
+      "example_en": "The lamp is above the table.",
+      "example_tr": "Lamba masanın yukarısında."
+    },
+    {
+      "term": "below",
+      "translation_tr": "aşağısında",
+      "ipa": "/bɪˈloʊ/",
+      "pronunciation_hint_tr": "bilou",
+      "example_en": "The picture is below the clock.",
+      "example_tr": "Resim saatin aşağısında."
+    },
+    {
+      "term": "inside",
+      "translation_tr": "iç tarafında",
+      "ipa": "/ˌɪnˈsaɪd/",
+      "pronunciation_hint_tr": "insayd",
+      "example_en": "The toy is inside the bag.",
+      "example_tr": "Oyuncak çantanın içinde."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Konumu fark et",
+      "instruction_tr": "Nesne ile bulunduğu yer arasındaki ilişkiyi görselden incele.",
+      "learner_action_tr": "Nesnenin konumunu görsel ipuçlarıyla fark eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve bul",
+      "instruction_tr": "Konum ifadesini dinle ve doğru görseli seç.",
+      "learner_action_tr": "Duyduğu yer ifadesini görsel konumla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "İngilizce konum ifadesini Türkçe anlamı veya görseliyle eşleştir.",
+      "learner_action_tr": "İfade-anlam ve ifade-görsel bağlantısı kurar."
+    },
+    {
+      "stage": "place",
+      "title_tr": "Nesneyi yerleştir",
+      "instruction_tr": "Kurmaca sahnede nesneyi istenen konuma taşı.",
+      "learner_action_tr": "Basit konum yönergelerini uygular."
+    },
+    {
+      "stage": "say",
+      "title_tr": "Konumu söyle",
+      "instruction_tr": "Görseldeki nesnenin yerini kısa İngilizce cümleyle ifade et.",
+      "learner_action_tr": "The ... is ... kalıbını destekle kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini değerlendir",
+      "instruction_tr": "Farklı nesne ve sahnelerde konum ifadelerini tekrar et.",
+      "learner_action_tr": "Konum ifadelerini yeni örneklere aktarır."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Oyuncak ve kutu görselleriyle in, on, under ifadelerine öncelik; tek adımlı yönerge ve iki seçenekli seçim; yetişkin eşliği.",
+      "avoid_tr": "Soyut harita, uzun cümle ve zaman baskısı."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Sınıf ve oyun odası gibi kurmaca sahnelerde 5–7 ifadeyi nesne taşıma ve görsel eşleştirmeyle çalış.",
+      "avoid_tr": "Birden fazla konum ilişkisini aynı yönergede birleştirmek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Basit şema, oda planı ve nesne konumlarını kısa cümlelerle açıklama; on, under, between ayrımına odaklan.",
+      "avoid_tr": "Kişisel ev veya gerçek konum fotoğrafı istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Nötr tasarım, sınıf düzeni ve kurmaca sahne görselleriyle hızlı okuma ve cümle tamamlama.",
+      "avoid_tr": "Yaşa uygun olmayan bebeksi görsel dil."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Kurmaca ofis, eşya yerleşimi ve paket konumu örnekleriyle pratik yönerge takibi.",
+      "avoid_tr": "Gerçek adres, ev planı veya kişisel mekân bilgisi istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "POS-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“in” ne demektir?",
+      "prompt_en": "What does “in” mean?",
+      "options": [
+        "içinde",
+        "üstünde",
+        "altında"
+      ],
+      "answer_key": "içinde",
+      "explanation_tr": "In, bir şeyin içinde olduğunu anlatır.",
+      "explanation_en": "Use “in” when something is inside a place or object.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“under” hangi konumu anlatır?",
+      "prompt_en": "Which position does “under” describe?",
+      "options": [
+        "altında",
+        "yanında",
+        "arasında"
+      ],
+      "answer_key": "altında",
+      "explanation_tr": "Under, altında demektir.",
+      "explanation_en": "“Under” means below something.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "Kitap masanın üstündeyse hangi ifade kullanılır?",
+      "prompt_en": "The book is on the table. Which word describes its position?",
+      "options": [
+        "on",
+        "behind",
+        "between"
+      ],
+      "answer_key": "on",
+      "explanation_tr": "On, bir yüzeyin üstündeki konumu anlatır.",
+      "explanation_en": "“On” describes a position on a surface.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“between” ne demektir?",
+      "prompt_en": "What does “between” mean?",
+      "options": [
+        "arasında",
+        "önünde",
+        "içinde"
+      ],
+      "answer_key": "arasında",
+      "explanation_tr": "Between, iki şeyin arasında olmayı anlatır.",
+      "explanation_en": "“Between” describes a position in the space separating two things.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“next to” ifadesinin anlamını seç.",
+      "prompt_en": "Choose the meaning of “next to”.",
+      "options": [
+        "yanında",
+        "arkasında",
+        "aşağısında"
+      ],
+      "answer_key": "yanında",
+      "explanation_tr": "Next to, hemen yanında demektir.",
+      "explanation_en": "“Next to” means beside something.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "İfadeleri Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match each phrase to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "behind",
+          "right": "arkasında"
+        },
+        {
+          "left": "above",
+          "right": "yukarısında"
+        },
+        {
+          "left": "below",
+          "right": "aşağısında"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her ifadeyi konum ilişkisiyle birlikte hatırla.",
+      "explanation_en": "Connect each phrase to the position it describes.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q07",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun konum ifadesini seç.",
+      "prompt_en": "Listen and choose the position you hear.",
+      "options": [
+        "in",
+        "on",
+        "under"
+      ],
+      "answer_key": "under",
+      "audio_text_en": "Under.",
+      "audio_status": "recording_required",
+      "explanation_tr": "Under, altında demektir.",
+      "explanation_en": "“Under” means below something.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q08",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun ifadeyi doğru görselle eşleştir.",
+      "prompt_en": "Listen and match the phrase to the correct picture.",
+      "answer_key": "ball_between_boxes",
+      "asset_required": "ball_between_boxes",
+      "audio_text_en": "The ball is between the boxes.",
+      "audio_status": "recording_required",
+      "explanation_tr": "Between, iki kutunun arasındaki konumu anlatır.",
+      "explanation_en": "“Between” describes the space separating two boxes.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Bir top, yan yana duran iki kutunun arasında."
+    },
+    {
+      "id": "POS-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Topun kutunun içinde olduğu görseli seç.",
+      "prompt_en": "Choose the picture with the ball in the box.",
+      "options": [
+        "ball_in_box",
+        "ball_on_box",
+        "ball_under_box"
+      ],
+      "answer_key": "ball_in_box",
+      "asset_required": "position_ball_in_box_set",
+      "explanation_tr": "In, içinde demektir.",
+      "explanation_en": "“In” means inside.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Top bir kutunun içinde; diğer seçeneklerde kutunun üstünde veya altında."
+    },
+    {
+      "id": "POS-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Kitabın masanın üstünde olduğu görseli seç.",
+      "prompt_en": "Choose the picture with the book on the table.",
+      "options": [
+        "book_on_table",
+        "book_under_table",
+        "book_behind_table"
+      ],
+      "answer_key": "book_on_table",
+      "asset_required": "position_book_table_set",
+      "explanation_tr": "On, yüzeyin üstünde olmayı anlatır.",
+      "explanation_en": "“On” describes something resting on a surface.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Kitap masanın üst yüzeyinde."
+    },
+    {
+      "id": "POS-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "Ayıcık kutunun içinde. Doğru ifadeyi seç.",
+      "prompt_en": "The teddy bear is in the box. Choose the correct word.",
+      "options": [
+        "in",
+        "on"
+      ],
+      "answer_key": "in",
+      "explanation_tr": "Oyuncak kutunun içindedir.",
+      "explanation_en": "The toy is inside the box.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“On” kelimesini dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen to “on” and try saying it.",
+      "audio_text_en": "On.",
+      "audio_status": "recording_required",
+      "expected_response": "spoken_word: on",
+      "answer_key": "rubric",
+      "rubric": [
+        "Hedef kelimeyi söylemeyi dener",
+        "Ses kaydı varsa anlaşılır telaffuz için geri bildirim sunulur"
+      ],
+      "explanation_tr": "Sözcüğü kendi hızında tekrar et.",
+      "explanation_en": "Try the word at your own pace.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q13",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "The cat is ___ the chair. (Kedi sandalyenin altında.)",
+      "prompt_en": "The cat is ___ the chair.",
+      "accepted_answers": [
+        "under"
+      ],
+      "answer_key": "under",
+      "explanation_tr": "Under, altında anlamına gelir.",
+      "explanation_en": "Use “under” for a position below the chair.",
+      "difficulty": 1
+    },
+    {
+      "id": "POS-Q14",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri doğru sıraya diz: “The ball is in the box.”",
+      "prompt_en": "Put the words in order to make the sentence.",
+      "words_to_order": [
+        "box.",
+        "The",
+        "in",
+        "ball",
+        "is",
+        "the"
+      ],
+      "answer_key": "The ball is in the box.",
+      "explanation_tr": "Basit cümlede nesne ve konum ifadesini doğru sırala.",
+      "explanation_en": "Put the subject and position phrase in the correct order.",
+      "difficulty": 2
+    },
+    {
+      "id": "POS-Q15",
+      "band": "age_9_12",
+      "type": "image_vocab",
+      "prompt_tr": "İki kutunun arasındaki topu gösteren görseli seç.",
+      "prompt_en": "Choose the picture with the ball between two boxes.",
+      "options": [
+        "ball_between_boxes",
+        "ball_behind_box",
+        "ball_on_box"
+      ],
+      "answer_key": "ball_between_boxes",
+      "asset_required": "position_between_set",
+      "explanation_tr": "Between, iki nesnenin arasındaki konumu anlatır.",
+      "explanation_en": "“Between” describes a position separating two objects.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Top iki kutunun arasında."
+    },
+    {
+      "id": "POS-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "prompt_tr": "Kurmaca sahnede bir nesnenin yerini “The ... is ...” kalıbıyla yaz.",
+      "prompt_en": "Describe an object's position in the fictional scene using “The ... is ...”.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Nesne adını doğru kullanır",
+        "Yer ifadesini görsele uygun seçer",
+        "Basit cümle kurar"
+      ],
+      "explanation_tr": "Cümlede nesne ve konum bilgisi bulunmalıdır.",
+      "explanation_en": "The sentence should name the object and its position.",
+      "difficulty": 2
+    },
+    {
+      "id": "POS-Q17",
+      "band": "age_13_17",
+      "type": "multiple_choice",
+      "prompt_tr": "Lamba masanın yukarısında. Doğru cümleyi seç.",
+      "prompt_en": "The lamp is above the table. Choose the correct sentence.",
+      "options": [
+        "The lamp is above the table.",
+        "The lamp is under the table.",
+        "The lamp is between the tables."
+      ],
+      "answer_key": "The lamp is above the table.",
+      "explanation_tr": "Above, daha yukarıdaki konumu belirtir.",
+      "explanation_en": "“Above” describes a higher position.",
+      "difficulty": 2
+    },
+    {
+      "id": "POS-Q18",
+      "band": "age_13_17",
+      "type": "translation",
+      "prompt_tr": "“The picture is below the clock.” cümlesini Türkçeye çevir.",
+      "prompt_en": "Translate “The picture is below the clock” into Turkish.",
+      "accepted_answers": [
+        "Resim saatin aşağısında.",
+        "Resim saatin altında."
+      ],
+      "answer_key": "Resim saatin aşağısında.",
+      "explanation_tr": "Below, daha aşağıda bulunan konumu anlatır.",
+      "explanation_en": "“Below” describes a lower position.",
+      "difficulty": 2
+    },
+    {
+      "id": "POS-Q19",
+      "band": "age_18_plus",
+      "type": "reading",
+      "prompt_tr": "Kısa metni oku: “The folder is inside the bag. The keys are next to the bag.” Klasör nerede?",
+      "prompt_en": "Read: “The folder is inside the bag. The keys are next to the bag.” Where is the folder?",
+      "options": [
+        "Inside the bag",
+        "Next to the bag",
+        "Behind the bag"
+      ],
+      "answer_key": "Inside the bag",
+      "explanation_tr": "Metinde klasörün çantanın içinde olduğu söyleniyor.",
+      "explanation_en": "The text says the folder is inside the bag.",
+      "difficulty": 2
+    },
+    {
+      "id": "POS-Q20",
+      "band": "age_18_plus",
+      "type": "writing",
+      "prompt_tr": "Kurmaca masa düzeninde üç nesnenin konumunu İngilizce kısa cümlelerle anlat.",
+      "prompt_en": "Describe the positions of three objects in a fictional desk setup using short English sentences.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Üç nesneyi adlandırır",
+        "Her nesne için uygun konum ifadesi kullanır",
+        "Anlaşılır kısa cümleler kurar"
+      ],
+      "explanation_tr": "Gerçek kişisel mekân bilgisi paylaşmadan kurmaca sahne kullan.",
+      "explanation_en": "Use a fictional scene; do not share details about a real personal space.",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Konumları daha ayrıntılı anlatma ve “Where is ...?” sorusuna “It is ...” kalıbıyla yanıt verme.",
+    "vocabulary": [
+      {
+        "term": "opposite",
+        "translation_tr": "karşısında"
+      },
+      {
+        "term": "across from",
+        "translation_tr": "karşı tarafında"
+      },
+      {
+        "term": "among",
+        "translation_tr": "arasında (çoklu grup içinde)"
+      }
+    ],
+    "patterns": [
+      {
+        "en": "Where is the library?",
+        "tr": "Kütüphane nerede?"
+      },
+      {
+        "en": "It is opposite the park.",
+        "tr": "Parkın karşısında."
+      },
+      {
+        "en": "The shop is across from the school.",
+        "tr": "Dükkân okulun karşı tarafında."
+      }
+    ],
+    "note_tr": "A1 uzantısı temel Pre-A1 konum sözcüklerinden ayrı tutulur."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 temel ifadeden en az 8'ini görselle eşleştirme",
+      "En az 4/5 konum sorusunu doğru yanıtlama",
+      "En az 4/5 tek adımlı konum yönergesini doğru uygulama"
+    ],
+    "retry_guidance_tr": "Yanlış yanıtlanan konum, farklı nesnelerle ve sade bir görselle yeniden sunulur. Nesneler birbirinden net ayrılır; yalnızca renk kodlaması kullanılmaz.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Konum farkı yalnızca renkle değil, nesnelerin mekânsal yerleşimiyle gösterilir.",
+      "Görseller sade, yüksek kontrastlı ve nesne ilişkisini açıkça gösterecek biçimde hazırlanır.",
+      "Ekran okuyucu alt metinleri nesne ve konum ilişkisini açıklar.",
+      "Sesli görevlerde yazılı yönerge ve tekrar dinleme olanağı bulunur.",
+      "Zaman baskısı temel kazanım ölçümünde kullanılmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), Pre-A1 and A1 illustrative descriptors",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
