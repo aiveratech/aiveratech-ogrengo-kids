@@ -65,7 +65,11 @@ test('existing Sound and chair listening exercises are reused, not duplicated', 
 test('path defines explicit publication gates and remains a proposal', () => {
   assert.ok(path.release_gates.length >= 5);
   for (const lesson of path.lessons) {
-    assert.equal(lesson.status, 'new_content_required');
+    if (lesson.lesson_id === 'a1-prelisten-actions-01') {
+      assert.equal(lesson.status, 'editorial_draft_not_in_runtime');
+    } else {
+      assert.equal(lesson.status, 'new_content_required');
+    }
   }
 });
 
