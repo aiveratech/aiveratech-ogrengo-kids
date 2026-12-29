@@ -1196,25 +1196,30 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_grammar_and_vocabulary_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
-          "like",
+          "apple",
+          "banana",
+          "orange",
           "apples",
           "bananas",
-          "oranges"
+          "oranges",
+          "Do you like ...?",
+          "Yes, I do."
         ],
-        "evidence": "Apple exists, but banana/orange and the Do you like...? / Yes, I do. exchange need explicit prior teaching."
+        "evidence": "Apple is established in A1 Unit 7 (v_apple) and is reactivated. Banana and orange appear only as labels in a Pre-A1 distractor set, not as established taught vocabulary-bank items; this prerequisite explicitly teaches both, their plural forms, the preference question and affirmative answer before assessment."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-016",
         "unit": "u_a1_7",
         "lesson": "l_a1_7_1",
         "evidence": [
-          "v_apple"
+          "v_apple in A1 Unit 7 vocabulary bank",
+          "a1-prelisten-preferences-01 detailed editorial draft for banana/orange, plural fruit forms and the preference question-answer pattern"
         ],
-        "status": "new_grammar_and_vocabulary_required",
-        "note": "Apple exists, but banana/orange and the Do you like...? / Yes, I do. exchange need explicit prior teaching."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "A1 Unit 7 currently establishes apple, bread and tea and teaches I would like for polite orders; it does not establish banana/orange as taught vocabulary-bank items or teach Do you like ...? / Yes, I do. Apple is reactivated; the new preference lesson teaches all missing fruit vocabulary and the complete affirmative exchange. Runtime integration and editorial approval remain pending."
       }
     }
   ],
