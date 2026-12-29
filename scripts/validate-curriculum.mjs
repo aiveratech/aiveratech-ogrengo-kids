@@ -1,0 +1,125 @@
+import { readdir, readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+const directory = join(process.cwd(), 'docs', 'curriculum');
+const files = (await readdir(directory))
+  .filter((name) => /^pre-a1-.*-micro-sessions-v1\.json$/.test(name))
+  .sort();
+
+if (files.length === 0) {
+  throw new Error('No Pre-A1 micro-session curriculum files were found.');
+}
+
+const errors = [];
+const summaries = [];
+
+for (const file of files) {
+  const filePath = join(directory, file);
+  let content;
+  try {
+    content = JSON.parse(await readFile(filePath, 'utf8'));
+  } catch (error) {
+    errors.push(`${file}: invalid JSON (${error instanceof Error ? error.message : String(error)})`);
+    continue;
+  }
+
+  if (typeof content.content_id !== 'string' || !content.content_id) {
+    errors.push(`${file}: missing content_id`);
+  }
+
+  const sessions = Array.isArray(content.sessions)
+    ? content.sessions
+    : Array.isArray(content.modules)
+      ? content.modules.flatMap((module) => Array.isArray(module.sessions) ? module.sessions : [])
+      : [];
+
+  if (sessions.length !== 4) {
+    errors.push(`${file}: expected 4 sessions, found ${sessions.length}`);
+  }
+
+  const allNewTargets = new Set();
+  const allIds = new Set();
+
+  for (const session of sessions) {
+    if (!session.id || allIds.has(session.id)) {
+      errors.push(`${file}: missing or duplicate session id '${session.id ?? ''}'`);
+    }
+    allIds.add(session.id);
+
+    const timeline = Array.isArray(session.phases) ? session.phases : session.timeline;
+    if (!Array.isArray(timeline) || timeline.length === 0) {
+      errors.push(`${file}/${session.id}: missing phases or timeline`);
+      continue;
+    }
+
+    const declaredDuration = session.duration_seconds;
+    const actualDuration = timeline.reduce((sum, phase) => {
+      const seconds = phase.duration_seconds ?? phase.seconds;
+      if (!Number.isFinite(seconds) || seconds <= 0) {
+        errors.push(`${file}/${session.id}/${phase.id ?? 'phase'}: invalid duration`);
+        return sum;
+      }
+      if (!phase.id || allIds.has(phase.id)) {
+        errors.push(`${file}/${session.id}: missing or duplicate phase id '${phase.id ?? ''}'`);
+      }
+      allIds.add(phase.id);
+      return sum + seconds;
+    }, 0);
+
+    if (!Number.isFinite(declaredDuration) || declaredDuration !== actualDuration) {
+      errors.push(`${file}/${session.id}: duration mismatch (declared ${declaredDuration}, phases ${actualDuration})`);
+    }
+
+    const targets = Array.isArray(session.new_targets) ? session.new_targets : [];
+    for (const target of targets) allNewTargets.add(target);
+
+    const stageOf = (phase) => phase.type ?? phase.stage;
+    const modelTargets = new Set(
+      timeline.filter((phase) => stageOf(phase) === 'model' && phase.target).map((phase) => phase.target)
+    );
+    const guidedTargets = timeline
+      .filter((phase) => ['guided_choice', 'guided-choice'].includes(stageOf(phase)) && phase.target)
+      .map((phase) => phase.target);
+
+    for (const target of guidedTargets) {
+      if (!modelTargets.has(target)) {
+        errors.push(`${file}/${session.id}: guided target '${target}' has no model phase in the same session`);
+      }
+    }
+    if (targets.length > 0 && guidedTargets.length === 0) {
+      errors.push(`${file}/${session.id}: new targets have no guided-choice checks`);
+    }
+  }
+
+  const reviewSession = sessions.at(-1);
+  if (reviewSession) {
+    const reviewTargets = new Set([
+      ...(reviewSession.review_targets ?? []),
+      ...(Array.isArray(reviewSession.timeline)
+        ? reviewSession.timeline.flatMap((phase) => phase.review_targets ?? [])
+        : []),
+      ...(Array.isArray(reviewSession.phases)
+        ? reviewSession.phases.flatMap((phase) => phase.targets ?? [])
+        : []),
+    ]);
+    for (const target of allNewTargets) {
+      if (!reviewTargets.has(target)) {
+        errors.push(`${file}: final review does not include new target '${target}'`);
+      }
+    }
+  }
+
+  summaries.push({ file, sessions: sessions.length, newTargets: allNewTargets.size });
+}
+
+for (const summary of summaries) {
+  console.log(`PASS ${summary.file}: ${summary.sessions} sessions, ${summary.newTargets} new targets`);
+}
+
+if (errors.length > 0) {
+  console.error('\nCurriculum validation failed:');
+  for (const error of errors) console.error(`- ${error}`);
+  process.exitCode = 1;
+} else {
+  console.log(`\nValidated ${summaries.length} Pre-A1 curriculum files successfully.`);
+}
