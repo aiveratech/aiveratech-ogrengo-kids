@@ -1,6 +1,7 @@
 import type { LearnerState } from '../types';
 import { createDefaultState, localLearnerRepository, type LearnerRepository } from './storage';
 import { getSupabaseClient, isSupabaseClientConfigured } from './supabaseClient';
+import { isRemoteOnboardingComplete } from './onboardingCompletion';
 
 export function isSupabaseConfigured(): boolean {
   return isSupabaseClientConfigured();
@@ -105,7 +106,7 @@ export class SupabaseLearnerRepository implements LearnerRepository {
         dailyGoalXp: row?.daily_goal_xp ?? cached.profile.dailyGoalXp,
         preferredTeacher: row?.preferred_teacher || cached.profile.preferredTeacher,
         supportTurkish: row?.support_turkish ?? cached.profile.supportTurkish,
-        onboardingCompleted: row ? Boolean(row.onboarding_completed) : false,
+        onboardingCompleted: isRemoteOnboardingComplete(row),
       },
       parentalControls: parentalRes.data
         ? {
