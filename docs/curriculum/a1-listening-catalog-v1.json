@@ -974,14 +974,16 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "partial_vocabulary_alignment",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
-          "book",
-          "open"
+          "pencil",
+          "open",
+          "close",
+          "pick up"
         ],
-        "evidence": "Book exists at Pre-A1; the imperative open your book and close your book require explicit teaching before the listening assessment."
+        "evidence": "Book is already present in the Pre-A1 vocabulary bank (v_book) and is reactivated. The new classroom prerequisite draft explicitly teaches pencil, open, close and the complete pick up chunk, plus the one-step commands Open your book, Close your book and Pick up your pencil. The draft is editorial-only and not runtime-integrated."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-013",
         "unit": "u_pre_1",
@@ -989,8 +991,8 @@
         "evidence": [
           "v_book"
         ],
-        "status": "partial_vocabulary_alignment",
-        "note": "Book exists at Pre-A1; the imperative open your book and close your book require explicit teaching before the listening assessment."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The book vocabulary is reused from Pre-A1 (v_book). A detailed editorial prerequisite draft now teaches pencil and the three one-step classroom command chunks; it remains outside runtime pending review and integration."
       }
     },
     {
