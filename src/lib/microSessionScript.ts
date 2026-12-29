@@ -215,8 +215,11 @@ export function validateMicroSessionScript(input: unknown): MicroSessionValidati
           add(`${path}.review_targets`, 'invalid_review_targets', 'Review must declare an explicit sequence of known target prompts.');
         } else if (targets.some((target) => !reviewTargets.includes(target))) {
           add(`${path}.review_targets`, 'review_target_coverage_gap', 'Review must include every newly taught target.');
-        } else if (!Array.isArray(step.options) || reviewTargets.some((target) => !step.options.includes(target))) {
-          add(`${path}.review_targets`, 'review_target_not_selectable', 'Every review prompt target must be present among the selectable options.');
+        } else {
+          const reviewOptions = step.options;
+          if (!Array.isArray(reviewOptions) || reviewTargets.some((target) => !reviewOptions.includes(target))) {
+            add(`${path}.review_targets`, 'review_target_not_selectable', 'Every review prompt target must be present among the selectable options.');
+          }
         }
         if (step.correct !== 'varies_by_prompt') {
           add(`${path}.correct`, 'invalid_review_answer', 'Variable review prompts must declare correct as varies_by_prompt.');
