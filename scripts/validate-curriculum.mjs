@@ -10,6 +10,15 @@ if (files.length === 0) {
   throw new Error('No Pre-A1 micro-session curriculum files were found.');
 }
 
+const targetKey = (target) => {
+  if (typeof target === 'string') return target;
+  if (target && typeof target === 'object') {
+    if (typeof target.id === 'string') return target.id;
+    if (typeof target.en === 'string') return target.en;
+  }
+  return null;
+};
+
 const errors = [];
 const summaries = [];
 
@@ -72,15 +81,23 @@ for (const file of files) {
     }
 
     const targets = Array.isArray(session.new_targets) ? session.new_targets : [];
-    for (const target of targets) allNewTargets.add(target);
+    for (const target of targets) {
+      const key = targetKey(target);
+      if (key) allNewTargets.add(key);
+      else errors.push(`${file}/${session.id}: invalid new target entry`);
+    }
 
     const stageOf = (phase) => phase.type ?? phase.stage;
     const modelTargets = new Set(
-      timeline.filter((phase) => stageOf(phase) === 'model' && phase.target).map((phase) => phase.target)
+      timeline
+        .filter((phase) => stageOf(phase) === 'model' && phase.target)
+        .map((phase) => targetKey(phase.target))
+        .filter(Boolean)
     );
     const guidedTargets = timeline
       .filter((phase) => ['guided_choice', 'guided-choice'].includes(stageOf(phase)) && phase.target)
-      .map((phase) => phase.target);
+      .map((phase) => targetKey(phase.target))
+      .filter(Boolean);
 
     for (const target of guidedTargets) {
       if (!modelTargets.has(target)) {
@@ -94,7 +111,7 @@ for (const file of files) {
 
   const reviewSession = sessions.at(-1);
   if (reviewSession) {
-    const reviewTargets = new Set([
+    const rawReviewTargets = [
       ...(reviewSession.review_targets ?? []),
       ...(Array.isArray(reviewSession.timeline)
         ? reviewSession.timeline.flatMap((phase) => phase.review_targets ?? [])
@@ -102,7 +119,8 @@ for (const file of files) {
       ...(Array.isArray(reviewSession.phases)
         ? reviewSession.phases.flatMap((phase) => phase.targets ?? [])
         : []),
-    ]);
+    ];
+    const reviewTargets = new Set(rawReviewTargets.map(targetKey).filter(Boolean));
     for (const target of allNewTargets) {
       if (!reviewTargets.has(target)) {
         errors.push(`${file}: final review does not include new target '${target}'`);
@@ -118,9 +136,9 @@ for (const summary of summaries) {
 }
 
 if (errors.length > 0) {
-  console.error('\nCurriculum validation failed:');
+  console.error('\\nCurriculum validation failed:');
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
-  console.log(`\nValidated ${summaries.length} Pre-A1 curriculum files successfully.`);
+  console.log(`\\nValidated ${summaries.length} Pre-A1 curriculum files successfully.`);
 }
