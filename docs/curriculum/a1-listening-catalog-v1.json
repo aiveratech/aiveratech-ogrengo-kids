@@ -1118,26 +1118,30 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_and_preposition_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "pencil",
+          "table",
+          "bag",
           "on",
           "under",
           "in",
-          "table"
+          "Where is my pencil?",
+          "It is ... location answers"
         ],
-        "evidence": "A1 Unit 8 covers chair and there is/are; pencil, table and on/under/in location phrases are not established as taught prerequisites."
+        "evidence": "Pencil and table appear in the preceding classroom prerequisite draft (not runtime-integrated). This positions lesson explicitly teaches bag, on/under/in, all three complete location statements, and the Where is my pencil? question-answer exchange before assessment."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-015",
         "unit": "u_a1_8",
         "lesson": "l_a1_8_1",
         "evidence": [
-          "v_chair"
+          "a1-prelisten-classroom-01 editorial prerequisite draft for pencil and table",
+          "a1-prelisten-positions-01 detailed editorial draft for bag, on/under/in and Where is my pencil? question-answer pattern"
         ],
-        "status": "new_vocabulary_and_preposition_required",
-        "note": "A1 Unit 8 covers chair and there is/are; pencil, table and on/under/in location phrases are not established as taught prerequisites."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "A1 Unit 8 currently establishes chair and a sentence using by the desk; it does not establish pencil/table/bag as runtime-taught prerequisites or teach on/under/in. Pencil and table are only reactivated from the preceding editorial draft. The new positions lesson teaches all required location language and the exact question-answer structure; runtime integration and editorial approval remain pending."
       }
     },
     {
