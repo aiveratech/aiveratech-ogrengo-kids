@@ -11,7 +11,7 @@
 
 The machine-readable source of truth is [listening-assets-v1.json](./listening-assets-v1.json).
 
-| Exercise | Level | Current transcript | Production status |
+| Exercise | Level | Approved / planned script | Production status |
 |---|---|---|---|
 | Hello & Everyday Words | Pre-A1 | Hello! This is my book. | Planned |
 | Spelling & Vowel Sounds | A1 | Sound. | Script aligned for word recognition; recording and audio QA pending |
@@ -27,7 +27,7 @@ The content owner selected **spoken-word recognition**, not spelling, for this a
 - Correct answer: “sound”
 - Distractors: “round” and “sand”
 
-The previous transcript “Please spell the word sound.” has been removed because it revealed the answer and conflicted with the task. The three short options provide useful contrasts: “round” shares the final /aʊnd/ sound but begins with /r/; “sand” shares the initial /s/ but has a different vowel. The script is aligned for recording review; final language/pedagogy sign-off, recording, and audio QA are still pending.
+The previous transcript “Please spell the word sound.” has been removed because it revealed the answer and conflicted with the task. The three short options provide useful contrasts: “round” shares the final /aʊnd/ sound but begins with /r/; “sand” shares the initial /s/ but has a different vowel. The script is aligned for recording review; final language/pedagogy sign-off, recording, and audio QA are still pending. The corresponding Supabase update is staged in migration `005_align_a1_sound_word_recognition.sql` and has **not** been applied to the connected database.
 
 ## Recording direction
 
