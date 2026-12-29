@@ -1,0 +1,132 @@
+{
+  "review_id": "en-pre-a1-basic-questions-review-v1",
+  "review_type": "content_coverage_and_editorial_review",
+  "scope": {
+    "repository": "aiveratech/aiveratech-ogrengo-kids",
+    "reviewed_refs": [
+      "content/en-pre-a1-questions-answers-unit",
+      "content/en-pre-a1-simple-sentence-patterns-unit",
+      "content/en-pre-a1-daily-communication-unit"
+    ],
+    "reviewed_files": [
+      {
+        "path": "docs/content/pilots/en-pre-a1-questions-answers-v1.json",
+        "blob_sha": "64b0b1ad2caba002f12376d8e88d2d438eaebabe"
+      },
+      {
+        "path": "docs/content/pilots/en-pre-a1-simple-sentence-patterns-v1.json",
+        "blob_sha": "654bd353154c41e87bd6ac862a8dfacc81c258ce"
+      },
+      {
+        "path": "docs/content/pilots/en-pre-a1-daily-communication-v1.json",
+        "blob_sha": "513dcfe163c13ccd078f5f701b278f8c2a8353eb"
+      }
+    ],
+    "limitations_tr": "Bu inceleme yalnızca belirtilen üç dosyanın erişilen içeriklerine dayanır; tüm depo, tüm açık PR dalları, uygulama renderer kodu veya yayımlanmış içerik üzerinde tam kapsamlı denetim değildir."
+  },
+  "decision": {
+    "new_unit_recommendation": "Do not create a separate Basic Questions unit at this stage.",
+    "reason_tr": "Mevcut Questions and Answers ünitesi zaten soru-cevap hedeflerini ve 20 etkinliği kapsıyor. Yeni bir ünite önemli tekrar yaratır. Öncelik mevcut ünitenin editoryal ve güvenlik düzeltmeleri olmalıdır."
+  },
+  "coverage": {
+    "questions_answers": {
+      "targets": [
+        "What is this?",
+        "What color is it?",
+        "Who is this?",
+        "How many?",
+        "Is it a ...?",
+        "Yes, it is.",
+        "No, it isn't.",
+        "Where is it?",
+        "What are these?",
+        "What is your name?"
+      ],
+      "strengths_tr": [
+        "Soru anlamı tanıma, uygun cevapla eşleştirme, görsel ve dinleme görevleri var.",
+        "Soru-cevap, okuma, sıralama, yazma ve konuşma etkinlikleri çeşitlendirilmiş.",
+        "A1 uzantısı ayrı alan olarak tanımlanmış."
+      ],
+      "gaps_tr": [
+        "What is your name? kalıbı öğrenciyi gerçek adını paylaşmaya yöneltebilir; yalnızca kurmaca karakterler üzerinden çalışılmalı ve kişisel bilgi istemeyen alternatifle değiştirilmelidir.",
+        "QA-Q18 ve QA-Q19 kurmaca nesne/görsel kullanıyor; güvenli yaklaşım korunmalı.",
+        "Bazı etkinliklerde cevap eşleştirme mevcut, ancak tüm 10 kalıp için dengeli üretim ve soru-cevap sırası kanıtı yok."
+      ]
+    },
+    "simple_sentence_patterns": {
+      "overlap_tr": [
+        "This is ve It is kalıpları Questions and Answers içindeki What is this? sorusunun cevap örüntüleriyle doğrudan ilişkili.",
+        "I like kalıbı QA A1 uzantısındaki Do you like apples? sorusuyla ilişkili.",
+        "It is ... / They are ... kalıpları renk ve özellik cevaplarında tekrar kullanılıyor."
+      ],
+      "recommendation_tr": "Bu örtüşme yararlı bir öğrenme bağlantısıdır; fakat iki ünite aynı etkinliği tekrar etmemeli. Simple Sentence Patterns üretim ve olumlu cümle kurmaya, Questions and Answers soru sorma ve uygun cevap seçmeye odaklanmalı."
+    },
+    "daily_communication": {
+      "overlap_tr": [
+        "Yes ve No ifadeleri günlük iletişim ünitesinde; Yes, it is / No, it isn't soru-cevap kalıplarında tekrar geçiyor.",
+        "Selamlaşma ve nezaket işlevleri ayrı tutulmuş."
+      ],
+      "recommendation_tr": "Yes/No sözcükleri önceki bilgi olarak kullanılabilir; soru-cevap ünitesinde dilbilgisel cevap kalıbı öğretilmeli."
+    }
+  },
+  "editorial_findings": [
+    {
+      "severity": "high",
+      "id": "QA-PRIVACY-01",
+      "location": "vocabulary[9], QA-Q18/Q19 bağlamları ve yaş uyarlamaları",
+      "finding_tr": "What is your name? gerçek öğrencinin adını açıklamasını teşvik edebilir.",
+      "action_tr": "Hedefi kurmaca karakterle sınırla; yönergede öğrencinin kendi adını yazması/söylemesi istenmesin. Örn. “What is the robot's name?” ve “Its name is Pip.”"
+    },
+    {
+      "severity": "medium",
+      "id": "QA-CEFR-02",
+      "location": "a1_extension.target_tr",
+      "finding_tr": "Where do you live? kişisel konum bilgisi soran bir A1 uzantısı olarak listelenmiş. Çocuk içeriğinde kişisel konum paylaşımı açıkça engellense de bu kalıp gereksiz risk ve pedagojik çelişki yaratıyor.",
+      "action_tr": "Kalıbı çıkar veya yalnızca kurmaca karakter/kurmaca şehir bağlamında, açık gizlilik notuyla yeniden yaz."
+    },
+    {
+      "severity": "medium",
+      "id": "QA-ASSESS-03",
+      "location": "QA-Q03, QA-Q07, QA-Q13",
+      "finding_tr": "Eşleştirme çiftleri ikili diziler olarak saklanıyor; uygulama renderer sözleşmesi doğrulanmadı. Diğer pilotlarda bazı eşleştirme örnekleri left/right nesnesi biçiminde.",
+      "action_tr": "Renderer'ın beklediği tek şemayı doğrula ve tüm word_matching etkinliklerini aynı şemaya dönüştür. Şema doğrulanmadan uygulama uyumu iddia edilmemeli."
+    },
+    {
+      "severity": "medium",
+      "id": "QA-COVERAGE-04",
+      "location": "QA-Q18, QA-Q19",
+      "finding_tr": "Yazma ve konuşma rubrikleri kısa ve genel; soru oluşturma, uygun cevap verme, anlaşılabilirlik ve destek düzeyini ayrı ölçütlerle ayırmıyor.",
+      "action_tr": "En az iki açık ölçüt ve kabul edilebilir örnek cevap ekle; telaffuzda aksan taklidi yerine anlaşılabilirlik ve deneme esas alınmalı."
+    },
+    {
+      "severity": "low",
+      "id": "QA-LANGUAGE-05",
+      "location": "vocabulary[8].example_tr",
+      "finding_tr": "“What are these? They are books.” Türkçe örneği tekil-yüklem uyumunu doğal biçimde yansıtmıyor.",
+      "action_tr": "“Bunlar ne? Bunlar kitap.” yerine daha doğal “Bunlar ne? Bunlar kitaplar.” olarak editoryal düzeltme değerlendirilmeli."
+    }
+  ],
+  "sequence_recommendations": [
+    {
+      "order": 1,
+      "unit": "Daily Communication",
+      "focus_tr": "Selamlaşma, nezaket ve temel sosyal ifadeler."
+    },
+    {
+      "order": 2,
+      "unit": "Simple Sentence Patterns",
+      "focus_tr": "Olumlu temel cümleler, tanıtma, özellik, sahiplik, beğeni ve beceri."
+    },
+    {
+      "order": 3,
+      "unit": "Questions and Answers",
+      "focus_tr": "Soru kalıpları, uygun kısa cevaplar, diyalog sırası ve kurmaca karakterlerle soru-cevap üretimi."
+    }
+  ],
+  "next_action_tr": "Yeni Basic Questions ünitesi açmak yerine Questions and Answers dosyasında gizlilik, CEFR, eşleştirme şeması ve değerlendirme rubriği düzeltmeleri yapılmalı. Önce renderer sözleşmesi kontrol edilmeli; ardından küçük, ayrı bir revizyon PR'ı hazırlanmalı.",
+  "status": "draft",
+  "human_editor_approval_required": true,
+  "app_renderer_contract_verified": false,
+  "ci_run": false,
+  "publication_approved": false
+}
