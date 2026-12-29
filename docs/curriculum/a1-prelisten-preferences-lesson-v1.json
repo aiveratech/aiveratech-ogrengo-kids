@@ -12,7 +12,7 @@
   },
   "audience": {
     "group": "children",
-    "age_band": "not_specified"
+    "age_band": "5-7"
   },
   "estimated_minutes": 10,
   "xp_reward_proposal": 20,
@@ -450,5 +450,21 @@
     "also_supports": [],
     "known_prerequisite_lessons": [],
     "not_runtime_integrated": true
+  },
+  "age_adaptation": {
+    "standard_file": "age-5-7-pedagogy-standard-v1.json",
+    "status": "requires_detailed_micro_session_segmentation_and_child_pedagogy_review",
+    "planned_minimum_micro_sessions": 3,
+    "recommended_minutes_per_micro_session": {
+      "min": 4,
+      "max": 6
+    },
+    "hard_max_minutes_per_micro_session": 7,
+    "max_new_spoken_targets_per_micro_session": 3,
+    "independent_reading_required": false,
+    "response_mode": "image_or_audio_supported_tap",
+    "choice_progression": "Two-choice guided practice for new targets; three-choice checks only after all options have been explicitly taught.",
+    "mastery_status": "existing_mastery_rule_is_provisional_and_requires_age_specific_pilot_validation",
+    "note": "The existing estimated_minutes describes the whole editorial lesson draft, not a single 5–7-year-old session. Segment the lesson into the planned micro-sessions before runtime integration; do not simply shorten the recording or omit teaching steps."
   }
 }
