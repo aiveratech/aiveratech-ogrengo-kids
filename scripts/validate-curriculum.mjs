@@ -38,13 +38,14 @@ for (const file of files) {
   }
 
   const allNewTargets = new Set();
-  const allIds = new Set();
+  const sessionIds = new Set();
 
   for (const session of sessions) {
-    if (!session.id || allIds.has(session.id)) {
+    if (!session.id || sessionIds.has(session.id)) {
       errors.push(`${file}: missing or duplicate session id '${session.id ?? ''}'`);
     }
-    allIds.add(session.id);
+    sessionIds.add(session.id);
+    const phaseIds = new Set();
 
     const timeline = Array.isArray(session.phases) ? session.phases : session.timeline;
     if (!Array.isArray(timeline) || timeline.length === 0) {
@@ -59,10 +60,10 @@ for (const file of files) {
         errors.push(`${file}/${session.id}/${phase.id ?? 'phase'}: invalid duration`);
         return sum;
       }
-      if (!phase.id || allIds.has(phase.id)) {
+      if (!phase.id || phaseIds.has(phase.id)) {
         errors.push(`${file}/${session.id}: missing or duplicate phase id '${phase.id ?? ''}'`);
       }
-      allIds.add(phase.id);
+      phaseIds.add(phase.id);
       return sum + seconds;
     }, 0);
 
