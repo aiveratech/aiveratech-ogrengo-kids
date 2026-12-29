@@ -67,7 +67,7 @@ export function OnboardingFlow({
   const [password, setPassword] = useState('');
   const ageGroup: AgeGroup = 'child';
   const [childAgeBand, setChildAgeBand] = useState<ChildAgeBand | null>(null);
-  const [guardianAgeBandSelectionConfirmed, setGuardianAgeBandSelectionConfirmed] = useState(false);
+  const [guardianAgeBandSelectionAttested, setGuardianAgeBandSelectionConfirmed] = useState(false);
   const [goal, setGoal] = useState<LearningGoal>('everyday');
   const [dailyGoalXp, setDailyGoalXp] = useState(30);
   const [teacher, setTeacher] = useState<TeacherId>('ogo');
@@ -131,7 +131,7 @@ export function OnboardingFlow({
         email: email.trim(),
         ageGroup,
         childAgeBand,
-        guardianAgeBandSelectionConfirmed,
+        guardianAgeBandSelectionAttested,
         uiLang: lang,
         goal,
         dailyGoalXp,
@@ -1183,7 +1183,7 @@ export function OnboardingFlow({
                 <label className="flex cursor-pointer items-start gap-3">
                   <input
                     type="checkbox"
-                    checked={guardianAgeBandSelectionConfirmed}
+                    checked={guardianAgeBandSelectionAttested}
                     onChange={(event) => setGuardianAgeBandSelectionConfirmed(event.target.checked)}
                     className="mt-1 h-5 w-5 shrink-0 accent-[#287CF5]"
                   />
@@ -1214,7 +1214,7 @@ export function OnboardingFlow({
 
               <button
                 type="button"
-                disabled={childAgeBand !== '5-7' || !guardianAgeBandSelectionConfirmed}
+                disabled={childAgeBand !== '5-7' || !guardianAgeBandSelectionAttested}
                 onClick={() => setStep('goal')}
                 className="w-full min-h-[52px] rounded-2xl bg-[#287CF5] font-display font-semibold text-white transition-colors disabled:cursor-not-allowed disabled:bg-[#A8B9D3]"
               >
