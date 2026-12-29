@@ -688,23 +688,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_and_grammar_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "cat",
           "sleeping",
           "running",
           "eating"
         ],
-        "evidence": "Cat, sleeping, running and eating are not established in the inspected A1 vocabulary; present continuous also needs a defined teaching sequence."
+        "evidence": "The word cat is introduced in the preceding Familiar Animals lesson. The Actions and Present Continuous draft teaches sleep, run, eat and affirmative subject + is + verb-ing forms; both drafts remain outside runtime and require editorial review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-009",
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_and_grammar_required",
-        "note": "Cat, sleeping, running and eating are not established in the inspected A1 vocabulary; present continuous also needs a defined teaching sequence."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The word cat is introduced in the preceding Familiar Animals lesson. The Actions and Present Continuous draft teaches sleep, run, eat and affirmative subject + is + verb-ing forms; both drafts remain outside runtime and require editorial review."
       }
     },
     {
@@ -903,23 +903,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_and_grammar_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "boy",
           "run",
           "sleep",
           "read"
         ],
-        "evidence": "Boy, run, sleep and read are not established as this taught action set; present continuous requires a planned prerequisite lesson."
+        "evidence": "The Actions and Present Continuous draft teaches boy, run, sleep, read and affirmative subject + is + verb-ing forms. The prerequisite lesson remains outside runtime and requires editorial review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-012",
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_and_grammar_required",
-        "note": "Boy, run, sleep and read are not established as this taught action set; present continuous requires a planned prerequisite lesson."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The Actions and Present Continuous draft teaches boy, run, sleep, read and affirmative subject + is + verb-ing forms. The prerequisite lesson remains outside runtime and requires editorial review."
       }
     },
     {
