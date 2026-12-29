@@ -104,6 +104,30 @@ test('audio asset metadata is projected to the renderer without losing verificat
   });
 });
 
+test('verified audio assets require a URI and SHA-256 checksum', () => {
+  const valid = {
+    ...base('listening'),
+    audio: {
+      asset_id: 'listen-verified',
+      status: 'verified' as const,
+      locale: 'en-US' as const,
+      transcript: 'Hello there.',
+      uri: 'https://cdn.example.test/listening/hello.mp3',
+      checksum_sha256: 'a'.repeat(64),
+    },
+    options: ['Hello', 'Goodbye'],
+    answer_key: 'Hello',
+  };
+  assert.equal(validateActivity(valid).valid, true);
+  assert.equal(
+    validateActivity({
+      ...valid,
+      audio: { asset_id: 'listen-verified', status: 'verified', locale: 'en-US', transcript: 'Hello there.' },
+    }).valid,
+    false,
+  );
+});
+
 test('media status is retained and non-verified media is reported', () => {
   const adapted = adaptCanonicalActivity(validByType[4]);
   assert.equal(adapted.source.audio?.status, 'required');
