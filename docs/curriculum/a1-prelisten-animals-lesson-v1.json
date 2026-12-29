@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-animals-01",
+  "title": {
+    "en": "Familiar Animals",
+    "tr": "Tanıdık Hayvanlar"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 9,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize the spoken animal names cat, elephant, lion and giraffe.",
+      "tr": "Cat, elephant, lion ve giraffe hayvan adlarını duyduğunda tanır."
+    },
+    {
+      "en": "Select the matching animal from equally presented pictures.",
+      "tr": "Eşit biçimde sunulan hayvan resimleri arasından duyduğu hayvanı seçer."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "Can attend to a short spoken word and select one of three familiar pictures.",
+    "No prior knowledge of the four English animal names is assumed."
+  ],
+  "target_vocabulary": [
+    {
+      "id": "cat",
+      "en": "cat",
+      "tr": "kedi",
+      "phoneme_note": "One syllable; short /æ/ vowel.",
+      "visual": "Clear side-view illustration of a domestic cat, not a cartoon hybrid.",
+      "audio_prompt": "Cat."
+    },
+    {
+      "id": "elephant",
+      "en": "elephant",
+      "tr": "fil",
+      "phoneme_note": "Three syllables; primary stress on the first syllable.",
+      "visual": "Full-body elephant illustration with trunk visible.",
+      "audio_prompt": "Elephant."
+    },
+    {
+      "id": "lion",
+      "en": "lion",
+      "tr": "aslan",
+      "phoneme_note": "Two syllables; clear glide between the syllables.",
+      "visual": "Full-body lion illustration; avoid relying only on a mane close-up.",
+      "audio_prompt": "Lion."
+    },
+    {
+      "id": "giraffe",
+      "en": "giraffe",
+      "tr": "zürafa",
+      "phoneme_note": "Two syllables; primary stress on the second syllable.",
+      "visual": "Full-body giraffe illustration with long neck visible.",
+      "audio_prompt": "Giraffe."
+    }
+  ],
+  "language_focus": {
+    "recognition": "cat / elephant / lion / giraffe",
+    "supported_phrase": "It's a cat.",
+    "model_sentences": [
+      {
+        "en": "It's a cat.",
+        "tr": "Bu bir kedi."
+      },
+      {
+        "en": "I see an elephant.",
+        "tr": "Bir fil görüyorum."
+      },
+      {
+        "en": "It's a lion.",
+        "tr": "Bu bir aslan."
+      },
+      {
+        "en": "I see a giraffe.",
+        "tr": "Bir zürafa görüyorum."
+      }
+    ],
+    "grammar_note": "Keep the focus on listening vocabulary. Use a/an naturally in models but do not assess article rules in this lesson."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the animals",
+        "tr": "Hayvanlarla tanış"
+      },
+      "teacher_script": {
+        "en": "Cat. Elephant. Lion. Giraffe.",
+        "tr": "Cat. Elephant. Lion. Giraffe."
+      },
+      "learner_action": "Listen to each word and tap the matching full-body animal picture.",
+      "items": [
+        "cat",
+        "elephant",
+        "lion",
+        "giraffe"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Listen and find",
+        "tr": "Dinle ve bul"
+      },
+      "teacher_script": {
+        "en": "Find the lion. Find the cat.",
+        "tr": "Aslanı bul. Kediyi bul."
+      },
+      "learner_action": "Choose the named animal from a set of three equally sized pictures.",
+      "items": [
+        "lion",
+        "cat"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Hear the whole phrase",
+        "tr": "İfadeyi dinle"
+      },
+      "teacher_script": {
+        "en": "It's a cat. I see an elephant.",
+        "tr": "It's a cat. I see an elephant."
+      },
+      "learner_action": "Match a short spoken phrase to the correct animal scene.",
+      "items": [
+        "cat",
+        "elephant"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Review all four",
+        "tr": "Dördünü de tekrar et"
+      },
+      "teacher_script": {
+        "en": "Listen carefully. Giraffe. Elephant. Lion. Cat.",
+        "tr": "Dikkatle dinle. Giraffe. Elephant. Lion. Cat."
+      },
+      "learner_action": "Complete a four-item guided review with replay available.",
+      "items": [
+        "giraffe",
+        "elephant",
+        "lion",
+        "cat"
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "animals-practice-01",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio_text": "Cat.",
+      "options": [
+        {
+          "label": "cat",
+          "correct": true
+        },
+        {
+          "label": "lion",
+          "correct": false
+        },
+        {
+          "label": "giraffe",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Cat. You found the cat.",
+        "tr": "Cat. Kediyi buldun."
+      }
+    },
+    {
+      "id": "animals-practice-02",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio_text": "Elephant.",
+      "options": [
+        {
+          "label": "lion",
+          "correct": false
+        },
+        {
+          "label": "elephant",
+          "correct": true
+        },
+        {
+          "label": "cat",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Elephant. That's right.",
+        "tr": "Elephant. Doğru."
+      }
+    },
+    {
+      "id": "animals-practice-03",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio_text": "Lion.",
+      "options": [
+        {
+          "label": "giraffe",
+          "correct": false
+        },
+        {
+          "label": "cat",
+          "correct": false
+        },
+        {
+          "label": "lion",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Lion. Well done.",
+        "tr": "Lion. Aferin."
+      }
+    },
+    {
+      "id": "animals-practice-04",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio_text": "Giraffe.",
+      "options": [
+        {
+          "label": "giraffe",
+          "correct": true
+        },
+        {
+          "label": "elephant",
+          "correct": false
+        },
+        {
+          "label": "lion",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Giraffe. You heard the animal name.",
+        "tr": "Giraffe. Hayvanın adını doğru duydun."
+      }
+    },
+    {
+      "id": "animals-practice-05",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "I see an elephant.",
+      "options": [
+        {
+          "label": "elephant",
+          "correct": true
+        },
+        {
+          "label": "giraffe",
+          "correct": false
+        },
+        {
+          "label": "cat",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "I see an elephant. You matched the sentence to the animal.",
+        "tr": "I see an elephant. Cümleyi doğru hayvanla eşleştirdin."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "One word or short sentence per recording, natural pace, clear stress, no exaggerated syllable separation.",
+    "scripts": [
+      "Cat.",
+      "Elephant.",
+      "Lion.",
+      "Giraffe.",
+      "It's a cat.",
+      "I see an elephant.",
+      "It's a lion.",
+      "I see a giraffe."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches exactly.",
+      "Stress and syllable shape reviewed by an English-language editor.",
+      "No animal sound effects that could reveal the answer or mask speech.",
+      "Volume and silence boundaries normalized.",
+      "Audio checksum recorded after final mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, friendly, accurate, uncluttered animal illustrations.",
+    "layout": "All animals shown at comparable visual scale within identical card frames; avoid giving the correct answer a larger or brighter image.",
+    "accessibility": [
+      "Pair every illustration with a written label during teaching, then remove labels only during listening checks.",
+      "Do not rely on fur color or habitat background as the only distinguishing feature.",
+      "Ensure full animal silhouette is visible."
+    ],
+    "no_answer_cues": "All options use identical framing and visual prominence; correct option position is randomized by the runtime, not fixed."
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, with at least one successful response for each of the four animal names. This is a proposed mastery rule and must be checked against product analytics and age/attention research.",
+    "before_unlock": "Do not unlock a1-listen-003 until all four animal names have been taught and practised. Do not unlock a1-listen-009 until cat is known and the actions/Present Continuous prerequisite lesson is also complete.",
+    "retry": "Reteach the missed animal using its spoken name and picture, then use a different three-picture selection; do not penalize the learner for an unintroduced word."
+  },
+  "review_checklist": [
+    "English language editor approves pronunciation and sentence models.",
+    "Pedagogy reviewer confirms animal set and task load once the intended age band is specified.",
+    "Visual reviewer checks animal recognizability, scale and equal salience.",
+    "All distractor labels have been taught before the listening check.",
+    "Audio assets are recorded and QA verified before any publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-003"
+    ],
+    "also_supports": [
+      "a1-listen-009"
+    ],
+    "not_runtime_integrated": true
+  }
+}
