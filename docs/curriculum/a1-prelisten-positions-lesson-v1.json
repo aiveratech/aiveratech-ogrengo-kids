@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-positions-01",
+  "title": {
+    "en": "Objects and Basic Positions",
+    "tr": "Nesneler ve Temel Konumlar"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 10,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Reactivate the familiar words pencil and table, and recognize the word bag.",
+      "tr": "Önceden öğrenilen pencil ve table kelimelerini hatırlar, bag kelimesini tanır."
+    },
+    {
+      "en": "Understand and distinguish the location words on, under and in using one consistent visual scene.",
+      "tr": "Aynı görsel sahne üzerinden on, under ve in konum kelimelerini anlar ve ayırt eder."
+    },
+    {
+      "en": "Understand the sentence pattern The pencil is ... and the question Where is my pencil? with a short answer.",
+      "tr": "The pencil is ... cümle yapısını ve Where is my pencil? sorusunu kısa cevabıyla anlar."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "The learner has encountered pencil and table in the preceding classroom prerequisite draft; this lesson reactivates them and does not introduce them as new vocabulary.",
+    "The learner has met book in Pre-A1; book may be used as a familiar object in teaching, but not as an unintroduced assessment distractor.",
+    "No prior knowledge of bag, on, under, in or the question Where is my pencil? is assumed."
+  ],
+  "known_prerequisites": [
+    {
+      "en": "pencil",
+      "tr": "kurşun kalem",
+      "source": "a1-prelisten-classroom-01 editorial prerequisite draft",
+      "note": "Reactivate from sequence 5; it is not yet runtime-integrated."
+    },
+    {
+      "en": "table",
+      "tr": "masa",
+      "source": "a1-prelisten-classroom-01 editorial prerequisite draft",
+      "note": "Reactivate from sequence 5; it is not yet runtime-integrated."
+    },
+    {
+      "en": "book",
+      "tr": "kitap",
+      "source": "Pre-A1 vocabulary bank v_book",
+      "note": "Previously introduced canonical vocabulary."
+    }
+  ],
+  "target_vocabulary": [
+    {
+      "id": "bag",
+      "en": "bag",
+      "tr": "çanta",
+      "audio_prompt": "Bag.",
+      "visual": "One simple open school bag, shown alone on a plain background; no other containers."
+    },
+    {
+      "id": "on",
+      "en": "on",
+      "tr": "üstünde",
+      "audio_prompt": "On.",
+      "visual": "The same pencil rests visibly on the upper surface of the same table."
+    },
+    {
+      "id": "under",
+      "en": "under",
+      "tr": "altında",
+      "audio_prompt": "Under.",
+      "visual": "The same pencil is fully below the tabletop and visibly separated from its legs; camera angle makes the relation unmistakable."
+    },
+    {
+      "id": "in",
+      "en": "in",
+      "tr": "içinde",
+      "audio_prompt": "In.",
+      "visual": "The same pencil is visibly inside the open bag, with enough of the pencil visible at the opening to make containment clear."
+    },
+    {
+      "id": "where-is-my-pencil",
+      "en": "Where is my pencil?",
+      "tr": "Kalemim nerede?",
+      "audio_prompt": "Where is my pencil?",
+      "kind": "question_chunk",
+      "visual": "Show the same pencil and scene without highlighting any possible location."
+    },
+    {
+      "id": "it-is-location",
+      "en": "It is on the table.",
+      "tr": "O masanın üzerinde.",
+      "audio_prompt": "It is on the table.",
+      "kind": "answer_pattern",
+      "visual": "Show the pencil on the table; teach the answer as a complete meaningful chunk."
+    }
+  ],
+  "language_focus": {
+    "pattern": "Where is my pencil? — It is on / under / in ...; model the short question-and-answer exchange as a whole before asking the learner to listen independently.",
+    "model_sentences": [
+      {
+        "en": "The pencil is on the table.",
+        "tr": "Kalem masanın üzerinde."
+      },
+      {
+        "en": "The pencil is under the table.",
+        "tr": "Kalem masanın altında."
+      },
+      {
+        "en": "The pencil is in the bag.",
+        "tr": "Kalem çantanın içinde."
+      },
+      {
+        "en": "Where is my pencil?",
+        "tr": "Kalemim nerede?"
+      },
+      {
+        "en": "It is on the table.",
+        "tr": "O masanın üzerinde."
+      },
+      {
+        "en": "It is under the table.",
+        "tr": "O masanın altında."
+      },
+      {
+        "en": "It is in the bag.",
+        "tr": "O çantanın içinde."
+      }
+    ],
+    "grammar_note": "Teach on, under and in through spatial meaning and repeated sentence chunks. Teach Where is my pencil? and It is ... as a functional question-and-answer exchange. Do not introduce grammatical terminology, contractions, possessive variations or additional prepositions as assessed content."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Recall the objects",
+        "tr": "Nesneleri hatırla"
+      },
+      "teacher_script": {
+        "en": "Pencil. Table. Bag.",
+        "tr": "Pencil. Table. Bag."
+      },
+      "learner_action": "Reactivate pencil and table from the preceding classroom lesson. Introduce bag with one uncluttered image and a clear spoken model. Invite the learner to point to each object.",
+      "items": [
+        "pencil",
+        "table",
+        "bag"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "On the table",
+        "tr": "Masanın üstünde"
+      },
+      "teacher_script": {
+        "en": "On. The pencil is on the table.",
+        "tr": "On. The pencil is on the table."
+      },
+      "learner_action": "Show the pencil resting on the tabletop. Pair the spoken word on with the same stable scene, then model the full sentence. Do not add arrows or color cues.",
+      "items": [
+        "on",
+        "The pencil is on the table."
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Under the table",
+        "tr": "Masanın altında"
+      },
+      "teacher_script": {
+        "en": "Under. The pencil is under the table.",
+        "tr": "Under. The pencil is under the table."
+      },
+      "learner_action": "Keep the same table, pencil, camera and scale; move only the pencil clearly below the tabletop. Contrast on and under after each has been taught separately.",
+      "items": [
+        "under",
+        "The pencil is under the table."
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "In the bag",
+        "tr": "Çantanın içinde"
+      },
+      "teacher_script": {
+        "en": "In. The pencil is in the bag.",
+        "tr": "In. The pencil is in the bag."
+      },
+      "learner_action": "Use the same pencil and open bag. Place the pencil visibly inside the bag; avoid a partly-on/partly-out position that could be ambiguous. Contrast all three positions.",
+      "items": [
+        "in",
+        "The pencil is in the bag."
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Ask and answer",
+        "tr": "Sor ve cevapla"
+      },
+      "teacher_script": {
+        "en": "Where is my pencil? It is on the table. It is under the table. It is in the bag.",
+        "tr": "Where is my pencil? It is on the table. It is under the table. It is in the bag."
+      },
+      "learner_action": "Teach the question once with a neutral scene, then model each complete answer while changing only the pencil location. Practise the exchange with labels visible before removing labels for listening.",
+      "items": [
+        "Where is my pencil?",
+        "It is on the table.",
+        "It is under the table.",
+        "It is in the bag."
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "positions-practice-01",
+      "type": "listen_and_select_object",
+      "prompt": {
+        "en": "Listen and choose the object.",
+        "tr": "Dinle ve nesneyi seç."
+      },
+      "audio_text": "Bag.",
+      "options": [
+        {
+          "label": "book",
+          "correct": false
+        },
+        {
+          "label": "bag",
+          "correct": true
+        },
+        {
+          "label": "pencil",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Bag. A bag can hold your school things.",
+        "tr": "Bag. Çanta okul eşyalarını taşıyabilir."
+      }
+    },
+    {
+      "id": "positions-practice-02",
+      "type": "listen_and_select_position",
+      "prompt": {
+        "en": "Listen and choose the position.",
+        "tr": "Dinle ve konumu seç."
+      },
+      "audio_text": "Under.",
+      "options": [
+        {
+          "label": "On",
+          "correct": false
+        },
+        {
+          "label": "Under",
+          "correct": true
+        },
+        {
+          "label": "In",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Under means below something.",
+        "tr": "Under, bir şeyin altında demektir."
+      }
+    },
+    {
+      "id": "positions-practice-03",
+      "type": "listen_and_select_sentence",
+      "prompt": {
+        "en": "Listen and choose the sentence.",
+        "tr": "Dinle ve cümleyi seç."
+      },
+      "audio_text": "The pencil is in the bag.",
+      "options": [
+        {
+          "label": "The pencil is on the table.",
+          "correct": false
+        },
+        {
+          "label": "The pencil is under the table.",
+          "correct": false
+        },
+        {
+          "label": "The pencil is in the bag.",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "The pencil is inside the bag. In tells us its location.",
+        "tr": "Kalem çantanın içinde. In bize konumunu söyler."
+      }
+    },
+    {
+      "id": "positions-practice-04",
+      "type": "listen_and_match_location",
+      "prompt": {
+        "en": "Listen and choose where the pencil is.",
+        "tr": "Dinle ve kalemin nerede olduğunu seç."
+      },
+      "audio_text": "Where is my pencil? It is on the table.",
+      "options": [
+        {
+          "label": "On the table",
+          "correct": true
+        },
+        {
+          "label": "Under the table",
+          "correct": false
+        },
+        {
+          "label": "In the bag",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "It is on the table. The pencil rests on the table's surface.",
+        "tr": "It is on the table. Kalem masanın yüzeyinin üzerinde duruyor."
+      }
+    },
+    {
+      "id": "positions-practice-05",
+      "type": "listen_and_match_location",
+      "prompt": {
+        "en": "Listen and choose where the pencil is.",
+        "tr": "Dinle ve kalemin nerede olduğunu seç."
+      },
+      "audio_text": "Where is my pencil? It is under the table.",
+      "options": [
+        {
+          "label": "In the bag",
+          "correct": false
+        },
+        {
+          "label": "Under the table",
+          "correct": true
+        },
+        {
+          "label": "On the table",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "It is under the table. The pencil is below the tabletop.",
+        "tr": "It is under the table. Kalem masa yüzeyinin altında."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record each target word, complete model sentence and question-answer exchange as a separate clean utterance. Use natural connected speech and a child-appropriate pace. Keep intonation neutral enough that it does not reveal the answer.",
+    "scripts": [
+      "Bag.",
+      "On.",
+      "Under.",
+      "In.",
+      "The pencil is on the table.",
+      "The pencil is under the table.",
+      "The pencil is in the bag.",
+      "Where is my pencil?",
+      "It is on the table.",
+      "It is under the table.",
+      "It is in the bag.",
+      "Where is my pencil? It is on the table.",
+      "Where is my pencil? It is under the table."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches the approved script exactly.",
+      "On, under and in are pronounced distinctly and naturally.",
+      "The question Where is my pencil? is clearly separated from the location answer by a natural pause.",
+      "The full phrase It is ... is audible; no unapproved contraction is used in the initial teaching model.",
+      "No music, effects, spatial panning or timing cues reveal the correct answer.",
+      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector scenes consistent with the ÖğrenGo Kids visual system.",
+    "scene_continuity": "Use the same table, pencil, bag, camera angle, scale, lighting and background for all position scenes.",
+    "position_clarity": "On: pencil rests on tabletop. Under: pencil is clearly below tabletop. In: pencil is visibly contained inside the open bag.",
+    "ambiguity_controls": [
+      "Change only the pencil's location between the three position scenes.",
+      "Keep all objects identical in size, shape and visual salience across scenes.",
+      "For in, show the bag opening and pencil inside it; do not show the pencil balanced on the rim.",
+      "During assessment remove labels, outlines, arrows and highlights.",
+      "Keep all three response options equally sized and visually balanced; do not use color as a location cue."
+    ],
+    "accessibility": [
+      "During teaching, pair audio with written labels and simple demonstrations; remove labels during listening checks.",
+      "Use a consistent side view that makes the tabletop and bag opening easy to interpret.",
+      "Allow learner-controlled replay and an equivalent tap response; do not require physical movement or camera access.",
+      "Use clear contrast and large touch targets; do not rely on color alone."
+    ]
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including correct recognition of bag, at least one isolated position word and at least one complete question-answer exchange. Confirm during guided practice that on, under and in are each understood. This is a proposal pending validation with the intended age band and pilot data.",
+    "before_unlock": "Do not unlock a1-listen-015 until pencil and table have been reactivated from the preceding prerequisite draft; bag, on, under and in have been explicitly taught; the three complete location statements have been practised; and Where is my pencil? with the It is ... answer pattern has been taught and practised.",
+    "retry": "Replay the isolated position word, then the complete sentence with the matching teaching visual. Re-present the same scene with only the pencil location changed. Do not reveal the answer during assessment.",
+    "scope_limit": "This lesson assesses one familiar pencil, one table, one bag, three location words and the stated question-answer pattern only. It does not assess other objects, prepositions, plural nouns, contractions or multi-step directions."
+  },
+  "review_checklist": [
+    "English-language editor approves the naturalness and pronunciation of all scripts, especially on/under/in and the question-answer intonation.",
+    "Pedagogy reviewer confirms the question Where is my pencil? and all answer chunks are explicitly taught before assessment.",
+    "Visual reviewer confirms on, under and in are unambiguous from the same camera angle and without answer cues.",
+    "All assessment distractors are vocabulary or location phrases already introduced in this prerequisite sequence or established earlier.",
+    "The intended age band and attention span are reviewed before the proposed mastery rule is adopted.",
+    "Audio is recorded and checksum-verified before publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-015"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [
+      "a1-prelisten-classroom-01"
+    ],
+    "not_runtime_integrated": true
+  }
+}
