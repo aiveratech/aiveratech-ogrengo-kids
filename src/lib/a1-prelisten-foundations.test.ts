@@ -58,6 +58,9 @@ test('animal lesson teaches all four animal names before the animal listening as
   assert.ok(animalPath);
   assert.ok(!animalPath.activities_unlocked.includes('a1-listen-009'), 'cat action listening must remain locked until the actions lesson is complete');
   assert.ok(animals.assessment_gate.before_unlock.includes('a1-listen-003'));
+  const animalActivity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-003');
+  assert.equal(animalActivity?.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(animalActivity?.curriculum_alignment.status, 'prerequisite_draft_authored_not_runtime');
 });
 
 test('detailed lessons match the prerequisite path vocabulary and unlock references', () => {
@@ -65,6 +68,8 @@ test('detailed lessons match the prerequisite path vocabulary and unlock referen
   const pathAnimals = path.lessons.find((lesson: any) => lesson.lesson_id === animals.lesson_id);
   assert.ok(pathColors);
   assert.ok(pathAnimals);
+  assert.equal(pathColors.detailed_lesson_file, 'a1-prelisten-colors-lesson-v1.json');
+  assert.equal(pathAnimals.detailed_lesson_file, 'a1-prelisten-animals-lesson-v1.json');
   assert.deepEqual(
     new Set(pathColors.target_words.map((word: any) => word.en)),
     new Set(colors.target_vocabulary.map((word: any) => word.en))
