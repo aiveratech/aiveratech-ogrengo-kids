@@ -229,28 +229,41 @@
       "lesson_id": "a1-prelisten-positions-01",
       "title_en": "Objects and Basic Positions",
       "title_tr": "Nesneler ve Temel Konumlar",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
-        {
-          "en": "table",
-          "tr": "masa"
-        },
-        {
-          "en": "pencil",
-          "tr": "kalem"
-        },
         {
           "en": "bag",
           "tr": "çanta"
+        },
+        {
+          "en": "on",
+          "tr": "üstünde"
+        },
+        {
+          "en": "under",
+          "tr": "altında"
+        },
+        {
+          "en": "in",
+          "tr": "içinde"
+        },
+        {
+          "en": "Where is my pencil?",
+          "tr": "Kalemim nerede?"
+        },
+        {
+          "en": "It is on the table.",
+          "tr": "O masanın üzerinde."
         }
       ],
-      "language_pattern": "on the table / under the table / in the bag",
-      "teaching_example": "The pencil is on the table.",
-      "guided_practice": "Use the same pencil and scene; move only the object's location. Teach on, under and in separately before combining.",
+      "language_pattern": "Where is my pencil? — It is on / under / in ...",
+      "teaching_example": "Where is my pencil? It is on the table.",
+      "guided_practice": "Reactivate pencil and table from sequence 5; introduce bag, then teach on, under and in separately using the same pencil, table and bag. Change only the pencil's location. Model all three complete statements and teach Where is my pencil? with It is ... answers before listening assessment.",
       "activities_unlocked": [
         "a1-listen-015"
       ],
-      "notes": "Teach pencil, table, bag and on/under/in location phrases before assessment. Chair and the sentence by the desk already exist in A1 Unit 8."
+      "notes": "Pencil and table are reactivated from the sequence 5 editorial prerequisite draft, not assumed to be runtime-taught. Teach bag, all three location words, each full location sentence and the question-answer exchange before a1-listen-015. This lesson remains editorial-only.",
+      "detailed_lesson_file": "a1-prelisten-positions-lesson-v1.json"
     },
     {
       "sequence": 8,
