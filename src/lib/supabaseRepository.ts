@@ -65,6 +65,7 @@ export class SupabaseLearnerRepository implements LearnerRepository {
     if (!this.userId) return { ok: false, reason: 'NOT_AUTHENTICATED' };
 
     const cached = localLearnerRepository.load();
+    const cachedBelongsToUser = cached.profile.id === this.userId;
 
     const [profileRes, streakRes, userRes, parentalRes] = await Promise.all([
       client.from('user_profiles').select('*').eq('user_id', this.userId).maybeSingle(),
@@ -100,6 +101,8 @@ export class SupabaseLearnerRepository implements LearnerRepository {
             : 'learner',
         name: row?.display_name || cached.profile.name,
         ageGroup: row?.age_group || cached.profile.ageGroup,
+        childAgeBand: cachedBelongsToUser ? cached.profile.childAgeBand ?? null : null,
+        guardianAgeBandSelectionAttested: cachedBelongsToUser ? Boolean(cached.profile.guardianAgeBandSelectionAttested) : false,
         uiLang: row?.ui_language || cached.profile.uiLang,
         currentLevel: row?.current_cefr_level || cached.profile.currentLevel,
         goal: row?.learning_goal || cached.profile.goal,
