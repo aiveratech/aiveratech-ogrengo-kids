@@ -21,14 +21,15 @@ interface LearningMapProps {
 
 export function LearningMap({ state, onStartLesson }: LearningMapProps) {
   const isTr = state.profile.uiLang === 'tr';
-  const [selectedCefr, setSelectedCefr] = useState<CEFRLevel>('A1');
+  const initialLevel: CEFRLevel = state.profile.ageGroup === 'child' ? 'Pre-A1' : state.profile.currentLevel;
+  const [selectedCefr, setSelectedCefr] = useState<CEFRLevel>(initialLevel);
   const [activeUnit, setActiveUnit] = useState<CurriculumUnit | null>(() => {
     const firstIncomplete = CURRICULUM_UNITS.find(
       (u) =>
-        u.cefr === 'A1' &&
+        u.cefr === initialLevel &&
         u.lessons.some((l) => state.lessonProgress[l.id]?.status !== 'completed')
     );
-    return firstIncomplete || CURRICULUM_UNITS.find((u) => u.cefr === 'A1') || null;
+    return firstIncomplete || CURRICULUM_UNITS.find((u) => u.cefr === initialLevel) || null;
   });
 
   const unitsForLevel = CURRICULUM_UNITS.filter((u) => u.cefr === selectedCefr);
@@ -84,7 +85,9 @@ export function LearningMap({ state, onStartLesson }: LearningMapProps) {
                 key={lvl.code}
                 onClick={() => {
                   setSelectedCefr(lvl.code);
-                  const nextFirst = CURRICULUM_UNITS.find((u) => u.cefr === lvl.code) || null;
+                  const nextFirst = CURRICULUM_UNITS.find(
+                    (u) => u.cefr === lvl.code && u.lessons.some((lesson) => state.lessonProgress[lesson.id]?.status !== 'completed')
+                  ) || CURRICULUM_UNITS.find((u) => u.cefr === lvl.code) || null;
                   setActiveUnit(nextFirst);
                 }}
                 className={`min-h-[38px] px-3.5 rounded-xl text-xs font-bold whitespace-nowrap transition-colors cursor-pointer shrink-0 ${
