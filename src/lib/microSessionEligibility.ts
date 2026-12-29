@@ -8,7 +8,7 @@ export type MicroSessionEligibility =
     };
 
 export interface MicroSessionAgeSelection {
-  guardianSelectionConfirmed: boolean;
+  guardianSelectionAttested: boolean;
   selectedAgeBand: string | null | undefined;
   sessionTargetAgeBand: string;
 }
@@ -21,7 +21,7 @@ export interface MicroSessionAgeSelection {
 export function resolveMicroSessionEligibility(
   selection: MicroSessionAgeSelection,
 ): MicroSessionEligibility {
-  if (!selection.guardianSelectionConfirmed) {
+  if (!selection.guardianSelectionAttested) {
     return { eligible: false, reason: 'guardian_selection_required' };
   }
 
