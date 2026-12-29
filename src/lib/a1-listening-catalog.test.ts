@@ -23,6 +23,8 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
     feedback: { en: string; tr: string };
     visual_requirement: string;
     integration_status: string;
+    prerequisite_content: { status: string; evidence: string };
+    publication_readiness: string;
   prerequisite_content: { status: string; evidence: string };
   publication_readiness: string;
   }>;
