@@ -2,7 +2,7 @@
 
 **Status:** isolated prototype implemented; application routing and persistence remain disabled  
 **Parent baseline:** `feature/a1-listening-catalog-v1`  
-**Scope:** isolate the 5–7 micro-session experience without changing the existing learner flow.
+**Scope:** isolate the confirmed 5–7 first-release micro-session experience without changing the existing learner flow.
 
 ## 1. Verified baseline
 
@@ -19,15 +19,15 @@ These observations are implementation facts, not assumptions about a learner's e
 
 ## 2. Product and safety decision
 
-The 5–7 micro-session mode must not be enabled solely because `ageGroup === 'child'`.
+**Product decision confirmed:** ÖğrenGo Kids v1 targets children aged 5–7. This age range is approved as the first-release product target. It is not yet captured by the existing profile model, so the product must still obtain an explicit guardian-selected age-band value before routing a learner into this experience. The mode must not be enabled solely because `ageGroup === 'child'`.
 
 Before routing a learner into a specific age-designed experience, the product needs a guardian-selected, minimal age-band value. Do not collect a child's full date of birth for this purpose.
 
-Proposed profile field:
+Initial-release profile data contract:
 
-- `childAgeBand: '5-6' | '6-7' | '8-9' | '10-12' | null`
+- `childAgeBand: '5-7' | null`
 
-The exact supported bands and their product mapping require owner approval. The first implementation target can remain 5–7, but the current data model cannot reliably distinguish 5–6 from 6–7. If no valid band is available, preserve the existing player and do not silently infer an age.
+The first release does not need to distinguish 5–6 from 6–7 for routing. Pedagogical and UX reviews must still check developmental differences within the 5–7 range. If no valid guardian-selected band is available, preserve the existing player and do not silently infer an age.
 
 A future schema change must be delivered as a reviewed migration with safe backfill semantics. Do not apply it to Supabase as part of this proposal.
 
@@ -136,8 +136,8 @@ Until those decisions are approved, the component may emit local UI completion b
 
 ## 9. Delivery sequence
 
-1. Confirm the intended age bands and guardian-facing wording.
-2. Approve the data contract and migration plan; keep migration unapplied until separately authorized.
+1. Confirmed: the first-release target age is 5–7.
+2. Define guardian-facing wording and approve the minimal `childAgeBand: '5-7' | null` data contract; keep migration unapplied until separately authorized.
 3. Implement and test a pure age-band resolver with safe fallback.
 4. Implement the typed script adapter and schema validation. (prototype complete)
 5. Implement the isolated player component without application routing. (prototype complete)
@@ -161,7 +161,7 @@ This prototype does not:
 ## 11. Acceptance criteria for implementation
 
 - Existing lesson IDs continue to use the existing player unless explicitly allowlisted.
-- Missing or invalid age-band data never routes a learner into the 5–7 player.
+- Only an explicit guardian-selected `childAgeBand: '5-7'` may route a learner into the 5–7 player; missing or invalid data falls back to the existing player.
 - The micro-session component has no direct database, XP or localStorage dependency.
 - Completion is emitted once per session attempt and is safe against duplicate parent callbacks.
 - Replay, pause and exit never reduce progress or rewards.
