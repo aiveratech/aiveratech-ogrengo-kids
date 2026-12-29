@@ -10,6 +10,7 @@ const actions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-acti
 const feelings = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-feelings-lesson-v1.json', root)), 'utf8')) as any;
 const classroom = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-classroom-lesson-v1.json', root)), 'utf8')) as any;
 const bodyParts = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-body-lesson-v1.json', root)), 'utf8')) as any;
+const preferences = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-preferences-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
 
@@ -202,4 +203,34 @@ test('positions lesson teaches bag, all three location words and the complete pe
   );
   assert.ok(positions.listening_recording_plan.scripts.includes('Where is my pencil? It is on the table.'));
   assert.ok(positions.practice_items.every((item: any) => item.options.length === 3 && item.options.filter((option: any) => option.correct).length === 1));
+});
+
+test('food preferences lesson teaches fruit vocabulary and affirmative preference exchange before dependent listening activities', () => {
+  assertLessonShape(preferences, 'a1-prelisten-preferences-01', ['apple', 'banana', 'orange', 'apples', 'bananas', 'oranges', 'do you like ...?', 'yes, i do.']);
+  assert.deepEqual(preferences.known_prerequisites.map((item: any) => item.en), ['apple', 'food and drinks']);
+  for (const sentence of [
+    'Do you like apples?', 'Do you like bananas?', 'Do you like oranges?',
+    'Yes, I do.', 'Do you like apples? Yes, I do.',
+    'Do you like bananas? Yes, I do.', 'Do you like oranges? Yes, I do.'
+  ]) {
+    assert.ok(preferences.language_focus.model_sentences.some((item: any) => item.en === sentence) ||
+      preferences.teaching_sequence.some((step: any) => step.teacher_script.en.includes(sentence)), sentence);
+    assert.ok(preferences.listening_recording_plan.scripts.includes(sentence), sentence);
+  }
+  assert.ok(preferences.assessment_gate.before_unlock.includes('a1-listen-016'));
+  const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-016');
+  assert.ok(activity);
+  assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
+  assert.equal(activity.publication_readiness, 'blocked_pending_editorial_review_and_runtime_integration');
+  assert.ok(activity.prerequisite_content.items.includes('banana'));
+  assert.ok(activity.prerequisite_content.items.includes('Do you like ...?'));
+  const pathPreferences = path.lessons.find((item: any) => item.lesson_id === preferences.lesson_id);
+  assert.ok(pathPreferences);
+  assert.equal(pathPreferences.status, 'editorial_draft_not_in_runtime');
+  assert.equal(pathPreferences.detailed_lesson_file, 'a1-prelisten-preferences-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathPreferences.target_words.map((word: any) => word.en.toLowerCase())),
+    new Set(preferences.target_vocabulary.map((word: any) => word.en.toLowerCase()))
+  );
+  assert.ok(preferences.practice_items.every((item: any) => item.options.length === 3 && item.options.filter((option: any) => option.correct).length === 1));
 });
