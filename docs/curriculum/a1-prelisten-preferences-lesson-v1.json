@@ -218,8 +218,8 @@
         "tr": "Konuşmayı dinle"
       },
       "teacher_script": {
-        "en": "Do you like bananas? Yes, I do. Do you like oranges? Yes, I do.",
-        "tr": "Do you like bananas? Yes, I do. Do you like oranges? Yes, I do."
+        "en": "Do you like apples? Yes, I do. Do you like bananas? Yes, I do. Do you like oranges? Yes, I do.",
+        "tr": "Do you like apples? Yes, I do. Do you like bananas? Yes, I do. Do you like oranges? Yes, I do."
       },
       "learner_action": "Present short exchanges with all three fruits in varied order. Ask the learner to select the fruit named in the question after hearing the affirmative answer. Use equivalent new fruit arrangements without answer cues.",
       "items": [
