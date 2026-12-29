@@ -202,6 +202,12 @@ export function validateMicroSessionScript(input: unknown): MicroSessionValidati
             !step.options.every((option: unknown) => typeof option === 'string' && knownTargets.has(option))) {
           add(`${path}.options`, 'invalid_review_options', 'Review options must use declared targets.');
         }
+        if (!Array.isArray(step.review_targets) || step.review_targets.length === 0 ||
+            !step.review_targets.every((target: unknown) => typeof target === 'string' && knownTargets.has(target))) {
+          add(`${path}.review_targets`, 'invalid_review_targets', 'Review must declare an explicit sequence of known target prompts.');
+        } else if (targets.some((target) => !step.review_targets.includes(target))) {
+          add(`${path}.review_targets`, 'review_target_coverage_gap', 'Review must include every newly taught target.');
+        }
         if (step.correct !== 'varies_by_prompt') {
           add(`${path}.correct`, 'invalid_review_answer', 'Variable review prompts must declare correct as varies_by_prompt.');
         }
