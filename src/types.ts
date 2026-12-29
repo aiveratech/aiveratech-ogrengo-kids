@@ -79,6 +79,7 @@ export interface ExerciseItem {
   pairs?: MatchPair[];
   wordsToOrder?: string[];
   answerKey: string;
+  acceptedAnswers?: string[];
   explanationEn: string;
   explanationTr: string;
   assessmentCriteria?: string;

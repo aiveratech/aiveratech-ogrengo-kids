@@ -71,6 +71,7 @@ export function LessonPlayer({
   const [orderedWords, setOrderedWords] = useState<string[]>([]);
   const [matchedLeft, setMatchedLeft] = useState<string | null>(null);
   const [matchedPairs, setMatchedPairs] = useState<Record<string, string>>({});
+  const [matchFeedback, setMatchFeedback] = useState<string | null>(null);
 
   // Check feedback
   const [checked, setChecked] = useState(false);
@@ -130,6 +131,7 @@ export function LessonPlayer({
     setOrderedWords([]);
     setMatchedLeft(null);
     setMatchedPairs({});
+    setMatchFeedback(null);
     setChecked(false);
     setIsCorrect(false);
     setEvalLoading(false);
@@ -185,20 +187,26 @@ export function LessonPlayer({
     }
 
     let ok = false;
+    const normalizeAnswer = (value: string) => value.trim().toLocaleLowerCase('en-US').replace(/\\s+/g, ' ');
+    const acceptedAnswers = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+      .filter(Boolean)
+      .map(normalizeAnswer);
     if (
       exercise.type === 'multiple_choice' ||
       exercise.type === 'image_vocab' ||
-      exercise.type === 'fill_blank' ||
       exercise.type === 'listening' ||
       exercise.type === 'reading' ||
       exercise.type === 'translation'
     ) {
-      ok = selectedOption === exercise.answerKey;
-    } else if (exercise.type === 'spelling') {
-      ok = typedAnswer.trim().toLowerCase() === exercise.answerKey.trim().toLowerCase();
+      ok = acceptedAnswers.includes(normalizeAnswer(selectedOption ?? ''));
+    } else if (exercise.type === 'fill_blank' || exercise.type === 'spelling') {
+      const answer = exercise.options?.length ? selectedOption ?? '' : typedAnswer;
+      ok = acceptedAnswers.includes(normalizeAnswer(answer));
     } else if (exercise.type === 'sentence_ordering') {
       const built = orderedWords.join(' ').replace(/\s+([?.!,])/g, '$1').trim();
-      ok = built.toLowerCase() === exercise.answerKey.trim().toLowerCase();
+      ok = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+        .filter(Boolean)
+        .some((answer) => normalizeAnswer(built) === normalizeAnswer(answer));
     } else if (exercise.type === 'word_matching') {
       const total = exercise.pairs?.length || 0;
       ok = Object.keys(matchedPairs).length === total;
@@ -446,18 +454,19 @@ export function LessonPlayer({
   const canCheck =
     (exercise.type === 'multiple_choice' ||
       exercise.type === 'image_vocab' ||
-      exercise.type === 'fill_blank' ||
       exercise.type === 'listening' ||
       exercise.type === 'reading' ||
       exercise.type === 'translation')
       ? Boolean(selectedOption)
-      : exercise.type === 'spelling' || exercise.type === 'writing'
-        ? typedAnswer.trim().length > 0
-        : exercise.type === 'sentence_ordering'
-          ? orderedWords.length > 0
-          : exercise.type === 'word_matching'
-            ? Object.keys(matchedPairs).length === (exercise.pairs?.length || 0)
-            : Boolean(spokenText.trim() || typedAnswer.trim());
+      : exercise.type === 'fill_blank'
+        ? exercise.options?.length ? Boolean(selectedOption) : typedAnswer.trim().length > 0
+        : exercise.type === 'spelling' || exercise.type === 'writing'
+          ? typedAnswer.trim().length > 0
+          : exercise.type === 'sentence_ordering'
+            ? orderedWords.length > 0
+            : exercise.type === 'word_matching'
+              ? Object.keys(matchedPairs).length === (exercise.pairs?.length || 0)
+              : Boolean(spokenText.trim() || typedAnswer.trim());
 
   return (
     <div className="max-w-2xl mx-auto space-y-5">
@@ -604,8 +613,11 @@ export function LessonPlayer({
             {exercise.options.map((opt) => {
               const selected = selectedOption === opt;
               let classes = 'border-[#DCE6F5] bg-white text-[#0D2B6B] hover:bg-[#F4F8FD]';
+              const isAcceptedAnswer = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+                .filter(Boolean)
+                .some((answer) => answer.trim().toLocaleLowerCase('en-US') === opt.trim().toLocaleLowerCase('en-US'));
               if (checked) {
-                if (opt === exercise.answerKey) {
+                if (isAcceptedAnswer) {
                   classes = 'border-[#16A34A] bg-[#DCFCE7] text-[#14532D] lesson-answer-success';
                 } else if (selected && !isCorrect) {
                   classes = 'border-[#DC2626] bg-[#FEE2E2] text-[#7F1D1D] lesson-answer-shake';
@@ -621,11 +633,22 @@ export function LessonPlayer({
                   className={`w-full min-h-[54px] px-5 rounded-2xl border-2 text-left font-semibold text-sm flex items-center justify-between transition-colors cursor-pointer ${classes}`}
                 >
                   <span>{opt}</span>
-                  {checked && opt === exercise.answerKey && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
+                  {checked && isAcceptedAnswer && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
                 </button>
               );
             })}
           </div>
+        )}
+
+        {exercise.type === 'fill_blank' && !exercise.options?.length && (
+          <input
+            type="text"
+            value={typedAnswer}
+            disabled={checked}
+            onChange={(event) => setTypedAnswer(event.target.value)}
+            placeholder={isTr ? 'Cevabını yaz...' : 'Type your answer...'}
+            className="w-full min-h-[52px] px-4 rounded-2xl border-2 border-[#DCE6F5] bg-[#F4F8FD] text-[#0D2B6B] outline-none focus:border-[#287CF5]"
+          />
         )}
 
         {/* Word Matching */}
@@ -667,8 +690,10 @@ export function LessonPlayer({
                         const targetPair = exercise.pairs?.find((x) => x.left === matchedLeft);
                         if (targetPair && targetPair.right === p.right) {
                           setMatchedPairs((prev) => ({ ...prev, [matchedLeft]: p.right }));
+                          setMatchFeedback(isTr ? 'Doğru eşleştirme! Devam edebilirsin.' : 'Correct match! Keep going.');
                           setMatchedLeft(null);
                         } else {
+                          setMatchFeedback(isTr ? 'Bu eşleştirme doğru değil. Tekrar dene.' : 'That is not a match. Try again.');
                           setMatchedLeft(null);
                         }
                       }}
@@ -683,6 +708,11 @@ export function LessonPlayer({
                   );
                 })}
             </div>
+            {matchFeedback && (
+              <p aria-live="polite" role="status" className="text-xs font-semibold text-[#52678E]">
+                {matchFeedback}
+              </p>
+            )}
           </div>
         )}
 
