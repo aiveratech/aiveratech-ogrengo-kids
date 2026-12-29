@@ -88,7 +88,7 @@
       "lesson_id": "a1-prelisten-actions-01",
       "title_en": "Actions and Simple Present Continuous",
       "title_tr": "Eylemler ve Basit Şimdiki Zaman",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "sleep",
@@ -118,7 +118,8 @@
         "a1-listen-009",
         "a1-listen-012"
       ],
-      "notes": "Teach the nouns cat and boy, action verbs, and present-continuous forms before assessing the two sentence items."
+      "notes": "The word cat is introduced in sequence 2 (Familiar Animals) and is a known prerequisite here, not new vocabulary. Teach boy and the four action verbs before listening assessment; model affirmative subject + is + verb-ing sentences. The spelling form running is explicitly previewed.",
+      "detailed_lesson_file": "a1-prelisten-actions-lesson-v1.json"
     },
     {
       "sequence": 4,
