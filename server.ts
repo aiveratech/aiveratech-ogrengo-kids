@@ -18,9 +18,17 @@ const IS_PROD = process.env.NODE_ENV === 'production';
 // Read server-side signing secret with in-memory CSPRNG fallback for local preview.
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 
-const SUPABASE_PROJECT_ID = (process.env.VITE_SUPABASE_PROJECT_ID || 'yburocjpnfdctqhhcfmr').trim();
 const SUPABASE_REGION = (process.env.SUPABASE_REGION || 'eu-north-1').trim();
 const SUPABASE_URL = (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || `https://yburocjpnfdctqhhcfmr.supabase.co`).trim().replace(/\/+$/, '');
+// Always identify the connected project from the actual API URL, never from a separate display-only env var.
+const SUPABASE_URL_PROJECT_ID =
+  SUPABASE_URL.match(/^https:\/\/([a-z0-9-]+)\.supabase\.co$/i)?.[1] || '';
+const SUPABASE_CONFIG_PROJECT_ID_MISMATCH = Boolean(
+  SUPABASE_URL_PROJECT_ID &&
+  process.env.VITE_SUPABASE_PROJECT_ID?.trim() &&
+  process.env.VITE_SUPABASE_PROJECT_ID.trim() !== SUPABASE_URL_PROJECT_ID
+);
+const SUPABASE_PROJECT_ID = SUPABASE_URL_PROJECT_ID || (process.env.VITE_SUPABASE_PROJECT_ID || 'unknown').trim();
 const SUPABASE_ANON_KEY = (process.env.SUPABASE_ANON_KEY || process.env.VITE_SUPABASE_ANON_KEY || '').trim();
 const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
 const INITIAL_SUPER_ADMIN_EMAIL = (
@@ -874,7 +882,9 @@ const PUBLIC_APP_URL =
 app.get('/api/config/public', (_req, res) => {
   res.json({
     supabaseProjectId: SUPABASE_PROJECT_ID,
-    supabaseUrl: SUPABASE_URL || `https://${SUPABASE_PROJECT_ID}.supabase.co`,
+    supabaseProjectIdSource: SUPABASE_URL_PROJECT_ID ? 'supabase_url' : 'fallback',
+    supabaseProjectIdMismatch: SUPABASE_CONFIG_PROJECT_ID_MISMATCH,
+    supabaseUrl: SUPABASE_URL,
     supabaseAnonKey: SUPABASE_ANON_KEY || '',
     publicAppUrl: PUBLIC_APP_URL,
     supabaseRegion: SUPABASE_REGION,
@@ -897,6 +907,9 @@ app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
     service: 'ogrengo-api',
+    supabaseProjectId: SUPABASE_PROJECT_ID,
+    supabaseProjectIdSource: SUPABASE_URL_PROJECT_ID ? 'supabase_url' : 'fallback',
+    supabaseProjectIdMismatch: SUPABASE_CONFIG_PROJECT_ID_MISMATCH,
     aiConfigured: Boolean(process.env.GEMINI_API_KEY),
     supabaseConfigured: SUPABASE_CONFIGURED,
     serviceRoleConfigured: SERVICE_ROLE_CONFIGURED,
