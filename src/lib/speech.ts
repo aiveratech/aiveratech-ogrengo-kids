@@ -163,29 +163,126 @@ function saveClientTtsCache(key: string, value: { audioBase64: string; mimeType:
   clientTtsCache.set(key, value);
 }
 
-async function playAudioElement(audio: HTMLAudioElement): Promise<boolean> {
+type AudioElementResult = 'ended' | 'failed' | 'stopped';
+
+async function playAudioElement(
+  audio: HTMLAudioElement,
+  cleanup?: () => void,
+): Promise<AudioElementResult> {
   return new Promise((resolve) => {
     let settled = false;
-    const finish = (ok: boolean) => {
+    const finish = (result: AudioElementResult) => {
       if (settled) return;
       settled = true;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onpause = null;
+      cleanup?.();
       notifySpeaking(false);
       if (currentAudio === audio) currentAudio = null;
-      resolve(ok);
+      resolve(result);
     };
-    audio.onended = () => finish(true);
-    audio.onerror = () => finish(false);
-    audio.onpause = () => finish(true);
+    audio.onended = () => finish('ended');
+    audio.onerror = () => finish('failed');
+    // A pause is an interruption, never evidence of successful completion.
+    audio.onpause = () => finish('stopped');
     notifySpeaking(true);
-    audio
-      .play()
-      .then(() => {
-        // Wait for audio.onended / onpause / onerror
-      })
-      .catch(() => {
-        finish(false);
-      });
+    audio.play().catch(() => finish('failed'));
   });
+}
+
+export type ListeningAudioSource = 'recording' | 'gemini' | 'browser' | 'none';
+export type ListeningAudioResult =
+  | { status: 'completed'; source: Exclude<ListeningAudioSource, 'none'> }
+  | { status: 'failed' | 'stopped'; source: 'none'; reason: string };
+
+export function getListeningAudioPlan(
+  asset: ExerciseItemAudioAsset | undefined,
+  transcript: string,
+): 'verified_asset' | 'tts_fallback' | 'unavailable' {
+  if (!asset) return transcript.trim() ? 'tts_fallback' : 'unavailable';
+  if (
+    asset.status === 'verified' &&
+    Boolean(asset.uri) &&
+    Boolean(asset.checksumSha256)
+  ) return 'verified_asset';
+  return asset.ttsFallback && transcript.trim() ? 'tts_fallback' : 'unavailable';
+}
+
+type ExerciseItemAudioAsset = {
+  status: 'required' | 'planned' | 'available' | 'verified' | 'blocked';
+  uri?: string;
+  checksumSha256?: string;
+  ttsFallback?: boolean;
+};
+
+async function playVerifiedAudioAsset(
+  asset: ExerciseItemAudioAsset & { uri: string; checksumSha256: string },
+): Promise<AudioElementResult> {
+  if (typeof window === 'undefined' || !window.crypto?.subtle) return 'failed';
+  let objectUrl: string | null = null;
+  try {
+    const url = new URL(asset.uri, window.location.href);
+    if (
+      (url.protocol !== 'https:' && url.origin !== window.location.origin) ||
+      url.username ||
+      url.password
+    ) return 'failed';
+
+    const response = await fetch(url.toString(), { credentials: 'omit' });
+    if (!response.ok) return 'failed';
+    const blob = await response.blob();
+    if (!blob.type.toLowerCase().startsWith('audio/')) return 'failed';
+
+    const digest = await window.crypto.subtle.digest('SHA-256', await blob.arrayBuffer());
+    const actual = Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
+    if (actual.toLowerCase() !== asset.checksumSha256.toLowerCase()) return 'failed';
+
+    objectUrl = URL.createObjectURL(blob);
+    const audio = new Audio(objectUrl);
+    currentAudio = audio;
+    const playback = await playAudioElement(audio, () => {
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
+      objectUrl = null;
+    });
+    return playback;
+  } catch {
+    if (objectUrl) URL.revokeObjectURL(objectUrl);
+    return 'failed';
+  }
+}
+
+export async function playListeningAudio(
+  asset: ExerciseItemAudioAsset | undefined,
+  transcript: string,
+  teacherId: TeacherId = 'emma',
+): Promise<ListeningAudioResult> {
+  stopAllSpeech();
+  const plan = getListeningAudioPlan(asset, transcript);
+
+  if (plan === 'verified_asset' && asset?.uri && asset.checksumSha256) {
+    const playback = await playVerifiedAudioAsset({
+      status: asset.status,
+      uri: asset.uri,
+      checksumSha256: asset.checksumSha256,
+    });
+    if (playback === 'ended') return { status: 'completed', source: 'recording' };
+    if (playback === 'stopped') return { status: 'stopped', source: 'none', reason: 'Playback was stopped.' };
+    if (!asset.ttsFallback) {
+      return { status: 'failed', source: 'none', reason: 'The verified audio asset could not be loaded or played.' };
+    }
+  } else if (plan === 'unavailable') {
+    return {
+      status: 'failed',
+      source: 'none',
+      reason: 'No verified audio asset or explicitly permitted speech fallback is available.',
+    };
+  }
+
+  const fallback = await speakEnglish(transcript, teacherId, true);
+  if (fallback === 'gemini') return { status: 'completed', source: 'gemini' };
+  if (fallback === 'browser') return { status: 'completed', source: 'browser' };
+  return { status: 'failed', source: 'none', reason: 'Speech synthesis is unavailable or could not play the audio.' };
 }
 
 export async function speakEnglish(
@@ -201,7 +298,8 @@ export async function speakEnglish(
     const audio = new Audio(`data:${cached.mimeType};base64,${cached.audioBase64}`);
     currentAudio = audio;
     const played = await playAudioElement(audio);
-    if (played) return 'gemini';
+    if (played === 'ended') return 'gemini';
+    if (played === 'stopped') return 'none';
   }
 
   if (preferAiVoice && Date.now() >= aiTtsCooldownUntil) {
@@ -215,7 +313,8 @@ export async function speakEnglish(
         const audio = new Audio(`data:${result.mimeType};base64,${result.audioBase64}`);
         currentAudio = audio;
         const played = await playAudioElement(audio);
-        if (played) return 'gemini';
+        if (played === 'ended') return 'gemini';
+        if (played === 'stopped') return 'none';
       }
       if (result.fallbackToBrowser) {
         const waitSec = result.retryAfterSeconds && result.retryAfterSeconds > 0 ? result.retryAfterSeconds : 60;
