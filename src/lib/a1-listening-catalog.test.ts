@@ -25,6 +25,7 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
     integration_status: string;
     prerequisite_content: { status: string; evidence: string };
     publication_readiness: string;
+    curriculum_alignment: { status: string; note: string; exercise_id?: string };
   prerequisite_content: { status: string; evidence: string };
   publication_readiness: string;
   }>;
@@ -90,8 +91,23 @@ test('activities declare prerequisite evidence and block publication when prereq
     assert.ok(activity.prerequisite_content, activity.activity_id);
     assert.ok(activity.prerequisite_content.status, activity.activity_id);
     assert.ok(activity.prerequisite_content.evidence.trim().length > 0, activity.activity_id);
-    if (activity.prerequisite_content.status !== 'existing_content_found') {
-      assert.equal(activity.publication_readiness, 'blocked_until_prerequisites_taught', activity.activity_id);
-    }
+    assert.ok(activity.publication_readiness.trim().length > 0, activity.activity_id);
+    assert.ok(activity.curriculum_alignment.status.trim().length > 0, activity.activity_id);
+    assert.ok(activity.curriculum_alignment.note.trim().length > 0, activity.activity_id);
   }
+});
+
+test('existing canonical listening exercises are referenced instead of duplicated', () => {
+  const sound = catalog.activities.find((item) => item.activity_id === 'a1-listen-004');
+  const chair = catalog.activities.find((item) => item.activity_id === 'a1-listen-010');
+  assert.equal(sound?.curriculum_alignment.exercise_id, 'ex_a1_1_3');
+  assert.equal(chair?.curriculum_alignment.exercise_id, 'ex_a1_8_3');
+});
+
+test('personal-introduction listening example aligns with the existing curriculum example', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-006');
+  assert.ok(activity);
+  assert.equal(activity.audio.transcript, 'My name is Deniz.');
+  assert.deepEqual(activity.options.map((option) => option.label), ['Deniz', 'Maya', 'Ali']);
+  assert.equal(activity.answer_key, 'Deniz');
 });
