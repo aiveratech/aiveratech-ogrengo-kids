@@ -14,6 +14,18 @@ import {
   Apple,
 } from 'lucide-react';
 import type { ExerciseItem, LearnerState, PronunciationRecord } from '../types';
+
+const PRE_A1_COLOR_SWATCHES: Record<string, { fill: string; border: string; labelTr: string }> = {
+  red: { fill: '#EF4444', border: '#B91C1C', labelTr: 'Kırmızı' },
+  blue: { fill: '#3B82F6', border: '#1D4ED8', labelTr: 'Mavi' },
+  yellow: { fill: '#FACC15', border: '#CA8A04', labelTr: 'Sarı' },
+  green: { fill: '#22C55E', border: '#15803D', labelTr: 'Yeşil' },
+  orange: { fill: '#F97316', border: '#C2410C', labelTr: 'Turuncu' },
+  purple: { fill: '#A855F7', border: '#7E22CE', labelTr: 'Mor' },
+  pink: { fill: '#EC4899', border: '#BE185D', labelTr: 'Pembe' },
+  black: { fill: '#171717', border: '#000000', labelTr: 'Siyah' },
+  white: { fill: '#FFFFFF', border: '#94A3B8', labelTr: 'Beyaz' },
+};
 import { findLessonById } from '../data/curriculum';
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
 import {
@@ -580,7 +592,7 @@ export function LessonPlayer({
           </div>
         )}
 
-        {exercise.displayText && (
+        {exercise.displayText && !(lesson.id.includes('colors-')) && (
           <p className="font-display text-lg font-semibold text-[#0D2B6B] text-center bg-[#F4F8FD] py-4 px-5 rounded-2xl border border-[#DCE6F5]">
             {exercise.displayText}
           </p>
@@ -618,9 +630,21 @@ export function LessonPlayer({
                   key={opt}
                   disabled={checked}
                   onClick={() => setSelectedOption(opt)}
-                  className={`w-full min-h-[54px] px-5 rounded-2xl border-2 text-left font-semibold text-sm flex items-center justify-between transition-colors cursor-pointer ${classes}`}
+                  className={`w-full ${lesson.id.includes('colors-') ? 'min-h-[88px] px-5' : 'min-h-[54px] px-5'} rounded-2xl border-2 text-left font-semibold text-sm flex items-center justify-between transition-colors cursor-pointer ${classes}`}
                 >
-                  <span>{opt}</span>
+                  {lesson.id.includes('colors-') && PRE_A1_COLOR_SWATCHES[opt.toLowerCase()] ? (
+                    <span className="flex items-center gap-3">
+                      <span
+                        aria-hidden="true"
+                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl border-2 shadow-inner shrink-0"
+                        style={{
+                          backgroundColor: PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].fill,
+                          borderColor: PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].border,
+                        }}
+                      />
+                      <span className="sr-only">{PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].labelTr}</span>
+                    </span>
+                  ) : <span>{opt}</span>}
                   {checked && opt === exercise.answerKey && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
                 </button>
               );
