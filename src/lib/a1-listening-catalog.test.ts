@@ -73,6 +73,16 @@ test('catalogue remains editorial-only and does not claim live integration or re
   }
 });
 
+test('apple listening uses familiar A1 Unit 7 vocabulary as distractors', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-001');
+  assert.ok(activity);
+  assert.deepEqual(activity.options.map((option) => option.label), ['Apple', 'Bread', 'Tea']);
+  assert.equal(activity.prerequisite_content.status, 'existing_content_aligned');
+  assert.equal(activity.curriculum_alignment.status, 'existing_content_aligned');
+  assert.equal(activity.curriculum_alignment.exercise_id, undefined);
+  assert.equal(activity.publication_readiness, 'needs_audio_visual_and_pedagogy_review');
+});
+
 test('A1 sound activity preserves the selected spoken-word recognition task', () => {
   const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-004');
   assert.ok(activity);
