@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-preferences-01",
+  "title": {
+    "en": "Food Preferences",
+    "tr": "Yiyecek Tercihleri"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 10,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Reactivate apple and recognize banana and orange in clear spoken English.",
+      "tr": "Apple kelimesini hatırlar; banana ve orange kelimelerini net İngilizce sesletimle tanır."
+    },
+    {
+      "en": "Recognize apples, bananas and oranges in the question Do you like ...?",
+      "tr": "Do you like ...? sorusunda apples, bananas ve oranges biçimlerini tanır."
+    },
+    {
+      "en": "Understand Do you like ...? and identify Yes, I do. in a short exchange.",
+      "tr": "Do you like ...? sorusunu anlar ve kısa konuşmada Yes, I do. cevabını ayırt eder."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "Apple exists in A1 Unit 7 vocabulary bank (v_apple); this lesson reactivates it.",
+    "A1 Unit 7 introduces food and drinks and I would like, but this does not establish the Do you like...? preference question.",
+    "Banana and orange appear as distractor labels in a Pre-A1 exercise, but are not established as taught vocabulary-bank items; this lesson explicitly teaches both.",
+    "No prior knowledge of the preference question-answer exchange or plural fruit forms is assumed."
+  ],
+  "known_prerequisites": [
+    {
+      "en": "apple",
+      "tr": "elma",
+      "source": "A1 Unit 7 vocabulary bank v_apple",
+      "note": "Existing canonical vocabulary; reactivate."
+    },
+    {
+      "en": "food and drinks",
+      "tr": "yiyecek ve içecekler",
+      "source": "A1 Unit 7: Food and Drinks",
+      "note": "Topic is familiar; preference language is new."
+    }
+  ],
+  "target_vocabulary": [
+    {
+      "id": "apple",
+      "en": "apple",
+      "tr": "elma",
+      "audio_prompt": "Apple.",
+      "status": "known_reactivate",
+      "visual": "One familiar whole apple shown alone."
+    },
+    {
+      "id": "banana",
+      "en": "banana",
+      "tr": "muz",
+      "audio_prompt": "Banana.",
+      "visual": "One whole banana shown alone with a clear silhouette."
+    },
+    {
+      "id": "orange",
+      "en": "orange",
+      "tr": "portakal",
+      "audio_prompt": "Orange.",
+      "visual": "One whole orange shown alone; do not rely on color alone."
+    },
+    {
+      "id": "apples",
+      "en": "apples",
+      "tr": "elmalar",
+      "audio_prompt": "Apples.",
+      "kind": "plural_chunk",
+      "visual": "Two or three identical apples."
+    },
+    {
+      "id": "bananas",
+      "en": "bananas",
+      "tr": "muzlar",
+      "audio_prompt": "Bananas.",
+      "kind": "plural_chunk",
+      "visual": "Two or three identical bananas."
+    },
+    {
+      "id": "oranges",
+      "en": "oranges",
+      "tr": "portakallar",
+      "audio_prompt": "Oranges.",
+      "kind": "plural_chunk",
+      "visual": "Two or three identical oranges."
+    },
+    {
+      "id": "do-you-like",
+      "en": "Do you like ...?",
+      "tr": "... sever misin?",
+      "audio_prompt": "Do you like apples?",
+      "kind": "question_chunk",
+      "visual": "Friendly child character asks with the named fruit visible; facial expression does not imply an answer."
+    },
+    {
+      "id": "yes-i-do",
+      "en": "Yes, I do.",
+      "tr": "Evet, severim.",
+      "audio_prompt": "Yes, I do.",
+      "kind": "affirmative_answer_chunk",
+      "visual": "Same child character gives a calm affirmative response."
+    }
+  ],
+  "language_focus": {
+    "pattern": "Do you like + plural fruit? — Yes, I do. Teach the question and affirmative answer as functional chunks; model plural fruit forms in context.",
+    "model_sentences": [
+      {
+        "en": "Do you like apples?",
+        "tr": "Elma sever misin?"
+      },
+      {
+        "en": "Yes, I do.",
+        "tr": "Evet, severim."
+      },
+      {
+        "en": "Do you like bananas?",
+        "tr": "Muz sever misin?"
+      },
+      {
+        "en": "Do you like oranges?",
+        "tr": "Portakal sever misin?"
+      },
+      {
+        "en": "Yes, I do. I like oranges.",
+        "tr": "Evet, severim. Portakal severim."
+      }
+    ],
+    "grammar_note": "Teach Do you like ...? and Yes, I do. as complete spoken chunks. Model apple/apples, banana/bananas and orange/oranges in context without grammar terminology. Assess affirmative answers only; do not introduce No, I don't., negative answers or other preference structures."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the fruits",
+        "tr": "Meyvelerle tanış"
+      },
+      "teacher_script": {
+        "en": "Apple. Banana. Orange.",
+        "tr": "Apple. Banana. Orange."
+      },
+      "learner_action": "Reactivate apple from A1 Unit 7. Introduce banana and orange one at a time with clear isolated illustrations and spoken models. Ask the learner to point to each fruit.",
+      "items": [
+        "apple",
+        "banana",
+        "orange"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "One fruit, more than one",
+        "tr": "Bir meyve, birden fazla meyve"
+      },
+      "teacher_script": {
+        "en": "Apple. Apples. Banana. Bananas. Orange. Oranges.",
+        "tr": "Apple. Apples. Banana. Bananas. Orange. Oranges."
+      },
+      "learner_action": "Show one fruit, then a small group of the same fruit. Model each singular/plural pair naturally; do not teach spelling rules as terminology.",
+      "items": [
+        "apple",
+        "apples",
+        "banana",
+        "bananas",
+        "orange",
+        "oranges"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Ask about a fruit",
+        "tr": "Bir meyveyi sor"
+      },
+      "teacher_script": {
+        "en": "Do you like apples?",
+        "tr": "Do you like apples?"
+      },
+      "learner_action": "Introduce the complete question with friendly neutral intonation. Repeat with bananas and oranges. Explain its meaning in Turkish during teaching, not during listening assessment.",
+      "items": [
+        "Do you like apples?",
+        "Do you like bananas?",
+        "Do you like oranges?"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Answer yes",
+        "tr": "Evet diye cevap ver"
+      },
+      "teacher_script": {
+        "en": "Yes, I do.",
+        "tr": "Yes, I do."
+      },
+      "learner_action": "Model the affirmative response as a complete chunk. Play a short question followed by Yes, I do. Do not introduce a negative response in this lesson.",
+      "items": [
+        "Yes, I do.",
+        "Do you like apples? Yes, I do."
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Listen to the conversation",
+        "tr": "Konuşmayı dinle"
+      },
+      "teacher_script": {
+        "en": "Do you like bananas? Yes, I do. Do you like oranges? Yes, I do.",
+        "tr": "Do you like bananas? Yes, I do. Do you like oranges? Yes, I do."
+      },
+      "learner_action": "Present short exchanges with all three fruits in varied order. Ask the learner to select the fruit named in the question after hearing the affirmative answer. Use equivalent new fruit arrangements without answer cues.",
+      "items": [
+        "Do you like apples? Yes, I do.",
+        "Do you like bananas? Yes, I do.",
+        "Do you like oranges? Yes, I do."
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "preferences-practice-01",
+      "type": "listen_and_select_fruit",
+      "prompt": {
+        "en": "Listen and choose the fruit.",
+        "tr": "Dinle ve meyveyi seç."
+      },
+      "audio_text": "Apple.",
+      "options": [
+        {
+          "label": "Banana",
+          "correct": false
+        },
+        {
+          "label": "Apple",
+          "correct": true
+        },
+        {
+          "label": "Orange",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Apple. This is an apple.",
+        "tr": "Apple. Bu bir elma."
+      }
+    },
+    {
+      "id": "preferences-practice-02",
+      "type": "listen_and_select_fruit",
+      "prompt": {
+        "en": "Listen and choose the fruit.",
+        "tr": "Dinle ve meyveyi seç."
+      },
+      "audio_text": "Banana.",
+      "options": [
+        {
+          "label": "Orange",
+          "correct": false
+        },
+        {
+          "label": "Banana",
+          "correct": true
+        },
+        {
+          "label": "Apple",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Banana. This is a banana.",
+        "tr": "Banana. Bu bir muz."
+      }
+    },
+    {
+      "id": "preferences-practice-03",
+      "type": "listen_and_select_fruit",
+      "prompt": {
+        "en": "Listen and choose the fruit.",
+        "tr": "Dinle ve meyveyi seç."
+      },
+      "audio_text": "Oranges.",
+      "options": [
+        {
+          "label": "Apples",
+          "correct": false
+        },
+        {
+          "label": "Bananas",
+          "correct": false
+        },
+        {
+          "label": "Oranges",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Oranges. These are oranges.",
+        "tr": "Oranges. Bunlar portakal."
+      }
+    },
+    {
+      "id": "preferences-practice-04",
+      "type": "listen_and_identify_preference",
+      "prompt": {
+        "en": "Listen and choose the fruit the speaker likes.",
+        "tr": "Dinle ve konuşanın sevdiği meyveyi seç."
+      },
+      "audio_text": "Do you like apples? Yes, I do.",
+      "options": [
+        {
+          "label": "Bananas",
+          "correct": false
+        },
+        {
+          "label": "Oranges",
+          "correct": false
+        },
+        {
+          "label": "Apples",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "The speaker says yes to apples. The speaker likes apples.",
+        "tr": "Konuşan elma sorusuna evet diyor. Elmayı seviyor."
+      }
+    },
+    {
+      "id": "preferences-practice-05",
+      "type": "listen_and_identify_preference",
+      "prompt": {
+        "en": "Listen and choose the fruit the speaker likes.",
+        "tr": "Dinle ve konuşanın sevdiği meyveyi seç."
+      },
+      "audio_text": "Do you like oranges? Yes, I do.",
+      "options": [
+        {
+          "label": "Oranges",
+          "correct": true
+        },
+        {
+          "label": "Apples",
+          "correct": false
+        },
+        {
+          "label": "Bananas",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "The speaker says yes to oranges. The speaker likes oranges.",
+        "tr": "Konuşan portakal sorusuna evet diyor. Portakalı seviyor."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record singular and plural fruit words distinctly but naturally. Use friendly neutral conversational intonation for questions and a clear affirmative response. Keep speaker identity and recording level consistent; do not make the answer sound like a cue.",
+    "scripts": [
+      "Apple.",
+      "Banana.",
+      "Orange.",
+      "Apples.",
+      "Bananas.",
+      "Oranges.",
+      "Do you like apples?",
+      "Do you like bananas?",
+      "Do you like oranges?",
+      "Yes, I do.",
+      "Do you like apples? Yes, I do.",
+      "Do you like bananas? Yes, I do.",
+      "Do you like oranges? Yes, I do.",
+      "Yes, I do. I like oranges."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches the approved script exactly.",
+      "Apple, banana and orange are clearly distinguishable in neutral en-US pronunciation.",
+      "Plural endings are audible without unnatural overemphasis.",
+      "Do you like ...? is spoken as a natural question and Yes, I do. as a clear affirmative answer.",
+      "No negative answer, music, effects or prosodic answer cues are introduced.",
+      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector fruit illustrations and a friendly character consistent with the ÖğrenGo Kids visual system.",
+    "scene_continuity": "Keep fruit cards equal in size, scale, lighting and background. Use the same child character and framing for all question-answer scenes.",
+    "fruit_clarity": "Use unmistakable whole-fruit silhouettes. For plural forms show two or three copies of the same fruit; do not add mixed fruit groups.",
+    "ambiguity_controls": [
+      "Do not rely on fruit color alone; preserve clear shapes and realistic visual details.",
+      "Do not use facial expression, pointing, plate position or decorative emphasis to reveal the answer.",
+      "Keep the three answer cards equally sized and visually salient.",
+      "During assessment remove written fruit labels and teaching highlights.",
+      "Avoid adding unintroduced foods as visual distractors."
+    ],
+    "accessibility": [
+      "During teaching pair audio with written labels and clear single-fruit images; remove labels during listening checks.",
+      "Use large touch targets and high-contrast fruit silhouettes.",
+      "Allow learner-controlled replay; do not require speech recognition, camera access or physical movement.",
+      "Provide equivalent tap-based response for every activity."
+    ]
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including recognition of banana and orange, one plural fruit form and at least one complete Do you like ...? / Yes, I do. exchange. Confirm during guided practice that all three fruit names and the affirmative answer chunk are understood. Proposal pending age-band and pilot validation.",
+    "before_unlock": "Do not unlock a1-listen-016 until apple has been reactivated; banana and orange and their plural forms have been explicitly taught; Do you like ...? has been modelled with all three fruits; and Yes, I do. has been taught and practised as the affirmative response.",
+    "retry": "Replay the isolated fruit word with its teaching visual, then replay the complete question-answer exchange. Re-present all three fruit options with equal visual weight. Do not reveal the answer during assessment.",
+    "scope_limit": "Assess apple, banana, orange, their plural forms and the affirmative Do you like ...? / Yes, I do. exchange only. Do not assess negative answers, dislikes, other foods, other question forms or extended conversation."
+  },
+  "review_checklist": [
+    "English-language editor approves natural en-US pronunciation and intonation for all fruit words, plural forms and question-answer scripts.",
+    "Pedagogy reviewer confirms banana and orange are explicitly taught before any assessment that uses them as options or distractors.",
+    "Pedagogy reviewer confirms plural fruit chunks and Yes, I do. are modelled before assessment.",
+    "Visual reviewer confirms fruit images are recognizable, equally salient and free of answer-revealing cues.",
+    "Intended age band and attention span are reviewed before adopting the proposed mastery rule.",
+    "Audio is recorded and checksum-verified before publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-001",
+      "a1-listen-016"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [],
+    "not_runtime_integrated": true
+  }
+}
