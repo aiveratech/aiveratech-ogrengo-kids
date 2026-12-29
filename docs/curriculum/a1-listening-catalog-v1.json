@@ -114,7 +114,7 @@
         "en": "Great! Apple.",
         "tr": "Harika! Apple, elma demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show one clear whole-apple, bread-loaf and tea-cup illustration on three equal cards. Keep scale, lighting, background and visual prominence consistent; do not add labels, highlighting or decorative clues that favour one option.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -189,7 +189,7 @@
         "en": "Well done! Blue.",
         "tr": "Aferin! Blue, mavi demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show blue, red and yellow color fields as equal-sized cards with identical shape, texture, lighting and background. Do not add objects, text labels, outlines or visual emphasis that reveals the spoken color; include a non-color-only accessibility review before release.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -259,7 +259,7 @@
         "en": "That's right! Elephant.",
         "tr": "Doğru! Elephant, fil demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show elephant, lion and giraffe as clear, child-friendly illustrations on equal cards. Keep scale, framing, background and detail level comparable; avoid distinctive scenery, labels or gestures that reveal the answer.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -329,7 +329,7 @@
         "en": "Correct! You heard the word sound.",
         "tr": "Doğru! Duyduğun kelime sound."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use three identical text cards reading sound, round and sand in the same font, size, case and position. No pictures, phonetic highlighting, letter animation or visual emphasis; the audio must be the only source of the target word.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -401,7 +401,7 @@
         "en": "Good morning is a greeting we use in the morning.",
         "tr": "Good morning, sabahları kullanılan bir selamlaşmadır."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use three identical text cards for Good morning!, Hello! and Goodbye! Keep typography and layout equal; avoid clocks, sunrise/sunset scenes, character gestures or other contextual cues that disclose the greeting.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -472,7 +472,7 @@
         "en": "The speaker's name is Deniz.",
         "tr": "Konuşanın adı Deniz."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use three neutral, visually identical name cards for Deniz, Maya and Ali. Do not attach names to distinctive flags, clothing, gender cues, portraits or other hints; audio alone identifies the speaker's name.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -542,7 +542,7 @@
         "en": "We can answer: I am fine, thank you.",
         "tr": "Bu soruya 'I am fine, thank you.' diye cevap verebiliriz."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use three equal text cards for I am fine, thank you., My name is Deniz. and Goodbye. Keep typography identical and avoid character facial expressions or dialogue illustrations that reveal the appropriate response.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -615,7 +615,7 @@
         "en": "Hungry means you want to eat.",
         "tr": "Hungry, acıkmış olmak demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show the same child character in three equally framed, equally clear expressions representing hungry, sleepy and happy. Keep clothing, camera, scale and background constant; do not use food, beds, toys or reward props as answer clues.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -685,7 +685,7 @@
         "en": "The cat is sleeping.",
         "tr": "Kedi uyuyor."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show the same cat in three equal-sized scenes: sleeping, running and eating. Keep the cat's appearance, scale, camera and background consistent; use only the action pose to distinguish the scenes and avoid answer-revealing labels.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -756,7 +756,7 @@
         "en": "The chair is by the desk.",
         "tr": "Sandalye masanın yanında."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "For the canonical chair/desk item, use the same chair, desk, camera angle, scale and room in all three options; change only the chair's location (by, on or under the desk). Ensure the spatial relation is visually unambiguous and no arrows, labels or highlights reveal the answer.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -831,7 +831,7 @@
         "en": "The ball is red.",
         "tr": "Top kırmızı."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show the same ball with red, blue and yellow color variants on identical cards. Keep size, lighting, texture, background and position fixed; avoid extra objects or labels that make the correct color more salient.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -902,7 +902,7 @@
         "en": "The boy is running.",
         "tr": "Çocuk koşuyor."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show the same boy character in three equally framed action scenes: running, sleeping and reading. Keep clothing, scale, camera and background constant; make each action clear without captions, props that favour one option or decorative answer cues.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -973,7 +973,7 @@
         "en": "Open your book means open the pages.",
         "tr": "Open your book, kitabını aç demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use one consistent classroom scene with the same book, pencil, desk and learner hand/character across options. Depict opening the book, closing the book and picking up the pencil as clear single actions; do not add captions, arrows or extra objects that reveal the answer.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -1046,7 +1046,7 @@
         "en": "Touch your nose means put your finger on your nose.",
         "tr": "Touch your nose, burnuna dokun demektir."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show the same child character and portrait framing for touching nose, ears and head. The gesture must be gentle self-touch only; keep clothing, scale and background consistent and do not require camera access or physical movement from the learner.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -1117,7 +1117,7 @@
         "en": "The pencil is on the table.",
         "tr": "Kalem masanın üzerinde."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Use the same pencil, table, bag, camera angle, scale and lighting in all options. Change only the pencil's location (on the table, under the table or in the bag); ensure each relation is unmistakable and avoid arrows, labels or answer highlighting.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
@@ -1195,7 +1195,7 @@
         "en": "The speaker likes apples.",
         "tr": "Konuşan elmayı sevdiğini söylüyor."
       },
-      "visual_requirement": "pending",
+      "visual_requirement": "Show equal-sized groups of apples, bananas and oranges with two or three identical fruits per group. Keep count, scale, lighting and background comparable; do not use facial expressions, pointing, plate position or written labels to reveal the fruit named in the dialogue.",
       "editorial_review": {
         "language": "pending",
         "pedagogy": "pending",
