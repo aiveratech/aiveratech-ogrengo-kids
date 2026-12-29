@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-colors-01",
+  "title": {
+    "en": "Basic Colors",
+    "tr": "Temel Renkler"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 8,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize and understand the spoken words red, blue and yellow.",
+      "tr": "Red, blue ve yellow kelimelerini duyduğunda tanır ve anlar."
+    },
+    {
+      "en": "Recognize the word ball and understand a simple color + object phrase.",
+      "tr": "Ball kelimesini tanır ve basit renk + nesne ifadesini anlar."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "Can attend to a short spoken word and select one of three familiar pictures.",
+    "No prior knowledge of English color words is assumed."
+  ],
+  "target_vocabulary": [
+    {
+      "id": "red",
+      "en": "red",
+      "tr": "kırmızı",
+      "phoneme_note": "Initial /r/; short /ɛ/ vowel; final /d/.",
+      "visual": "Single solid red swatch, same size and shape as other color swatches.",
+      "audio_prompt": "Red."
+    },
+    {
+      "id": "blue",
+      "en": "blue",
+      "tr": "mavi",
+      "phoneme_note": "One syllable; long /uː/ vowel.",
+      "visual": "Single solid blue swatch, same size and shape as other color swatches.",
+      "audio_prompt": "Blue."
+    },
+    {
+      "id": "yellow",
+      "en": "yellow",
+      "tr": "sarı",
+      "phoneme_note": "Two syllables; primary stress on the first syllable.",
+      "visual": "Single solid yellow swatch, same size and shape as other color swatches.",
+      "audio_prompt": "Yellow."
+    },
+    {
+      "id": "ball",
+      "en": "ball",
+      "tr": "top",
+      "phoneme_note": "One syllable; vowel quality varies by English accent.",
+      "visual": "One simple round ball illustration; avoid adding color-specific cues before color practice.",
+      "audio_prompt": "Ball."
+    }
+  ],
+  "language_focus": {
+    "recognition": "red / blue / yellow",
+    "supported_phrase": "a red ball",
+    "model_sentences": [
+      {
+        "en": "It's red.",
+        "tr": "O kırmızı."
+      },
+      {
+        "en": "A red ball.",
+        "tr": "Kırmızı bir top."
+      },
+      {
+        "en": "The ball is blue.",
+        "tr": "Top mavi."
+      }
+    ],
+    "grammar_note": "Use the phrases as listening chunks. Do not turn this lesson into a formal adjective-order or article grammar lesson."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the colors",
+        "tr": "Renklerle tanış"
+      },
+      "teacher_script": {
+        "en": "Look. Red. Blue. Yellow.",
+        "tr": "Bak. Red. Blue. Yellow."
+      },
+      "learner_action": "Listen and point to the matching color swatch.",
+      "items": [
+        "red",
+        "blue",
+        "yellow"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Meet the object",
+        "tr": "Nesneyi tanı"
+      },
+      "teacher_script": {
+        "en": "Ball. A ball.",
+        "tr": "Ball. A ball."
+      },
+      "learner_action": "Listen and tap the ball picture; the ball image is initially neutral and not color-coded.",
+      "items": [
+        "ball"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Put them together",
+        "tr": "Birlikte kullan"
+      },
+      "teacher_script": {
+        "en": "A red ball. The ball is blue.",
+        "tr": "A red ball. The ball is blue."
+      },
+      "learner_action": "Choose the scene that matches the spoken color + object phrase.",
+      "items": [
+        "red",
+        "blue",
+        "ball"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Listen again",
+        "tr": "Yeniden dinle"
+      },
+      "teacher_script": {
+        "en": "Listen. Find yellow. Listen. Find a blue ball.",
+        "tr": "Dinle. Yellow olanı bul. Dinle. Mavi topu bul."
+      },
+      "learner_action": "Complete a short three-item guided check with replay available.",
+      "items": [
+        "yellow",
+        "blue",
+        "ball"
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "colors-practice-01",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the color.",
+        "tr": "Dinle ve rengi seç."
+      },
+      "audio_text": "Red.",
+      "options": [
+        {
+          "label": "red",
+          "correct": true
+        },
+        {
+          "label": "blue",
+          "correct": false
+        },
+        {
+          "label": "yellow",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Red. You found the right color.",
+        "tr": "Red. Doğru rengi buldun."
+      }
+    },
+    {
+      "id": "colors-practice-02",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the color.",
+        "tr": "Dinle ve rengi seç."
+      },
+      "audio_text": "Blue.",
+      "options": [
+        {
+          "label": "yellow",
+          "correct": false
+        },
+        {
+          "label": "blue",
+          "correct": true
+        },
+        {
+          "label": "red",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Blue. Well done.",
+        "tr": "Blue. Aferin."
+      }
+    },
+    {
+      "id": "colors-practice-03",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the color.",
+        "tr": "Dinle ve rengi seç."
+      },
+      "audio_text": "Yellow.",
+      "options": [
+        {
+          "label": "blue",
+          "correct": false
+        },
+        {
+          "label": "red",
+          "correct": false
+        },
+        {
+          "label": "yellow",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Yellow. That's right.",
+        "tr": "Yellow. Doğru."
+      }
+    },
+    {
+      "id": "colors-practice-04",
+      "type": "listen_and_select",
+      "prompt": {
+        "en": "Listen and choose the object.",
+        "tr": "Dinle ve nesneyi seç."
+      },
+      "audio_text": "Ball.",
+      "options": [
+        {
+          "label": "ball",
+          "correct": true
+        },
+        {
+          "label": "book",
+          "correct": false
+        },
+        {
+          "label": "apple",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Ball. You heard the object word.",
+        "tr": "Ball. Nesnenin adını doğru duydun."
+      },
+      "note": "Use book/apple only if the learner has already met those words; otherwise substitute two familiar non-target objects from the learner's completed path."
+    },
+    {
+      "id": "colors-practice-05",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "A red ball.",
+      "options": [
+        {
+          "label": "red ball",
+          "correct": true
+        },
+        {
+          "label": "blue ball",
+          "correct": false
+        },
+        {
+          "label": "yellow ball",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "A red ball. You matched the color and the object.",
+        "tr": "A red ball. Rengi ve nesneyi doğru eşleştirdin."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "One phrase per recording, natural pace, clear word boundaries, no exaggerated phoneme separation.",
+    "scripts": [
+      "Red.",
+      "Blue.",
+      "Yellow.",
+      "Ball.",
+      "It's red.",
+      "A red ball.",
+      "The ball is blue."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches exactly.",
+      "No added words or letter spelling.",
+      "Pronunciation reviewed by an English-language editor.",
+      "Volume and silence boundaries normalized.",
+      "Audio checksum recorded after final mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector illustrations.",
+    "layout": "Three equal-sized color cards; same shape, border, area and label treatment. Ball object shown separately before color-object combination.",
+    "accessibility": [
+      "Never rely on color alone; include written color label and a simple symbol/pattern for accessibility where useful.",
+      "High contrast between label and background.",
+      "Do not use red/green alone as a correctness signal."
+    ],
+    "no_answer_cues": "All options use identical framing and visual prominence; correct option position is randomized by the runtime, not fixed in the authored item."
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, with at least one successful response for each target color and ball. This is a proposed mastery rule and must be checked against product analytics and age/attention research.",
+    "before_unlock": "Do not unlock a1-listen-002 until red, blue and yellow have been taught and the learner completes guided practice. Do not unlock a1-listen-011 until ball and color + noun phrase have also been practised.",
+    "retry": "Offer a short reteach with the same target and a different example; do not penalize the learner for an unintroduced word."
+  },
+  "review_checklist": [
+    "English language editor approves pronunciation, examples and child-facing feedback.",
+    "Pedagogy reviewer confirms task load and age suitability once the intended age band is specified.",
+    "Visual reviewer checks equal salience and accessibility.",
+    "All distractor labels have been introduced before use.",
+    "Audio assets are recorded and QA verified before any publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-002"
+    ],
+    "also_supports": [
+      "a1-listen-011"
+    ],
+    "not_runtime_integrated": true
+  }
+}
