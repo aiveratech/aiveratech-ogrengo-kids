@@ -1,0 +1,72 @@
+{
+  "review_id": "en-pre-a1-numbers-review-v1",
+  "content_id": "en-pre-a1-numbers-v1",
+  "status": "draft_editorial_review",
+  "source_file": "docs/content/pilots/en-pre-a1-numbers-v1.json",
+  "source_blob_sha": "7483e5c687290bfd682a731992cef4b506b77442",
+  "review_scope": [
+    "Pre-A1 learning objective and progression alignment",
+    "US pronunciation and IPA consistency",
+    "Activity prompt, options, answer-key and renderer compatibility",
+    "Age-band suitability, privacy and accessibility",
+    "A1 extension separation",
+    "Audio and illustration asset completion"
+  ],
+  "findings": [
+    {
+      "area": "curriculum_and_scope",
+      "status": "editor_review_required",
+      "note_tr": "Mevcut Numbers ünitesi 1–10 sayı sözcükleri, sıralama ve nesne miktarını eşleştirme hedeflerini zaten kapsıyor. Bu nedenle ayrı bir Numbers & Counting ünitesi oluşturmak içerik tekrarına yol açar; mevcut ünite korunarak iyileştirilmelidir."
+    },
+    {
+      "area": "activity_design",
+      "status": "renderer_contract_check_required",
+      "note_tr": "NUM-Q13 etkinliğinde words_to_order alanı 1,2,3,4,5 dizisini içerirken options alanındaki 3,6,8 değerleri görevle ilişkili görünmüyor. Sıralama bileşeninin şeması kontrol edilmeli; kullanılmayan seçenekler kaldırılmalı veya görevle tutarlı hale getirilmelidir."
+    },
+    {
+      "area": "activity_design",
+      "status": "editor_review_required",
+      "note_tr": "NUM-Q15 nesne gruplarını sınıflandırmayı istiyor ancak etkinlik kaydında grupların kendisi veya asset_required tanımı görünmüyor. Somut ve sayılabilir görsel/veri seti eklenmeden etkinlik uygulamada tamamlanmış kabul edilmemelidir."
+    },
+    {
+      "area": "privacy_and_context",
+      "status": "editor_review_required",
+      "note_tr": "age_9_12 için NUM-Q16 öğrenciden çevresindeki nesneleri saymasını istiyor. Görev, gerçek çevre veya kişisel ortam bilgisi paylaşmayı gerektirmeyecek şekilde kurmaca bir görsel seti üzerinden sunulmalıdır."
+    },
+    {
+      "area": "age_band_and_level",
+      "status": "editor_review_required",
+      "note_tr": "NUM-Q17 temel iki nesne sayma ve sayı sözcüğüyle boşluk doldurma görevidir; kayıtta cefr_extension A1 etiketi bulunuyor. Bu etiketin gerekçesi gözden geçirilmeli ve Pre-A1 kazanımıysa kaldırılmalıdır. NUM-Q18 ve NUM-Q19 üzerindeki A1 etiketleri de görev dil yüküne göre ayrı ayrı doğrulanmalıdır."
+    },
+    {
+      "area": "age_band_and_context",
+      "status": "editor_review_required",
+      "note_tr": "age_18_plus uyarlamasındaki telefon numarası parçası bağlamı, gerçek kişisel veri girişi istenmediği açıkça belirtilse bile gereksiz risk oluşturabilir. Bunun yerine kurmaca sipariş numarası, ürün adedi veya rastgele örnek sayı dizileri kullanılmalıdır."
+    },
+    {
+      "area": "pronunciation",
+      "status": "editor_review_required",
+      "note_tr": "IPA ve Türkçe yaklaşık okunuş ipuçları en-US standardına göre uzman dil editörü tarafından doğrulanmalıdır. Özellikle three sözcüğündeki /θ/ açıklaması doğru ses üretimini desteklemeli; Türkçe yazım ipucu IPA yerine kullanılmamalıdır."
+    },
+    {
+      "area": "assessment",
+      "status": "editor_review_required",
+      "note_tr": "Mastery ölçütleri ölçülebilir; ancak etkinliklerin gerçek görev verileri ve cevap anahtarlarıyla birebir örtüştüğü örnek bazında kontrol edilmelidir. Tekrar denemelerinde aynı nesne görsellerini ezberletmek yerine eşdeğer yeni gruplar kullanılmalıdır."
+    },
+    {
+      "area": "media_and_accessibility",
+      "status": "assets_missing",
+      "note_tr": "Dinleme etkinliklerinde audio_text_en ve kayıt yönergeleri bulunuyor; ancak gerçek ses dosyaları eklenmiş değil. Görsel etkinliklerde asset_required ve alt metinler mevcut olsa da gerçek illüstrasyon dosyaları henüz doğrulanmadı. Sayılabilir nesneler birbirinden net ayrılmalı ve renk tek başına ipucu olmamalıdır."
+    },
+    {
+      "area": "a1_extension",
+      "status": "editor_review_required",
+      "note_tr": "11–20 sayıları ve How many / There are kalıpları A1 uzantısı olarak ayrı tutulmuş. Bu ayrım korunmalı; Pre-A1 temel değerlendirmesine A1 uzantı soruları karıştırılmamalıdır."
+    }
+  ],
+  "publication_gate": "human_editor_approval_required",
+  "ci_status": "not_run",
+  "app_integration_status": "not_verified",
+  "media_status": "audio_and_illustration_assets_not_verified",
+  "no_merge_or_deploy_without_explicit_approval": true
+}
