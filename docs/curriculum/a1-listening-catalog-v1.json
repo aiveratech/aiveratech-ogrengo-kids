@@ -15,7 +15,9 @@
     "distractors_must_be_plausible_but_unambiguous": true,
     "replay_policy": "Allow a learner-controlled replay; record first-attempt and replay outcomes separately.",
     "audio_policy": "Use a natural, clear en-US voice. No music or sound effects. Real recordings remain unverified until checksum-backed assets pass QA.",
-    "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation."
+    "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation.",
+    "cefr_note": "CEFR descriptors do not prescribe a fixed children's vocabulary list. A1 is a provisional design label and each activity must be checked against the learner's taught curriculum, age band and listening conditions; this catalogue is not CEFR-certified.",
+    "prerequisite_rule": "Do not assess a word, structure or semantic contrast before it has been taught and practised. Activities marked content_gap must not be published until prerequisite lessons are added or the activity is revised."
   },
   "modules": [
     {
@@ -118,7 +120,15 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_found",
+        "items": [
+          "v_apple"
+        ],
+        "evidence": "A1 vocabulary bank contains v_apple; an existing Pre-A1 image-vocabulary item also uses apple, banana and orange."
+      },
+      "publication_readiness": "needs_lesson_sequence_and_review"
     },
     {
       "activity_id": "a1-listen-002",
@@ -170,7 +180,17 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "blue",
+          "red",
+          "yellow"
+        ],
+        "evidence": "No matching color vocabulary entries were found in the inspected vocabulary bank; teach and verify colors before this listening check."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-003",
@@ -222,7 +242,17 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "elephant",
+          "lion",
+          "giraffe"
+        ],
+        "evidence": "No matching animal vocabulary entries were found in the inspected vocabulary bank; introduce the animal words before assessment."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-004",
@@ -274,7 +304,15 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_partial",
+        "items": [
+          "v_sound"
+        ],
+        "evidence": "v_sound exists, but the /aʊ/ contrast and the written distractors round/sand need explicit teaching or prior exposure."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-005",
@@ -326,7 +364,15 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_found",
+        "items": [
+          "v_morning"
+        ],
+        "evidence": "A1 vocabulary bank contains v_morning."
+      },
+      "publication_readiness": "needs_lesson_sequence_and_review"
     },
     {
       "activity_id": "a1-listen-006",
@@ -378,7 +424,15 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_partial",
+        "items": [
+          "v_name"
+        ],
+        "evidence": "v_name exists and the curriculum includes personal-introduction language; the names Anna, Emma and Lily are assessment tokens, not assumed vocabulary targets."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-007",
@@ -430,7 +484,16 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_found",
+        "items": [
+          "v_morning",
+          "v_thanks"
+        ],
+        "evidence": "The greetings unit includes 'How are you?' and 'I am fine, thank you.' in its grammar examples."
+      },
+      "publication_readiness": "needs_lesson_sequence_and_review"
     },
     {
       "activity_id": "a1-listen-008",
@@ -482,7 +545,17 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "hungry",
+          "sleepy",
+          "happy"
+        ],
+        "evidence": "These need/feeling words were not found as vocabulary entries in the inspected bank; teach them before this activity."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-009",
@@ -534,7 +607,18 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "cat",
+          "sleeping",
+          "running",
+          "eating"
+        ],
+        "evidence": "The target animal/action vocabulary needs a taught vocabulary set and a lesson sequence before assessment."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-010",
@@ -586,7 +670,15 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "existing_content_partial",
+        "items": [
+          "v_chair"
+        ],
+        "evidence": "v_chair and the sentence 'There is a chair by the desk.' exist; verify desk and the spatial meaning of by have been explicitly taught."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-011",
@@ -638,7 +730,18 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "ball",
+          "red",
+          "blue",
+          "yellow"
+        ],
+        "evidence": "The inspected bank does not establish this object-and-color set as taught content."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-012",
@@ -690,7 +793,18 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "boy",
+          "run",
+          "sleep",
+          "read"
+        ],
+        "evidence": "The action vocabulary and present-continuous pattern need explicit teaching and a prerequisite check."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-013",
@@ -742,7 +856,16 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "book",
+          "open"
+        ],
+        "evidence": "Book appears in Pre-A1 vocabulary; the imperative verb open was not established in the inspected vocabulary bank."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-014",
@@ -794,7 +917,18 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "nose",
+          "ears",
+          "head",
+          "touch"
+        ],
+        "evidence": "The body-part vocabulary and touch instruction need prior teaching."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-015",
@@ -846,7 +980,19 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "pencil",
+          "on",
+          "under",
+          "in",
+          "table"
+        ],
+        "evidence": "The inspected bank does not establish pencil or the full set of location phrases as taught prerequisites."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     },
     {
       "activity_id": "a1-listen-016",
@@ -898,7 +1044,18 @@
         "visual": "pending",
         "audio": "pending"
       },
-      "integration_status": "proposed_not_integrated"
+      "integration_status": "proposed_not_integrated",
+      "prerequisite_content": {
+        "status": "content_gap",
+        "items": [
+          "like",
+          "apples",
+          "bananas",
+          "oranges"
+        ],
+        "evidence": "Apple exists, but the preference question/answer pattern and complete fruit comparison set require prior teaching."
+      },
+      "publication_readiness": "blocked_until_prerequisites_taught"
     }
   ],
   "audio_profile": {
