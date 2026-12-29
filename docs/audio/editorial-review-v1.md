@@ -87,7 +87,7 @@
 - [ ] Content editor approves or rejects the optional distractor refinements.
 - [ ] Audio producer confirms voice, pacing, recording format, and quality targets in `README.md`.
 
-**No recording is authorized by this document.** Once the item-level sign-offs are complete, the approved scripts can be recorded, reviewed, hashed, and attached to canonical content through the separately gated Storage workflow.
+**The content owner has selected and approved the word-recognition direction and script for review.** No audio file has been recorded, uploaded, or verified. Formal language/pedagogy review and audio QA remain release gates before the asset can be published.
 
 
 ## Reviewer sign-off record
@@ -97,7 +97,7 @@ Use this section during formal review; blank fields mean approval has not been g
 | Exercise | English editor / date | Pedagogy reviewer / date | Audio reviewer / date | Final status |
 |---|---|---|---|---|
 | Hello & Everyday Words | Pending | Pending | Pending | Not approved |
-| Spelling & Vowel Sounds | Pending | Pending | Pending | Blocked |
+| Spelling & Vowel Sounds | Pending | Pending | Pending | Script aligned; formal review and audio QA pending |
 | Rooms & Furniture | Pending | Pending | Pending | Not approved |
 | Finding Your Way | Pending | Pending | Pending | Not approved |
 
