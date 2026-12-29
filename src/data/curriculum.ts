@@ -1,4 +1,5 @@
 import type { CurriculumUnit, ExerciseItem, LessonItem, VocabItem } from '../types';
+import { PRE_A1_KIDS_UNITS } from './preA1KidsAdapter';
 
 export const VOCABULARY_BANK: VocabItem[] = [
   // Pre-A1
@@ -111,7 +112,7 @@ function makeLesson(
   };
 }
 
-export const CURRICULUM_UNITS: CurriculumUnit[] = [
+const LEGACY_CURRICULUM_UNITS: CurriculumUnit[] = [
   {
     id: 'u_pre_1',
     cefr: 'Pre-A1',
@@ -1004,6 +1005,12 @@ export const CURRICULUM_UNITS: CurriculumUnit[] = [
       ),
     ],
   },
+];
+
+// Keep all legacy lesson IDs intact while appending the new editorial Pre-A1 units.
+export const CURRICULUM_UNITS: CurriculumUnit[] = [
+  ...LEGACY_CURRICULUM_UNITS,
+  ...PRE_A1_KIDS_UNITS,
 ];
 
 export const PLACEMENT_QUESTIONS = [
