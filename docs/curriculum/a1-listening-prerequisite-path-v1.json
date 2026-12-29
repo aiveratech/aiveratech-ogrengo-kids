@@ -188,8 +188,7 @@
       "teaching_example": "Open your book.",
       "guided_practice": "Demonstrate and follow one-step classroom instructions with the same objects and character.",
       "activities_unlocked": [
-        "a1-listen-013",
-        "a1-listen-015"
+        "a1-listen-013"
       ],
       "notes": "Book is already present in the Pre-A1 vocabulary bank (v_book) and is reactivated, not introduced as new. Pencil, table and the imperative chunks open your book, close your book and pick up your pencil require explicit teaching and practice. Pick up is taught as one phrasal-verb chunk. Activity 15 additionally requires the separate positions lesson (on/under/in) and bag; this classroom lesson alone does not unlock activity 15.",
       "detailed_lesson_file": "a1-prelisten-classroom-lesson-v1.json"
