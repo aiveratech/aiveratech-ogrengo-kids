@@ -131,6 +131,18 @@ function buildDraftUnit(draft: Draft, unitNumber: number): CurriculumUnit {
   const sessions = sessionList(draft);
   const contentId = draft.content_id;
   const title = bilingual(draft.title);
+  const unitTitleTr: Record<string, string> = {
+    'pre-a1-actions-micro-sessions-v1': 'Eylemler',
+    'pre-a1-body-parts-micro-sessions-v1': 'Vücudum',
+    'pre-a1-family-micro-sessions-v1': 'Aile ve Arkadaşlar',
+    'pre-a1-numbers-micro-sessions-v1': '1–10 Sayıları',
+    'pre-a1-shapes-micro-sessions-v1': 'Şekiller',
+    'pre-a1-food-drinks-micro-sessions-v1': 'Yiyecek ve İçecekler',
+    'pre-a1-clothes-micro-sessions-v1': 'Giysiler',
+    'pre-a1-toys-micro-sessions-v1': 'Oyuncaklar',
+    'pre-a1-colors-micro-sessions-v1': 'Renkler',
+    'pre-a1-animals-micro-sessions-v1': 'Hayvanlar',
+  };
   const allTargets = sessions
     .filter((session) => (session.new_targets || []).length > 0)
     .flatMap((session) => (session.new_targets || []).map(targetText))
@@ -139,6 +151,7 @@ function buildDraftUnit(draft: Draft, unitNumber: number): CurriculumUnit {
 
   const lessons: LessonItem[] = sessions.map((session, index) => {
     const sessionTitle = bilingual(session.title);
+    const sessionTitleTr = typeof session.title === 'string' ? (titleTranslations[session.id] || session.title) : (session.title.tr || session.title.en || '');
     const phases = phaseList(session);
     const guided = phases.filter((phase) => ['guided_choice', 'guided-choice'].includes(phase.type || phase.stage || ''));
     let exercises = guided.map((phase, phaseIndex) => {
@@ -185,37 +198,24 @@ function buildDraftUnit(draft: Draft, unitNumber: number): CurriculumUnit {
       unitId: `u_kids_${contentId}`,
       lessonNumber: index + 1,
       titleEn: sessionTitle.en,
-      titleTr: sessionTitle.tr || titleTranslations[session.id] || sessionTitle.en,
+      titleTr: sessionTitleTr,
       lessonType: 'listening',
       objectiveEn: `Recognize and understand key words in ${title.en}.`,
       objectiveTr: `${title.tr} konusundaki temel İngilizce kelimeleri dinleyerek tanı.`,
       xpReward: 15,
       estimatedMinutes: Math.max(3, Math.round((session.duration_seconds || 240) / 60)),
       introSummaryEn: `Listen, learn and choose the words in ${sessionTitle.en}.`,
-      introSummaryTr: `${sessionTitle.tr || titleTranslations[session.id] || sessionTitle.en} konusunu dinle, öğren ve doğru kelimeleri seç.`,
+      introSummaryTr: `${sessionTitleTr} konusunu dinle, öğren ve doğru kelimeleri seç.`,
       exercises,
     };
   });
-
-  const unitTitleTr: Record<string, string> = {
-    'pre-a1-actions-micro-sessions-v1': 'Eylemler',
-    'pre-a1-body-parts-micro-sessions-v1': 'Vücudum',
-    'pre-a1-family-micro-sessions-v1': 'Aile ve Arkadaşlar',
-    'pre-a1-numbers-micro-sessions-v1': '1–10 Sayıları',
-    'pre-a1-shapes-micro-sessions-v1': 'Şekiller',
-    'pre-a1-food-drinks-micro-sessions-v1': 'Yiyecek ve İçecekler',
-    'pre-a1-clothes-micro-sessions-v1': 'Giysiler',
-    'pre-a1-toys-micro-sessions-v1': 'Oyuncaklar',
-    'pre-a1-colors-micro-sessions-v1': 'Renkler',
-    'pre-a1-animals-micro-sessions-v1': 'Hayvanlar',
-  };
 
   return {
     id: `u_kids_${contentId}`,
     cefr: 'Pre-A1',
     unitNumber,
     titleEn: title.en,
-    titleTr: title.tr || unitTitleTr[contentId] || title.en,
+    titleTr: typeof draft.title === 'string' ? (unitTitleTr[contentId] || draft.title) : (draft.title.tr || draft.title.en || ''),
     objectiveEn: `Recognize and understand familiar words about ${title.en.toLowerCase()}.`,
     objectiveTr: `${unitTitleTr[contentId] || title.tr} konusundaki temel İngilizce kelimeleri tanı.`,
     status: 'preview',
