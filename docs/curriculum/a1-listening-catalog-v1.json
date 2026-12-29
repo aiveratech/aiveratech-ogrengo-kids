@@ -100,12 +100,12 @@
         },
         {
           "option_id": "b",
-          "label": "Banana",
+          "label": "Bread",
           "is_correct": false
         },
         {
           "option_id": "c",
-          "label": "Orange",
+          "label": "Tea",
           "is_correct": false
         }
       ],
@@ -123,22 +123,27 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "vocabulary_exists_practice_gap",
+        "status": "existing_content_aligned",
         "items": [
-          "v_apple"
+          "v_apple",
+          "v_bread",
+          "v_tea"
         ],
-        "evidence": "Apple exists in the food unit; verify the lesson teaches and practises the word before this listening check."
+        "evidence": "A1 Unit 7 (Food and Drinks) includes apple, bread and tea in its vocabulary bank and a matching exercise explicitly practises all three. The listening activity adds a new listening modality without introducing untaught distractor vocabulary."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "needs_audio_visual_and_pedagogy_review",
       "curriculum_alignment": {
         "id": "a1-listen-001",
         "unit": "u_a1_7",
         "lesson": "l_a1_7_1",
         "evidence": [
-          "v_apple"
+          "v_apple",
+          "v_bread",
+          "v_tea",
+          "ex_a1_7_2"
         ],
-        "status": "vocabulary_exists_practice_gap",
-        "note": "Apple exists in the food unit; verify the lesson teaches and practises the word before this listening check."
+        "status": "existing_content_aligned",
+        "note": "Apple, bread and tea are taught and practised in the existing A1 Unit 7 matching exercise. Use these familiar food words as the three listening options; no dependency on the later banana/orange lesson is required."
       }
     },
     {
