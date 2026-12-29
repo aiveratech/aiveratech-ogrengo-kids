@@ -2,7 +2,7 @@ import { apiUrl } from './apiUrl';
 import { createClient, type Session, type SupabaseClient, type User } from '@supabase/supabase-js';
 
 export const SUPABASE_PROJECT_ID =
-  (import.meta.env.VITE_SUPABASE_PROJECT_ID || 'trqpkjmcyrmqqbnhceat').trim();
+  (import.meta.env.VITE_SUPABASE_PROJECT_ID || 'yburocjpnfdctqhhcfmr').trim();
 
 export const INITIAL_SUPER_ADMIN_EMAIL = 'nurullahyasarny@gmail.com';
 
