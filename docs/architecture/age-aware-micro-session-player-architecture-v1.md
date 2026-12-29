@@ -17,6 +17,8 @@ Repository inspection at the parent branch confirmed:
 
 These observations are implementation facts, not assumptions about a learner's exact age.
 
+Authentication/onboarding audit found that the email-verification callback previously forced `onboardingCompleted = true`, and the remote-profile fallback could also preserve a stale local completion flag. Both shortcuts have been removed: email verification now proves mailbox control only, and remote onboarding completion is accepted only from an explicit `user_profiles.onboarding_completed = true` value. Local age-band self-attestation is retained only when the hydrated profile ID matches the authenticated user, preventing a different account on the same device from inheriting it.
+
 ## 2. Product and safety decision
 
 **Product decision confirmed:** ÖğrenGo Kids v1 targets children aged 5–7. This age range is approved as the first-release product target. It is not yet captured by the existing profile model, so the product must still obtain an explicit guardian-selected age-band value before routing a learner into this experience. The mode must not be enabled solely because `ageGroup === 'child'`.
