@@ -138,7 +138,7 @@ Until those decisions are approved, the component may emit local UI completion b
 
 1. Confirmed: the first-release target age is 5–7.
 2. Define guardian-facing wording and approve the minimal `childAgeBand: '5-7' | null` data contract; keep migration unapplied until separately authorized.
-3. Implement and test a pure age-band resolver with safe fallback.
+3. Implement and test a pure age-band resolver with safe fallback. (initial resolver and tests complete; not connected to profile or routing)
 4. Implement the typed script adapter and schema validation. (prototype complete)
 5. Implement the isolated player component without application routing. (prototype complete)
 6. Add state-machine tests for sequence order, replay/retry, pause/resume and no-penalty behavior. (initial coverage complete; manual UX/audio review remains)
