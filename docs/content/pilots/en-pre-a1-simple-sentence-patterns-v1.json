@@ -1,0 +1,576 @@
+{
+  "content_id": "en-pre-a1-simple-sentence-patterns-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "simple-sentence-patterns",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Simple Sentence Patterns",
+    "tr": "Temel Cümle Kalıpları"
+  },
+  "summary": {
+    "tr": "Öğrenci tanıtma, özellik belirtme, sahiplik, beğeni ve yapabilme anlamı taşıyan temel İngilizce cümle kalıplarını kurmaca bağlamlarda tanır ve kullanır."
+  },
+  "learning_objectives": [
+    {
+      "code": "SEN-PREA1-01",
+      "statement_tr": "Temel İngilizce cümle kalıplarını görsel ve işitsel destekle tanır.",
+      "evidence": "10 kalıptan en az 8'ini doğru anlamla eşleştirir."
+    },
+    {
+      "code": "SEN-PREA1-02",
+      "statement_tr": "Verilen sözcüklerle basit ve anlamlı cümleler kurar.",
+      "evidence": "En az 4/5 cümle tamamlama veya sıralama görevini doğru yapar."
+    },
+    {
+      "code": "SEN-PREA1-03",
+      "statement_tr": "Kurmaca nesne ve karakterleri tanıtıp temel özelliklerini ifade eder.",
+      "evidence": "En az üç kısa ve anlaşılır cümle oluşturur."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "This is ...",
+      "translation_tr": "Bu ...dır / Bu ...",
+      "ipa": "/ðɪs ɪz/",
+      "pronunciation_hint_tr": "dhis iz",
+      "example_en": "This is a book.",
+      "example_tr": "Bu bir kitap."
+    },
+    {
+      "term": "That is ...",
+      "translation_tr": "Şu ...dır / Şu ...",
+      "ipa": "/ðæt ɪz/",
+      "pronunciation_hint_tr": "dhet iz",
+      "example_en": "That is a bus.",
+      "example_tr": "Şu bir otobüs."
+    },
+    {
+      "term": "It is ...",
+      "translation_tr": "O ...dır",
+      "ipa": "/ɪt ɪz/",
+      "pronunciation_hint_tr": "it iz",
+      "example_en": "It is big.",
+      "example_tr": "O büyüktür."
+    },
+    {
+      "term": "I am ...",
+      "translation_tr": "Ben ...im",
+      "ipa": "/aɪ æm/",
+      "pronunciation_hint_tr": "ay em",
+      "example_en": "I am happy.",
+      "example_tr": "Ben mutluyum."
+    },
+    {
+      "term": "You are ...",
+      "translation_tr": "Sen ...sin",
+      "ipa": "/juː ɑːr/",
+      "pronunciation_hint_tr": "yuu ar",
+      "example_en": "You are kind.",
+      "example_tr": "Sen naziksin."
+    },
+    {
+      "term": "I have ...",
+      "translation_tr": "Benim ... var",
+      "ipa": "/aɪ hæv/",
+      "pronunciation_hint_tr": "ay hev",
+      "example_en": "I have a pencil.",
+      "example_tr": "Bir kalemim var."
+    },
+    {
+      "term": "I like ...",
+      "translation_tr": "... severim",
+      "ipa": "/aɪ laɪk/",
+      "pronunciation_hint_tr": "ay layk",
+      "example_en": "I like apples.",
+      "example_tr": "Elmaları severim."
+    },
+    {
+      "term": "I can ...",
+      "translation_tr": "... yapabilirim",
+      "ipa": "/aɪ kæn/",
+      "pronunciation_hint_tr": "ay ken",
+      "example_en": "I can jump.",
+      "example_tr": "Zıplayabilirim."
+    },
+    {
+      "term": "It has ...",
+      "translation_tr": "Onun ... var",
+      "ipa": "/ɪt hæz/",
+      "pronunciation_hint_tr": "it hez",
+      "example_en": "It has four legs.",
+      "example_tr": "Onun dört bacağı var."
+    },
+    {
+      "term": "They are ...",
+      "translation_tr": "Onlar ...dır",
+      "ipa": "/ðeɪ ɑːr/",
+      "pronunciation_hint_tr": "dhey ar",
+      "example_en": "They are blue.",
+      "example_tr": "Onlar mavidir."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Kalıpları fark et",
+      "instruction_tr": "Kısa İngilizce cümlelerde tekrar eden başlangıç ifadelerini incele.",
+      "learner_action_tr": "Cümle kalıplarını örneklerden ayırt eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve tanı",
+      "instruction_tr": "Cümleyi dinle ve duyduğun kalıbı seç.",
+      "learner_action_tr": "İşitsel kalıbı tanır.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Anlamla eşleştir",
+      "instruction_tr": "İngilizce kalıbı Türkçe anlamı ve örneğiyle eşleştir.",
+      "learner_action_tr": "Kalıp-anlam bağlantısı kurar."
+    },
+    {
+      "stage": "build",
+      "title_tr": "Cümle oluştur",
+      "instruction_tr": "Verilen sözcükleri doğru sıraya koyarak kısa cümle kur.",
+      "learner_action_tr": "Temel cümle sırasını uygular."
+    },
+    {
+      "stage": "use",
+      "title_tr": "Tanıt ve anlat",
+      "instruction_tr": "Kurmaca nesne veya karakteri uygun kalıplarla tanıt.",
+      "learner_action_tr": "Kısa cümle kalıplarını bağlamda kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini değerlendir",
+      "instruction_tr": "Farklı örneklerde kalıpları tanı ve kullan.",
+      "learner_action_tr": "Öğrendiği kalıpları yeni örneklere aktarır."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "This is ve It is kalıplarıyla resim gösterme, dinleme ve iki seçenekli tamamlama; yetişkin eşliği.",
+      "avoid_tr": "Uzun dilbilgisi açıklaması ve yazılı üretim baskısı."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "This is, I have ve It is kalıplarıyla kısa cümle tamamlama ve resim eşleştirme.",
+      "avoid_tr": "Çok sayıda dilbilgisi terimini aynı anda öğretmek."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kurmaca karakter ve nesneleri tanıtma; I can, I like ve It has kalıplarıyla kontrollü üretim.",
+      "avoid_tr": "Gerçek kişisel özellik veya sahiplik bilgisi istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Nötr karakter, ürün ve kısa metin bağlamlarında cümle sıralama ve çeviri.",
+      "avoid_tr": "Yaşa uygun olmayan çocuklaştırılmış senaryolar."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Kurmaca ürün ve gündelik senaryolarla kısa, işlevsel cümle kurma.",
+      "avoid_tr": "Kişisel veri, gerçek sahiplik veya özel yaşam bilgisi istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "SEN-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“This is a book.” cümlesinin Türkçe anlamını seç.",
+      "prompt_en": "Choose the Turkish meaning of “This is a book.”",
+      "options": [
+        "Bu bir kitaptır.",
+        "Şu bir otobüstür.",
+        "Ben mutluyum."
+      ],
+      "answer_key": "Bu bir kitaptır.",
+      "explanation_tr": "This is, yakındaki bir şeyi tanıtmak için kullanılır.",
+      "explanation_en": "Use “This is” to identify something near the speaker.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“That is a bus.” cümlesinde hangi ifade kullanılmıştır?",
+      "prompt_en": "Which phrase is used in “That is a bus.”?",
+      "options": [
+        "That is",
+        "I have",
+        "They are"
+      ],
+      "answer_key": "That is",
+      "explanation_tr": "That is, daha uzaktaki bir şeyi tanıtabilir.",
+      "explanation_en": "“That is” can identify something farther away.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“It is big.” cümlesinde it is ne anlama gelir?",
+      "prompt_en": "What does “It is” do in the sentence?",
+      "options": [
+        "Bir özelliği belirtir",
+        "Sahiplik bildirir",
+        "Bir soru sorar"
+      ],
+      "answer_key": "Bir özelliği belirtir",
+      "explanation_tr": "It is big, bir nesnenin büyük olduğunu söyler.",
+      "explanation_en": "“It is big” describes an object's size.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“I have a pencil.” ne demektir?",
+      "prompt_en": "What does “I have a pencil” mean?",
+      "options": [
+        "Bir kalemim var.",
+        "Kalemi seviyorum.",
+        "Kalem büyüktür."
+      ],
+      "answer_key": "Bir kalemim var.",
+      "explanation_tr": "I have, sahip olunan bir şeyi anlatır.",
+      "explanation_en": "“I have” expresses possession.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“I like apples.” cümlesinde hangi anlam vardır?",
+      "prompt_en": "What does “I like apples” express?",
+      "options": [
+        "Sevme/beğenme",
+        "Konum",
+        "Sayı"
+      ],
+      "answer_key": "Sevme/beğenme",
+      "explanation_tr": "I like, sevdiğimiz veya hoşlandığımız şeyleri anlatır.",
+      "explanation_en": "“I like” expresses preference.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Kalıpları Türkçe anlamlarıyla eşleştir.",
+      "prompt_en": "Match each sentence pattern to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "I can ...",
+          "right": "... yapabilirim"
+        },
+        {
+          "left": "You are ...",
+          "right": "Sen ...sin"
+        },
+        {
+          "left": "They are ...",
+          "right": "Onlar ...dır"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Kalıpları örnek cümlelerle tekrar et.",
+      "explanation_en": "Review each pattern with its example.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q07",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun kalıbı seç.",
+      "prompt_en": "Listen and choose the phrase you hear.",
+      "options": [
+        "This is",
+        "That is",
+        "It has"
+      ],
+      "answer_key": "This is",
+      "audio_text_en": "This is.",
+      "audio_status": "recording_required",
+      "explanation_tr": "This is, yakındaki bir şeyi tanıtır.",
+      "explanation_en": "“This is” introduces something near the speaker.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q08",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun cümleyi seç.",
+      "prompt_en": "Listen and choose the sentence you hear.",
+      "options": [
+        "I can jump.",
+        "I like apples.",
+        "I have a pencil."
+      ],
+      "answer_key": "I can jump.",
+      "audio_text_en": "I can jump.",
+      "audio_status": "recording_required",
+      "explanation_tr": "I can, bir şeyi yapabilme becerisini anlatır.",
+      "explanation_en": "“I can” expresses ability.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Bir kitabı tanıtan doğru cümleyi seç.",
+      "prompt_en": "Choose the sentence that identifies a book in the picture.",
+      "options": [
+        "This is a book.",
+        "It is big.",
+        "They are blue."
+      ],
+      "answer_key": "This is a book.",
+      "asset_required": "single_book_near_view",
+      "asset_alt_text_tr": "Önde tek bir kitap bulunan sade görsel.",
+      "explanation_tr": "This is, yakındaki nesneyi tanıtır.",
+      "explanation_en": "“This is” identifies the nearby book.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Dört bacağı olan kurmaca hayvan için doğru cümleyi seç.",
+      "prompt_en": "Choose the sentence for the fictional animal with four legs.",
+      "options": [
+        "It has four legs.",
+        "I have four legs.",
+        "They are four."
+      ],
+      "answer_key": "It has four legs.",
+      "asset_required": "fictional_four_legged_animal",
+      "asset_alt_text_tr": "Dört bacağı açıkça görülen çizim hayvan.",
+      "explanation_tr": "It has, bir canlının özelliğini anlatır.",
+      "explanation_en": "“It has” describes a feature of an animal or thing.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "Resimdeki topu tanıt: “___ is a ball.”",
+      "prompt_en": "Identify the ball: “___ is a ball.”",
+      "options": [
+        "This",
+        "I",
+        "They"
+      ],
+      "answer_key": "This",
+      "explanation_tr": "This is, yakındaki nesneyi tanıtır.",
+      "explanation_en": "Use “This” to identify one nearby object.",
+      "difficulty": 1,
+      "asset_required": "single_ball_near_view",
+      "asset_alt_text_tr": "Tek bir top."
+    },
+    {
+      "id": "SEN-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“I can jump.” cümlesini dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen to “I can jump” and try saying it.",
+      "audio_text_en": "I can jump.",
+      "audio_status": "recording_required",
+      "expected_response": "spoken_sentence: I can jump.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Cümleyi söylemeyi dener",
+        "Kendi hızında tekrar eder"
+      ],
+      "explanation_tr": "Cümleyi kendi hızında tekrar et.",
+      "explanation_en": "Try the sentence at your own pace.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q13",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "I ___ a pencil. (Bir kalemim var.)",
+      "prompt_en": "I ___ a pencil.",
+      "accepted_answers": [
+        "have"
+      ],
+      "answer_key": "have",
+      "explanation_tr": "I have, bir şeye sahip olmayı anlatır.",
+      "explanation_en": "Use “have” to express possession.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q14",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: “It is big.”",
+      "prompt_en": "Put the words in order to make the sentence.",
+      "words_to_order": [
+        "big.",
+        "It",
+        "is"
+      ],
+      "answer_key": "It is big.",
+      "explanation_tr": "Basit cümlede özne ve is ifadesinin sırasına dikkat et.",
+      "explanation_en": "Put the subject and “is” in the correct order.",
+      "difficulty": 2
+    },
+    {
+      "id": "SEN-Q15",
+      "band": "age_9_12",
+      "type": "multiple_choice",
+      "prompt_tr": "Kurmaca karakter zıplayabiliyor. Doğru cümleyi seç.",
+      "prompt_en": "A fictional character can jump. Choose the correct sentence.",
+      "options": [
+        "It can jump.",
+        "It have jump.",
+        "It is jump."
+      ],
+      "answer_key": "It can jump.",
+      "explanation_tr": "Can, yapabilme becerisini anlatır.",
+      "explanation_en": "“Can” expresses ability.",
+      "difficulty": 2
+    },
+    {
+      "id": "SEN-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "prompt_tr": "Kurmaca bir nesne hakkında This is, It is ve It has kalıplarıyla üç kısa cümle yaz.",
+      "prompt_en": "Write three short sentences about a fictional object using This is, It is and It has.",
+      "answer_key": "rubric",
+      "rubric": [
+        "This is ile nesneyi tanıtır",
+        "It is ile bir özellik belirtir",
+        "It has ile bir özelliğini/sahip olduğu parçayı belirtir"
+      ],
+      "explanation_tr": "Gerçek kişisel eşya yerine kurmaca bir nesne kullan.",
+      "explanation_en": "Use a fictional object rather than a personal belonging.",
+      "difficulty": 2
+    },
+    {
+      "id": "SEN-Q17",
+      "band": "age_13_17",
+      "type": "translation",
+      "prompt_tr": "“They are blue.” cümlesini Türkçeye çevir.",
+      "prompt_en": "Translate “They are blue” into Turkish.",
+      "accepted_answers": [
+        "Onlar mavi.",
+        "Onlar mavidir."
+      ],
+      "answer_key": "Onlar mavi.",
+      "explanation_tr": "They are, birden fazla varlık için kullanılır.",
+      "explanation_en": "“They are” refers to more than one person or thing.",
+      "difficulty": 2
+    },
+    {
+      "id": "SEN-Q18",
+      "band": "age_13_17",
+      "type": "reading",
+      "prompt_tr": "Oku: “This is a robot. It is small. It has two arms.” Robot nasıldır?",
+      "prompt_en": "Read: “This is a robot. It is small. It has two arms.” What is the robot like?",
+      "options": [
+        "Small",
+        "Big",
+        "Fast"
+      ],
+      "answer_key": "Small",
+      "explanation_tr": "Metinde robotun küçük olduğu belirtiliyor.",
+      "explanation_en": "The text says the robot is small.",
+      "difficulty": 2
+    },
+    {
+      "id": "SEN-Q19",
+      "band": "age_18_plus",
+      "type": "fill_blank",
+      "prompt_tr": "I ___ apples. (Elma severim.)",
+      "prompt_en": "I ___ apples.",
+      "accepted_answers": [
+        "like"
+      ],
+      "answer_key": "like",
+      "explanation_tr": "I like, sevme veya beğenme bildirir.",
+      "explanation_en": "Use “like” to express preference.",
+      "difficulty": 1
+    },
+    {
+      "id": "SEN-Q20",
+      "band": "age_18_plus",
+      "type": "writing",
+      "prompt_tr": "Kurmaca bir ürün hakkında This is, It is ve It has kalıplarını kullanarak üç kısa cümle yaz.",
+      "prompt_en": "Write three short sentences about a fictional product using This is, It is and It has.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Ürünü This is ile tanıtır",
+        "It is ile özellik belirtir",
+        "It has ile parça/özellik belirtir"
+      ],
+      "explanation_tr": "Kurmaca ürün kullan; kişisel bilgi ekleme.",
+      "explanation_en": "Use a fictional product and do not include personal information.",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Temel kalıpları olumsuz ve soru biçimlerine genişletme; “Are you ...?”, “Do you like ...?” ve “I don't have ...” gibi örüntülere giriş.",
+    "patterns": [
+      {
+        "en": "Are you ready?",
+        "tr": "Hazır mısın?"
+      },
+      {
+        "en": "Do you like apples?",
+        "tr": "Elma sever misin?"
+      },
+      {
+        "en": "I don't have a book.",
+        "tr": "Bir kitabım yok."
+      }
+    ],
+    "note_tr": "Olumsuzluk ve soru yapıları A1 uzantısıdır; Pre-A1 temel ölçmesine dahil edilmez."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 temel kalıbın en az 8'ini anlamıyla eşleştirme",
+      "En az 4/5 cümle tamamlama veya sıralama görevini doğru yapma",
+      "Kurmaca bir nesne veya karakter hakkında en az üç anlaşılır cümle kurma"
+    ],
+    "retry_guidance_tr": "Yanlış kalıp farklı nesne ve karakter örneğiyle yeniden sunulur. Öğrenciden kendisi veya ailesi hakkında kişisel bilgi vermesi istenmez.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Cümle anlamı yalnızca renkli işaretlerle kodlanmaz.",
+      "Sesli örneklerde metin gösterimi ve tekrar dinleme bulunur.",
+      "Görsellerde tek bir ana nesne veya karakter açık biçimde sunulur.",
+      "Ekran okuyucu alt metinleri görseldeki nesne/karakteri ve ilgili özelliği açıklar.",
+      "Zaman baskısı temel kazanım ölçümünde kullanılmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), Pre-A1 and A1 illustrative descriptors",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
