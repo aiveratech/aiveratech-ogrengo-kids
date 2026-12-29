@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": "colors-01",
+  "lesson_id": "a1-prelisten-colors-01",
+  "title": {
+    "tr": "Üç temel renkle tanış",
+    "en": "Meet three basic colors"
+  },
+  "target_age_band": "5-7",
+  "status": "editorial_script_pending_child_pedagogy_audio_visual_review",
+  "duration_seconds": 290,
+  "planned_duration_minutes": 5,
+  "new_spoken_targets": [
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "prerequisite_targets": [],
+  "pedagogy_standard": "age-5-7-pedagogy-standard-v1.json",
+  "teacher_standard": "../pedagogy/ogo-teacher-interaction-standard-age-5-7-v1.md",
+  "response_mode": "tap_large_picture",
+  "independent_reading_required": false,
+  "speaking_required": false,
+  "session_goal": "Çocuk red, blue ve yellow kelimelerini doğal en-US seslendirme ve sade renk kartlarıyla tanır; ilk rehberli seçimlerde iki seçenek kullanılır.",
+  "global_visual_rules": {
+    "layout": "OGO üst/yan bölgede küçük öğretmen alanında; görev alanında aynı ölçü ve biçimde üç büyük renk kartı.",
+    "cards": "Üç kart da aynı boyutta, aynı kenarlıkta, aynı arka planda ve aynı görsel ağırlıkta. Kartlarda İngilizce yazı cevap vermek için gerekli değil.",
+    "answer_cues": "Doğru kartın yeri, OGO bakışı, parıltı, ses efekti veya animasyonla önceden belli edilmez.",
+    "accessibility": "Renk kartları yüksek kontrastlı, geniş dokunma alanlı ve metin okumadan kullanılabilir. Renk öğrenme hedefi olduğu için renk görseli korunur; çevresel süsler cevabı işaret etmez.",
+    "motion": "Sakin ve kısa geçişler; reduced-motion tercihi desteklenir."
+  },
+  "timeline": [
+    {
+      "step_id": "welcome",
+      "seconds": 20,
+      "stage": "greeting",
+      "ogo_state": "greeting",
+      "teacher_tr": "Merhaba! Ben OGO. Bugün üç rengi birlikte keşfedeceğiz.",
+      "teacher_en": "Hello! I'm OGO. Let's explore three colors.",
+      "visual": "OGO sakin selam verir. Ekranda tek, sade görev alanı görünür.",
+      "learner_action": "İsterse Devam Et'e dokunur; konuşması veya okuması gerekmez.",
+      "response": "Başlangıçta cevap/puan/kalp gösterilmez."
+    },
+    {
+      "step_id": "model-red",
+      "seconds": 45,
+      "stage": "model",
+      "target": "red",
+      "ogo_state": "speaking",
+      "teacher_tr": "Bu renk red. Birlikte dinleyelim: red.",
+      "teacher_en": "This is red. Listen: red.",
+      "audio_text": "Red.",
+      "visual": "Ortada tek büyük kırmızı renk kartı; diğer seçenekler henüz gösterilmez.",
+      "learner_action": "Rengi görür ve kelimeyi dinler. İsterse sesi tekrar oynatır.",
+      "response": "Henüz soru sorulmaz; ilk sunum yalnızca modellemedir."
+    },
+    {
+      "step_id": "guided-red",
+      "seconds": 30,
+      "stage": "guided_choice",
+      "target": "red",
+      "ogo_state": "idle",
+      "teacher_tr": "Red olanı bul.",
+      "teacher_en": "Find red.",
+      "audio_text": "Red.",
+      "visual": "Kırmızı ve mavi iki eşit kart; konumları oturumlar arasında dengeli değiştirilir.",
+      "learner_action": "Duyduğu kelimeye karşılık gelen büyük karta dokunur.",
+      "response": "Doğru: OGO 'Yes! Red.' der. Yanlış: OGO 'Birlikte tekrar dinleyelim. Listen: red.' der; kırmızı kart tekrar tek başına gösterilir, sonra farklı yerleşimde iki seçenek sunulur.",
+      "options": [
+        "red",
+        "blue"
+      ],
+      "correct": "red"
+    },
+    {
+      "step_id": "model-blue",
+      "seconds": 45,
+      "stage": "model",
+      "target": "blue",
+      "ogo_state": "speaking",
+      "teacher_tr": "Bu renk blue. Birlikte dinleyelim: blue.",
+      "teacher_en": "This is blue. Listen: blue.",
+      "audio_text": "Blue.",
+      "visual": "Ortada tek büyük mavi renk kartı; önceki renkten ayrı ve sade sunum.",
+      "learner_action": "Mavi rengi görür ve kelimeyi dinler; tekrar isteğe bağlıdır.",
+      "response": "Henüz seçim sorusu sorulmaz."
+    },
+    {
+      "step_id": "guided-blue",
+      "seconds": 30,
+      "stage": "guided_choice",
+      "target": "blue",
+      "ogo_state": "idle",
+      "teacher_tr": "Blue olanı bul.",
+      "teacher_en": "Find blue.",
+      "audio_text": "Blue.",
+      "visual": "Mavi ve sarı iki eşit kart.",
+      "learner_action": "Dinlediği kelimeye karşılık gelen karta dokunur.",
+      "response": "Doğru: 'Yes! Blue.' Yanlış: yeniden modelle, cevabı cezalandırmadan iki seçenekli farklı örnek sun.",
+      "options": [
+        "blue",
+        "yellow"
+      ],
+      "correct": "blue"
+    },
+    {
+      "step_id": "model-yellow",
+      "seconds": 45,
+      "stage": "model",
+      "target": "yellow",
+      "ogo_state": "speaking",
+      "teacher_tr": "Bu renk yellow. Birlikte dinleyelim: yellow.",
+      "teacher_en": "This is yellow. Listen: yellow.",
+      "audio_text": "Yellow.",
+      "visual": "Ortada tek büyük sarı renk kartı.",
+      "learner_action": "Sarı rengi görür ve kelimeyi dinler; tekrar isteğe bağlıdır.",
+      "response": "Henüz seçim sorusu sorulmaz."
+    },
+    {
+      "step_id": "guided-yellow",
+      "seconds": 30,
+      "stage": "guided_choice",
+      "target": "yellow",
+      "ogo_state": "idle",
+      "teacher_tr": "Yellow olanı bul.",
+      "teacher_en": "Find yellow.",
+      "audio_text": "Yellow.",
+      "visual": "Sarı ve kırmızı iki eşit kart.",
+      "learner_action": "Dinlediği kelimeye karşılık gelen karta dokunur.",
+      "response": "Doğru: 'Yes! Yellow.' Yanlış: yeniden modelle, sonra iki seçenekli başka bir örnek sun.",
+      "options": [
+        "yellow",
+        "red"
+      ],
+      "correct": "yellow"
+    },
+    {
+      "step_id": "review",
+      "seconds": 35,
+      "stage": "review",
+      "ogo_state": "thinking",
+      "teacher_tr": "Şimdi öğrendiğimiz renkleri tekrar bulalım.",
+      "teacher_en": "Let's find the colors we learned.",
+      "visual": "Üç eşit kart birlikte gösterilir. Önce kelime tek başına seslendirilir; çocuk isterse tekrar dinler. Üçlü karışık kontrol yalnızca önceki öğretim adımları tamamlandıysa sunulur.",
+      "learner_action": "Red, blue veya yellow sesini dinleyip uygun karta dokunur.",
+      "response": "Yanlış seçimde OGO hedef kelimeyi yeniden modeller; puan, kalp veya süre cezası yok.",
+      "options": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "correct": "varies_by_prompt"
+    },
+    {
+      "step_id": "close",
+      "seconds": 10,
+      "stage": "completion",
+      "ogo_state": "lessonComplete",
+      "teacher_tr": "Harika çalıştın! Renkleri birlikte keşfettik. İstersen sonra yeniden oynayabiliriz.",
+      "teacher_en": "Lovely learning! We explored colors together. You can play again later.",
+      "visual": "OGO sakin ve sıcak kapanış pozu; tamamlanma ekranı sade.",
+      "learner_action": "Devam veya çıkış seçer; yeniden oynama seçeneği açık kalır.",
+      "response": "XP/seri baskısı yok. Oturum tamamlandı bilgisi gösterilebilir."
+    }
+  ],
+  "feedback_library": {
+    "correct_tr": [
+      "Evet! Red.",
+      "Evet, blue!",
+      "Harika dinledin! Yellow."
+    ],
+    "retry_tr": [
+      "Birlikte tekrar dinleyelim.",
+      "Sorun değil. Yeniden deneyebiliriz.",
+      "Dinle: red."
+    ],
+    "correct_en": [
+      "Yes! Red.",
+      "That's blue!",
+      "You listened carefully. Yellow."
+    ],
+    "retry_en": [
+      "Let's listen again.",
+      "That's okay. Let's try together.",
+      "Listen: red."
+    ]
+  },
+  "retry_policy": {
+    "wrong_answer_penalty": false,
+    "heart_loss": false,
+    "xp_loss": false,
+    "time_penalty": false,
+    "retry_limit": null,
+    "sequence": [
+      "brief supportive acknowledgement",
+      "replay target audio",
+      "show one teaching visual",
+      "offer two choices in a new position",
+      "if missed again, model and continue with a fresh low-pressure example"
+    ],
+    "no_response": "Offer replay and wait; do not auto-fail or infer inability from response time."
+  },
+  "audio_requirements": {
+    "locale": "en-US",
+    "voice": "warm, clear, natural, consistent adult voice",
+    "recording_status": "not_recorded",
+    "music_or_effects": false,
+    "utterance_rule": "One short utterance per learning action; natural pronunciation, not exaggerated or artificially syllabified.",
+    "replay": "learner-controlled",
+    "audio_qa_required": true
+  },
+  "measurement": {
+    "record": [
+      "session_started",
+      "target_modelled",
+      "audio_played",
+      "audio_replayed",
+      "response_mode",
+      "selected_option",
+      "guided_support_used",
+      "target_recognized_in_new_example",
+      "session_completed"
+    ],
+    "do_not_record_by_default": [
+      "raw_child_voice",
+      "child_voice_transcript"
+    ],
+    "do_not_score": [
+      "response_speed",
+      "number_of_replays",
+      "mistakes_as_penalty"
+    ]
+  },
+  "release_gates": [
+    "Child-pedagogy review",
+    "Separate 5–6 and 6–7 comprehension review",
+    "Visual QA and accessibility review",
+    "Real en-US recording and audio QA",
+    "Parent consent/privacy/data-retention review for any telemetry",
+    "Runtime implementation and automated tests"
+  ],
+  "non_claims": [
+    "No production UI has been implemented.",
+    "No real audio recording or visual asset has been created by this script.",
+    "The 5-minute duration is a design estimate, not a validated attention-span claim.",
+    "This script has not yet been tested with children."
+  ]
+}
