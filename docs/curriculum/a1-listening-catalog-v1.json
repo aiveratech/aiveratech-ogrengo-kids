@@ -1047,23 +1047,23 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_and_instruction_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "nose",
           "ears",
           "head",
           "touch"
         ],
-        "evidence": "Nose, ears, head and the verb touch are not established in the inspected vocabulary bank; add body vocabulary and instruction practice."
+        "evidence": "A detailed editorial prerequisite draft teaches nose, ears (plural), head and touch, then models all three one-step commands Touch your nose, Touch your ears and Touch your head. It offers safe self-touch or equivalent on-screen selection and is not runtime-integrated."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-014",
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_and_instruction_required",
-        "note": "Nose, ears, head and the verb touch are not established in the inspected vocabulary bank; add body vocabulary and instruction practice."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The inspected curriculum vocabulary bank did not contain nose, ears, head or touch. A detailed editorial prerequisite draft now teaches all four and all three command chunks; it remains outside runtime pending review and integration."
       }
     },
     {
