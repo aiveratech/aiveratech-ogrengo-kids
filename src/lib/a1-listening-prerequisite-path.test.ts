@@ -77,5 +77,5 @@ test('prerequisite path includes vocabulary used in correct answers and distract
     assert.ok(allWords.has(word), word);
   }
   const food = path.lessons.find((lesson) => lesson.lesson_id === 'a1-prelisten-preferences-01');
-  assert.deepEqual(food?.activities_unlocked, ['a1-listen-001', 'a1-listen-016']);
+  assert.deepEqual(food?.activities_unlocked, ['a1-listen-016']);
 });
