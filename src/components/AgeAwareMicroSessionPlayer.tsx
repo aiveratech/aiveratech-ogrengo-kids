@@ -152,7 +152,8 @@ export function AgeAwareMicroSessionPlayer({
     );
   }
 
-  const step = getActiveMicroSessionStep(script, runtime);
+  const activeScript = script as MicroSessionScript;
+  const step = getActiveMicroSessionStep(activeScript, runtime);
   const target = getActiveMicroSessionTarget(step, runtime.reviewPromptIndex);
   const isChoiceStep = step?.stage === 'guided_choice' || step?.stage === 'review';
   const isTr = uiLang === 'tr';
@@ -186,7 +187,7 @@ export function AgeAwareMicroSessionPlayer({
   function startSession() {
     if (startedNotifiedRef.current) return;
     startedNotifiedRef.current = true;
-    onSessionStarted?.(script.session_id);
+    onSessionStarted?.(activeScript.session_id);
     dispatch({ type: 'start' });
   }
 
@@ -195,8 +196,8 @@ export function AgeAwareMicroSessionPlayer({
     completedNotifiedRef.current = true;
     dispatch({ type: 'complete' });
     onSessionCompleted?.({
-      lessonId: script.lesson_id,
-      sessionId: script.session_id,
+      lessonId: activeScript.lesson_id,
+      sessionId: activeScript.session_id,
       outcome: 'completed',
     });
   }
@@ -220,7 +221,7 @@ export function AgeAwareMicroSessionPlayer({
           </button>
           <div className="flex-1 text-center">
             <p className="text-xs font-bold uppercase tracking-wide text-[#52678E]">{isTr ? 'OGO ile mini ders' : 'OGO micro lesson'}</p>
-            <h1 className="text-base font-extrabold text-[#0D2B6B]">{isTr ? script.title.tr : script.title.en}</h1>
+            <h1 className="text-base font-extrabold text-[#0D2B6B]">{isTr ? activeScript.title.tr : activeScript.title.en}</h1>
           </div>
           {runtime.started && !runtime.completed ? (
             <button type="button" onClick={togglePause} aria-label={runtime.paused ? (isTr ? 'Devam et' : 'Resume') : (isTr ? 'Duraklat' : 'Pause')} className="flex min-h-[56px] min-w-[56px] items-center justify-center rounded-2xl bg-white text-[#0D2B6B] shadow-sm focus-visible:ring-4 focus-visible:ring-[#287CF5]/30">
@@ -230,7 +231,7 @@ export function AgeAwareMicroSessionPlayer({
         </header>
 
         <div className="mt-5 h-2 overflow-hidden rounded-full bg-[#DCE6F5]" aria-label={isTr ? 'Ders adımları' : 'Lesson steps'}>
-          <div className="h-full rounded-full bg-[#19C6C5] transition-all" style={{ width: `${Math.min(100, Math.round(((runtime.stepIndex + 1) / script.timeline.length) * 100))}%` }} />
+          <div className="h-full rounded-full bg-[#19C6C5] transition-all" style={{ width: `${Math.min(100, Math.round(((runtime.stepIndex + 1) / activeScript.timeline.length) * 100))}%` }} />
         </div>
 
         <section className="flex flex-1 flex-col items-center justify-center py-6">
