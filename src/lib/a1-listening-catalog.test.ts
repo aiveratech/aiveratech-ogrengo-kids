@@ -26,8 +26,6 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
     prerequisite_content: { status: string; evidence: string };
     publication_readiness: string;
     curriculum_alignment: { status: string; note: string; exercise_id?: string };
-  prerequisite_content: { status: string; evidence: string };
-  publication_readiness: string;
   }>;
 };
 
@@ -86,7 +84,7 @@ test('A1 sound activity preserves the selected spoken-word recognition task', ()
   assert.equal(activity.skill_type, 'spoken_word_recognition');
 });
 
-test('activities declare prerequisite evidence and block publication when prerequisite content is missing', () => {
+test('activities declare prerequisite evidence, curriculum alignment and publication readiness', () => {
   for (const activity of catalog.activities) {
     assert.ok(activity.prerequisite_content, activity.activity_id);
     assert.ok(activity.prerequisite_content.status, activity.activity_id);
