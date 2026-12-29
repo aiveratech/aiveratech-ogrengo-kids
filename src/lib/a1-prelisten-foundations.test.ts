@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import test from 'node:test';
+
+const root = new URL('../../docs/curriculum/', import.meta.url);
+const colors = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-colors-lesson-v1.json', root)), 'utf8')) as any;
+const animals = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-animals-lesson-v1.json', root)), 'utf8')) as any;
+const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
+const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
+
+function assertLessonShape(lesson: any, expectedId: string, expectedWords: string[]) {
+  assert.equal(lesson.lesson_id, expectedId);
+  assert.equal(lesson.status, 'editorial_draft_not_in_runtime');
+  assert.equal(lesson.level.target, 'A1');
+  assert.equal(lesson.level.cefr_claim, 'provisional_design_label');
+  assert.equal(lesson.practice_items.length, 5);
+  const words = lesson.target_vocabulary.map((item: any) => item.en.toLowerCase());
+  assert.deepEqual(new Set(words), new Set(expectedWords));
+  for (const item of lesson.practice_items) {
+    assert.ok(item.prompt.en.trim());
+    assert.ok(item.prompt.tr.trim());
+    assert.ok(item.audio_text.trim());
+    assert.equal(item.options.length, 3);
+    assert.equal(item.options.filter((option: any) => option.correct).length, 1);
+    assert.ok(item.feedback.en.trim());
+    assert.ok(item.feedback.tr.trim());
+    assert.ok(lesson.listening_recording_plan.scripts.includes(item.audio_text));
+  }
+  assert.equal(lesson.listening_recording_plan.asset_status, 'planned_no_audio_files_created');
+  assert.equal(lesson.dependencies.not_runtime_integrated, true);
+}
+
+test('colors lesson teaches all listening targets before the color listening assessment', () => {
+  assertLessonShape(colors, 'a1-prelisten-colors-01', ['red', 'blue', 'yellow', 'ball']);
+  assert.ok(colors.dependencies.unlocks.includes('a1-listen-002'));
+  assert.ok(colors.dependencies.also_supports.includes('a1-listen-011'));
+  assert.ok(colors.assessment_gate.before_unlock.includes('a1-listen-002'));
+});
+
+test('animal lesson teaches all four animal names before the animal listening assessment', () => {
+  assertLessonShape(animals, 'a1-prelisten-animals-01', ['cat', 'elephant', 'lion', 'giraffe']);
+  assert.ok(animals.dependencies.unlocks.includes('a1-listen-003'));
+  assert.ok(animals.dependencies.also_supports.includes('a1-listen-009'));
+  assert.ok(animals.assessment_gate.before_unlock.includes('a1-listen-003'));
+});
+
+test('detailed lessons match the prerequisite path vocabulary and unlock references', () => {
+  const pathColors = path.lessons.find((lesson: any) => lesson.lesson_id === colors.lesson_id);
+  const pathAnimals = path.lessons.find((lesson: any) => lesson.lesson_id === animals.lesson_id);
+  assert.ok(pathColors);
+  assert.ok(pathAnimals);
+  assert.deepEqual(
+    new Set(pathColors.target_words.map((word: any) => word.en)),
+    new Set(colors.target_vocabulary.map((word: any) => word.en))
+  );
+  assert.deepEqual(
+    new Set(pathAnimals.target_words.map((word: any) => word.en)),
+    new Set(animals.target_vocabulary.map((word: any) => word.en))
+  );
+  for (const activityId of [...colors.dependencies.unlocks, ...colors.dependencies.also_supports, ...animals.dependencies.unlocks, ...animals.dependencies.also_supports]) {
+    assert.ok(catalog.activities.some((activity: any) => activity.activity_id === activityId), activityId);
+  }
+});
+
+test('animal prerequisite path contains no duplicate vocabulary entries', () => {
+  const animalPath = path.lessons.find((lesson: any) => lesson.lesson_id === animals.lesson_id);
+  const words = animalPath.target_words.map((word: any) => word.en.toLowerCase());
+  assert.equal(new Set(words).size, words.length);
+});
