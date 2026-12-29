@@ -775,7 +775,20 @@
           "type": "string",
           "pattern": "^[a-fA-F0-9]{64}$"
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": { "const": "verified" }
+            },
+            "required": ["status"]
+          },
+          "then": {
+            "required": ["uri", "checksum_sha256"]
+          }
+        }
+      ]
     },
     "editorial": {
       "type": "object",
