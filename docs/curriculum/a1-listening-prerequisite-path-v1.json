@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0.0",
+  "path_id": "ogrengo-kids-a1-listening-prerequisites-v1",
+  "title": "A1 Listening prerequisite teaching path",
+  "cefr_level": "A1",
+  "audience": "children",
+  "status": "proposed_not_added_to_runtime",
+  "age_band": "not_specified",
+  "purpose": "Teach and practise vocabulary and language structures before they are assessed in the A1 listening catalogue.",
+  "design_rules": [
+    "Teach target vocabulary before the listening assessment.",
+    "Move from word recognition to short phrases, then to short sentences and exchanges.",
+    "Do not treat an existing vocabulary-bank entry as proof that a learner has mastered it; include guided practice before assessment.",
+    "Use child-friendly, consistent visuals with no answer-revealing cues.",
+    "The CEFR label is provisional; confirm against the full learner pathway and age band."
+  ],
+  "lessons": [
+    {
+      "sequence": 1,
+      "lesson_id": "a1-prelisten-colors-01",
+      "title_en": "Basic Colors",
+      "title_tr": "Temel Renkler",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "red",
+          "tr": "kırmızı"
+        },
+        {
+          "en": "blue",
+          "tr": "mavi"
+        },
+        {
+          "en": "yellow",
+          "tr": "sarı"
+        }
+      ],
+      "language_pattern": null,
+      "teaching_example": "This is red.",
+      "guided_practice": "Hear a color and tap the matching color card; then match color words to identical color swatches.",
+      "activities_unlocked": [
+        "a1-listen-002"
+      ],
+      "also_supports": [
+        "a1-listen-011"
+      ],
+      "notes": "Activity 11 also requires the word ball and recognition of a color adjective in a noun phrase."
+    },
+    {
+      "sequence": 2,
+      "lesson_id": "a1-prelisten-animals-01",
+      "title_en": "Familiar Animals",
+      "title_tr": "Tanıdık Hayvanlar",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "cat",
+          "tr": "kedi"
+        },
+        {
+          "en": "elephant",
+          "tr": "fil"
+        },
+        {
+          "en": "lion",
+          "tr": "aslan"
+        },
+        {
+          "en": "giraffe",
+          "tr": "zürafa"
+        }
+      ],
+      "language_pattern": null,
+      "teaching_example": "A cat.",
+      "guided_practice": "Listen to each animal name and choose its picture; practise all words before using them as distractors.",
+      "activities_unlocked": [
+        "a1-listen-003",
+        "a1-listen-009"
+      ],
+      "notes": "The cat action activity additionally depends on the action and sentence lesson below."
+    },
+    {
+      "sequence": 3,
+      "lesson_id": "a1-prelisten-actions-01",
+      "title_en": "Actions and Simple Present Continuous",
+      "title_tr": "Eylemler ve Basit Şimdiki Zaman",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "sleep",
+          "tr": "uyumak"
+        },
+        {
+          "en": "run",
+          "tr": "koşmak"
+        },
+        {
+          "en": "eat",
+          "tr": "yemek yemek"
+        },
+        {
+          "en": "read",
+          "tr": "okumak"
+        }
+      ],
+      "language_pattern": "The cat is sleeping. / The boy is running.",
+      "teaching_example": "The cat is sleeping.",
+      "guided_practice": "Match action words to animations, then listen to short subject + is + verb-ing sentences.",
+      "activities_unlocked": [
+        "a1-listen-009",
+        "a1-listen-012"
+      ],
+      "notes": "Do not assess present continuous before the structure and relevant action vocabulary have been taught."
+    },
+    {
+      "sequence": 4,
+      "lesson_id": "a1-prelisten-feelings-01",
+      "title_en": "Feelings and Needs",
+      "title_tr": "Duygular ve İhtiyaçlar",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "hungry",
+          "tr": "aç"
+        },
+        {
+          "en": "sleepy",
+          "tr": "uykulu"
+        },
+        {
+          "en": "happy",
+          "tr": "mutlu"
+        }
+      ],
+      "language_pattern": "I am hungry.",
+      "teaching_example": "I am hungry.",
+      "guided_practice": "Match each spoken feeling to a clear facial expression and situation; avoid relying on food props alone.",
+      "activities_unlocked": [
+        "a1-listen-008"
+      ],
+      "notes": "Keep emotional expression visually distinct without making one option more prominent."
+    },
+    {
+      "sequence": 5,
+      "lesson_id": "a1-prelisten-classroom-01",
+      "title_en": "Classroom Objects and Instructions",
+      "title_tr": "Sınıf Eşyaları ve Yönergeler",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "book",
+          "tr": "kitap"
+        },
+        {
+          "en": "pencil",
+          "tr": "kalem"
+        },
+        {
+          "en": "open",
+          "tr": "açmak"
+        },
+        {
+          "en": "close",
+          "tr": "kapatmak"
+        },
+        {
+          "en": "pick up",
+          "tr": "almak"
+        }
+      ],
+      "language_pattern": "Open your book. / Close your book. / Pick up your pencil.",
+      "teaching_example": "Open your book.",
+      "guided_practice": "Demonstrate and follow one-step classroom instructions with the same objects and character.",
+      "activities_unlocked": [
+        "a1-listen-013",
+        "a1-listen-015"
+      ],
+      "notes": "Book exists in Pre-A1; pencil and the imperative verbs need explicit teaching. Activity 15 also requires table and location phrases."
+    },
+    {
+      "sequence": 6,
+      "lesson_id": "a1-prelisten-body-01",
+      "title_en": "Body Parts and Actions",
+      "title_tr": "Vücut Bölümleri ve Hareketler",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "nose",
+          "tr": "burun"
+        },
+        {
+          "en": "ears",
+          "tr": "kulaklar"
+        },
+        {
+          "en": "head",
+          "tr": "baş"
+        },
+        {
+          "en": "touch",
+          "tr": "dokunmak"
+        }
+      ],
+      "language_pattern": "Touch your nose.",
+      "teaching_example": "Touch your nose.",
+      "guided_practice": "Listen and perform a one-step action; then identify the matching character illustration.",
+      "activities_unlocked": [
+        "a1-listen-014"
+      ],
+      "notes": "Use consistent character pose and avoid ambiguous hand placement."
+    },
+    {
+      "sequence": 7,
+      "lesson_id": "a1-prelisten-positions-01",
+      "title_en": "Objects and Basic Positions",
+      "title_tr": "Nesneler ve Temel Konumlar",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "table",
+          "tr": "masa"
+        },
+        {
+          "en": "pencil",
+          "tr": "kalem"
+        }
+      ],
+      "language_pattern": "on the table / under the table / in the bag",
+      "teaching_example": "The pencil is on the table.",
+      "guided_practice": "Use the same pencil and scene; move only the object's location. Teach on, under and in separately before combining.",
+      "activities_unlocked": [
+        "a1-listen-015"
+      ],
+      "notes": "Chair and the sentence by the desk already exist in A1 Unit 8. Do not duplicate that listening item."
+    },
+    {
+      "sequence": 8,
+      "lesson_id": "a1-prelisten-preferences-01",
+      "title_en": "Food Preferences",
+      "title_tr": "Yiyecek Tercihleri",
+      "status": "new_content_required",
+      "target_words": [
+        {
+          "en": "apple",
+          "tr": "elma"
+        },
+        {
+          "en": "banana",
+          "tr": "muz"
+        },
+        {
+          "en": "orange",
+          "tr": "portakal"
+        }
+      ],
+      "language_pattern": "Do you like apples? Yes, I do.",
+      "teaching_example": "Do you like apples? Yes, I do.",
+      "guided_practice": "Teach fruit names first, then model the question and short affirmative answer with varied examples.",
+      "activities_unlocked": [
+        "a1-listen-016"
+      ],
+      "notes": "Apple exists in A1 Unit 7; banana, orange and the question-response pattern need to be taught and practised."
+    }
+  ],
+  "existing_curriculum_reuse": [
+    {
+      "activity_id": "a1-listen-004",
+      "unit_id": "u_a1_1",
+      "lesson_id": "l_a1_1_1",
+      "exercise_id": "ex_a1_1_3",
+      "action": "reuse_existing_canonical_exercise"
+    },
+    {
+      "activity_id": "a1-listen-005",
+      "unit_id": "u_a1_2",
+      "lesson_id": "l_a1_2_1",
+      "exercise_id": "ex_a1_2_1",
+      "action": "reuse_existing_teaching_and_assessment"
+    },
+    {
+      "activity_id": "a1-listen-006",
+      "unit_id": "u_a1_3",
+      "lesson_id": "l_a1_3_1",
+      "action": "align_name_example_to_Deniz"
+    },
+    {
+      "activity_id": "a1-listen-007",
+      "unit_id": "u_a1_2",
+      "lesson_id": "l_a1_2_1",
+      "action": "verify_explicit_practice_before_listening_assessment"
+    },
+    {
+      "activity_id": "a1-listen-010",
+      "unit_id": "u_a1_8",
+      "lesson_id": "l_a1_8_1",
+      "exercise_id": "ex_a1_8_3",
+      "action": "reuse_existing_canonical_exercise"
+    },
+    {
+      "activity_id": "a1-listen-001",
+      "unit_id": "u_a1_7",
+      "lesson_id": "l_a1_7_1",
+      "action": "reuse_existing_apple_vocabulary_then_add_listening_practice"
+    },
+    {
+      "activity_id": "a1-listen-013",
+      "unit_id": "u_pre_1",
+      "lesson_id": "l_pre_1_1",
+      "action": "reuse_book_vocabulary_but_teach_imperative"
+    }
+  ],
+  "release_gates": [
+    "New prerequisite lessons are authored and reviewed.",
+    "Every target word and structure is taught before its listening assessment.",
+    "Duplicate exercises point to a single canonical runtime item.",
+    "Bilingual instructions and feedback pass English-language review.",
+    "Visuals and recordings pass child-pedagogy and QA review.",
+    "Automated catalogue and curriculum consistency tests pass."
+  ]
+}
