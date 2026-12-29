@@ -337,9 +337,9 @@
         "items": [
           "v_sound"
         ],
-        "evidence": "A1 Unit 1 already has a listening exercise with transcript Sound. and options sound/round/sand. The new catalogue item duplicates it; use one canonical source, do not create a second parallel question."
+        "evidence": "Existing Unit 1 listening exercise and v_sound are present. The distractor words round and sand are not in the inspected vocabulary bank; confirm decoding readiness or teach/preview them without changing the user's selected word-recognition task."
       },
-      "publication_readiness": "reuse_existing_canonical_exercise_after_review",
+      "publication_readiness": "review_distractor_decoding_and_audio_qa",
       "curriculum_alignment": {
         "id": "a1-listen-004",
         "unit": "u_a1_1",
@@ -349,7 +349,7 @@
           "v_sound"
         ],
         "status": "existing_activity_overlap",
-        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item.",
+        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item. Review whether the written distractors round and sand have been introduced or are decodable for this learner group; preserve the selected sound/round/sand contrast unless pedagogical review approves a change.",
         "exercise_id": "ex_a1_1_3"
       }
     },
