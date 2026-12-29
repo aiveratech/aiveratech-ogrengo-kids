@@ -5,14 +5,20 @@
   "cefr_level": "A1",
   "audience": "children",
   "status": "proposed_not_added_to_runtime",
-  "age_band": "not_specified",
+  "age_band": "5-7",
   "purpose": "Teach and practise vocabulary and language structures before they are assessed in the A1 listening catalogue.",
   "design_rules": [
     "Teach target vocabulary before the listening assessment.",
     "Move from word recognition to short phrases, then to short sentences and exchanges.",
     "Do not treat an existing vocabulary-bank entry as proof that a learner has mastered it; include guided practice before assessment.",
     "Use child-friendly, consistent visuals with no answer-revealing cues.",
-    "The CEFR label is provisional; confirm against the full learner pathway and age band."
+    "The CEFR label is provisional; confirm against the full learner pathway and age band.",
+    "Target age band is 5–7; this path is not age-approved until the 5–7 pedagogy standard has been applied.",
+    "Split each long lesson into 4–6 minute micro-sessions, with an absolute design maximum of 7 minutes per session.",
+    "Introduce no more than 2–3 new spoken targets in one micro-session; revisit targets across later sessions.",
+    "Do not require independent reading, spelling or writing to complete a listening task; use picture/audio-supported touch responses.",
+    "Begin new learning with two-choice guided practice; use three-choice assessment only after all options have been taught.",
+    "Treat current lesson mastery thresholds as hypotheses pending age-specific pilot evidence."
   ],
   "lessons": [
     {
@@ -372,6 +378,10 @@
     "Duplicate exercises point to a single canonical runtime item.",
     "Bilingual instructions and feedback pass English-language review.",
     "Visuals and recordings pass child-pedagogy and QA review.",
-    "Automated catalogue and curriculum consistency tests pass."
-  ]
+    "Automated catalogue and curriculum consistency tests pass.",
+    "All eight prerequisite lessons are segmented into age-appropriate micro-sessions and pass 5–7 child-pedagogy review.",
+    "All 16 activities provide a non-reader response path and pass age-specific visual, language-load and distractor review.",
+    "The Sound activity remains deferred until phonics/readiness review; the chair/by/desk activity remains blocked until explicit prerequisite teaching and age review."
+  ],
+  "pedagogy_standard_file": "age-5-7-pedagogy-standard-v1.json"
 }
