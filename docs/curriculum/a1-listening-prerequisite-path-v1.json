@@ -350,7 +350,8 @@
       "unit_id": "u_a1_8",
       "lesson_id": "l_a1_8_1",
       "exercise_id": "ex_a1_8_3",
-      "action": "reuse_existing_canonical_exercise"
+      "action": "reuse_existing_canonical_exercise_after_by_and_desk_prerequisite_review",
+      "notes": "The canonical exercise is already present, so do not duplicate it. Before release, explicitly teach and practise desk and the spatial meaning of by, then replace any distractors that are not established for the learner group. Keep this activity blocked until that evidence is recorded."
     },
     {
       "activity_id": "a1-listen-001",
