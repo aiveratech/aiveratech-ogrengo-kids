@@ -9,7 +9,7 @@
 Repository inspection at the parent branch confirmed:
 
 - `UserProfile.ageGroup` is currently one of `child | teen | adult | senior`. There is no numeric age or child age-band field.
-- The onboarding flow currently assigns `ageGroup: 'child'`; the existing age step communicates child-first safety but does not capture a 5–6 / 6–7 distinction.
+- The onboarding flow assigns `ageGroup: 'child'`; its age step now records the guardian-selected first-release `5-7` band and a separate self-attestation flag. This is still not a verified consent record.
 - `LearnerState.lessonProgress` stores lesson status, best score, attempts and completion timestamp keyed by lesson ID.
 - Local persistence is implemented by `localLearnerRepository`; authenticated progress is hydrated from Supabase and authoritative learning writes are routed through `learningSync` and server endpoints.
 - `LessonPlayer` is the shared legacy player. It includes hearts, writing/speaking paths, generic answer feedback and XP-oriented completion. It must not be globally changed as part of this work.
@@ -25,11 +25,12 @@ Before routing a learner into a specific age-designed experience, the product ne
 
 Initial-release profile data contract:
 
-- `childAgeBand: '5-7' | null`
+- `childAgeBand?: '5-7' | null`
+- `guardianAgeBandSelectionConfirmed?: boolean`
 
-The first release does not need to distinguish 5–6 from 6–7 for routing. Pedagogical and UX reviews must still check developmental differences within the 5–7 range. If no valid guardian-selected band is available, preserve the existing player and do not silently infer an age.
+The onboarding screen now presents the 5–7 first-release band and requires a parent/guardian self-attestation before continuing. This is an age-band selection acknowledgement only; it is not identity verification, verified legal consent or permission to enable voice features.
 
-A future schema change must be delivered as a reviewed migration with safe backfill semantics. Do not apply it to Supabase as part of this proposal.
+These optional TypeScript profile fields are currently retained in the local learner cache. The Supabase profile sync deliberately does not write them, and they are not cross-device durable. A future schema change must be delivered as a reviewed migration with safe backfill, RLS and cross-device sync semantics. Do not apply it to Supabase as part of this PR.
 
 ## 3. Component boundary
 
@@ -52,7 +53,7 @@ The component is not imported by `App.tsx` and is not reachable through producti
 
 Non-responsibilities:
 
-- Authentication, parent consent, age-band collection or profile mutation.
+- Authentication, verified parent consent or identity verification.
 - Direct localStorage or Supabase writes.
 - XP calculation, streak mutation, achievement awards or authoritative progress.
 - AI-generated child-facing instructions during the fixed scripted lesson.
@@ -131,14 +132,14 @@ Until those decisions are approved, the component may emit local UI completion b
 - Store only the minimum age-band value needed for experience selection.
 - Do not retain raw child audio or speech transcripts by default.
 - Do not enable voice recording or AI speaking from this component.
-- Respect existing parent-consent gates; this player does not grant or infer consent.
+- Respect existing parent-consent gates; age-band self-attestation does not grant or infer consent.
 - Any analytics event must be minimized, non-content-bearing and reviewed before collection.
 
 ## 9. Delivery sequence
 
 1. Confirmed: the first-release target age is 5–7.
-2. Define guardian-facing wording and approve the minimal `childAgeBand: '5-7' | null` data contract; keep migration unapplied until separately authorized.
-3. Implement and test a pure age-band resolver with safe fallback. (initial resolver and tests complete; not connected to profile or routing)
+2. Implement guardian-facing age-band selection and the local-only profile contract. (implemented; no remote schema change)
+3. Implement and test a pure age-band resolver with safe fallback. (implemented; still not connected to player routing)
 4. Implement the typed script adapter and schema validation. (prototype complete)
 5. Implement the isolated player component without application routing. (prototype complete)
 6. Add state-machine tests for sequence order, replay/retry, pause/resume and no-penalty behavior. (initial coverage complete; manual UX/audio review remains)
@@ -152,7 +153,8 @@ This prototype does not:
 
 - modify `LessonPlayer` or existing learner behavior;
 - add the new player to production routing;
-- alter `UserProfile`, database schema or migrations;
+- change the Supabase database schema or apply migrations;
+- sync the new age-band fields to Supabase or claim cross-device persistence;
 - change Supabase data, Storage or RLS;
 - generate, upload or publish audio or visual assets;
 - enable AI voice features;
