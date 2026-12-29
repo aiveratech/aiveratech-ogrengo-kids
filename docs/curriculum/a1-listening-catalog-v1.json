@@ -1,0 +1,888 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "ogrengo-kids-a1-listening-v1",
+  "title": "ÖğrenGo Kids A1 Listening Content Catalogue",
+  "locale": "en-US",
+  "cefr_level": "A1",
+  "audience": "children",
+  "status": "editorial_review",
+  "purpose": "Editorial source of truth for a proposed 16-activity A1 listening sequence. This catalogue is not yet integrated into runtime curriculum or Supabase.",
+  "editorial_policy": {
+    "one_primary_skill_per_activity": true,
+    "exactly_one_correct_option": true,
+    "audio_must_not_reveal_answer": true,
+    "visuals_must_not_give_away_answer_before_listening": true,
+    "distractors_must_be_plausible_but_unambiguous": true,
+    "replay_policy": "Allow a learner-controlled replay; record first-attempt and replay outcomes separately.",
+    "audio_policy": "Use a natural, clear en-US voice. No music or sound effects. Real recordings remain unverified until checksum-backed assets pass QA.",
+    "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation."
+  },
+  "modules": [
+    {
+      "module_id": "a1-listening-m1",
+      "title_en": "Word Recognition",
+      "title_tr": "Kelime Tanıma",
+      "objective_en": "Recognize familiar everyday words when spoken clearly and in isolation.",
+      "activity_ids": [
+        "a1-listen-001",
+        "a1-listen-002",
+        "a1-listen-003",
+        "a1-listen-004"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m2",
+      "title_en": "Everyday Expressions",
+      "title_tr": "Günlük İfadeler",
+      "objective_en": "Understand familiar greetings, personal information, and simple everyday expressions.",
+      "activity_ids": [
+        "a1-listen-005",
+        "a1-listen-006",
+        "a1-listen-007",
+        "a1-listen-008"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m3",
+      "title_en": "Listening with Visuals",
+      "title_tr": "Görselle Dinleme",
+      "objective_en": "Identify key information in short, simple sentences with visual support.",
+      "activity_ids": [
+        "a1-listen-009",
+        "a1-listen-010",
+        "a1-listen-011",
+        "a1-listen-012"
+      ]
+    },
+    {
+      "module_id": "a1-listening-m4",
+      "title_en": "Instructions and Short Dialogues",
+      "title_tr": "Yönergeler ve Kısa Diyaloglar",
+      "objective_en": "Understand simple familiar instructions and short, clearly spoken exchanges.",
+      "activity_ids": [
+        "a1-listen-013",
+        "a1-listen-014",
+        "a1-listen-015",
+        "a1-listen-016"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "a1-listen-001",
+      "module_id": "a1-listening-m1",
+      "title": "Apple",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar food word spoken in isolation.",
+      "skill_type": "food_vocabulary",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Apple.",
+        "status": "planned",
+        "asset_id": "a1-listen-001-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Apple",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Banana",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Orange",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Apple",
+      "feedback": {
+        "en": "Correct! Apple.",
+        "tr": "Doğru! Apple."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-002",
+      "module_id": "a1-listening-m1",
+      "title": "Blue",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar basic color word.",
+      "skill_type": "colors",
+      "instruction": {
+        "en": "Listen and choose the color.",
+        "tr": "Dinle ve rengi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Blue.",
+        "status": "planned",
+        "asset_id": "a1-listen-002-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Blue",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Red",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Yellow",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Blue",
+      "feedback": {
+        "en": "Correct! Blue.",
+        "tr": "Doğru! Blue."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-003",
+      "module_id": "a1-listening-m1",
+      "title": "Elephant",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar animal name spoken clearly.",
+      "skill_type": "animals",
+      "instruction": {
+        "en": "Listen and choose the animal.",
+        "tr": "Dinle ve hayvanı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Elephant.",
+        "status": "planned",
+        "asset_id": "a1-listen-003-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Elephant",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Lion",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Giraffe",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Elephant",
+      "feedback": {
+        "en": "Correct! Elephant.",
+        "tr": "Doğru! Elephant."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-004",
+      "module_id": "a1-listening-m1",
+      "title": "Sound",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize the spoken word and distinguish it from two similar written options.",
+      "skill_type": "spoken_word_recognition",
+      "instruction": {
+        "en": "Listen and choose the word you hear.",
+        "tr": "Dinle ve duyduğun kelimeyi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Sound.",
+        "status": "planned",
+        "asset_id": "a1-listen-004-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "sound",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "round",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "sand",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "sound",
+      "feedback": {
+        "en": "Correct! sound.",
+        "tr": "Doğru! sound."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-005",
+      "module_id": "a1-listening-m2",
+      "title": "Good morning",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a familiar greeting used in the morning.",
+      "skill_type": "greetings",
+      "instruction": {
+        "en": "Listen and choose the correct greeting.",
+        "tr": "Dinle ve doğru selamlaşmayı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Good morning!",
+        "status": "planned",
+        "asset_id": "a1-listen-005-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Good morning!",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Good night!",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Goodbye!",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Good morning!",
+      "feedback": {
+        "en": "Correct! Good morning!.",
+        "tr": "Doğru! Good morning!."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-006",
+      "module_id": "a1-listening-m2",
+      "title": "My name is Anna",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a name explicitly stated in a short personal introduction.",
+      "skill_type": "personal_information",
+      "instruction": {
+        "en": "Listen and choose the name.",
+        "tr": "Dinle ve ismi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "My name is Anna.",
+        "status": "planned",
+        "asset_id": "a1-listen-006-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Anna",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Emma",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Lily",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Anna",
+      "feedback": {
+        "en": "Correct! Anna.",
+        "tr": "Doğru! Anna."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-007",
+      "module_id": "a1-listening-m2",
+      "title": "How are you?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Recognize a conventional response to a familiar everyday question.",
+      "skill_type": "question_response",
+      "instruction": {
+        "en": "Listen and choose the best answer.",
+        "tr": "Dinle ve en uygun cevabı seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "How are you?",
+        "status": "planned",
+        "asset_id": "a1-listen-007-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "I'm fine, thank you.",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "My name is Tom.",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "It's a blue bag.",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "I'm fine, thank you.",
+      "feedback": {
+        "en": "Correct! I'm fine, thank you..",
+        "tr": "Doğru! I'm fine, thank you.."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-008",
+      "module_id": "a1-listening-m2",
+      "title": "I am hungry",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Understand a simple statement about a basic need.",
+      "skill_type": "needs_and_feelings",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "I am hungry.",
+        "status": "planned",
+        "asset_id": "a1-listen-008-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Hungry",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Sleepy",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Happy",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Hungry",
+      "feedback": {
+        "en": "Correct! Hungry.",
+        "tr": "Doğru! Hungry."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-009",
+      "module_id": "a1-listening-m3",
+      "title": "The cat is sleeping",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar action described in a short present-continuous sentence.",
+      "skill_type": "animals_and_actions",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The cat is sleeping.",
+        "status": "planned",
+        "asset_id": "a1-listen-009-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Sleeping cat",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Running cat",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Eating cat",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Sleeping cat",
+      "feedback": {
+        "en": "Correct! Sleeping cat.",
+        "tr": "Doğru! Sleeping cat."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-010",
+      "module_id": "a1-listening-m3",
+      "title": "A chair by the desk",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar object and its location in a short sentence.",
+      "skill_type": "objects_and_position",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "There is a chair by the desk.",
+        "status": "planned",
+        "asset_id": "a1-listen-010-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Chair beside the desk",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Chair on the desk",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Chair under the desk",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Chair beside the desk",
+      "feedback": {
+        "en": "Correct! Chair beside the desk.",
+        "tr": "Doğru! Chair beside the desk."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-011",
+      "module_id": "a1-listening-m3",
+      "title": "The ball is red",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify an object using a familiar color adjective.",
+      "skill_type": "objects_and_colors",
+      "instruction": {
+        "en": "Listen and choose the correct picture.",
+        "tr": "Dinle ve doğru resmi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The ball is red.",
+        "status": "planned",
+        "asset_id": "a1-listen-011-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Red ball",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Blue ball",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Yellow ball",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Red ball",
+      "feedback": {
+        "en": "Correct! Red ball.",
+        "tr": "Doğru! Red ball."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-012",
+      "module_id": "a1-listening-m3",
+      "title": "The boy is running",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a familiar action in a short simple sentence.",
+      "skill_type": "actions",
+      "instruction": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve yapılan hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "The boy is running.",
+        "status": "planned",
+        "asset_id": "a1-listen-012-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Running",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Sleeping",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Reading",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Running",
+      "feedback": {
+        "en": "Correct! Running.",
+        "tr": "Doğru! Running."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-013",
+      "module_id": "a1-listening-m4",
+      "title": "Open your book",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Follow a familiar, single-step classroom instruction.",
+      "skill_type": "classroom_instructions",
+      "instruction": {
+        "en": "Listen and choose the correct action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Open your book.",
+        "status": "planned",
+        "asset_id": "a1-listen-013-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Open your book",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Close your book",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Pick up your pencil",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Open your book",
+      "feedback": {
+        "en": "Correct! Open your book.",
+        "tr": "Doğru! Open your book."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-014",
+      "module_id": "a1-listening-m4",
+      "title": "Touch your nose",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Follow a familiar, single-step instruction using basic body vocabulary.",
+      "skill_type": "body_and_instructions",
+      "instruction": {
+        "en": "Listen and choose the correct action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Touch your nose.",
+        "status": "planned",
+        "asset_id": "a1-listen-014-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Touch your nose",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Touch your ears",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Touch your head",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Touch your nose",
+      "feedback": {
+        "en": "Correct! Touch your nose.",
+        "tr": "Doğru! Touch your nose."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-015",
+      "module_id": "a1-listening-m4",
+      "title": "Where is my pencil?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify the location of a familiar object in a short question-and-answer exchange.",
+      "skill_type": "objects_and_position",
+      "instruction": {
+        "en": "Listen and find the pencil.",
+        "tr": "Dinle ve kalemin yerini bul."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Where is my pencil? It is on the table.",
+        "status": "planned",
+        "asset_id": "a1-listen-015-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "On the table",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Under the table",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "In the bag",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "On the table",
+      "feedback": {
+        "en": "Correct! On the table.",
+        "tr": "Doğru! On the table."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    },
+    {
+      "activity_id": "a1-listen-016",
+      "module_id": "a1-listening-m4",
+      "title": "Do you like apples?",
+      "cefr_level": "A1",
+      "difficulty": 1,
+      "learning_objective": "Identify a stated preference in a short, clearly spoken exchange.",
+      "skill_type": "food_and_preferences",
+      "instruction": {
+        "en": "Listen and choose what the speaker likes.",
+        "tr": "Dinle ve konuşanın sevdiği yiyeceği seç."
+      },
+      "audio": {
+        "locale": "en-US",
+        "transcript": "Do you like apples? Yes, I do.",
+        "status": "planned",
+        "asset_id": "a1-listen-016-audio-v1",
+        "pronunciation_review": "pending",
+        "recording_review": "pending"
+      },
+      "options": [
+        {
+          "option_id": "a",
+          "label": "Apples",
+          "is_correct": true
+        },
+        {
+          "option_id": "b",
+          "label": "Bananas",
+          "is_correct": false
+        },
+        {
+          "option_id": "c",
+          "label": "Oranges",
+          "is_correct": false
+        }
+      ],
+      "answer_key": "Apples",
+      "feedback": {
+        "en": "Correct! Apples.",
+        "tr": "Doğru! Apples."
+      },
+      "visual_requirement": "pending",
+      "editorial_review": {
+        "language": "pending",
+        "pedagogy": "pending",
+        "visual": "pending",
+        "audio": "pending"
+      },
+      "integration_status": "proposed_not_integrated"
+    }
+  ]
+}
