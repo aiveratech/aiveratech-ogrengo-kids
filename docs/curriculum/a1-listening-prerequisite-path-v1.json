@@ -20,7 +20,7 @@
       "lesson_id": "a1-prelisten-colors-01",
       "title_en": "Basic Colors",
       "title_tr": "Temel Renkler",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "red",
@@ -43,19 +43,21 @@
       "teaching_example": "This is red.",
       "guided_practice": "Hear a color and tap the matching color card; then match color words to identical color swatches.",
       "activities_unlocked": [
-        "a1-listen-002"
+        "a1-listen-002",
+        "a1-listen-011"
       ],
       "also_supports": [
         "a1-listen-011"
       ],
-      "notes": "Activity 11 also requires the word ball and recognition of a color adjective in a noun phrase. Teach all three colors and ball before assessment."
+      "notes": "Activity 11 also requires the word ball and recognition of a color adjective in a noun phrase. Teach all three colors and ball before assessment.",
+      "detailed_lesson_file": "a1-prelisten-colors-lesson-v1.json"
     },
     {
       "sequence": 2,
       "lesson_id": "a1-prelisten-animals-01",
       "title_en": "Familiar Animals",
       "title_tr": "Tanıdık Hayvanlar",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "cat",
@@ -80,7 +82,8 @@
       "activities_unlocked": [
         "a1-listen-003"
       ],
-      "notes": "The cat action activity also depends on the later Actions and Present Continuous lesson (sequence 3); the animal lesson alone does not unlock a1-listen-009."
+      "notes": "The cat action activity also depends on the later Actions and Present Continuous lesson (sequence 3); the animal lesson alone does not unlock a1-listen-009.",
+      "detailed_lesson_file": "a1-prelisten-animals-lesson-v1.json"
     },
     {
       "sequence": 3,
