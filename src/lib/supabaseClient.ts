@@ -1,5 +1,6 @@
 import { apiUrl } from './apiUrl';
 import { createClient, type Session, type SupabaseClient, type User } from '@supabase/supabase-js';
+import { isRemoteOnboardingComplete } from './onboardingCompletion';
 
 export const SUPABASE_PROJECT_ID =
   (import.meta.env.VITE_SUPABASE_PROJECT_ID || 'trqpkjmcyrmqqbnhceat').trim();
@@ -321,7 +322,7 @@ export async function signInWithEmail(email: string, password: string): Promise<
     ok: true,
     user: data.user,
     session: data.session,
-    onboardingCompleted: !profileError && profile?.onboarding_completed === true,
+    onboardingCompleted: !profileError && isRemoteOnboardingComplete(profile),
   };
 }
 
