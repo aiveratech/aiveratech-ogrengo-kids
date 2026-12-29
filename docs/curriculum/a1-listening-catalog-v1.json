@@ -349,7 +349,8 @@
           "v_sound"
         ],
         "status": "existing_activity_overlap",
-        "note": "A1 Unit 1 already has a listening exercise with transcript Sound. and options sound/round/sand. The new catalogue item duplicates it; use one canonical source, do not create a second parallel question."
+        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item.",
+        "exercise_id": "ex_a1_1_3"
       }
     },
     {
@@ -437,7 +438,7 @@
       },
       "audio": {
         "locale": "en-US",
-        "transcript": "My name is Anna.",
+        "transcript": "My name is Deniz.",
         "status": "planned",
         "asset_id": "a1-listen-006-audio-v1",
         "pronunciation_review": "pending",
@@ -447,24 +448,24 @@
       "options": [
         {
           "option_id": "a",
-          "label": "Anna",
+          "label": "Deniz",
           "is_correct": true
         },
         {
           "option_id": "b",
-          "label": "Emma",
+          "label": "Maya",
           "is_correct": false
         },
         {
           "option_id": "c",
-          "label": "Lily",
+          "label": "Ali",
           "is_correct": false
         }
       ],
-      "answer_key": "Anna",
+      "answer_key": "Deniz",
       "feedback": {
-        "en": "The speaker's name is Anna.",
-        "tr": "Konuşanın adı Anna."
+        "en": "The speaker's name is Deniz.",
+        "tr": "Konuşanın adı Deniz."
       },
       "visual_requirement": "pending",
       "editorial_review": {
@@ -490,7 +491,7 @@
           "v_name"
         ],
         "status": "minor_alignment_revision",
-        "note": "Name and personal introductions are taught. Prefer the existing example name Deniz in the audio and choices; current Anna example is not aligned to the canonical example."
+        "note": "Name and personal introductions are taught. The existing vocabulary example uses Deniz; align this listening item to that established example."
       }
     },
     {
@@ -774,7 +775,8 @@
           "v_chair"
         ],
         "status": "existing_activity_overlap",
-        "note": "A1 Unit 8 already contains the exact audio sentence There is a chair by the desk. and a listening item. The new catalogue item duplicates it; link to or replace the canonical item rather than duplicating."
+        "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item.",
+        "exercise_id": "ex_a1_8_3"
       }
     },
     {
