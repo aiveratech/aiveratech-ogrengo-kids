@@ -207,8 +207,8 @@
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_required",
-        "note": "Blue, red and yellow are not in the inspected vocabulary bank; add a color lesson before assessment."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "Basic Colors editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
       }
     },
     {
@@ -277,8 +277,8 @@
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_required",
-        "note": "Elephant, lion and giraffe are not in the inspected vocabulary bank; add an animal lesson before assessment."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "Familiar Animals editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
       }
     },
     {
@@ -847,8 +847,8 @@
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_required",
-        "note": "Ball and the red/blue/yellow adjective set are not established as a taught set in the inspected curriculum."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "Basic Colors editorial prerequisite teaches ball and color + object phrases and is linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
       }
     },
     {
