@@ -6,6 +6,7 @@ import test from 'node:test';
 const root = new URL('../../docs/curriculum/', import.meta.url);
 const colors = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-colors-lesson-v1.json', root)), 'utf8')) as any;
 const animals = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-animals-lesson-v1.json', root)), 'utf8')) as any;
+const actions = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-actions-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
 
@@ -67,4 +68,23 @@ test('animal prerequisite path contains no duplicate vocabulary entries', () => 
   const animalPath = path.lessons.find((lesson: any) => lesson.lesson_id === animals.lesson_id);
   const words = animalPath.target_words.map((word: any) => word.en.toLowerCase());
   assert.equal(new Set(words).size, words.length);
+});
+
+
+test('actions lesson teaches action vocabulary and affirmative present-continuous listening before dependent activities', () => {
+  assertLessonShape(actions, 'a1-prelisten-actions-01', ['boy', 'sleep', 'run', 'eat', 'read']);
+  assert.ok(actions.dependencies.known_prerequisite_lessons.includes('a1-prelisten-animals-01'));
+  assert.ok(actions.dependencies.unlocks.includes('a1-listen-009'));
+  assert.ok(actions.dependencies.unlocks.includes('a1-listen-012'));
+  assert.ok(actions.assessment_gate.before_unlock.includes('a1-listen-009'));
+  assert.ok(actions.language_focus.spelling_changes.some((item: any) => item.base === 'run' && item.ing === 'running'));
+  assert.ok(actions.language_focus.model_sentences.some((item: any) => item.en === 'The cat is sleeping.'));
+  assert.ok(actions.language_focus.model_sentences.some((item: any) => item.en === 'The boy is reading.'));
+  const pathActions = path.lessons.find((item: any) => item.lesson_id === actions.lesson_id);
+  assert.ok(pathActions);
+  assert.equal(pathActions.detailed_lesson_file, 'a1-prelisten-actions-lesson-v1.json');
+  assert.deepEqual(
+    new Set(pathActions.target_words.map((word: any) => word.en)),
+    new Set(actions.target_vocabulary.map((word: any) => word.en))
+  );
 });
