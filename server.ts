@@ -4124,12 +4124,32 @@ app.post(
         messageTr: `Katalog ve tam müfredat yüklendi (${unitPayloads.length} ünite, ${lessonPayloads.length} ders, ${vocabPayloads.length} kelime, +${seededExercises} yeni soru, +${seededOptions} seçenek). Mevcut veriler korundu.`,
       });
     } catch (err) {
+      const dbError =
+        err && typeof err === 'object'
+          ? (err as { message?: unknown; code?: unknown; details?: unknown; hint?: unknown })
+          : null;
+      const errorMessage =
+        err instanceof Error
+          ? err.message
+          : typeof dbError?.message === 'string'
+            ? dbError.message
+            : 'Unknown database error';
+      const errorCode = typeof dbError?.code === 'string' ? dbError.code : 'SEED_FAILED';
+      const errorDetails = typeof dbError?.details === 'string' ? dbError.details : '';
+      const errorHint = typeof dbError?.hint === 'string' ? dbError.hint : '';
+      const diagnostic = [errorMessage, errorDetails, errorHint].filter(Boolean).join(' | ');
+      console.error('[admin.seed-catalog] failed', {
+        code: errorCode,
+        message: errorMessage,
+        details: errorDetails || undefined,
+        hint: errorHint || undefined,
+      });
       sendError(
         res,
         500,
         'SEED_FAILED',
-        err instanceof Error ? err.message : 'Seed failed.',
-        err instanceof Error ? `Müfredat yüklenemedi: ${err.message}` : 'Müfredat yüklenemedi.'
+        diagnostic,
+        `Müfredat yüklenemedi: ${diagnostic}`
       );
     }
   }
