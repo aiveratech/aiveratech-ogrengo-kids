@@ -18,7 +18,9 @@
     "publication_gate": "Require English-language review, child-pedagogy review, visual review, audio QA, and technical content validation.",
     "cefr_note": "CEFR descriptors do not prescribe a fixed children's vocabulary list. A1 is a provisional design label and each activity must be checked against the learner's taught curriculum, age band and listening conditions; this catalogue is not CEFR-certified.",
     "prerequisite_rule": "Do not assess a word, structure or semantic contrast before it has been taught and practised. Activities marked content_gap must not be published until prerequisite lessons are added or the activity is revised.",
-    "curriculum_audit_note": "The existing curriculum was inspected by unit, vocabulary ID and lesson/exercise content. This alignment map supersedes the earlier broad keyword-only prerequisite classification. Existing exercises are identified to avoid duplicate parallel content."
+    "curriculum_audit_note": "The existing curriculum was inspected by unit, vocabulary ID and lesson/exercise content. This alignment map supersedes the earlier broad keyword-only prerequisite classification. Existing exercises are identified to avoid duplicate parallel content.",
+    "age_band": "5-7",
+    "age_adaptation_note": "This catalogue is not automatically age-approved. Follow docs/curriculum/age-5-7-pedagogy-standard-v1.json; adapt to non-reader interactions and short micro-sessions before release."
   },
   "modules": [
     {
@@ -144,6 +146,19 @@
         ],
         "status": "existing_content_aligned",
         "note": "Apple, bread and tea are taught and practised in the existing A1 Unit 7 matching exercise. Use these familiar food words as the three listening options; no dependency on the later banana/orange lesson is required."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -214,6 +229,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "Basic Colors editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -284,6 +312,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "Familiar Animals editorial prerequisite is authored and linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -356,6 +397,19 @@
         "status": "existing_activity_overlap",
         "note": "Exact existing canonical listening exercise. Keep one source of truth and avoid a duplicate runtime item. Review whether the written distractors round and sand have been introduced or are decodable for this learner group; preserve the selected sound/round/sand contrast unless pedagogical review approves a change.",
         "exercise_id": "ex_a1_1_3"
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "defer_until_phonics_readiness_review",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -427,6 +481,19 @@
         ],
         "status": "existing_content_aligned",
         "note": "Good morning is taught and assessed in the greetings unit."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -497,6 +564,19 @@
         ],
         "status": "existing_content_aligned",
         "note": "The audio transcript and correct answer use the exact canonical v_name example, My name is Deniz. No additional prerequisite content is required."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -570,6 +650,19 @@
         ],
         "status": "existing_content_aligned",
         "note": "The exact question and full response are modelled in A1 Unit 2; ex_a1_2_2 explicitly practises I am fine, thank you. The response option uses the full taught form, not the contraction I'm."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -640,6 +733,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The detailed Feelings and Needs draft teaches hungry, sleepy and happy and models I am + feeling statements. The lesson remains editorial-only, not runtime-integrated, and requires language, child-pedagogy and visual review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -711,6 +817,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The word cat is introduced in the preceding Familiar Animals lesson. The Actions and Present Continuous draft teaches sleep, run, eat and affirmative subject + is + verb-ing forms; both drafts remain outside runtime and require editorial review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -786,6 +905,19 @@
         "note": "Reuse the existing canonical exercise ex_a1_8_3 rather than duplicating it, but do not publish it until desk and the spatial meaning of by are explicitly taught and practised. The current canonical distractors also need review against the taught word bank.",
         "exercise_id": "ex_a1_8_3",
         "action": "review_and_replace_existing_canonical_exercise"
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "blocked_pending_prerequisite_and_age_review",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -857,6 +989,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The Basic Colors prerequisite now explicitly models and practises the exact listening sentence The ball is red. before this assessment; all color and object choices are taught in the draft."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -928,6 +1073,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The Actions and Present Continuous draft teaches boy, run, sleep, read and affirmative subject + is + verb-ing forms. The prerequisite lesson remains outside runtime and requires editorial review."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -1001,6 +1159,19 @@
         ],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The book vocabulary is reused from Pre-A1 (v_book). A detailed editorial prerequisite draft now teaches pencil and the three one-step classroom command chunks; it remains outside runtime pending review and integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -1072,6 +1243,19 @@
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "The inspected curriculum vocabulary bank did not contain nose, ears, head or touch. A detailed editorial prerequisite draft now teaches all four and all three command chunks; it remains outside runtime pending review and integration."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -1150,6 +1334,19 @@
         ],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "A1 Unit 8 currently establishes chair and a sentence using by the desk; it does not establish pencil/table/bag as runtime-taught prerequisites or teach on/under/in. Pencil and table are only reactivated from the preceding editorial draft. The new positions lesson teaches all required location language and the exact question-answer structure; runtime integration and editorial approval remain pending."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     },
     {
@@ -1228,6 +1425,19 @@
         ],
         "status": "prerequisite_draft_authored_not_runtime",
         "note": "A1 Unit 7 currently establishes apple, bread and tea and teaches I would like for polite orders; it does not establish banana/orange as taught vocabulary-bank items or teach Do you like ...? / Yes, I do. Apple is reactivated; the new preference lesson teaches all missing fruit vocabulary and the complete affirmative exchange. Runtime integration and editorial approval remain pending."
+      },
+      "age_review": {
+        "target_age_band": "5-7",
+        "status": "pending_age_specific_adaptation",
+        "disposition": "adapt_before_release",
+        "independent_reading_required": false,
+        "response_mode": "image_or_audio_supported_tap",
+        "review_requirements": [
+          "Use picture/audio-supported response cards; visible English text must not be required to answer.",
+          "Review vocabulary, sentence length, distractors and task instructions with a 5–7-year-old learner profile.",
+          "Split content into 4–6 minute micro-sessions, never exceeding 7 minutes.",
+          "Obtain child-pedagogy, visual and audio review before publication."
+        ]
       }
     }
   ],
@@ -1238,5 +1448,20 @@
     "delivery_format": "MP3, 128-192 kbps, mono",
     "music_and_effects": "none",
     "release_requirement": "No audio may be marked verified until the delivered file passes listening QA and SHA-256 verification."
+  },
+  "age_band": "5-7",
+  "age_adaptation": {
+    "standard_file": "age-5-7-pedagogy-standard-v1.json",
+    "status": "requires_age_specific_adaptation_and_review",
+    "independent_reading_required": false,
+    "response_mode": "image_or_audio_supported_tap",
+    "micro_session_minutes": {
+      "recommended_min": 4,
+      "recommended_max": 6,
+      "hard_max": 7
+    },
+    "max_new_spoken_targets_per_micro_session": 3,
+    "choice_progression": "Two-choice guided practice for newly introduced content; three-choice assessment only after all three options have been explicitly taught.",
+    "publication_rule": "No activity is approved for 5–7-year-olds until child-pedagogy, non-reader interaction, visual, audio and prerequisite reviews are complete."
   }
 }
