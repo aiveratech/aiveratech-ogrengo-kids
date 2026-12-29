@@ -369,7 +369,7 @@
   "listening_recording_plan": {
     "locale": "en-US",
     "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
-    "delivery": "Record singular and plural fruit words distinctly but naturally. Use friendly neutral conversational intonation for questions and a clear affirmative response. Keep speaker identity and recording level consistent; do not make the answer sound like a cue.",
+    "delivery": "Record the question with Speaker A and the affirmative answer with Speaker B. Use two distinct but compatible warm adult en-US voices, natural conversational turn-taking and a short clear pause between turns. Keep the same speaker assigned to each role in every fruit dialogue. Do not make the answer sound like an instructional cue.",
     "scripts": [
       "Apple.",
       "Banana.",
@@ -395,7 +395,18 @@
       "Plural endings are audible without unnatural overemphasis.",
       "Do you like ...? is spoken as a natural question and Yes, I do. as a clear affirmative answer.",
       "No negative answer, music, effects or prosodic answer cues are introduced.",
-      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering."
+      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering.",
+      "Question and answer are performed by two distinct speakers with stable roles; do not let one speaker ask and answer their own question."
+    ],
+    "speaker_roles": [
+      {
+        "speaker": "A",
+        "role": "asks Do you like ...? in a friendly, natural conversational tone."
+      },
+      {
+        "speaker": "B",
+        "role": "answers Yes, I do. clearly and naturally."
+      }
     ]
   },
   "visual_design": {
@@ -414,7 +425,8 @@
       "Use large touch targets and high-contrast fruit silhouettes.",
       "Allow learner-controlled replay; do not require speech recognition, camera access or physical movement.",
       "Provide equivalent tap-based response for every activity."
-    ]
+    ],
+    "dialogue_staging": "Use two friendly child characters with stable roles across all question-answer scenes: one asks and the other answers. Keep both characters equally prominent; neither character's facial expression, gaze or gesture may reveal the selected fruit."
   },
   "assessment_gate": {
     "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including recognition of banana and orange, one plural fruit form and at least one complete Do you like ...? / Yes, I do. exchange. Confirm during guided practice that all three fruit names and the affirmative answer chunk are understood. Proposal pending age-band and pilot validation.",
