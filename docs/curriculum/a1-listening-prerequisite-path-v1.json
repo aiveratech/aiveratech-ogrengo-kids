@@ -125,7 +125,7 @@
       "lesson_id": "a1-prelisten-feelings-01",
       "title_en": "Feelings and Needs",
       "title_tr": "Duygular ve İhtiyaçlar",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "hungry",
@@ -146,7 +146,8 @@
       "activities_unlocked": [
         "a1-listen-008"
       ],
-      "notes": "Keep emotional expression visually distinct without making one option more prominent."
+      "notes": "hungry, sleepy and happy are taught first as distinguishable feelings/needs using the same child character and multiple visual cues. The familiar I am pattern is briefly reviewed; assess only affirmative I am + feeling statements. Keep the three scenes equally salient and avoid answer-revealing food, bed or reward props.",
+      "detailed_lesson_file": "a1-prelisten-feelings-lesson-v1.json"
     },
     {
       "sequence": 5,
