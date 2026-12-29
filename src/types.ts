@@ -265,7 +265,7 @@ export interface UserProfile {
    * Self-attestation that the selector was completed by a parent/guardian.
    * This is not verified legal consent or identity verification.
    */
-  guardianAgeBandSelectionConfirmed?: boolean;
+  guardianAgeBandSelectionAttested?: boolean;
   uiLang: UILanguage;
   goal: LearningGoal;
   dailyGoalXp: number;
