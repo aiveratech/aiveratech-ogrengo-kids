@@ -189,6 +189,8 @@ export function validateMicroSessionScript(input: unknown): MicroSessionValidati
         }
         if (typeof step.correct !== 'string' || !Array.isArray(step.options) || !step.options.includes(step.correct)) {
           add(`${path}.correct`, 'invalid_correct_option', 'Correct answer must be one of the two guided options.');
+        } else if (step.correct !== step.target) {
+          add(`${path}.correct`, 'guided_answer_target_mismatch', 'The correct option must match the word being taught and heard.');
         }
         if (!isNonEmptyString(step.audio_text)) {
           add(`${path}.audio_text`, 'missing_guided_audio', 'Guided listening choice requires target audio text.');
@@ -213,6 +215,8 @@ export function validateMicroSessionScript(input: unknown): MicroSessionValidati
           add(`${path}.review_targets`, 'invalid_review_targets', 'Review must declare an explicit sequence of known target prompts.');
         } else if (targets.some((target) => !reviewTargets.includes(target))) {
           add(`${path}.review_targets`, 'review_target_coverage_gap', 'Review must include every newly taught target.');
+        } else if (!Array.isArray(step.options) || reviewTargets.some((target) => !step.options.includes(target))) {
+          add(`${path}.review_targets`, 'review_target_not_selectable', 'Every review prompt target must be present among the selectable options.');
         }
         if (step.correct !== 'varies_by_prompt') {
           add(`${path}.correct`, 'invalid_review_answer', 'Variable review prompts must declare correct as varies_by_prompt.');
