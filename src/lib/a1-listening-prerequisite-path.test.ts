@@ -17,6 +17,7 @@ const path = JSON.parse(readFileSync(prerequisitePath, 'utf8')) as {
     target_words: Array<{ en: string; tr: string }>;
     guided_practice: string;
     activities_unlocked: string[];
+    detailed_lesson_file?: string;
   }>;
   existing_curriculum_reuse: Array<{ activity_id: string; action: string; exercise_id?: string }>;
   release_gates: string[];
@@ -65,7 +66,7 @@ test('existing Sound and chair listening exercises are reused, not duplicated', 
 test('path defines explicit publication gates and remains a proposal', () => {
   assert.ok(path.release_gates.length >= 5);
   for (const lesson of path.lessons) {
-    if (['a1-prelisten-actions-01', 'a1-prelisten-feelings-01'].includes(lesson.lesson_id)) {
+    if (['a1-prelisten-actions-01', 'a1-prelisten-feelings-01', 'a1-prelisten-classroom-01'].includes(lesson.lesson_id)) {
       assert.equal(lesson.status, 'editorial_draft_not_in_runtime');
     } else {
       assert.equal(lesson.status, 'new_content_required');
@@ -75,7 +76,7 @@ test('path defines explicit publication gates and remains a proposal', () => {
 
 test('prerequisite path includes vocabulary used in correct answers and distractors', () => {
   const allWords = new Set(path.lessons.flatMap((lesson) => lesson.target_words.map((word) => word.en.toLowerCase())));
-  for (const word of ['red', 'blue', 'yellow', 'ball', 'cat', 'elephant', 'lion', 'giraffe', 'boy', 'sleep', 'run', 'eat', 'read', 'hungry', 'sleepy', 'happy', 'pencil', 'table', 'bag', 'nose', 'ears', 'head', 'touch', 'banana', 'orange']) {
+  for (const word of ['red', 'blue', 'yellow', 'ball', 'cat', 'elephant', 'lion', 'giraffe', 'boy', 'sleep', 'run', 'eat', 'read', 'hungry', 'sleepy', 'happy', 'pencil', 'table', 'bag', 'open', 'close', 'pick up', 'nose', 'ears', 'head', 'touch', 'banana', 'orange']) {
     assert.ok(allWords.has(word), word);
   }
   const food = path.lessons.find((lesson) => lesson.lesson_id === 'a1-prelisten-preferences-01');
