@@ -202,7 +202,9 @@ export function LessonPlayer({
       ok = acceptedAnswers.includes(normalizeAnswer(answer));
     } else if (exercise.type === 'sentence_ordering') {
       const built = orderedWords.join(' ').replace(/\s+([?.!,])/g, '$1').trim();
-      ok = built.toLowerCase() === exercise.answerKey.trim().toLowerCase();
+      ok = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+        .filter(Boolean)
+        .some((answer) => normalizeAnswer(built) === normalizeAnswer(answer));
     } else if (exercise.type === 'word_matching') {
       const total = exercise.pairs?.length || 0;
       ok = Object.keys(matchedPairs).length === total;
