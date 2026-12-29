@@ -68,3 +68,12 @@ test('path defines explicit publication gates and remains a proposal', () => {
     assert.equal(lesson.status, 'new_content_required');
   }
 });
+
+test('prerequisite path includes vocabulary used in correct answers and distractors', () => {
+  const allWords = new Set(path.lessons.flatMap((lesson) => lesson.target_words.map((word) => word.en.toLowerCase())));
+  for (const word of ['red', 'blue', 'yellow', 'ball', 'cat', 'elephant', 'lion', 'giraffe', 'boy', 'sleep', 'run', 'eat', 'read', 'hungry', 'sleepy', 'happy', 'pencil', 'table', 'bag', 'nose', 'ears', 'head', 'touch', 'banana', 'orange']) {
+    assert.ok(allWords.has(word), word);
+  }
+  const food = path.lessons.find((lesson) => lesson.lesson_id === 'a1-prelisten-preferences-01');
+  assert.deepEqual(food?.activities_unlocked, ['a1-listen-001', 'a1-listen-016']);
+});
