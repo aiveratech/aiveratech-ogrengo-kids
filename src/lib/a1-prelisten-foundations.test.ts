@@ -137,6 +137,10 @@ test('classroom lesson teaches the three one-step commands before the classroom 
   assert.ok(classroom.language_focus.model_sentences.some((item: any) => item.en === 'Close your book.'));
   assert.ok(classroom.language_focus.model_sentences.some((item: any) => item.en === 'Pick up your pencil.'));
   assert.ok(classroom.assessment_gate.before_unlock.includes('a1-listen-013'));
+  const classroomPath = path.lessons.find((item: any) => item.lesson_id === classroom.lesson_id);
+  assert.ok(classroomPath);
+  assert.ok(classroomPath.activities_unlocked.includes('a1-listen-013'));
+  assert.ok(!classroomPath.activities_unlocked.includes('a1-listen-015'), 'position listening must remain locked until the positions lesson is complete');
   const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-013');
   assert.ok(activity);
   assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
@@ -195,6 +199,8 @@ test('positions lesson teaches bag, all three location words and the complete pe
     assert.ok(positions.listening_recording_plan.scripts.includes(sentence), sentence);
   }
   assert.ok(positions.assessment_gate.before_unlock.includes('a1-listen-015'));
+  const positionsPath = path.lessons.find((item: any) => item.lesson_id === positions.lesson_id);
+  assert.ok(positionsPath?.activities_unlocked.includes('a1-listen-015'));
   const activity = catalog.activities.find((item: any) => item.activity_id === 'a1-listen-015');
   assert.ok(activity);
   assert.equal(activity.prerequisite_content.status, 'prerequisite_draft_authored_not_runtime');
