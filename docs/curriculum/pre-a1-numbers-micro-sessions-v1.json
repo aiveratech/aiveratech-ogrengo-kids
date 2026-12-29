@@ -144,6 +144,14 @@
           "interaction": "Offer two uncluttered picture choices with clearly countable objects. No time limit; learner may replay the prompt."
         },
         {
+          "id": "counting-practice",
+          "type": "guided_practice",
+          "duration_seconds": 45,
+          "teacher_en": "Let's count them all again.",
+          "support_tr": "Hepsini bir kez daha sayalım.",
+          "interaction": "Show a mixed set of the three quantities already modelled in this session. Invite the learner to listen and count each set with one-to-one highlighting; no new word is introduced."
+        },
+        {
           "id": "goodbye",
           "type": "close",
           "duration_seconds": 10,
@@ -242,6 +250,14 @@
           "correct": "six",
           "feedback": "Yes, six. Let's count again.",
           "interaction": "Offer two uncluttered picture choices with clearly countable objects. No time limit; learner may replay the prompt."
+        },
+        {
+          "id": "counting-practice",
+          "type": "guided_practice",
+          "duration_seconds": 45,
+          "teacher_en": "Let's count them all again.",
+          "support_tr": "Hepsini bir kez daha sayalım.",
+          "interaction": "Show a mixed set of the three quantities already modelled in this session. Invite the learner to listen and count each set with one-to-one highlighting; no new word is introduced."
         },
         {
           "id": "goodbye",
