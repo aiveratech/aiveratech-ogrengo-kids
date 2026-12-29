@@ -11,6 +11,7 @@ export interface MicroSessionTimelineStep {
   stage: MicroSessionStage;
   target?: string;
   options?: string[];
+  review_targets?: string[];
   correct?: string;
   audio_text?: string;
   teacher_tr?: string;
