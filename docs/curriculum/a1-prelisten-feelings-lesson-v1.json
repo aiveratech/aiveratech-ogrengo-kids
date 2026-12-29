@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-feelings-01",
+  "title": {
+    "en": "Feelings and Needs",
+    "tr": "Duygular ve İhtiyaçlar"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 8,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize the spoken words hungry, sleepy and happy.",
+      "tr": "Hungry, sleepy ve happy kelimelerini duyduğunda tanır."
+    },
+    {
+      "en": "Understand a short statement using I am + feeling word.",
+      "tr": "I am + duygu/ihtiyaç kelimesi yapısıyla kurulan kısa bir ifadeyi anlar."
+    },
+    {
+      "en": "Choose a matching scene using more than one visual clue rather than a single food or sleep prop.",
+      "tr": "Yalnızca yiyecek veya uyku nesnesine bakmadan, birden fazla görsel ipucuyla eşleşen sahneyi seçer."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "The learner has met the familiar subject pronoun I and the basic be form am in earlier personal-introduction and greeting work; this lesson briefly reviews I am rather than teaching a full verb paradigm.",
+    "The learner can select one of three pictures after hearing a familiar, clearly spoken word or short sentence.",
+    "No prior knowledge of hungry, sleepy or happy is assumed."
+  ],
+  "target_vocabulary": [
+    {
+      "id": "hungry",
+      "en": "hungry",
+      "tr": "aç / acıkmış",
+      "meaning_note": "A physical need or state; not simply a picture of food.",
+      "audio_prompt": "Hungry.",
+      "visual": "The recurring child character gently places a hand on their tummy and shows a clear, neutral-to-needy expression; no food is visible."
+    },
+    {
+      "id": "sleepy",
+      "en": "sleepy",
+      "tr": "uykulu",
+      "meaning_note": "Feeling ready for sleep; distinguish from the action sleeping.",
+      "audio_prompt": "Sleepy.",
+      "visual": "The same child character has relaxed posture and a natural yawn or drooping eyelids; no bed or pillow is visible."
+    },
+    {
+      "id": "happy",
+      "en": "happy",
+      "tr": "mutlu",
+      "meaning_note": "A positive feeling; avoid equating happiness with a particular activity or possession.",
+      "audio_prompt": "Happy.",
+      "visual": "The same child character has a clear, gentle smile and open, relaxed posture; no gift or reward is visible."
+    }
+  ],
+  "language_focus": {
+    "pattern": "I am + feeling word.",
+    "model_sentences": [
+      {
+        "en": "I am hungry.",
+        "tr": "Açım."
+      },
+      {
+        "en": "I am sleepy.",
+        "tr": "Uykum var."
+      },
+      {
+        "en": "I am happy.",
+        "tr": "Mutluyum."
+      }
+    ],
+    "grammar_note": "Use the full form I am in the authored audio to match the canonical listening activity. Explain meaning through examples, not grammatical terminology. The contraction I'm may be heard naturally in future content but is not assessed in this lesson."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the feelings",
+        "tr": "Duygularla tanış"
+      },
+      "teacher_script": {
+        "en": "Hungry. Sleepy. Happy.",
+        "tr": "Hungry. Sleepy. Happy."
+      },
+      "learner_action": "Introduce one word at a time with the same character and a clear, uncluttered scene. Say the word, show the matching scene, and invite the learner to repeat if appropriate.",
+      "items": [
+        "hungry",
+        "sleepy",
+        "happy"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Notice the clues",
+        "tr": "İpuçlarını fark et"
+      },
+      "teacher_script": {
+        "en": "Look. Hungry. Look. Sleepy. Look. Happy.",
+        "tr": "Bak. Hungry. Bak. Sleepy. Bak. Happy."
+      },
+      "learner_action": "Compare the character's face and body posture. Ask the learner to notice more than one clue; do not use food, beds or rewards as answer-only props.",
+      "items": [
+        "hungry",
+        "sleepy",
+        "happy"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Say how you feel",
+        "tr": "Nasıl hissettiğini söyle"
+      },
+      "teacher_script": {
+        "en": "I am hungry. I am sleepy. I am happy.",
+        "tr": "I am hungry. I am sleepy. I am happy."
+      },
+      "learner_action": "Model each complete sentence with the same character. Highlight I am as a familiar chunk and change only the feeling word.",
+      "items": [
+        "I am hungry.",
+        "I am sleepy.",
+        "I am happy."
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Listen and choose",
+        "tr": "Dinle ve seç"
+      },
+      "teacher_script": {
+        "en": "Listen. I am sleepy.",
+        "tr": "Dinle. I am sleepy."
+      },
+      "learner_action": "Play one short sentence and show three equally clear scenes. Let the learner replay before answering; do not animate or highlight the correct scene.",
+      "items": [
+        "hungry",
+        "sleepy",
+        "happy"
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Review all three",
+        "tr": "Üçünü de tekrar et"
+      },
+      "teacher_script": {
+        "en": "I am hungry. I am sleepy. I am happy.",
+        "tr": "I am hungry. I am sleepy. I am happy."
+      },
+      "learner_action": "Mix isolated words and short I am sentences. Confirm understanding with a fresh scene for each feeling, not the exact teaching image.",
+      "items": [
+        "hungry",
+        "sleepy",
+        "happy"
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "feelings-practice-01",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the feeling.",
+        "tr": "Dinle ve duyguyu seç."
+      },
+      "audio_text": "Hungry.",
+      "options": [
+        {
+          "label": "hungry",
+          "correct": true
+        },
+        {
+          "label": "sleepy",
+          "correct": false
+        },
+        {
+          "label": "happy",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Hungry. This character is hungry.",
+        "tr": "Hungry. Bu karakter aç."
+      }
+    },
+    {
+      "id": "feelings-practice-02",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the feeling.",
+        "tr": "Dinle ve duyguyu seç."
+      },
+      "audio_text": "Sleepy.",
+      "options": [
+        {
+          "label": "happy",
+          "correct": false
+        },
+        {
+          "label": "sleepy",
+          "correct": true
+        },
+        {
+          "label": "hungry",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Sleepy. This character feels sleepy.",
+        "tr": "Sleepy. Bu karakterin uykusu var."
+      }
+    },
+    {
+      "id": "feelings-practice-03",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the feeling.",
+        "tr": "Dinle ve duyguyu seç."
+      },
+      "audio_text": "Happy.",
+      "options": [
+        {
+          "label": "sleepy",
+          "correct": false
+        },
+        {
+          "label": "hungry",
+          "correct": false
+        },
+        {
+          "label": "happy",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Happy. This character feels happy.",
+        "tr": "Happy. Bu karakter mutlu."
+      }
+    },
+    {
+      "id": "feelings-practice-04",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "I am hungry.",
+      "options": [
+        {
+          "label": "sleepy",
+          "correct": false
+        },
+        {
+          "label": "hungry",
+          "correct": true
+        },
+        {
+          "label": "happy",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "I am hungry. The speaker feels hungry.",
+        "tr": "I am hungry. Konuşan kişi aç olduğunu söylüyor."
+      }
+    },
+    {
+      "id": "feelings-practice-05",
+      "type": "listen_and_select_scene",
+      "prompt": {
+        "en": "Listen and choose the picture.",
+        "tr": "Dinle ve resmi seç."
+      },
+      "audio_text": "I am happy.",
+      "options": [
+        {
+          "label": "happy",
+          "correct": true
+        },
+        {
+          "label": "sleepy",
+          "correct": false
+        },
+        {
+          "label": "hungry",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "I am happy. The speaker feels happy.",
+        "tr": "I am happy. Konuşan kişi mutlu olduğunu söylüyor."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record each feeling word and complete sentence as a separate clean utterance. Use natural intonation and an unhurried but age-appropriate pace. Keep I am clearly audible without unnatural separation.",
+    "scripts": [
+      "Hungry.",
+      "Sleepy.",
+      "Happy.",
+      "I am hungry.",
+      "I am sleepy.",
+      "I am happy."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches the approved script exactly.",
+      "Hungry, sleepy and happy are pronounced clearly in neutral en-US English.",
+      "The full phrase I am is audible; no unapproved contraction is substituted.",
+      "No music, effects or visual timing cues reveal the answer.",
+      "Loudness and silence boundaries are normalized.",
+      "Audio checksum is recorded after final mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector scenes consistent with the ÖğrenGo Kids visual system.",
+    "character_continuity": "Use the same child character, clothing, camera angle, scale and background for all three feelings.",
+    "expression_guidance": "Use readable but non-caricatured facial expressions and body posture. Validate that the distinctions are understandable to the intended age group and across cultural contexts.",
+    "ambiguity_controls": [
+      "Hungry: use a gentle hand-on-tummy cue and facial expression; do not show food or a plate.",
+      "Sleepy: use a natural yawn or drooping eyelids; do not show a bed, pillow or night-time background.",
+      "Happy: use a gentle smile and relaxed open posture; do not show a gift, trophy or reward."
+    ],
+    "accessibility": [
+      "During teaching, pair each audio word with a written label; remove labels only during listening checks.",
+      "Do not rely on color alone or tiny facial details.",
+      "Keep all three options equally sized, salient and framed.",
+      "Allow learner-controlled replay and avoid penalizing a learner for ambiguous emotional interpretation."
+    ]
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including at least one correct isolated-word item and one correct I am sentence item. This is a proposal pending validation with the intended age band and pilot data.",
+    "before_unlock": "Do not unlock a1-listen-008 until hungry, sleepy and happy have been taught and practised, and the learner has heard and matched the full I am + feeling pattern.",
+    "retry": "For a missed item, replay the word or sentence and compare the character's facial and body cues. Re-teach the meaning before repeating the assessment; do not add food or sleep props that give away the answer.",
+    "scope_limit": "This lesson assesses recognition of three feeling/need words and affirmative I am statements only. It does not assess questions, negatives, advice, medical states or a broad emotion taxonomy."
+  },
+  "review_checklist": [
+    "English-language editor approves the naturalness and pronunciation of all six scripts.",
+    "Pedagogy reviewer confirms that hungry, sleepy and happy are appropriate and distinguishable for the intended age band.",
+    "Visual reviewer checks emotional cues for ambiguity, stereotypes and cultural interpretation.",
+    "The I am pattern is confirmed as previously introduced and briefly reviewed rather than treated as wholly new grammar.",
+    "All distractors are taught before assessment and all answer options are equally salient.",
+    "Audio is recorded and checksum-verified before publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-008"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [],
+    "not_runtime_integrated": true
+  }
+}
