@@ -66,6 +66,16 @@ export interface MatchPair {
   right: string;
 }
 
+export interface ExerciseAudioAsset {
+  assetId: string;
+  status: 'required' | 'planned' | 'available' | 'verified' | 'blocked';
+  locale: 'en-US' | 'en-GB' | 'en-AU' | 'en-CA';
+  transcript: string;
+  uri?: string;
+  ttsFallback?: boolean;
+  checksumSha256?: string;
+}
+
 export interface ExerciseItem {
   id: string;
   type: ExerciseType;
@@ -73,6 +83,7 @@ export interface ExerciseItem {
   promptTr: string;
   displayText?: string;
   audioText?: string;
+  audioAsset?: ExerciseAudioAsset;
   readingPassage?: string;
   emojiHint?: string;
   options?: string[];
