@@ -1,0 +1,573 @@
+{
+  "content_id": "en-pre-a1-describing-things-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "describing-things",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Describing Things",
+    "tr": "Nesneleri Tanımlama"
+  },
+  "summary": {
+    "tr": "Öğrenci temel İngilizce sıfatları kullanarak nesnelerin boyut, uzunluk, hız ve dokusunu; ayrıca temiz/kirli durumunu basit görseller ve cümlelerle tanımlar."
+  },
+  "learning_objectives": [
+    {
+      "code": "DSC-PREA1-01",
+      "statement_tr": "Temel tanımlama sıfatlarını görsel ve işitsel destekle tanır.",
+      "evidence": "10 sıfatın en az 8'ini doğru anlam veya görselle eşleştirir."
+    },
+    {
+      "code": "DSC-PREA1-02",
+      "statement_tr": "Nesneleri boyut, uzunluk, hız ve dokunsal özelliklerine göre ayırt eder.",
+      "evidence": "En az 4/5 karşılaştırma görevini doğru tamamlar."
+    },
+    {
+      "code": "DSC-PREA1-03",
+      "statement_tr": "Kurmaca görsellerdeki nesneleri basit sıfatlarla tanımlar.",
+      "evidence": "Üç nesneden en az ikisini uygun sıfatla ifade eder."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "big",
+      "translation_tr": "büyük",
+      "ipa": "/bɪɡ/",
+      "pronunciation_hint_tr": "big",
+      "example_en": "The big box is blue.",
+      "example_tr": "Büyük kutu mavidir."
+    },
+    {
+      "term": "small",
+      "translation_tr": "küçük",
+      "ipa": "/smɔːl/",
+      "pronunciation_hint_tr": "smol",
+      "example_en": "The small ball is red.",
+      "example_tr": "Küçük top kırmızıdır."
+    },
+    {
+      "term": "tall",
+      "translation_tr": "uzun (boyca)",
+      "ipa": "/tɔːl/",
+      "pronunciation_hint_tr": "tol",
+      "example_en": "The tall tree is green.",
+      "example_tr": "Uzun ağaç yeşildir."
+    },
+    {
+      "term": "short",
+      "translation_tr": "kısa (boyca)",
+      "ipa": "/ʃɔːrt/",
+      "pronunciation_hint_tr": "şort",
+      "example_en": "The short pencil is yellow.",
+      "example_tr": "Kısa kalem sarıdır."
+    },
+    {
+      "term": "long",
+      "translation_tr": "uzun (boyca/uzunluk)",
+      "ipa": "/lɔːŋ/",
+      "pronunciation_hint_tr": "long",
+      "example_en": "The long train is on the track.",
+      "example_tr": "Uzun tren rayın üstündedir."
+    },
+    {
+      "term": "fast",
+      "translation_tr": "hızlı",
+      "ipa": "/fæst/",
+      "pronunciation_hint_tr": "fest",
+      "example_en": "The fast car is red.",
+      "example_tr": "Hızlı araba kırmızıdır."
+    },
+    {
+      "term": "slow",
+      "translation_tr": "yavaş",
+      "ipa": "/sloʊ/",
+      "pronunciation_hint_tr": "slou",
+      "example_en": "The slow turtle walks.",
+      "example_tr": "Yavaş kaplumbağa yürür."
+    },
+    {
+      "term": "soft",
+      "translation_tr": "yumuşak",
+      "ipa": "/sɔːft/",
+      "pronunciation_hint_tr": "soft",
+      "example_en": "The soft teddy bear is brown.",
+      "example_tr": "Yumuşak oyuncak ayı kahverengidir."
+    },
+    {
+      "term": "hard",
+      "translation_tr": "sert",
+      "ipa": "/hɑːrd/",
+      "pronunciation_hint_tr": "hard",
+      "example_en": "The hard rock is grey.",
+      "example_tr": "Sert kaya gridir."
+    },
+    {
+      "term": "dirty",
+      "translation_tr": "kirli",
+      "ipa": "/ˈdɝː.ti/",
+      "pronunciation_hint_tr": "dörti",
+      "example_en": "The dirty boots need cleaning.",
+      "example_tr": "Kirli botların temizlenmesi gerekir."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Özellikleri fark et",
+      "instruction_tr": "Kurmaca görsellerde nesnelerin boyut, uzunluk ve özelliklerini incele.",
+      "learner_action_tr": "Görsel özellikleri fark eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve seç",
+      "instruction_tr": "Sıfatı dinle ve uygun sözcüğü veya görseli seç.",
+      "learner_action_tr": "Duyduğu sıfatı anlamıyla eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Eşleştir",
+      "instruction_tr": "Zıt veya ilişkili sıfatları görsellerle eşleştir.",
+      "learner_action_tr": "Sıfat-anlam ilişkisi kurar."
+    },
+    {
+      "stage": "compare",
+      "title_tr": "Karşılaştır",
+      "instruction_tr": "İki kurmaca nesneyi verilen özellik bakımından karşılaştır.",
+      "learner_action_tr": "Basit özellik farklarını ayırt eder."
+    },
+    {
+      "stage": "describe",
+      "title_tr": "Tanımla",
+      "instruction_tr": "Bir nesneyi uygun İngilizce sıfatla kısa cümlede anlat.",
+      "learner_action_tr": "The ... is ... kalıbını kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini değerlendir",
+      "instruction_tr": "Yeni nesne örneklerinde sıfatları tanı ve kullan.",
+      "learner_action_tr": "Öğrendiği sıfatları yeni görsellere aktarır."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük-küçük ve hızlı-yavaş gibi belirgin zıtlıklarla iki seçenekli, sade görseller; yetişkin eşliği.",
+      "avoid_tr": "Soyut karşılaştırma, uzun yazma ve zaman baskısı."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Nesne kartları, basit zıt sıfat eşleştirmeleri ve kısa cümle tamamlama.",
+      "avoid_tr": "Birden fazla sıfat içeren karmaşık tanımlar."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Kurmaca ürün ve nesne görsellerinde uzunluk, doku ve özellik karşılaştırmaları.",
+      "avoid_tr": "Gerçek kişisel eşya veya ortam fotoğrafı istemek."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Nötr tasarım, katalog ve günlük nesne bağlamlarında kısa okuma ve çeviri.",
+      "avoid_tr": "Yaşa uygun olmayan bebeksi görsel dil."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Kurmaca ürün kataloğu ve eşya tanımlarıyla işlevsel sıfat kullanımı.",
+      "avoid_tr": "Kişisel mülk, ekonomik durum veya özel yaşam bilgisi istemek."
+    }
+  ],
+  "activities": [
+    {
+      "id": "DSC-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“big” ne demektir?",
+      "options": [
+        "büyük",
+        "küçük",
+        "yavaş"
+      ],
+      "answer_key": "büyük",
+      "prompt_en": "What does “big” mean?",
+      "explanation_en": "“Big” describes something large in size.",
+      "explanation_tr": "Sözcüğün anlamını görsel ve örnekle birlikte düşün.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“small” kelimesinin zıt anlamlısını seç.",
+      "options": [
+        "big",
+        "soft",
+        "slow"
+      ],
+      "answer_key": "big",
+      "prompt_en": "Choose the opposite of “small”.",
+      "explanation_en": "“Big” is the opposite of “small”.",
+      "explanation_tr": "Zıt anlamlı sözcükleri birlikte tekrar et.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "Boyca uzun bir ağacı hangi sözcük anlatır?",
+      "options": [
+        "tall",
+        "short",
+        "dirty"
+      ],
+      "answer_key": "tall",
+      "prompt_en": "Which word describes a tree with great height?",
+      "explanation_en": "“Tall” describes height.",
+      "explanation_tr": "Tall, boy yüksekliğini anlatır.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“short” ne demektir?",
+      "options": [
+        "kısa",
+        "uzun",
+        "sert"
+      ],
+      "answer_key": "kısa",
+      "prompt_en": "What does “short” mean?",
+      "explanation_en": "“Short” describes limited height or length.",
+      "explanation_tr": "Short, kısa anlamına gelir.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "Hızlı giden araba için hangi sözcük kullanılır?",
+      "options": [
+        "fast",
+        "slow",
+        "soft"
+      ],
+      "answer_key": "fast",
+      "prompt_en": "Which word describes a car that moves quickly?",
+      "explanation_en": "“Fast” means moving quickly.",
+      "explanation_tr": "Fast, hızlı demektir.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Sözcükleri Türkçe anlamlarıyla eşleştir.",
+      "answer_key": "all_pairs",
+      "prompt_en": "Match each adjective to its Turkish meaning.",
+      "explanation_en": "Connect each adjective to its meaning.",
+      "explanation_tr": "Eşleştirmeleri anlamlarıyla kontrol et.",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "long",
+          "right": "uzun"
+        },
+        {
+          "left": "hard",
+          "right": "sert"
+        },
+        {
+          "left": "dirty",
+          "right": "kirli"
+        }
+      ]
+    },
+    {
+      "id": "DSC-Q07",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun sözcüğü seç: “slow”.",
+      "options": [
+        "fast",
+        "slow",
+        "tall"
+      ],
+      "answer_key": "slow",
+      "prompt_en": "Listen and choose the word you hear.",
+      "explanation_en": "Listen for the adjective “slow”.",
+      "explanation_tr": "Slow, yavaş demektir.",
+      "difficulty": 1,
+      "audio_text_en": "Slow.",
+      "audio_status": "recording_required"
+    },
+    {
+      "id": "DSC-Q08",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Duyduğun sözcüğü seç: “soft”.",
+      "options": [
+        "hard",
+        "dirty",
+        "soft"
+      ],
+      "answer_key": "soft",
+      "prompt_en": "Listen and choose the word you hear.",
+      "explanation_en": "Listen for the adjective “soft”.",
+      "explanation_tr": "Soft, yumuşak demektir.",
+      "difficulty": 1,
+      "audio_text_en": "Soft.",
+      "audio_status": "recording_required"
+    },
+    {
+      "id": "DSC-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Büyük kutunun olduğu görseli seç.",
+      "options": [
+        "big_box",
+        "small_box"
+      ],
+      "answer_key": "big_box",
+      "prompt_en": "Choose the picture with the big box.",
+      "explanation_en": "Compare the sizes of the two boxes.",
+      "explanation_tr": "Nesnelerin boyutlarını karşılaştır.",
+      "difficulty": 1,
+      "asset_required": "big_and_small_boxes",
+      "asset_alt_text_tr": "Biri büyük, diğeri küçük iki kutu."
+    },
+    {
+      "id": "DSC-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Kirli botların olduğu görseli seç.",
+      "options": [
+        "clean_boots",
+        "dirty_boots"
+      ],
+      "answer_key": "dirty_boots",
+      "prompt_en": "Choose the picture with the dirty boots.",
+      "explanation_en": "Look for visible dirt on the boots.",
+      "explanation_tr": "Kirli yüzey ayrıntılarını incele.",
+      "difficulty": 1,
+      "asset_required": "clean_and_dirty_boots",
+      "asset_alt_text_tr": "Biri temiz, diğeri kirli iki bot."
+    },
+    {
+      "id": "DSC-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "Büyük topu seç.",
+      "prompt_en": "Choose the big ball.",
+      "options": [
+        "big_ball",
+        "small_ball"
+      ],
+      "answer_key": "big_ball",
+      "explanation_tr": "Büyük top diğerinden daha büyüktür.",
+      "explanation_en": "The big ball is larger.",
+      "difficulty": 1,
+      "asset_required": "big_small_balls",
+      "asset_alt_text_tr": "Biri büyük, biri küçük iki top."
+    },
+    {
+      "id": "DSC-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "“Big” kelimesini dinle ve tekrar etmeyi dene.",
+      "prompt_en": "Listen to “big” and try saying it.",
+      "audio_text_en": "Big.",
+      "audio_status": "recording_required",
+      "expected_response": "spoken_word: big",
+      "answer_key": "rubric",
+      "rubric": [
+        "Hedef sözcüğü söylemeyi dener",
+        "Kendi hızında tekrar eder"
+      ],
+      "explanation_tr": "Sözcüğü kendi hızında söylemeyi dene.",
+      "explanation_en": "Try saying the word at your own pace.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q13",
+      "band": "age_6_8",
+      "type": "fill_blank",
+      "prompt_tr": "The turtle is ___. (Kaplumbağa yavaştır.)",
+      "prompt_en": "The turtle is ___.",
+      "accepted_answers": [
+        "slow"
+      ],
+      "answer_key": "slow",
+      "explanation_tr": "Slow, yavaş demektir.",
+      "explanation_en": "Use “slow” to describe the turtle.",
+      "difficulty": 1
+    },
+    {
+      "id": "DSC-Q14",
+      "band": "age_6_8",
+      "type": "sentence_ordering",
+      "prompt_tr": "Kelimeleri sırala: “The tree is tall.”",
+      "prompt_en": "Put the words in order to make the sentence.",
+      "words_to_order": [
+        "The",
+        "tree",
+        "is",
+        "tall."
+      ],
+      "answer_key": "The tree is tall.",
+      "explanation_tr": "Özne, fiil ve sıfatı doğru sıraya koy.",
+      "explanation_en": "Put the subject, verb and adjective in order.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q15",
+      "band": "age_9_12",
+      "type": "image_vocab",
+      "prompt_tr": "Uzun ve kısa iki nesneyi karşılaştıran doğru görseli seç.",
+      "prompt_en": "Choose the picture that clearly compares a long and a short object.",
+      "options": [
+        "long_short_rulers",
+        "two_equal_rulers"
+      ],
+      "answer_key": "long_short_rulers",
+      "asset_required": "long_short_rulers",
+      "asset_alt_text_tr": "Biri uzun, biri kısa iki cetvel.",
+      "explanation_tr": "Long ve short uzunluk farkını anlatır.",
+      "explanation_en": "Long and short describe length.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "prompt_tr": "Kurmaca görseldeki üç nesneyi birer sıfat kullanarak tanımla.",
+      "prompt_en": "Describe three objects in the fictional picture using one adjective for each.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Üç nesneyi adlandırır",
+        "Her nesne için uygun sıfat seçer",
+        "Anlaşılır kısa ifade yazar"
+      ],
+      "explanation_tr": "Sıfatın görseldeki nesneye uygun olmasına dikkat et.",
+      "explanation_en": "Choose an adjective that matches each object.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q17",
+      "band": "age_13_17",
+      "type": "multiple_choice",
+      "prompt_tr": "“The rock is hard.” cümlesinde hard ne anlatır?",
+      "prompt_en": "What does “hard” describe in “The rock is hard”?",
+      "options": [
+        "sertlik",
+        "hız",
+        "boy"
+      ],
+      "answer_key": "sertlik",
+      "explanation_tr": "Hard, sert olma özelliğini anlatır.",
+      "explanation_en": "“Hard” describes firmness.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q18",
+      "band": "age_13_17",
+      "type": "translation",
+      "prompt_tr": "“The small bag is dirty.” cümlesini Türkçeye çevir.",
+      "prompt_en": "Translate “The small bag is dirty” into Turkish.",
+      "accepted_answers": [
+        "Küçük çanta kirli.",
+        "Küçük çanta kirlidir."
+      ],
+      "answer_key": "Küçük çanta kirli.",
+      "explanation_tr": "Small küçük, dirty kirli demektir.",
+      "explanation_en": "“Small” means little in size; “dirty” means not clean.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q19",
+      "band": "age_18_plus",
+      "type": "reading",
+      "prompt_tr": "Oku: “The box is small. The bag is big.” Büyük olan hangisi?",
+      "prompt_en": "Read: “The box is small. The bag is big.” Which item is big?",
+      "options": [
+        "The box",
+        "The bag"
+      ],
+      "answer_key": "The bag",
+      "explanation_tr": "Metinde çantanın büyük olduğu belirtiliyor.",
+      "explanation_en": "The text says the bag is big.",
+      "difficulty": 2
+    },
+    {
+      "id": "DSC-Q20",
+      "band": "age_18_plus",
+      "type": "writing",
+      "prompt_tr": "Kurmaca ürün kataloğundaki üç ürünü uygun İngilizce sıfatlarla tanımla.",
+      "prompt_en": "Describe three fictional catalogue items using suitable English adjectives.",
+      "answer_key": "rubric",
+      "rubric": [
+        "Üç ürünü tanımlar",
+        "Her ürün için uygun sıfat kullanır",
+        "Anlaşılır kısa cümleler yazar"
+      ],
+      "explanation_tr": "Gerçek kişisel eşya bilgisi paylaşmadan kurmaca ürünler kullan.",
+      "explanation_en": "Use fictional catalogue items, not personal belongings.",
+      "difficulty": 2
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Temel sıfatları “very” ile güçlendirme ve “Which one is bigger?” gibi basit karşılaştırma sorularına giriş.",
+    "patterns": [
+      {
+        "en": "This box is very small.",
+        "tr": "Bu kutu çok küçük."
+      },
+      {
+        "en": "Which bag is bigger?",
+        "tr": "Hangi çanta daha büyük?"
+      }
+    ],
+    "note_tr": "Very ve -er karşılaştırma kalıpları A1 uzantısı olarak sunulur; Pre-A1 temel değerlendirmesine dahil edilmez."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "10 temel sıfatın en az 8'ini tanıma",
+      "En az 4/5 özellik karşılaştırmasını doğru yapma",
+      "Kurmaca görselde en az iki nesneyi uygun sıfatla tanımlama"
+    ],
+    "retry_guidance_tr": "Yanlış sıfat farklı nesne örneğiyle yeniden sunulur. Zıtlıklar aynı görselde açıkça gösterilir; yalnızca renk veya ezber ipucu kullanılmaz.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Boyut ve uzunluk farkları ölçek ve yerleşimle açıkça gösterilir.",
+      "Yumuşak/sert özellikleri uygun, güvenli ve yaşa uygun görsellerle temsil edilir; çocuklardan nesnelere dokunması istenmez.",
+      "Görsellerde anlamı yalnızca renge bağlayan kodlama kullanılmaz.",
+      "Ekran okuyucu alt metinleri nesne ve ayırt edici özelliği açıklar.",
+      "Sesli görevlerde yazılı yönerge ve tekrar dinleme olanağı bulunur.",
+      "Zaman baskısı temel kazanım ölçümünde kullanılmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), Pre-A1 and A1 illustrative descriptors",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
