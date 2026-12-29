@@ -306,9 +306,9 @@ export function AgeAwareMicroSessionPlayer({
               )}
               {audioNotice && <p role="status" className="mt-3 text-sm text-[#52678E]">{audioNotice}</p>}
               {audioState === 'unavailable' && target && (
-                <button type="button" onClick={() => setAudioNotice('')} className="mt-2 min-h-[48px] rounded-xl px-4 text-sm font-semibold text-[#287CF5] underline">
-                  {isTr ? `Kelimeyi göster: ${target}` : `Show word: ${target}`}
-                </button>
+                <p className="mt-3 rounded-xl bg-white px-5 py-3 text-xl font-extrabold lowercase text-[#0D2B6B]" role="status">
+                  {target}
+                </p>
               )}
             </div>
           ) : (
