@@ -270,7 +270,7 @@
       "lesson_id": "a1-prelisten-preferences-01",
       "title_en": "Food Preferences",
       "title_tr": "Yiyecek Tercihleri",
-      "status": "new_content_required",
+      "status": "editorial_draft_not_in_runtime",
       "target_words": [
         {
           "en": "apple",
@@ -283,16 +283,37 @@
         {
           "en": "orange",
           "tr": "portakal"
+        },
+        {
+          "en": "apples",
+          "tr": "elmalar"
+        },
+        {
+          "en": "bananas",
+          "tr": "muzlar"
+        },
+        {
+          "en": "oranges",
+          "tr": "portakallar"
+        },
+        {
+          "en": "Do you like ...?",
+          "tr": "... sever misin?"
+        },
+        {
+          "en": "Yes, I do.",
+          "tr": "Evet, severim."
         }
       ],
-      "language_pattern": "Do you like apples? Yes, I do.",
+      "language_pattern": "Do you like + plural fruit? — Yes, I do.",
       "teaching_example": "Do you like apples? Yes, I do.",
-      "guided_practice": "Teach fruit names first, then model the question and short affirmative answer with varied examples.",
+      "guided_practice": "Reactivate apple from A1 Unit 7; explicitly teach banana and orange, then model apple/apples, banana/bananas and orange/oranges with clear singular/plural visuals. Teach Do you like ...? with all three fruits and Yes, I do. as the affirmative answer before listening assessment.",
       "activities_unlocked": [
         "a1-listen-001",
         "a1-listen-016"
       ],
-      "notes": "Apple exists in A1 Unit 7; banana and orange and the question-response pattern need to be taught and practised. Activity 1 also uses banana and orange as distractors, so it must follow this prerequisite lesson or use already taught distractors."
+      "notes": "Apple exists in A1 Unit 7 and is reactivated. Banana and orange appear as distractor labels in a Pre-A1 exercise but are not established as taught vocabulary-bank items; teach both explicitly. Teach the plural fruit chunks and affirmative Do you like ...? / Yes, I do. exchange before activities a1-listen-001 and a1-listen-016. This lesson remains editorial-only.",
+      "detailed_lesson_file": "a1-prelisten-preferences-lesson-v1.json"
     }
   ],
   "existing_curriculum_reuse": [
