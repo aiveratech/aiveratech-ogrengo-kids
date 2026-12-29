@@ -77,3 +77,17 @@ test('rejects empty or non-object input safely', () => {
   assert.equal(result.ok, false);
   if (!result.ok) assert.equal(result.issues[0].code, 'invalid_root');
 });
+
+test('review script declares every taught color as an explicit prompt', () => {
+  const review = source.timeline.find((step: any) => step.step_id === 'review');
+  assert.deepEqual(review.review_targets, ['red', 'blue', 'yellow']);
+});
+
+test('rejects a review step with an incomplete prompt sequence', () => {
+  const changed = structuredClone(source);
+  const review = changed.timeline.find((step: any) => step.step_id === 'review');
+  review.review_targets = ['red', 'blue'];
+  const result = validateMicroSessionScript(changed);
+  assert.equal(result.ok, false);
+  if (!result.ok) assert.ok(result.issues.some((issue) => issue.code === 'review_target_coverage_gap'));
+});
