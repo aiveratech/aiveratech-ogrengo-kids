@@ -86,11 +86,6 @@ function targetText(value: Target | undefined): string {
   return value?.en || value?.id || '';
 }
 
-function targetId(value: Target | undefined): string {
-  if (typeof value === 'string') return value;
-  return value?.id || value?.en || '';
-}
-
 function sessionList(draft: Draft): Session[] {
   if (Array.isArray(draft.sessions)) return draft.sessions;
   return (draft.modules || []).flatMap((module) => module.sessions || []);
