@@ -23,6 +23,8 @@ const catalog = JSON.parse(readFileSync(catalogPath, 'utf8')) as {
     feedback: { en: string; tr: string };
     visual_requirement: string;
     integration_status: string;
+  prerequisite_content: { status: string; evidence: string };
+  publication_readiness: string;
   }>;
 };
 
@@ -79,4 +81,15 @@ test('A1 sound activity preserves the selected spoken-word recognition task', ()
   assert.deepEqual(activity.options.map((option) => option.label), ['sound', 'round', 'sand']);
   assert.equal(activity.answer_key, 'sound');
   assert.equal(activity.skill_type, 'spoken_word_recognition');
+});
+
+test('activities declare prerequisite evidence and block publication when prerequisite content is missing', () => {
+  for (const activity of catalog.activities) {
+    assert.ok(activity.prerequisite_content, activity.activity_id);
+    assert.ok(activity.prerequisite_content.status, activity.activity_id);
+    assert.ok(activity.prerequisite_content.evidence.trim().length > 0, activity.activity_id);
+    if (activity.prerequisite_content.status !== 'existing_content_found') {
+      assert.equal(activity.publication_readiness, 'blocked_until_prerequisites_taught', activity.activity_id);
+    }
+  }
 });
