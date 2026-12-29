@@ -27,6 +27,7 @@ export interface MicroSessionScript {
   lesson_id: string;
   target_age_band: string;
   status: string;
+  title: { tr: string; en: string };
   duration_seconds: number;
   planned_duration_minutes: number;
   new_spoken_targets: string[];
@@ -91,6 +92,9 @@ export function validateMicroSessionScript(input: unknown): MicroSessionValidati
   }
   if (script.status !== 'editorial_script_pending_child_pedagogy_audio_visual_review') {
     add('status', 'not_editorial_draft', 'Only the known editorial-draft status is accepted; this validator does not publish content.');
+  }
+  if (!isRecord(script.title) || !isNonEmptyString(script.title.tr) || !isNonEmptyString(script.title.en)) {
+    add('title', 'invalid_localized_title', 'A non-empty Turkish and English title is required.');
   }
 
   if (!Number.isInteger(script.duration_seconds) || (script.duration_seconds as number) <= 0 || (script.duration_seconds as number) > 420) {
