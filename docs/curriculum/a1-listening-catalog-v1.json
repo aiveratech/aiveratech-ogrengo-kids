@@ -847,7 +847,7 @@
           "blue",
           "yellow"
         ],
-        "evidence": "The detailed Basic Colors editorial draft teaches ball and supported color + object phrases, including A red ball and The ball is blue. It remains outside runtime and requires English-language, child-pedagogy and visual review."
+        "evidence": "The detailed Basic Colors editorial draft teaches red, blue and yellow, ball, A red ball, The ball is blue, and the exact assessment sentence The ball is red. It remains outside runtime and requires English-language, child-pedagogy and visual review."
       },
       "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
@@ -856,7 +856,7 @@
         "lesson": null,
         "evidence": [],
         "status": "prerequisite_draft_authored_not_runtime",
-        "note": "Basic Colors editorial prerequisite teaches ball and color + object phrases and is linked in the eight-step path; it remains editorial-only and must pass language, pedagogy and visual review before runtime integration."
+        "note": "The Basic Colors prerequisite now explicitly models and practises the exact listening sentence The ball is red. before this assessment; all color and object choices are taught in the draft."
       }
     },
     {
