@@ -37,15 +37,14 @@
       "exercise_id": "67ca1cc4-ae5f-4a9a-9623-c1190c36c746",
       "lesson_slug": "l_a1_1_1",
       "cefr_level": "A1",
-      "status": "blocked",
+      "status": "planned",
       "locale": "en-US",
-      "transcript": "Please spell the word sound.",
-      "proposed_editorial_transcript": "Sound.",
+      "transcript": "Sound.",
       "storage_path": "en-US/a1/listen-a1-spelling-sound-v1.mp3",
       "target_duration_seconds": "1-2",
-      "delivery_notes": "Do not record until the content editor resolves the mismatch between the instruction ('choose the word you hear') and the current sentence, which directly gives away the target word. Proposed minimal stimulus is 'Sound.'",
-      "tts_fallback": false,
-      "editorial_status": "blocked_content_mismatch"
+      "delivery_notes": "Record the single word 'Sound.' once in neutral US English. Target /saʊnd/; do not say 'Please spell the word' and do not spell the letters. Keep the initial /s/ and the 'ou' diphthong clear and natural.",
+      "tts_fallback": true,
+      "editorial_status": "approved_for_recording_pending_audio_review"
     },
     {
       "asset_id": "listen-a1-room-chair-v1",
