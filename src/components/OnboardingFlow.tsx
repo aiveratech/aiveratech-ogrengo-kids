@@ -19,7 +19,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react';
-import type { AgeGroup, CEFRLevel, LearningGoal, TeacherId, UILanguage, UserProfile } from '../types';
+import type { AgeGroup, ChildAgeBand, CEFRLevel, LearningGoal, TeacherId, UILanguage, UserProfile } from '../types';
 import { BRAND_ASSETS, TEACHERS } from '../data/assets';
 import { PLACEMENT_QUESTIONS } from '../data/curriculum';
 import { speakEnglish } from '../lib/speech';
@@ -66,6 +66,8 @@ export function OnboardingFlow({
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const ageGroup: AgeGroup = 'child';
+  const [childAgeBand, setChildAgeBand] = useState<ChildAgeBand | null>(null);
+  const [guardianAgeBandSelectionConfirmed, setGuardianAgeBandSelectionConfirmed] = useState(false);
   const [goal, setGoal] = useState<LearningGoal>('everyday');
   const [dailyGoalXp, setDailyGoalXp] = useState(30);
   const [teacher, setTeacher] = useState<TeacherId>('ogo');
@@ -128,6 +130,8 @@ export function OnboardingFlow({
         name: name.trim() || 'Explorer',
         email: email.trim(),
         ageGroup,
+        childAgeBand,
+        guardianAgeBandSelectionConfirmed,
         uiLang: lang,
         goal,
         dailyGoalXp,
@@ -1141,39 +1145,78 @@ export function OnboardingFlow({
             <div className="space-y-5">
               <div>
                 <h2 className="font-display text-2xl font-bold text-[#0D2B6B]">
-                  {isTr ? 'Yaş Grubunu Seç' : 'Select Your Age Group'}
+                  {isTr ? 'Çocuğun yaş aralığını seç' : 'Select the child’s age range'}
                 </h2>
                 <p className="text-sm text-[#52678E] mt-1">
-                  {isTr ? 'İçerik tonu ve güvenlik ayarları yaşına göre uyarlanır.' : 'Tone, examples, and privacy defaults adapt safely to your age group.'}
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl border-2 border-[#287CF5] bg-[#EAF2FD]/60">
-                <div className="font-display font-bold text-[#0D2B6B]">
-                  {isTr ? 'Çocuk Öğrenme Modu' : 'Child Learning Mode'}
-                </div>
-                <p className="text-xs text-[#52678E] mt-1">
                   {isTr
-                    ? 'ÖğrenGo çocuklar için tasarlanır. Dersler, dil ve güvenlik ayarları çocuk deneyimine göre hazırlanır.'
-                    : 'ÖğrenGo is designed for children. Lessons, language, and safety settings follow a child-first experience.'}
-                </p>
-              </div>
-
-              <div className="p-4 rounded-2xl bg-[#E6F9F9] border border-[#19C6C5]/40 space-y-2">
-                <div className="flex items-center gap-2 text-sm font-semibold text-[#0D2B6B]">
-                  <ShieldCheck className="w-4 h-4 text-[#0D2B6B]" />
-                  <span>{isTr ? 'Veli Onayı ve Çocuk Güvenliği' : 'Parent Consent & Child Safety'}</span>
-                </div>
-                <p className="text-xs text-[#52678E]">
-                  {isTr
-                    ? 'Yapay zekâ destekli konuşma özellikleri veli onayı doğrulanana kadar kullanıma açılmaz. Veli doğrulaması profilindeki Ebeveyn bölümünden tamamlanmalıdır.'
-                    : 'AI speaking features remain unavailable until parent consent is verified. A parent must complete verification in the Family section of the profile.'}
+                    ? 'ÖğrenGo Kids ilk sürümünde 5–7 yaş grubu için özel hazırlanmış kısa İngilizce dersleri sunar.'
+                    : 'The first ÖğrenGo Kids release provides short English lessons designed for children aged 5–7.'}
                 </p>
               </div>
 
               <button
+                type="button"
+                aria-pressed={childAgeBand === '5-7'}
+                onClick={() => setChildAgeBand('5-7')}
+                className={`w-full min-h-[104px] rounded-2xl border-2 p-5 text-left transition-colors focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#287CF5]/30 ${
+                  childAgeBand === '5-7'
+                    ? 'border-[#287CF5] bg-[#EAF2FD]'
+                    : 'border-[#DCE6F5] bg-white hover:bg-[#F4F8FD]'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <div>
+                    <span className="block text-xl font-extrabold text-[#0D2B6B]">5–7 {isTr ? 'yaş' : 'years'}</span>
+                    <span className="mt-1 block text-sm text-[#52678E]">
+                      {isTr ? 'İlk sürümün hedef yaş grubu' : 'First-release target age band'}
+                    </span>
+                  </div>
+                  <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 ${
+                    childAgeBand === '5-7' ? 'border-[#287CF5] bg-[#287CF5] text-white' : 'border-[#A8B9D3] bg-white text-transparent'
+                  }`} aria-hidden="true">
+                    <CheckCircle2 className="h-5 w-5" />
+                  </span>
+                </div>
+              </button>
+
+              <div className="rounded-2xl border border-[#DCE6F5] bg-[#F4F8FD] p-4">
+                <label className="flex cursor-pointer items-start gap-3">
+                  <input
+                    type="checkbox"
+                    checked={guardianAgeBandSelectionConfirmed}
+                    onChange={(event) => setGuardianAgeBandSelectionConfirmed(event.target.checked)}
+                    className="mt-1 h-5 w-5 shrink-0 accent-[#287CF5]"
+                  />
+                  <span className="text-sm font-semibold leading-relaxed text-[#0D2B6B]">
+                    {isTr
+                      ? 'Bu yaş aralığını çocuk adına ebeveyn/veli olarak seçtiğimi ve bilginin doğru olduğunu beyan ediyorum.'
+                      : 'I am selecting this age range for the child as their parent/guardian and confirm that the information is accurate.'}
+                  </span>
+                </label>
+                <p className="mt-3 text-xs leading-relaxed text-[#52678E]">
+                  {isTr
+                    ? 'Bu beyan yaş aralığı seçimini kaydeder; kimlik doğrulaması veya yasal veli izni yerine geçmez.'
+                    : 'This records the age-band selection only; it is not identity verification or legal parental consent.'}
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#19C6C5]/40 bg-[#E6F9F9] p-4">
+                <div className="flex items-center gap-2 text-sm font-semibold text-[#0D2B6B]">
+                  <ShieldCheck className="h-4 w-4" />
+                  <span>{isTr ? 'Çocuk güvenliği' : 'Child safety'}</span>
+                </div>
+                <p className="mt-2 text-xs leading-relaxed text-[#52678E]">
+                  {isTr
+                    ? 'Ses kaydı ve yapay zekâ konuşma özellikleri bu seçimle açılmaz. Resmî veli onayı ve güvenlik kontrolleri ayrıca tamamlanmalıdır.'
+                    : 'This selection does not enable voice recording or AI speaking. Formal parental consent and safety checks must be completed separately.'}
+                </p>
+              </div>
+
+              <button
+                type="button"
+                disabled={childAgeBand !== '5-7' || !guardianAgeBandSelectionConfirmed}
                 onClick={() => setStep('goal')}
-                className="w-full min-h-[48px] rounded-2xl bg-[#287CF5] text-white font-display font-semibold cursor-pointer"
+                className="w-full min-h-[52px] rounded-2xl bg-[#287CF5] font-display font-semibold text-white transition-colors disabled:cursor-not-allowed disabled:bg-[#A8B9D3]"
               >
                 {isTr ? 'Devam Et' : 'Continue'}
               </button>
