@@ -67,7 +67,7 @@ export function OnboardingFlow({
   const [password, setPassword] = useState('');
   const ageGroup: AgeGroup = 'child';
   const [childAgeBand, setChildAgeBand] = useState<ChildAgeBand | null>(null);
-  const [guardianAgeBandSelectionAttested, setGuardianAgeBandSelectionConfirmed] = useState(false);
+  const [guardianAgeBandSelectionAttested, setGuardianAgeBandSelectionAttested] = useState(false);
   const [goal, setGoal] = useState<LearningGoal>('everyday');
   const [dailyGoalXp, setDailyGoalXp] = useState(30);
   const [teacher, setTeacher] = useState<TeacherId>('ogo');
@@ -1184,7 +1184,7 @@ export function OnboardingFlow({
                   <input
                     type="checkbox"
                     checked={guardianAgeBandSelectionAttested}
-                    onChange={(event) => setGuardianAgeBandSelectionConfirmed(event.target.checked)}
+                    onChange={(event) => setGuardianAgeBandSelectionAttested(event.target.checked)}
                     className="mt-1 h-5 w-5 shrink-0 accent-[#287CF5]"
                   />
                   <span className="text-sm font-semibold leading-relaxed text-[#0D2B6B]">
