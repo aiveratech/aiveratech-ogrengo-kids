@@ -149,7 +149,13 @@
         "blue",
         "yellow"
       ],
-      "correct": "varies_by_prompt"
+      "correct": "varies_by_prompt",
+      "review_targets": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "audio_text": "One target word per review prompt; see review_targets."
     },
     {
       "step_id": "close",

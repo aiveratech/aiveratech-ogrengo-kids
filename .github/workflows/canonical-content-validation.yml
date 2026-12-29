@@ -9,6 +9,7 @@ on:
       - feature/listening-editorial-review-v1
       - feature/listening-sound-recognition-v1
       - feature/a1-listening-catalog-v1
+      - feature/age-aware-micro-session-architecture-v1
   pull_request:
     branches:
       - engineering/canonical-content-schema-v1
@@ -16,6 +17,7 @@ on:
       - feature/listening-engine-v1
       - feature/listening-editorial-review-v1
       - feature/listening-sound-recognition-v1
+      - feature/a1-listening-catalog-v1
   workflow_dispatch:
 
 permissions:

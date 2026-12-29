@@ -1,6 +1,7 @@
 export type UILanguage = 'tr' | 'en';
 export type CEFRLevel = 'Pre-A1' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 export type AgeGroup = 'child' | 'teen' | 'adult' | 'senior';
+export type ChildAgeBand = '5-7';
 export type TeacherId = 'ogo' | 'emma' | 'alex';
 export type LearningGoal =
   | 'everyday'
@@ -255,6 +256,16 @@ export interface UserProfile {
   email: string;
   role: UserRole;
   ageGroup: AgeGroup;
+  /**
+   * Guardian-selected child content band. Local-cache only until a reviewed
+   * Supabase schema migration and cross-device sync contract are approved.
+   */
+  childAgeBand?: ChildAgeBand | null;
+  /**
+   * Self-attestation that the selector was completed by a parent/guardian.
+   * This is not verified legal consent or identity verification.
+   */
+  guardianAgeBandSelectionAttested?: boolean;
   uiLang: UILanguage;
   goal: LearningGoal;
   dailyGoalXp: number;

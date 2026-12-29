@@ -153,8 +153,15 @@ export default function App() {
           dailyGoalXp: snapshot.profile?.dailyGoalXp ?? prev.profile.dailyGoalXp,
           preferredTeacher: snapshot.profile?.preferredTeacher || prev.profile.preferredTeacher,
           supportTurkish: snapshot.profile?.supportTurkish ?? prev.profile.supportTurkish,
-          onboardingCompleted:
-            Boolean(snapshot.profile?.onboardingCompleted) || prev.profile.onboardingCompleted,
+          childAgeBand:
+            snapshot.userId && prev.profile.id === snapshot.userId
+              ? prev.profile.childAgeBand ?? null
+              : null,
+          guardianAgeBandSelectionAttested:
+            snapshot.userId && prev.profile.id === snapshot.userId
+              ? Boolean(prev.profile.guardianAgeBandSelectionAttested)
+              : false,
+          onboardingCompleted: Boolean(snapshot.profile?.onboardingCompleted),
         },
         parentalControls: snapshot.parentalControls || prev.parentalControls,
       };
@@ -281,12 +288,8 @@ export default function App() {
       const authStateRes = await learningSync.fetchAuthoritativeState();
       if (!cancelled && authStateRes.ok && authStateRes.state) {
         applyAuthoritativeSnapshot(authStateRes.state);
-        if (fromCallback) {
-          setState((prev) => ({
-            ...prev,
-            profile: { ...prev.profile, onboardingCompleted: true },
-          }));
-        }
+        // Email verification proves mailbox control only. It must never mark
+        // the learner onboarding or guardian age-band step as completed.
         if (authStateRes.state.curriculumSeeded && authStateRes.state.xpLedgerReady) {
           setSyncStatusText('Supabase ile senkronize edildi.');
         }
@@ -297,19 +300,10 @@ export default function App() {
             ...res.state!,
             profile: {
               ...res.state!.profile,
-              onboardingCompleted:
-                res.state!.profile.onboardingCompleted || prev.profile.onboardingCompleted || fromCallback,
+              onboardingCompleted: res.state!.profile.onboardingCompleted,
             },
           }));
           setSyncStatusText('Supabase profil verisi yüklendi.');
-        } else if (!cancelled && fromCallback) {
-          setState((prev) => ({
-            ...prev,
-            profile: {
-              ...prev.profile,
-              onboardingCompleted: true,
-            },
-          }));
         }
       }
 

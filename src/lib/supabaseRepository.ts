@@ -1,6 +1,7 @@
 import type { LearnerState } from '../types';
 import { createDefaultState, localLearnerRepository, type LearnerRepository } from './storage';
 import { getSupabaseClient, isSupabaseClientConfigured } from './supabaseClient';
+import { isRemoteOnboardingComplete } from './onboardingCompletion';
 
 export function isSupabaseConfigured(): boolean {
   return isSupabaseClientConfigured();
@@ -64,6 +65,7 @@ export class SupabaseLearnerRepository implements LearnerRepository {
     if (!this.userId) return { ok: false, reason: 'NOT_AUTHENTICATED' };
 
     const cached = localLearnerRepository.load();
+    const cachedBelongsToUser = cached.profile.id === this.userId;
 
     const [profileRes, streakRes, userRes, parentalRes] = await Promise.all([
       client.from('user_profiles').select('*').eq('user_id', this.userId).maybeSingle(),
@@ -99,13 +101,15 @@ export class SupabaseLearnerRepository implements LearnerRepository {
             : 'learner',
         name: row?.display_name || cached.profile.name,
         ageGroup: row?.age_group || cached.profile.ageGroup,
+        childAgeBand: cachedBelongsToUser ? cached.profile.childAgeBand ?? null : null,
+        guardianAgeBandSelectionAttested: cachedBelongsToUser ? Boolean(cached.profile.guardianAgeBandSelectionAttested) : false,
         uiLang: row?.ui_language || cached.profile.uiLang,
         currentLevel: row?.current_cefr_level || cached.profile.currentLevel,
         goal: row?.learning_goal || cached.profile.goal,
         dailyGoalXp: row?.daily_goal_xp ?? cached.profile.dailyGoalXp,
         preferredTeacher: row?.preferred_teacher || cached.profile.preferredTeacher,
         supportTurkish: row?.support_turkish ?? cached.profile.supportTurkish,
-        onboardingCompleted: row?.onboarding_completed ?? cached.profile.onboardingCompleted,
+        onboardingCompleted: isRemoteOnboardingComplete(row),
       },
       parentalControls: parentalRes.data
         ? {

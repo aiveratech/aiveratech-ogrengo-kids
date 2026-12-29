@@ -1,5 +1,6 @@
 import { apiUrl } from './apiUrl';
 import { createClient, type Session, type SupabaseClient, type User } from '@supabase/supabase-js';
+import { isRemoteOnboardingComplete } from './onboardingCompletion';
 
 export const SUPABASE_PROJECT_ID =
   (import.meta.env.VITE_SUPABASE_PROJECT_ID || 'trqpkjmcyrmqqbnhceat').trim();
@@ -185,6 +186,7 @@ export interface AuthActionResult {
   user?: User | null;
   session?: Session | null;
   needsEmailVerification?: boolean;
+  onboardingCompleted?: boolean;
   redirectUsed?: string | null;
   errorCode?: string;
   errorEn?: string;
@@ -306,7 +308,22 @@ export async function signInWithEmail(email: string, password: string): Promise<
     const mapped = mapSupabaseAuthError(error.message);
     return { ok: false, errorCode: mapped.code, errorEn: mapped.en, errorTr: mapped.tr };
   }
-  return { ok: true, user: data.user, session: data.session };
+
+  // A verified account that has not completed onboarding must return to the
+  // profile/guardian age-selection steps. A missing profile row is treated as
+  // incomplete; this read never changes account or consent state.
+  const { data: profile, error: profileError } = await client
+    .from('user_profiles')
+    .select('onboarding_completed')
+    .eq('user_id', data.user.id)
+    .maybeSingle();
+
+  return {
+    ok: true,
+    user: data.user,
+    session: data.session,
+    onboardingCompleted: !profileError && isRemoteOnboardingComplete(profile),
+  };
 }
 
 export async function resendVerificationEmail(
