@@ -1929,47 +1929,39 @@ export function AdminPortal({ onBackToApp }: AdminPortalProps) {
                   >
                     <Trash2 className="w-4 h-4" />
                   </button>
+                  {selectedLessonId === l.id && (() => {
+                    const lessonExercises = curriculum.exercises.filter((exercise) => exercise.lesson_id === l.id);
+                    return (
+                      <section className="basis-full bg-[#F8FBFF] rounded-2xl border border-[#BFD5F5] p-4 space-y-3" aria-live="polite">
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-wide text-[#287CF5]">Ders içeriği</p>
+                          <p className="font-semibold text-[#0D2B6B]">{l.title_en}</p>
+                          <p className="text-xs text-[#52678E]">{l.estimated_minutes} dk · {l.xp_reward} XP · {l.is_published ? 'Yayında' : 'Taslak'}</p>
+                        </div>
+                        <p className="text-xs font-semibold text-[#0D2B6B]">{lessonExercises.length} etkinlik</p>
+                        {lessonExercises.length === 0 ? (
+                          <p className="rounded-xl bg-[#FFF7ED] p-3 text-xs text-[#9A3412]">Bu derse bağlı etkinlik bulunamadı.</p>
+                        ) : (
+                          <ol className="space-y-2">
+                            {lessonExercises.map((exercise) => (
+                              <li key={exercise.id} className="rounded-xl border border-[#DCE6F5] bg-white p-3">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                  <span className="font-semibold text-[#0D2B6B]">Etkinlik {exercise.exercise_order}</span>
+                                  <span className="rounded-full bg-[#F4F8FD] px-2 py-1 text-[#52678E]">{exercise.exercise_type} · Zorluk {exercise.difficulty}</span>
+                                </div>
+                                <p className="mt-2 font-medium text-[#0D2B6B]">{exercise.prompt_en || 'İngilizce yönerge girilmemiş.'}</p>
+                                {exercise.prompt_tr && <p className="mt-1 text-[#52678E]">{exercise.prompt_tr}</p>}
+                                {exercise.answer_key && <p className="mt-2 text-[#15803D]">Cevap anahtarı: {exercise.answer_key}</p>}
+                              </li>
+                            ))}
+                          </ol>
+                        )}
+                      </section>
+                    );
+                  })()}
                 </div>
               ))}
             </div>
-            {selectedLessonId && (() => {
-              const selectedLesson = curriculum.lessons.find((lesson) => lesson.id === selectedLessonId);
-              const lessonExercises = curriculum.exercises.filter((exercise) => exercise.lesson_id === selectedLessonId);
-              if (!selectedLesson) return null;
-              return (
-                <section className="bg-white rounded-3xl border border-[#BFD5F5] p-5 space-y-3" aria-live="polite">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <p className="text-[11px] font-semibold uppercase tracking-wide text-[#287CF5]">Ders içeriği</p>
-                      <h3 className="font-display text-base font-bold text-[#0D2B6B]">{selectedLesson.title_tr}</h3>
-                      <p className="text-xs text-[#52678E]">{selectedLesson.title_en} · {selectedLesson.lesson_type} · {selectedLesson.estimated_minutes} dk · {selectedLesson.xp_reward} XP</p>
-                    </div>
-                    <button type="button" onClick={() => setSelectedLessonId(null)} className="text-xs font-semibold text-[#52678E] hover:text-[#0D2B6B]">Kapat</button>
-                  </div>
-                  <div className="flex flex-wrap gap-2 text-[11px]">
-                    <span className="rounded-full bg-[#EAF2FD] px-3 py-1 text-[#0D2B6B]">{lessonExercises.length} etkinlik</span>
-                    <span className="rounded-full bg-[#EAF2FD] px-3 py-1 text-[#0D2B6B]">{selectedLesson.is_published ? 'Yayında' : 'Taslak'}</span>
-                  </div>
-                  {lessonExercises.length === 0 ? (
-                    <p className="rounded-xl bg-[#FFF7ED] p-3 text-xs text-[#9A3412]">Bu derse bağlı etkinlik bulunamadı.</p>
-                  ) : (
-                    <ol className="space-y-2">
-                      {lessonExercises.map((exercise) => (
-                        <li key={exercise.id} className="rounded-xl border border-[#DCE6F5] p-3">
-                          <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="font-semibold text-[#0D2B6B]">Etkinlik {exercise.exercise_order}</span>
-                            <span className="rounded-full bg-[#F4F8FD] px-2 py-1 text-[#52678E]">{exercise.exercise_type} · Zorluk {exercise.difficulty}</span>
-                          </div>
-                          <p className="mt-2 font-medium text-[#0D2B6B]">{exercise.prompt_en || 'İngilizce yönerge girilmemiş.'}</p>
-                          {exercise.prompt_tr && <p className="mt-1 text-[#52678E]">{exercise.prompt_tr}</p>}
-                          {exercise.answer_key && <p className="mt-2 text-[#15803D]">Cevap anahtarı: {exercise.answer_key}</p>}
-                        </li>
-                      ))}
-                    </ol>
-                  )}
-                </section>
-              );
-            })()}
           </div>
         )}
 
