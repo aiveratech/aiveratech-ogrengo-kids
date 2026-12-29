@@ -13,6 +13,7 @@ const bodyParts = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-bo
 const preferences = JSON.parse(readFileSync(fileURLToPath(new URL('a1-prelisten-preferences-lesson-v1.json', root)), 'utf8')) as any;
 const path = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-prerequisite-path-v1.json', root)), 'utf8')) as any;
 const catalog = JSON.parse(readFileSync(fileURLToPath(new URL('a1-listening-catalog-v1.json', root)), 'utf8')) as any;
+const ageStandard = JSON.parse(readFileSync(fileURLToPath(new URL('age-5-7-pedagogy-standard-v1.json', root)), 'utf8')) as any;
 
 function assertLessonShape(lesson: any, expectedId: string, expectedWords: string[]) {
   assert.equal(lesson.lesson_id, expectedId);
@@ -254,4 +255,21 @@ test('food preferences lesson teaches fruit vocabulary and affirmative preferenc
     new Set(preferences.target_vocabulary.map((word: any) => word.en.toLowerCase()))
   );
   assert.ok(preferences.practice_items.every((item: any) => item.options.length === 3 && item.options.filter((option: any) => option.correct).length === 1));
+});
+
+
+test('all eight prerequisite lesson drafts explicitly target ages 5-7 and require short micro-session adaptation', () => {
+  const lessons = [colors, animals, actions, feelings, classroom, bodyParts, positions, preferences];
+  assert.equal(ageStandard.target_age_band.label, '5–7 yaş');
+  assert.equal(ageStandard.micro_lesson_design.max_minutes_per_session, 7);
+  assert.equal(ageStandard.micro_lesson_design.max_new_spoken_targets_per_session, 3);
+  for (const lesson of lessons) {
+    assert.equal(lesson.audience.age_band, '5-7', lesson.lesson_id);
+    assert.equal(lesson.age_adaptation.standard_file, 'age-5-7-pedagogy-standard-v1.json');
+    assert.ok(lesson.age_adaptation.planned_minimum_micro_sessions >= 2, lesson.lesson_id);
+    assert.equal(lesson.age_adaptation.hard_max_minutes_per_micro_session, 7, lesson.lesson_id);
+    assert.equal(lesson.age_adaptation.max_new_spoken_targets_per_micro_session, 3, lesson.lesson_id);
+    assert.equal(lesson.age_adaptation.independent_reading_required, false, lesson.lesson_id);
+    assert.equal(lesson.age_adaptation.status, 'requires_detailed_micro_session_segmentation_and_child_pedagogy_review');
+  }
 });
