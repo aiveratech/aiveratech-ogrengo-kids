@@ -293,8 +293,7 @@ export default function App() {
             ...res.state!,
             profile: {
               ...res.state!.profile,
-              onboardingCompleted:
-                res.state!.profile.onboardingCompleted || prev.profile.onboardingCompleted || fromCallback,
+              onboardingCompleted: res.state!.profile.onboardingCompleted,
             },
           }));
           setSyncStatusText('Supabase profil verisi yüklendi.');
