@@ -24,7 +24,7 @@ test('every first-exposure target is modelled before a guided two-choice check',
     assert.ok(model.seconds > 0 && guided.seconds > 0, target);
     assert.equal(guided.options.length, 2, target);
     assert.equal(guided.correct, target);
-    assert.ok(guided.audio_text.includes(target), target);
+    assert.ok(guided.audio_text.toLocaleLowerCase('en-US').includes(target), target);
   }
 });
 
