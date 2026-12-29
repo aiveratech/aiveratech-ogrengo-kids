@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { getListeningAudioPlan } from './speech';
+import { getListeningAudioPlan } from './listening-audio-plan';
 
 test('legacy transcript-only activity uses an explicitly labeled TTS fallback', () => {
   assert.equal(getListeningAudioPlan(undefined, 'Hello there.'), 'tts_fallback');
