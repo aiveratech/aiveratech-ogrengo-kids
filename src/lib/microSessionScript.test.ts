@@ -91,3 +91,21 @@ test('rejects a review step with an incomplete prompt sequence', () => {
   assert.equal(result.ok, false);
   if (!result.ok) assert.ok(result.issues.some((issue) => issue.code === 'review_target_coverage_gap'));
 });
+
+test('rejects a guided answer key that does not match the spoken target', () => {
+  const changed = structuredClone(source);
+  const guided = changed.timeline.find((step: any) => step.step_id === 'guided-red');
+  guided.correct = 'blue';
+  const result = validateMicroSessionScript(changed);
+  assert.equal(result.ok, false);
+  if (!result.ok) assert.ok(result.issues.some((issue) => issue.code === 'guided_answer_target_mismatch'));
+});
+
+test('rejects a review prompt that is not among the selectable cards', () => {
+  const changed = structuredClone(source);
+  const review = changed.timeline.find((step: any) => step.step_id === 'review');
+  review.options = ['red', 'blue'];
+  const result = validateMicroSessionScript(changed);
+  assert.equal(result.ok, false);
+  if (!result.ok) assert.ok(result.issues.some((issue) => issue.code === 'review_target_not_selectable'));
+});
