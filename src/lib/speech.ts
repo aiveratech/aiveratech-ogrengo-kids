@@ -196,25 +196,10 @@ export type ListeningAudioResult =
   | { status: 'completed'; source: Exclude<ListeningAudioSource, 'none'> }
   | { status: 'failed' | 'stopped'; source: 'none'; reason: string };
 
-export function getListeningAudioPlan(
-  asset: ExerciseItemAudioAsset | undefined,
-  transcript: string,
-): 'verified_asset' | 'tts_fallback' | 'unavailable' {
-  if (!asset) return transcript.trim() ? 'tts_fallback' : 'unavailable';
-  if (
-    asset.status === 'verified' &&
-    Boolean(asset.uri) &&
-    Boolean(asset.checksumSha256)
-  ) return 'verified_asset';
-  return asset.ttsFallback && transcript.trim() ? 'tts_fallback' : 'unavailable';
-}
+export { getListeningAudioPlan } from './listening-audio-plan';
+import { getListeningAudioPlan, type ListeningAudioAssetPlan } from './listening-audio-plan';
 
-type ExerciseItemAudioAsset = {
-  status: 'required' | 'planned' | 'available' | 'verified' | 'blocked';
-  uri?: string;
-  checksumSha256?: string;
-  ttsFallback?: boolean;
-};
+type ExerciseItemAudioAsset = ListeningAudioAssetPlan;
 
 async function playVerifiedAudioAsset(
   asset: ExerciseItemAudioAsset & { uri: string; checksumSha256: string },
