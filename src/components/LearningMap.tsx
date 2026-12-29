@@ -32,6 +32,20 @@ export function LearningMap({ state, onStartLesson }: LearningMapProps) {
     return firstIncomplete || CURRICULUM_UNITS.find((u) => u.cefr === initialLevel) || null;
   });
 
+  // The learner profile is hydrated asynchronously after the map can mount.
+  // Reconcile the visible level and active unit when the authoritative profile arrives.
+  useEffect(() => {
+    setSelectedCefr(initialLevel);
+    const firstIncomplete = CURRICULUM_UNITS.find(
+      (unit) =>
+        unit.cefr === initialLevel &&
+        unit.lessons.some((lesson) => state.lessonProgress[lesson.id]?.status !== 'completed')
+    );
+    setActiveUnit(
+      firstIncomplete || CURRICULUM_UNITS.find((unit) => unit.cefr === initialLevel) || null
+    );
+  }, [initialLevel]);
+
   const unitsForLevel = CURRICULUM_UNITS.filter((u) => u.cefr === selectedCefr);
   const completedLessons = unitsForLevel.flatMap((u) =>
     u.lessons.filter((l) => state.lessonProgress[l.id]?.status === 'completed')
@@ -71,8 +85,8 @@ export function LearningMap({ state, onStartLesson }: LearningMapProps) {
             </h1>
             <p className="text-sm text-[#52678E] mt-1">
               {isTr
-                ? 'İngilizce CEFR müfredatı · Pre-A1 ve A1 aktif (12 ünite), A2 önizleme hazır.'
-                : 'CEFR-aligned English curriculum · Pre-A1 & 12-unit A1 active, A2 preview available.'}
+                ? '5–7 yaş için Pre-A1 Kids müfredatı ve seviyeye uygun İngilizce öğrenme yolu.'
+                : 'Pre-A1 Kids curriculum and an age-appropriate English learning path for ages 5–7.'}
             </p>
           </div>
         </div>
