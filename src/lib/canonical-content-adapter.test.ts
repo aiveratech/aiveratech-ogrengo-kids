@@ -7,7 +7,9 @@ import { adaptCanonicalActivity, type CanonicalActivityV1 } from './canonical-co
 
 const schemaPath = fileURLToPath(new URL('../../docs/content/schema/ogrengo-content-unit-v1.schema.json', import.meta.url));
 const schema = JSON.parse(readFileSync(schemaPath, 'utf8')) as Record<string, unknown>;
-const activitySchema = (schema.$defs as Record<string, unknown>).activity;
+const definitions = schema.$defs as Record<string, unknown>;
+// Keep local #/$defs references resolvable when testing individual definitions.
+const activitySchema = { ...(definitions.activity as Record<string, unknown>), $defs: definitions };
 const validateActivity = createCanonicalContentValidator(activitySchema);
 
 function base(type: CanonicalActivityV1['type']): CanonicalActivityV1 {
@@ -81,7 +83,7 @@ test('media status is retained and non-verified media is reported', () => {
 });
 
 test('age adaptation schema accepts the five canonical age bands', () => {
-  const validateAge = createCanonicalContentValidator((schema.$defs as Record<string, Record<string, unknown>>).ageAdaptation);
+  const validateAge = createCanonicalContentValidator({ ...(definitions.ageAdaptation as Record<string, unknown>), $defs: definitions });
   const bands = ['age_3_5', 'age_6_8', 'age_9_12', 'age_13_17', 'age_18_plus'];
   for (const age_band of bands) {
     assert.equal(validateAge({ age_band, adaptation: { en: 'Adapt.', tr: 'Uyarla.' } }).valid, true);
