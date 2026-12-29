@@ -60,6 +60,9 @@ jobs:
       - name: TypeScript validation
         run: bun run lint
 
+      - name: Validate Pre-A1 curriculum drafts
+        run: bun run curriculum:validate
+
       - name: Build web application
         run: bun run build
 
