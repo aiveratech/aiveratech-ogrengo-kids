@@ -185,17 +185,21 @@ export function LessonPlayer({
     }
 
     let ok = false;
+    const normalizeAnswer = (value: string) => value.trim().toLocaleLowerCase('en-US').replace(/\\s+/g, ' ');
+    const acceptedAnswers = [exercise.answerKey, ...(exercise.acceptedAnswers ?? [])]
+      .filter(Boolean)
+      .map(normalizeAnswer);
     if (
       exercise.type === 'multiple_choice' ||
       exercise.type === 'image_vocab' ||
-      exercise.type === 'fill_blank' ||
       exercise.type === 'listening' ||
       exercise.type === 'reading' ||
       exercise.type === 'translation'
     ) {
-      ok = selectedOption === exercise.answerKey;
-    } else if (exercise.type === 'spelling') {
-      ok = typedAnswer.trim().toLowerCase() === exercise.answerKey.trim().toLowerCase();
+      ok = acceptedAnswers.includes(normalizeAnswer(selectedOption ?? ''));
+    } else if (exercise.type === 'fill_blank' || exercise.type === 'spelling') {
+      const answer = exercise.options?.length ? selectedOption ?? '' : typedAnswer;
+      ok = acceptedAnswers.includes(normalizeAnswer(answer));
     } else if (exercise.type === 'sentence_ordering') {
       const built = orderedWords.join(' ').replace(/\s+([?.!,])/g, '$1').trim();
       ok = built.toLowerCase() === exercise.answerKey.trim().toLowerCase();
@@ -451,8 +455,10 @@ export function LessonPlayer({
       exercise.type === 'reading' ||
       exercise.type === 'translation')
       ? Boolean(selectedOption)
-      : exercise.type === 'spelling' || exercise.type === 'writing'
-        ? typedAnswer.trim().length > 0
+      : exercise.type === 'fill_blank'
+        ? exercise.options?.length ? Boolean(selectedOption) : typedAnswer.trim().length > 0
+        : exercise.type === 'spelling' || exercise.type === 'writing'
+          ? typedAnswer.trim().length > 0
         : exercise.type === 'sentence_ordering'
           ? orderedWords.length > 0
           : exercise.type === 'word_matching'
@@ -626,6 +632,17 @@ export function LessonPlayer({
               );
             })}
           </div>
+        )}
+
+        {exercise.type === 'fill_blank' && !exercise.options?.length && (
+          <input
+            type="text"
+            value={typedAnswer}
+            disabled={checked}
+            onChange={(event) => setTypedAnswer(event.target.value)}
+            placeholder={isTr ? 'Cevabını yaz...' : 'Type your answer...'}
+            className="w-full min-h-[52px] px-4 rounded-2xl border-2 border-[#DCE6F5] bg-[#F4F8FD] text-[#0D2B6B] outline-none focus:border-[#287CF5]"
+          />
         )}
 
         {/* Word Matching */}
