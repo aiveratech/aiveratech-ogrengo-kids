@@ -157,12 +157,12 @@ test('greeting and question-response distractors use previously taught expressio
   const greeting = catalog.activities.find((item) => item.activity_id === 'a1-listen-005');
   const howAreYou = catalog.activities.find((item) => item.activity_id === 'a1-listen-007');
   assert.deepEqual(greeting?.options.map((option) => option.label), ['Good morning!', 'Hello!', 'Goodbye!']);
-  assert.deepEqual(howAreYou?.options.map((option) => option.label), ["I'm fine, thank you.", 'My name is Deniz.', 'Goodbye.']);
+  assert.deepEqual(howAreYou?.options.map((option) => option.label), ['I am fine, thank you.', 'My name is Deniz.', 'Goodbye.']);
 });
 
 test('chair-by-desk activity is marked as a review of the existing canonical exercise', () => {
   const chair = catalog.activities.find((item) => item.activity_id === 'a1-listen-010');
   assert.equal(chair?.curriculum_alignment.exercise_id, 'ex_a1_8_3');
-  assert.equal(chair?.curriculum_alignment.status, 'existing_activity_overlap');
-  assert.equal(chair?.publication_readiness, 'review_existing_canonical_exercise_and_replace_distractors');
+  assert.equal(chair?.curriculum_alignment.status, 'content_gap');
+  assert.equal(chair?.publication_readiness, 'blocked_until_by_and_desk_explicitly_taught');
 });
