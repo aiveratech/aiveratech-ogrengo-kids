@@ -154,6 +154,17 @@ export function adaptCanonicalActivity(
     promptTr: activity.prompt.tr,
     displayText: activity.display_text,
     audioText: activity.audio?.transcript,
+    audioAsset: activity.audio
+      ? {
+          assetId: activity.audio.asset_id,
+          status: activity.audio.status,
+          locale: activity.audio.locale,
+          transcript: activity.audio.transcript,
+          uri: activity.audio.uri,
+          ttsFallback: activity.audio.tts_fallback,
+          checksumSha256: activity.audio.checksum_sha256,
+        }
+      : undefined,
     readingPassage: activity.reading_passage,
     options: activity.options ? [...activity.options] : undefined,
     pairs,
