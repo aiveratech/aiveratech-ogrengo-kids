@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "a1-prelisten-body-01",
+  "title": {
+    "en": "Body Parts and Actions",
+    "tr": "Vücut Bölümleri ve Hareketler"
+  },
+  "status": "editorial_draft_not_in_runtime",
+  "level": {
+    "target": "A1",
+    "cefr_claim": "provisional_design_label"
+  },
+  "audience": {
+    "group": "children",
+    "age_band": "not_specified"
+  },
+  "estimated_minutes": 8,
+  "xp_reward_proposal": 20,
+  "learning_objectives": [
+    {
+      "en": "Recognize the spoken words nose, ears and head.",
+      "tr": "Nose, ears ve head kelimelerini duyduğunda tanır."
+    },
+    {
+      "en": "Understand the action word touch in a simple classroom instruction.",
+      "tr": "Touch eylemini basit bir sınıf yönergesinde anlar."
+    },
+    {
+      "en": "Follow the one-step instructions Touch your nose, Touch your ears and Touch your head.",
+      "tr": "Touch your nose, Touch your ears ve Touch your head yönergelerini anlar ve uygular."
+    }
+  ],
+  "prerequisite_knowledge": [
+    "The learner can listen to a short, familiar one-step instruction and select or perform one action.",
+    "No prior knowledge of nose, ears, head or touch is assumed.",
+    "The learner may respond by safely performing the action on their own body or by selecting the matching illustration on screen."
+  ],
+  "target_vocabulary": [
+    {
+      "id": "nose",
+      "en": "nose",
+      "tr": "burun",
+      "audio_prompt": "Nose.",
+      "visual": "A clear, age-appropriate illustration of the same child character with the nose indicated by a neutral, non-flashing outline during teaching only."
+    },
+    {
+      "id": "ears",
+      "en": "ears",
+      "tr": "kulaklar",
+      "audio_prompt": "Ears.",
+      "meaning_note": "Teach the plural form ears as the target word; do not assess the singular form ear.",
+      "visual": "Both ears are visible and indicated together during teaching; do not mark only one ear."
+    },
+    {
+      "id": "head",
+      "en": "head",
+      "tr": "baş",
+      "audio_prompt": "Head.",
+      "visual": "The full head is shown in a simple, uncluttered portrait; do not confuse head with hair or face."
+    },
+    {
+      "id": "touch",
+      "en": "touch",
+      "tr": "dokunmak",
+      "audio_prompt": "Touch.",
+      "meaning_note": "Teach touch through a gentle, brief action on one's own body; this lesson does not teach touching another person.",
+      "visual": "A simple hand-to-own-body gesture, with no forceful movement or contact with another character."
+    }
+  ],
+  "language_focus": {
+    "pattern": "Touch + your + body-part noun.",
+    "model_sentences": [
+      {
+        "en": "Touch your nose.",
+        "tr": "Burnuna dokun."
+      },
+      {
+        "en": "Touch your ears.",
+        "tr": "Kulaklarına dokun."
+      },
+      {
+        "en": "Touch your head.",
+        "tr": "Başına dokun."
+      }
+    ],
+    "grammar_note": "Teach the three commands as complete meaningful chunks. Keep your audible in every sentence. Do not introduce possessive grammar terminology, additional body parts, questions, negatives or multi-step instructions."
+  },
+  "teaching_sequence": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Meet the body parts",
+        "tr": "Vücut bölümleriyle tanış"
+      },
+      "teacher_script": {
+        "en": "Nose. Ears. Head.",
+        "tr": "Nose. Ears. Head."
+      },
+      "learner_action": "Introduce one body part at a time on the same child character. Show both ears together for ears. Pair the spoken word with a written label and a clear visual cue.",
+      "items": [
+        "nose",
+        "ears",
+        "head"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Learn the action",
+        "tr": "Hareketi öğren"
+      },
+      "teacher_script": {
+        "en": "Touch. Touch your nose.",
+        "tr": "Touch. Touch your nose."
+      },
+      "learner_action": "Model a gentle touch on the learner character's own nose. The learner may imitate on themselves or tap the matching picture; never require contact with another person.",
+      "items": [
+        "touch",
+        "Touch your nose."
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Touch your ears and head",
+        "tr": "Kulaklarına ve başına dokun"
+      },
+      "teacher_script": {
+        "en": "Touch your ears. Touch your head.",
+        "tr": "Touch your ears. Touch your head."
+      },
+      "learner_action": "Demonstrate both ears together, then the top/side of the head using the same character and camera angle. Pause between commands so the learner can respond.",
+      "items": [
+        "Touch your ears.",
+        "Touch your head."
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Listen and do",
+        "tr": "Dinle ve yap"
+      },
+      "teacher_script": {
+        "en": "Listen. Touch your nose. Touch your ears. Touch your head.",
+        "tr": "Dinle. Touch your nose. Touch your ears. Touch your head."
+      },
+      "learner_action": "Play one command at a time without showing the action first. Accept a safe self-touch gesture or an equivalent on-screen selection. Allow replay.",
+      "items": [
+        "Touch your nose.",
+        "Touch your ears.",
+        "Touch your head."
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Mix and review",
+        "tr": "Karıştır ve tekrar et"
+      },
+      "teacher_script": {
+        "en": "Head. Touch your ears. Nose. Touch your head.",
+        "tr": "Head. Touch your ears. Nose. Touch your head."
+      },
+      "learner_action": "Mix isolated words and complete commands in a different order. Use fresh but equivalent illustrations; keep all response choices equally visible.",
+      "items": [
+        "nose",
+        "ears",
+        "head",
+        "Touch your nose.",
+        "Touch your ears.",
+        "Touch your head."
+      ]
+    }
+  ],
+  "practice_items": [
+    {
+      "id": "body-practice-01",
+      "type": "listen_and_select_body_part",
+      "prompt": {
+        "en": "Listen and choose the body part.",
+        "tr": "Dinle ve vücut bölümünü seç."
+      },
+      "audio_text": "Nose.",
+      "options": [
+        {
+          "label": "head",
+          "correct": false
+        },
+        {
+          "label": "nose",
+          "correct": true
+        },
+        {
+          "label": "ears",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Nose. Your nose is in the middle of your face.",
+        "tr": "Nose. Burnun yüzünün ortasındadır."
+      }
+    },
+    {
+      "id": "body-practice-02",
+      "type": "listen_and_select_body_part",
+      "prompt": {
+        "en": "Listen and choose the body part.",
+        "tr": "Dinle ve vücut bölümünü seç."
+      },
+      "audio_text": "Ears.",
+      "options": [
+        {
+          "label": "ears",
+          "correct": true
+        },
+        {
+          "label": "head",
+          "correct": false
+        },
+        {
+          "label": "nose",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Ears. You have two ears.",
+        "tr": "Ears. İki kulağın vardır."
+      }
+    },
+    {
+      "id": "body-practice-03",
+      "type": "listen_and_select_body_part",
+      "prompt": {
+        "en": "Listen and choose the body part.",
+        "tr": "Dinle ve vücut bölümünü seç."
+      },
+      "audio_text": "Head.",
+      "options": [
+        {
+          "label": "nose",
+          "correct": false
+        },
+        {
+          "label": "ears",
+          "correct": false
+        },
+        {
+          "label": "head",
+          "correct": true
+        }
+      ],
+      "feedback": {
+        "en": "Head. Your nose and ears are on your head.",
+        "tr": "Head. Burnun ve kulakların başının üzerindedir."
+      }
+    },
+    {
+      "id": "body-practice-04",
+      "type": "listen_and_select_action",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio_text": "Touch your nose.",
+      "options": [
+        {
+          "label": "Touch your head",
+          "correct": false
+        },
+        {
+          "label": "Touch your nose",
+          "correct": true
+        },
+        {
+          "label": "Touch your ears",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Touch your nose means gently touch your own nose.",
+        "tr": "Touch your nose, kendi burnuna nazikçe dokun demektir."
+      }
+    },
+    {
+      "id": "body-practice-05",
+      "type": "listen_and_select_action",
+      "prompt": {
+        "en": "Listen and choose the action.",
+        "tr": "Dinle ve doğru hareketi seç."
+      },
+      "audio_text": "Touch your head.",
+      "options": [
+        {
+          "label": "Touch your ears",
+          "correct": false
+        },
+        {
+          "label": "Touch your head",
+          "correct": true
+        },
+        {
+          "label": "Touch your nose",
+          "correct": false
+        }
+      ],
+      "feedback": {
+        "en": "Touch your head means gently touch your own head.",
+        "tr": "Touch your head, kendi başına nazikçe dokun demektir."
+      }
+    }
+  ],
+  "listening_recording_plan": {
+    "locale": "en-US",
+    "voice": "Warm, clear, natural adult narrator; consistent with the approved ÖğrenGo Kids voice profile.",
+    "delivery": "Record each body-part word and command as a separate clean utterance. Use clear, natural pronunciation and an unhurried child-appropriate pace. Keep your audible and do not add extra instructions.",
+    "scripts": [
+      "Nose.",
+      "Ears.",
+      "Head.",
+      "Touch.",
+      "Touch your nose.",
+      "Touch your ears.",
+      "Touch your head."
+    ],
+    "background_music": false,
+    "sound_effects": false,
+    "asset_status": "planned_no_audio_files_created",
+    "qa": [
+      "Transcript matches the approved script exactly.",
+      "Ears is clearly pronounced as the plural target form.",
+      "Touch your nose, Touch your ears and Touch your head are spoken as distinct one-step commands.",
+      "Your is audible in every command.",
+      "No music, effects or timing cues reveal the answer.",
+      "Audio loudness and silence boundaries are normalized; checksum is recorded after mastering."
+    ]
+  },
+  "visual_design": {
+    "style": "Simple, playful, uncluttered child-friendly vector scenes consistent with the ÖğrenGo Kids visual system.",
+    "character_continuity": "Use the same child character, clothing, camera angle, scale and background for all body-part visuals.",
+    "body_part_clarity": "Show nose, both ears together, and the whole head with clear, age-appropriate illustrations. Avoid overly detailed anatomy.",
+    "gesture_safety": "Show a gentle touch by the character on their own body only. Never depict force, pain, restraint or touching another person.",
+    "ambiguity_controls": [
+      "Use the same portrait and framing for all three body parts; change only the highlighted target during teaching.",
+      "For ears, indicate both ears together to reinforce the plural form.",
+      "During assessment, remove outlines and labels so the learner must listen.",
+      "Keep all three response illustrations equally sized, salient and framed."
+    ],
+    "accessibility": [
+      "During teaching, pair audio with written labels and visual cues; remove labels during listening checks.",
+      "Offer two response modes: gentle self-touch or tapping the matching on-screen illustration.",
+      "Do not require movement, camera access or physical contact to complete the task.",
+      "Use clear contrast and sufficiently large target areas; do not rely on color alone.",
+      "Allow replay and do not penalize a learner who selects the equivalent on-screen response."
+    ]
+  },
+  "assessment_gate": {
+    "mastery_rule": "At least 4 of 5 practice items correct across two attempts, including at least two correct isolated body-part items and one correct command item. In guided practice, confirm that all three command meanings (nose, ears and head) are understood. This is a proposal pending validation with the intended age band and pilot data.",
+    "before_unlock": "Do not unlock a1-listen-014 until nose, ears, head and touch have been explicitly taught and practised, and the learner has been introduced to all three complete one-step commands: Touch your nose, Touch your ears and Touch your head.",
+    "retry": "Replay the word or command, show the relevant body-part cue during teaching, and invite a safe self-touch or on-screen selection. Do not reveal the correct action during assessment.",
+    "scope_limit": "This lesson assesses recognition of three body-part words and three affirmative one-step commands only. It does not assess other body parts, health topics, personal information, contact with other people or multi-step directions."
+  },
+  "review_checklist": [
+    "English-language editor approves pronunciation and naturalness of all seven scripts.",
+    "Pedagogy reviewer validates body-part illustrations and movement demands for the intended age band.",
+    "Visual reviewer confirms nose, both ears and head are distinguishable without answer leakage.",
+    "The plural target ears is consistent in labels, audio and feedback; singular ear is not assessed.",
+    "The alternative on-screen response is available wherever physical movement is not appropriate or possible.",
+    "Audio is recorded and checksum-verified before publication."
+  ],
+  "dependencies": {
+    "unlocks": [
+      "a1-listen-014"
+    ],
+    "also_supports": [],
+    "known_prerequisite_lessons": [],
+    "not_runtime_integrated": true
+  }
+}
