@@ -112,12 +112,7 @@ export function adaptCanonicalActivity(
   }
   // accepted_answers are projected into ExerciseItem and consumed by the
   // current answer evaluator for supported objective/free-text exercise types.
-  if (activity.type === 'fill_blank' && !activity.options?.length) {
-    issues.push({
-      code: 'fill_blank_requires_options',
-      detail: 'The current LessonPlayer fill_blank path reads selectedOption; free-text accepted answers are not wired.',
-    });
-  }
+  // The current LessonPlayer supports both option-based and free-text fill_blank.
   if (activity.audio && activity.audio.status !== 'verified') {
     issues.push({
       code: 'audio_not_verified',
