@@ -86,3 +86,17 @@
 - [ ] Audio producer confirms voice, pacing, recording format, and quality targets in `README.md`.
 
 **No recording is authorized by this document.** Once the item-level sign-offs are complete, the approved scripts can be recorded, reviewed, hashed, and attached to canonical content through the separately gated Storage workflow.
+
+
+## Reviewer sign-off record
+
+Use this section during formal review; blank fields mean approval has not been granted.
+
+| Exercise | English editor / date | Pedagogy reviewer / date | Audio reviewer / date | Final status |
+|---|---|---|---|---|
+| Hello & Everyday Words | Pending | Pending | Pending | Not approved |
+| Spelling & Vowel Sounds | Pending | Pending | Pending | Blocked |
+| Rooms & Furniture | Pending | Pending | Pending | Not approved |
+| Finding Your Way | Pending | Pending | Pending | Not approved |
+
+Approval must be recorded by the responsible reviewer; a proposed script in this document is not itself an approval.
