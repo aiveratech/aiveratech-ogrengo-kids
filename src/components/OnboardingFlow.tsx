@@ -973,7 +973,7 @@ export function OnboardingFlow({
                         setAuthError(isTr ? (res.errorTr || 'Giriş başarısız.') : (res.errorEn || 'Sign in failed.'));
                         return;
                       }
-                      setStep('plan');
+                      setStep(res.onboardingCompleted ? 'plan' : 'profile');
                     }
                   } finally {
                     setAuthBusy(false);
