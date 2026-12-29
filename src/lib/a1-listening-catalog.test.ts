@@ -83,6 +83,32 @@ test('apple listening uses familiar A1 Unit 7 vocabulary as distractors', () => 
   assert.equal(activity.publication_readiness, 'needs_audio_visual_and_pedagogy_review');
 });
 
+test('personal-introduction listening matches the exact canonical name example', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-006');
+  assert.ok(activity);
+  assert.equal(activity.title, 'My name is Deniz');
+  assert.equal(activity.audio.transcript, 'My name is Deniz.');
+  assert.equal(activity.answer_key, 'Deniz');
+  assert.equal(activity.prerequisite_content.status, 'existing_content_aligned');
+});
+
+test('How are you listening uses the full response explicitly taught in A1 Unit 2', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-007');
+  assert.ok(activity);
+  assert.equal(activity.audio.transcript, 'How are you?');
+  assert.equal(activity.answer_key, 'I am fine, thank you.');
+  assert.ok(!activity.options.some((option) => option.label.includes("I'm")));
+  assert.equal(activity.prerequisite_content.status, 'existing_content_aligned');
+});
+
+test('chair-by-desk canonical listening remains blocked until by and desk are explicitly taught', () => {
+  const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-010');
+  assert.ok(activity);
+  assert.equal(activity.curriculum_alignment.exercise_id, 'ex_a1_8_3');
+  assert.equal(activity.prerequisite_content.status, 'content_gap');
+  assert.equal(activity.publication_readiness, 'blocked_until_by_and_desk_explicitly_taught');
+});
+
 test('A1 sound activity preserves the selected spoken-word recognition task', () => {
   const activity = catalog.activities.find((item) => item.activity_id === 'a1-listen-004');
   assert.ok(activity);
