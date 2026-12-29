@@ -618,22 +618,22 @@
       },
       "integration_status": "proposed_not_integrated",
       "prerequisite_content": {
-        "status": "new_vocabulary_required",
+        "status": "prerequisite_draft_authored_not_runtime",
         "items": [
           "hungry",
           "sleepy",
           "happy"
         ],
-        "evidence": "Hungry, sleepy and happy are not in the inspected vocabulary bank; add feelings/needs vocabulary."
+        "evidence": "The detailed Feelings and Needs draft teaches hungry, sleepy and happy and models I am + feeling statements. The lesson remains editorial-only, not runtime-integrated, and requires language, child-pedagogy and visual review."
       },
-      "publication_readiness": "blocked_until_prerequisite_content_added",
+      "publication_readiness": "blocked_pending_editorial_review_and_runtime_integration",
       "curriculum_alignment": {
         "id": "a1-listen-008",
         "unit": null,
         "lesson": null,
         "evidence": [],
-        "status": "new_vocabulary_required",
-        "note": "Hungry, sleepy and happy are not in the inspected vocabulary bank; add feelings/needs vocabulary."
+        "status": "prerequisite_draft_authored_not_runtime",
+        "note": "The detailed Feelings and Needs draft teaches hungry, sleepy and happy and models I am + feeling statements. The lesson remains editorial-only, not runtime-integrated, and requires language, child-pedagogy and visual review."
       }
     },
     {
