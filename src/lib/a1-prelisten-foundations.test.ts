@@ -43,6 +43,9 @@ test('animal lesson teaches all four animal names before the animal listening as
   assertLessonShape(animals, 'a1-prelisten-animals-01', ['cat', 'elephant', 'lion', 'giraffe']);
   assert.ok(animals.dependencies.unlocks.includes('a1-listen-003'));
   assert.ok(animals.dependencies.also_supports.includes('a1-listen-009'));
+  const animalPath = path.lessons.find((item: any) => item.lesson_id === animals.lesson_id);
+  assert.ok(animalPath);
+  assert.ok(!animalPath.activities_unlocked.includes('a1-listen-009'), 'cat action listening must remain locked until the actions lesson is complete');
   assert.ok(animals.assessment_gate.before_unlock.includes('a1-listen-003'));
 });
 
