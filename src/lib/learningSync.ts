@@ -101,7 +101,7 @@ export interface QueuedLearningEvent {
   nextRetryAt: number;
 }
 
-const QUEUE_STORAGE_KEY = 'ogrengo_pending_sync_v1';
+const QUEUE_STORAGE_PREFIX = 'ogrengo_pending_sync_v2:';
 const MAX_QUEUE_LENGTH = 200;
 
 type StatusListener = (status: SyncStatusState) => void;
@@ -141,10 +141,10 @@ export function computeRetryDelayMs(attempts: number): number {
   return Math.min(300_000, 1500 * Math.pow(2, safeAttempts - 1));
 }
 
-function readQueueFromStorage(): QueuedLearningEvent[] {
+function readQueueFromStorage(storageKey: string): QueuedLearningEvent[] {
   if (typeof window === 'undefined' || !window.localStorage) return [];
   try {
-    const raw = window.localStorage.getItem(QUEUE_STORAGE_KEY);
+    const raw = window.localStorage.getItem(storageKey);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? (parsed as QueuedLearningEvent[]) : [];
@@ -153,10 +153,10 @@ function readQueueFromStorage(): QueuedLearningEvent[] {
   }
 }
 
-function writeQueueToStorage(queue: QueuedLearningEvent[]): void {
+function writeQueueToStorage(storageKey: string, queue: QueuedLearningEvent[]): void {
   if (typeof window === 'undefined' || !window.localStorage) return;
   try {
-    window.localStorage.setItem(QUEUE_STORAGE_KEY, JSON.stringify(queue));
+    window.localStorage.setItem(storageKey, JSON.stringify(queue));
   } catch {
     // Storage quota full — silently keep in-memory queue.
   }
@@ -192,6 +192,7 @@ class LearningSyncManager {
   private queue: QueuedLearningEvent[] = [];
   private flushing = false;
   private initialized = false;
+  private activeUserId: string | null = null;
   private retryTimer: number | null = null;
   private statusListeners = new Set<StatusListener>();
   private snapshotListeners = new Set<SnapshotListener>();
@@ -204,16 +205,8 @@ class LearningSyncManager {
   init() {
     if (this.initialized || typeof window === 'undefined') return;
     this.initialized = true;
-    this.queue = readQueueFromStorage();
-    this.updateStatus(
-      this.queue.length > 0
-        ? {
-            kind: 'queued',
-            pendingCount: this.queue.length,
-            messageTr: `${this.queue.length} öğrenme kaydı eşitlenmeyi bekliyor.`,
-          }
-        : { kind: 'idle', pendingCount: 0, messageTr: '' }
-    );
+    // Queues are loaded only after the authenticated user identity is known.
+    this.updateStatus({ kind: 'idle', pendingCount: 0, messageTr: '' });
 
     window.addEventListener('online', () => {
       void this.flushQueue(true);
@@ -257,9 +250,29 @@ class LearningSyncManager {
     }
   }
 
+  private storageKey(userId: string): string {
+    return `${QUEUE_STORAGE_PREFIX}${userId}`;
+  }
+
+  setSessionUser(userId: string | null) {
+    this.init();
+    if (this.activeUserId === userId) return;
+    if (this.activeUserId) {
+      writeQueueToStorage(this.storageKey(this.activeUserId), this.queue);
+    }
+    if (this.retryTimer && typeof window !== 'undefined') window.clearTimeout(this.retryTimer);
+    this.retryTimer = null;
+    this.flushing = false;
+    this.activeUserId = userId;
+    this.queue = userId ? readQueueFromStorage(this.storageKey(userId)) : [];
+    this.updateStatus(this.queue.length > 0
+      ? { kind: 'queued', pendingCount: this.queue.length, messageTr: `${this.queue.length} öğrenme kaydı eşitlenmeyi bekliyor.` }
+      : { kind: 'idle', pendingCount: 0, messageTr: '' });
+  }
+
   private persistQueue(next: QueuedLearningEvent[]) {
     this.queue = next;
-    writeQueueToStorage(next);
+    if (this.activeUserId) writeQueueToStorage(this.storageKey(this.activeUserId), next);
   }
 
   clearQueueOnSignOut() {
@@ -268,14 +281,9 @@ class LearningSyncManager {
       this.retryTimer = null;
     }
     this.flushing = false;
-    this.persistQueue([]);
-    if (typeof window !== 'undefined' && window.localStorage) {
-      try {
-        window.localStorage.removeItem(QUEUE_STORAGE_KEY);
-      } catch {
-        // Ignore
-      }
-    }
+    if (this.activeUserId) writeQueueToStorage(this.storageKey(this.activeUserId), this.queue);
+    this.activeUserId = null;
+    this.queue = [];
     this.updateStatus({ kind: 'idle', pendingCount: 0, messageTr: '' });
   }
 
@@ -339,6 +347,10 @@ class LearningSyncManager {
     idempotencyKey: string
   ) {
     this.init();
+    if (!this.activeUserId) {
+      this.updateStatus({ kind: 'warning', pendingCount: this.queue.length, messageTr: 'Öğrenme kaydı için kullanıcı oturumu doğrulanmalı.' });
+      return;
+    }
     const event: QueuedLearningEvent = {
       id: idempotencyKey,
       type,
@@ -396,7 +408,7 @@ class LearningSyncManager {
   }
 
   async flushQueue(force = false): Promise<void> {
-    if (this.flushing || this.queue.length === 0) return;
+    if (!this.activeUserId || this.flushing || this.queue.length === 0) return;
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
       this.updateStatus({
         kind: 'queued',
@@ -407,7 +419,7 @@ class LearningSyncManager {
     }
 
     const session = await getActiveSupabaseSession();
-    if (!session?.access_token) {
+    if (!session?.access_token || session.user.id !== this.activeUserId) {
       return;
     }
 
