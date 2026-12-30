@@ -44,7 +44,7 @@ export function LearningMap({ state, onStartLesson }: LearningMapProps) {
     setActiveUnit(
       firstIncomplete || CURRICULUM_UNITS.find((unit) => unit.cefr === initialLevel) || null
     );
-  }, [initialLevel]);
+  }, [initialLevel, state.lessonProgress]);
 
   const unitsForLevel = CURRICULUM_UNITS.filter((u) => u.cefr === selectedCefr);
   const completedLessons = unitsForLevel.flatMap((u) =>
