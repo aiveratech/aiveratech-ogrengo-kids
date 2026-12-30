@@ -2384,7 +2384,7 @@ app.post('/api/learning/lesson-complete', requireAuth, async (req: Authenticated
   const nextBestScore = Math.max(existingProg?.best_score || 0, score);
   const nextAttempts = (existingProg?.attempts || 0) + 1;
 
-  await adminClient.from('user_progress').upsert(
+  const { error: progressSaveError } = await adminClient.from('user_progress').upsert(
     {
       user_id: auth.userId,
       lesson_id: lessonRow.id,
@@ -2395,6 +2395,24 @@ app.post('/api/learning/lesson-complete', requireAuth, async (req: Authenticated
     },
     { onConflict: 'user_id,lesson_id' }
   );
+
+  // Never report a successful lesson completion when the authoritative progress write failed.
+  if (progressSaveError) {
+    console.error('[learning/lesson-complete] progress upsert failed', {
+      userId: auth.userId,
+      lessonSlug,
+      code: progressSaveError.code,
+      message: progressSaveError.message,
+    });
+    sendError(
+      res,
+      500,
+      'PROGRESS_SAVE_FAILED',
+      'Unable to persist lesson progress.',
+      'Ders ilerlemesi kaydedilemedi. Bağlantınızı kontrol edip yeniden deneyin.'
+    );
+    return;
+  }
 
   let xpAwarded = 0;
   let alreadyAwarded = alreadyCompleted;
