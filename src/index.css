@@ -65,7 +65,7 @@
 }
 
 .mobile-content-safe-bottom {
-  padding-bottom: calc(7rem + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(9rem + env(safe-area-inset-bottom, 0px));
 }
 
 @keyframes waveBar {
