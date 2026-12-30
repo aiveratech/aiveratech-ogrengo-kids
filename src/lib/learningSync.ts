@@ -103,7 +103,6 @@ export interface QueuedLearningEvent {
 
 const QUEUE_STORAGE_KEY = 'ogrengo_pending_sync_v1';
 const MAX_QUEUE_LENGTH = 200;
-const MAX_RETRY_ATTEMPTS = 8; // retained for compatibility; queued learning events are never discarded automatically.
 
 type StatusListener = (status: SyncStatusState) => void;
 type SnapshotListener = (snapshot: AuthoritativeLearningSnapshot) => void;
