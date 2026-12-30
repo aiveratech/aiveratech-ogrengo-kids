@@ -935,13 +935,19 @@ export function LessonPlayer({
                     <p className="text-[11px] font-semibold uppercase tracking-wide opacity-75">
                       {isTr ? 'Birlikte öğrenelim' : 'Let’s learn together'}
                     </p>
-                    <p className="font-display text-base font-extrabold">
-                      {exercise.answerKey}
-                    </p>
                     {PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)] && (
-                      <p className="text-xs opacity-80">
-                        {PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)].tr}
-                      </p>
+                      <div className="flex items-center gap-2 mt-1">
+                        <div className="w-12 h-12 rounded-xl bg-white/70 border border-[#FCD34D] flex items-center justify-center overflow-hidden">
+                          <WordIllustration word={normalizePreA1Word(exercise.answerKey)} size="small" />
+                        </div>
+                        <div className="min-w-0">
+                          <p className="font-display text-base font-extrabold">{exercise.answerKey}</p>
+                          <p className="text-xs opacity-80">{PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)].tr}</p>
+                        </div>
+                      </div>
+                    )}
+                    {!PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)] && (
+                      <p className="font-display text-base font-extrabold mt-1">{exercise.answerKey}</p>
                     )}
                   </div>
                   <button
@@ -970,19 +976,31 @@ export function LessonPlayer({
             {isTr ? 'Kontrol Et' : 'Check Answer'}
           </button>
         ) : (
-          <button
-            onClick={handleNext}
-            className="w-full min-h-[52px] rounded-2xl bg-[#0D2B6B] hover:bg-[#173E8C] text-white font-display font-bold text-base inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
-          >
-            {index + 1 === lesson.exercises.length
-              ? isTr
-                ? 'Sonuçları Gör'
-                : 'View Results'
-              : isTr
-                ? 'Devam Et'
-                : 'Continue'}
-            <ArrowRight className="w-5 h-5" />
-          </button>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {!isCorrect && (
+              <button
+                type="button"
+                onClick={resetInputs}
+                className="w-full min-h-[52px] rounded-2xl border-2 border-[#DCE6F5] bg-white hover:bg-[#F4F8FD] text-[#0D2B6B] font-display font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
+              >
+                <RotateCcw className="w-4 h-4" />
+                {isTr ? 'Bir Kez Daha Dene' : 'Try Once More'}
+              </button>
+            )}
+            <button
+              onClick={handleNext}
+              className="w-full min-h-[52px] rounded-2xl bg-[#0D2B6B] hover:bg-[#173E8C] text-white font-display font-bold text-base inline-flex items-center justify-center gap-2 cursor-pointer transition-colors"
+            >
+              {index + 1 === lesson.exercises.length
+                ? isTr
+                  ? 'Sonuçları Gör'
+                  : 'View Results'
+                : isTr
+                  ? 'Devam Et'
+                  : 'Continue'}
+              <ArrowRight className="w-5 h-5" />
+            </button>
+          </div>
         )}
       </div>
     </div>
