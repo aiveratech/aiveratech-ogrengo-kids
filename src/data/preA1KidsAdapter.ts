@@ -11,7 +11,7 @@ import colorsDraft from '../../docs/curriculum/pre-a1-colors-micro-sessions-v1.j
 import animalsDraft from '../../docs/curriculum/pre-a1-animals-micro-sessions-v1.json';
 
 type Bilingual = string | { en?: string; tr?: string };
-type Target = string | { id?: string; en?: string; tr?: string };
+type Target = string | { id?: string; en?: string; tr?: string; pronunciation?: string };
 type Phase = {
   id?: string;
   type?: string;
@@ -84,6 +84,15 @@ function bilingual(value: Bilingual | undefined, fallback = '') {
 function targetText(value: Target | undefined): string {
   if (typeof value === 'string') return value;
   return value?.en || value?.id || '';
+}
+
+function targetTranslation(value: Target | undefined): string {
+  if (typeof value === 'string') return value;
+  return value?.tr || value?.en || value?.id || '';
+}
+
+function vocabId(value: string): string {
+  return `v_kids_${value.trim().toLocaleLowerCase('en-US').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')}`;
 }
 
 function sessionList(draft: Draft): Session[] {
@@ -222,7 +231,7 @@ function buildDraftUnit(draft: Draft, unitNumber: number): CurriculumUnit {
       summaryTr: 'Kelimeyi dinle ve doğru seçeneği işaretle.',
       examples: [{ en: 'Listen. Choose.', tr: 'Dinle. Seç.' }],
     },
-    vocabIds: [],
+    vocabIds: uniqueTargets.map(vocabId),
     lessons,
   };
 }
@@ -245,3 +254,32 @@ const drafts = [
 export const PRE_A1_KIDS_UNITS: CurriculumUnit[] = drafts.map((draft, index) =>
   buildDraftUnit(draft, index + 2),
 );
+
+
+// Stable vocabulary records make every editorial Pre-A1 target available in WordsHub and SRS.
+const preA1VocabById = new Map<string, import('../types').VocabItem>();
+for (const draft of drafts) {
+  const unitId = `u_kids_${draft.content_id}`;
+  for (const session of sessionList(draft)) {
+    for (const target of session.new_targets || []) {
+      const term = targetText(target).trim();
+      if (!term) continue;
+      const id = vocabId(term);
+      if (preA1VocabById.has(id)) continue;
+      preA1VocabById.set(id, {
+        id,
+        unitId,
+        cefr: 'Pre-A1',
+        term,
+        translationTr: targetTranslation(target),
+        phonetic: typeof target === 'string' ? '' : target.pronunciation || '',
+        partOfSpeech: 'word',
+        exampleEn: term,
+        exampleTr: targetTranslation(target),
+        icon: 'Book',
+        difficulty: 1,
+      });
+    }
+  }
+}
+export const PRE_A1_KIDS_VOCAB = [...preA1VocabById.values()];
