@@ -1031,7 +1031,10 @@ export function ProfileHub({
               <input
                 type="email"
                 value={state.parentalControls.parentEmail}
-                onChange={(e) => onUpdateParental({ parentEmail: e.target.value })}
+                onChange={(e) => {
+                  setConsentDeclarationAccepted(false);
+                  onUpdateParental({ parentEmail: e.target.value });
+                }}
                 placeholder="parent@example.com"
                 className="flex-1 min-w-[200px] min-h-[42px] px-3.5 rounded-xl border border-[#DCE6F5] bg-white text-sm"
               />
