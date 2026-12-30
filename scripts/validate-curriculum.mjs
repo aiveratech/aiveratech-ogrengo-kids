@@ -98,8 +98,15 @@ for (const file of files) {
       if (key) {
         const normalized = normalizeWord(key);
         allNewTargets.add(normalized);
-        if (!visualLabels.has(normalized)) errors.push(`${file}/${session.id}: target '${key}' has no Turkish visual label mapping`);
-        if (!illustratedWords.has(normalized)) errors.push(`${file}/${session.id}: target '${key}' has no dedicated illustration branch`);
+        // Color lessons use the dedicated color-swatch renderer in LessonPlayer,
+        // not the vocabulary illustration/translation card pipeline.
+        const usesDedicatedColorRenderer = file === 'pre-a1-colors-micro-sessions-v1.json';
+        if (!usesDedicatedColorRenderer && !visualLabels.has(normalized)) {
+          errors.push(`${file}/${session.id}: target '${key}' has no Turkish visual label mapping`);
+        }
+        if (!usesDedicatedColorRenderer && !illustratedWords.has(normalized)) {
+          errors.push(`${file}/${session.id}: target '${key}' has no dedicated illustration branch`);
+        }
       } else errors.push(`${file}/${session.id}: invalid new target entry`);
     }
 
