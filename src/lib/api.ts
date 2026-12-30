@@ -251,7 +251,7 @@ export function evaluatePronunciationAudio(payload: {
   });
 }
 
-export function requestParentalConsentCode(parentEmail: string): Promise<{
+export function requestParentalConsentCode(parentEmail: string, declarationAccepted: boolean): Promise<{
   ok: boolean;
   parentEmail: string;
   expiresAt: string;
@@ -260,7 +260,7 @@ export function requestParentalConsentCode(parentEmail: string): Promise<{
 }> {
   return authenticatedRequest('/api/auth/parental-consent/request', {
     method: 'POST',
-    body: { parentEmail },
+    body: { parentEmail, declarationAccepted },
   });
 }
 
