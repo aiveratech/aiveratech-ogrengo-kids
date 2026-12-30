@@ -1981,6 +1981,7 @@ async function buildAuthoritativeLearningState(adminClient: SupabaseClient, user
     streakRes,
     progressRes,
     reviewRes,
+    preA1ReviewRes,
     missionDefsRes,
     userMissionsRes,
     earnedAchRes,
@@ -2001,6 +2002,10 @@ async function buildAuthoritativeLearningState(adminClient: SupabaseClient, user
     adminClient
       .from('review_schedule')
       .select('vocabulary_id, interval_days, ease_factor, exposure_count, correct_count, incorrect_count, avg_response_ms, retention_score, last_reviewed_at, next_review_at, vocabulary(slug)')
+      .eq('user_id', userId),
+    adminClient
+      .from('pre_a1_review_schedule')
+      .select('vocab_slug, interval_days, ease_factor, exposure_count, correct_count, incorrect_count, avg_response_ms, retention_score, last_reviewed_at, next_review_at')
       .eq('user_id', userId),
     adminClient.from('daily_missions').select('id, code, title_en, title_tr, target_value, xp_reward, mission_type'),
     adminClient.from('user_missions').select('mission_id, progress_value, completed, mission_date').eq('user_id', userId).eq('mission_date', today),
@@ -2097,6 +2102,33 @@ async function buildAuthoritativeLearningState(adminClient: SupabaseClient, user
         nextReviewAt: r.next_review_at || new Date().toISOString(),
       };
     }
+  }
+
+  for (const r of (preA1ReviewRes.data || []) as Array<{
+    vocab_slug: string;
+    interval_days: number;
+    ease_factor: number;
+    exposure_count: number;
+    correct_count: number;
+    incorrect_count: number;
+    avg_response_ms: number;
+    retention_score: number;
+    last_reviewed_at: string | null;
+    next_review_at: string | null;
+  }>) {
+    totalWordsReviewed += r.exposure_count || 0;
+    reviewSchedule[r.vocab_slug] = {
+      vocabId: r.vocab_slug,
+      intervalDays: r.interval_days,
+      easeFactor: Number(r.ease_factor) || 2.5,
+      exposures: r.exposure_count || 0,
+      correctCount: r.correct_count || 0,
+      incorrectCount: r.incorrect_count || 0,
+      avgResponseMs: r.avg_response_ms || 0,
+      retentionScore: Number(r.retention_score) || 0,
+      lastReviewedAt: r.last_reviewed_at,
+      nextReviewAt: r.next_review_at || new Date().toISOString(),
+    };
   }
 
   const missionProgressMap = new Map(
