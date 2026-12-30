@@ -126,10 +126,22 @@ export default function App() {
           Object.keys(snapshot.lessonProgress).length > 0 || snapshot.curriculumSeeded
             ? snapshot.lessonProgress
             : prev.lessonProgress,
-        reviewSchedule:
-          Object.keys(snapshot.reviewSchedule).length > 0 || snapshot.curriculumSeeded
-            ? snapshot.reviewSchedule
-            : prev.reviewSchedule,
+        // Preserve locally tracked Pre-A1 cards that are not seeded in Supabase yet.
+        // For cards present on both sides, keep the most recently reviewed state.
+        reviewSchedule: Object.entries(snapshot.reviewSchedule).reduce(
+          (merged, [vocabId, serverCard]) => {
+            const localCard = merged[vocabId];
+            const serverIsNewer =
+              !localCard?.lastReviewedAt ||
+              Boolean(
+                serverCard.lastReviewedAt &&
+                  serverCard.lastReviewedAt >= localCard.lastReviewedAt
+              );
+            if (serverIsNewer) merged[vocabId] = serverCard;
+            return merged;
+          },
+          { ...prev.reviewSchedule }
+        ),
         earnedAchievements: snapshot.earnedAchievements,
         completedMissionDates: {
           ...prev.completedMissionDates,
