@@ -1,7 +1,8 @@
 import type { CurriculumUnit, ExerciseItem, LessonItem, VocabItem } from '../types';
-import { PRE_A1_KIDS_UNITS } from './preA1KidsAdapter';
+import { PRE_A1_KIDS_UNITS, PRE_A1_KIDS_VOCAB } from './preA1KidsAdapter';
 
 export const VOCABULARY_BANK: VocabItem[] = [
+  ...PRE_A1_KIDS_VOCAB,
   // Pre-A1
   { id: 'v_hello', unitId: 'u_pre_1', cefr: 'Pre-A1', term: 'Hello', translationTr: 'Merhaba', phonetic: '/həˈloʊ/', partOfSpeech: 'interjection', exampleEn: 'Hello! I am Ali.', exampleTr: 'Merhaba! Ben Ali.', icon: 'Wave', difficulty: 1 },
   { id: 'v_book', unitId: 'u_pre_1', cefr: 'Pre-A1', term: 'Book', translationTr: 'Kitap', phonetic: '/bʊk/', partOfSpeech: 'noun', exampleEn: 'This is my English book.', exampleTr: 'Bu benim İngilizce kitabım.', icon: 'Book', difficulty: 1 },
