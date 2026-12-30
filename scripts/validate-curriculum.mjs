@@ -19,6 +19,18 @@ const targetKey = (target) => {
   return null;
 };
 
+const lessonPlayerSource = await readFile(join(process.cwd(), 'src', 'components', 'LessonPlayer.tsx'), 'utf8');
+const illustrationSource = await readFile(join(process.cwd(), 'src', 'components', 'WordIllustration.tsx'), 'utf8');
+
+const visualMapMatch = lessonPlayerSource.match(/const PRE_A1_WORD_VISUALS:[\s\S]*?= \{([\s\S]*?)\n\};/);
+if (!visualMapMatch) throw new Error('PRE_A1_WORD_VISUALS mapping was not found.');
+const visualLabels = new Set([...visualMapMatch[1].matchAll(/(?:'([^']+)'|([a-z][a-z0-9_]*))\s*:/g)].map((match) => (match[1] ?? match[2]).trim().toLowerCase()));
+const illustratedWords = new Set([...illustrationSource.matchAll(/\bword === '([^']+)'/g)].map((match) => match[1]));
+for (const match of illustrationSource.matchAll(/\[([^\]]+)\]\.includes\(word\)/g)) {
+  for (const word of match[1].matchAll(/'([^']+)'/g)) illustratedWords.add(word[1]);
+}
+const normalizeWord = (value) => value.trim().toLowerCase().replace(/\s+/g, ' ');
+
 const errors = [];
 const summaries = [];
 
@@ -83,8 +95,12 @@ for (const file of files) {
     const targets = Array.isArray(session.new_targets) ? session.new_targets : [];
     for (const target of targets) {
       const key = targetKey(target);
-      if (key) allNewTargets.add(key);
-      else errors.push(`${file}/${session.id}: invalid new target entry`);
+      if (key) {
+        const normalized = normalizeWord(key);
+        allNewTargets.add(normalized);
+        if (!visualLabels.has(normalized)) errors.push(`${file}/${session.id}: target '${key}' has no Turkish visual label mapping`);
+        if (!illustratedWords.has(normalized)) errors.push(`${file}/${session.id}: target '${key}' has no dedicated illustration branch`);
+      } else errors.push(`${file}/${session.id}: invalid new target entry`);
     }
 
     const stageOf = (phase) => phase.type ?? phase.stage;
