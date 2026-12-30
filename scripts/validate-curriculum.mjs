@@ -111,6 +111,30 @@ for (const file of files) {
     }
 
     const stageOf = (phase) => phase.type ?? phase.stage;
+
+    const newTargets = Array.isArray(session.new_targets) ? session.new_targets : [];
+    if (newTargets.length > 3) {
+      errors.push(`${file}/${session.id}: exceeds the maximum of 3 new spoken targets (found ${newTargets.length})`);
+    }
+    if (Number.isFinite(declaredDuration) && (declaredDuration < 240 || declaredDuration > 360)) {
+      errors.push(`${file}/${session.id}: session duration must be 240–360 seconds (found ${declaredDuration})`);
+    }
+
+    for (const phase of timeline.filter((item) => ['guided_choice', 'guided-choice'].includes(stageOf(item)))) {
+      const choices = Array.isArray(phase.choices) ? phase.choices : phase.options;
+      const correct = typeof phase.correct === 'string' ? phase.correct : targetKey(phase.target);
+      if (!Array.isArray(choices) || choices.length < 2) {
+        errors.push(`${file}/${session.id}/${phase.id ?? 'phase'}: guided choice must provide at least 2 options`);
+        continue;
+      }
+      const normalizedChoices = choices.map((choice) => normalizeWord(String(choice)));
+      if (new Set(normalizedChoices).size !== normalizedChoices.length) {
+        errors.push(`${file}/${session.id}/${phase.id ?? 'phase'}: guided choice contains duplicate options`);
+      }
+      if (!correct || !normalizedChoices.includes(normalizeWord(correct))) {
+        errors.push(`${file}/${session.id}/${phase.id ?? 'phase'}: correct answer is missing from guided-choice options`);
+      }
+    }
     const modelTargets = new Set(
       timeline
         .filter((phase) => stageOf(phase) === 'model' && phase.target)
