@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: ogrengo-android-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   android-debug:
@@ -56,6 +56,9 @@ jobs:
 
       - name: Install JavaScript dependencies
         run: bun install --frozen-lockfile
+
+      - name: Validate learning content
+        run: bun run content:validate
 
       - name: TypeScript validation
         run: bun run lint

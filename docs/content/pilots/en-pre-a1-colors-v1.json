@@ -1,0 +1,592 @@
+{
+  "content_id": "en-pre-a1-colors-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "colors",
+  "status": "draft",
+  "title": {
+    "en": "Colors",
+    "tr": "Renkler"
+  },
+  "summary": {
+    "tr": "Öğrenci temel renk sözcüklerini görsel ve tanıdık nesnelerle tanır, ayırt eder ve adlandırır."
+  },
+  "learning_objectives": [
+    {
+      "code": "COL-PREA1-01",
+      "statement_tr": "En az altı temel renk sözcüğünü görsel destekle tanır.",
+      "evidence": "Görsel-kelime eşleştirmesinde en az 6/8 doğru."
+    },
+    {
+      "code": "COL-PREA1-02",
+      "statement_tr": "Duyduğu veya gördüğü temel renk sözcüğünü uygun renkle eşleştirir.",
+      "evidence": "Dinleme/görsel eşleştirmesinde en az 4/5 doğru."
+    },
+    {
+      "code": "COL-PREA1-03",
+      "statement_tr": "Tanıdık bir nesnenin rengini tek kelimeyle ifade eder.",
+      "evidence": "En az dört nesnenin rengini İngilizce söyler."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "red",
+      "translation_tr": "kırmızı",
+      "ipa": "/red/",
+      "pronunciation_hint_tr": "red",
+      "example_en": "A red apple.",
+      "example_tr": "Kırmızı bir elma."
+    },
+    {
+      "term": "blue",
+      "translation_tr": "mavi",
+      "ipa": "/bluː/",
+      "pronunciation_hint_tr": "bluu",
+      "example_en": "A blue bag.",
+      "example_tr": "Mavi bir çanta."
+    },
+    {
+      "term": "yellow",
+      "translation_tr": "sarı",
+      "ipa": "/ˈjel.oʊ/",
+      "pronunciation_hint_tr": "yelou",
+      "example_en": "A yellow sun.",
+      "example_tr": "Sarı bir güneş."
+    },
+    {
+      "term": "green",
+      "translation_tr": "yeşil",
+      "ipa": "/ɡriːn/",
+      "pronunciation_hint_tr": "griin",
+      "example_en": "A green leaf.",
+      "example_tr": "Yeşil bir yaprak."
+    },
+    {
+      "term": "orange",
+      "translation_tr": "turuncu",
+      "ipa": "/ˈɔːr.ɪndʒ/",
+      "pronunciation_hint_tr": "orınc",
+      "example_en": "An orange ball.",
+      "example_tr": "Turuncu bir top."
+    },
+    {
+      "term": "purple",
+      "translation_tr": "mor",
+      "ipa": "/ˈpɝː.pəl/",
+      "pronunciation_hint_tr": "pörpıl",
+      "example_en": "A purple flower.",
+      "example_tr": "Mor bir çiçek."
+    },
+    {
+      "term": "pink",
+      "translation_tr": "pembe",
+      "ipa": "/pɪŋk/",
+      "pronunciation_hint_tr": "pink",
+      "example_en": "A pink cup.",
+      "example_tr": "Pembe bir fincan."
+    },
+    {
+      "term": "brown",
+      "translation_tr": "kahverengi",
+      "ipa": "/braʊn/",
+      "pronunciation_hint_tr": "braun",
+      "example_en": "A brown dog.",
+      "example_tr": "Kahverengi bir köpek."
+    },
+    {
+      "term": "black",
+      "translation_tr": "siyah",
+      "ipa": "/blæk/",
+      "pronunciation_hint_tr": "blek",
+      "example_en": "A black shoe.",
+      "example_tr": "Siyah bir ayakkabı."
+    },
+    {
+      "term": "white",
+      "translation_tr": "beyaz",
+      "ipa": "/waɪt/",
+      "pronunciation_hint_tr": "vayt",
+      "example_en": "A white cloud.",
+      "example_tr": "Beyaz bir bulut."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Gör ve fark et",
+      "instruction_tr": "Renk kartlarını incele. Aynı renkteki nesneleri bul.",
+      "learner_action_tr": "Renkleri görsel olarak ayırt eder."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve eşleştir",
+      "instruction_tr": "Öğretmen/kayıt renk adını söyler; doğru renk kartını seç.",
+      "learner_action_tr": "Duyduğu kelimeyi renk ile eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "repeat",
+      "title_tr": "Tekrar et",
+      "instruction_tr": "Renk adını dinle ve sesli tekrar et.",
+      "learner_action_tr": "Kelimenin telaffuzunu taklit eder."
+    },
+    {
+      "stage": "identify",
+      "title_tr": "Bul ve adlandır",
+      "instruction_tr": "Çevrende gördüğün bir nesnenin rengini söyle.",
+      "learner_action_tr": "Renk kelimesini bağlam içinde kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini dene",
+      "instruction_tr": "Eşleştirme ve kısa tanıma sorularını tamamla.",
+      "learner_action_tr": "Kazanımını gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük, sade renk kartları; iki seçenekli eşleştirme; kısa tekrar; yetişkin eşliği.",
+      "avoid_tr": "Uzun yazılı yönerge ve süre baskısı."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Nesne bulma, boyama, sürükle-bırak eşleştirme ve tek kelimelik yanıt.",
+      "avoid_tr": "Soyut dilbilgisi açıklamaları."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Sınıf/ev nesnelerini sınıflandırma, kısa etiketleme ve basit betimleme.",
+      "avoid_tr": "Bebeksi görsel dil."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Günlük eşya, kıyafet ve tasarım bağlamlarında hızlı görevler; kısa diyalog.",
+      "avoid_tr": "Çocuklaştırılmış anlatım."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Alışveriş, yön tarifleri, kıyafet ve iş/yaşam bağlamları; okunabilir arayüz ve isteğe bağlı ses tekrarı.",
+      "avoid_tr": "Yaşa dayalı varsayımlar ve gereksiz oyunlaştırma."
+    }
+  ],
+  "activities": [
+    {
+      "id": "COL-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“red” hangi renktir?",
+      "options": [
+        "Kırmızı",
+        "Mavi",
+        "Yeşil"
+      ],
+      "answer_key": "Kırmızı",
+      "explanation_tr": "Red, kırmızı demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the correct meaning of “red”.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“blue” hangi renktir?",
+      "options": [
+        "Sarı",
+        "Mavi",
+        "Mor"
+      ],
+      "answer_key": "Mavi",
+      "explanation_tr": "Blue, mavi demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the correct meaning of “blue”.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“yellow” hangi renktir?",
+      "options": [
+        "Beyaz",
+        "Siyah",
+        "Sarı"
+      ],
+      "answer_key": "Sarı",
+      "explanation_tr": "Yellow, sarı demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the correct meaning of “yellow”.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "prompt_tr": "“green” hangi renktir?",
+      "options": [
+        "Yeşil",
+        "Turuncu",
+        "Pembe"
+      ],
+      "answer_key": "Yeşil",
+      "explanation_tr": "Green, yeşil demektir.",
+      "activity_pattern": "multiple_choice",
+      "prompt_en": "Choose the correct meaning of “green”.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q05",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Orange kelimesini doğru Türkçe anlamıyla eşleştir.",
+      "pairs": [
+        {
+          "left": "orange",
+          "right": "turuncu"
+        },
+        {
+          "left": "purple",
+          "right": "mor"
+        },
+        {
+          "left": "pink",
+          "right": "pembe"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Üç kelimenin anlamını birlikte tekrar et.",
+      "activity_pattern": "matching",
+      "prompt_en": "Match each colour word to its Turkish meaning.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "prompt_tr": "Brown, black ve white kelimelerini anlamlarıyla eşleştir.",
+      "pairs": [
+        {
+          "left": "brown",
+          "right": "kahverengi"
+        },
+        {
+          "left": "black",
+          "right": "siyah"
+        },
+        {
+          "left": "white",
+          "right": "beyaz"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Renk adlarını nesne örnekleriyle pekiştir.",
+      "activity_pattern": "matching",
+      "prompt_en": "Match each colour word to its Turkish meaning.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q07",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Kayıt metninde “blue” kelimesini duyduğunda mavi kartını seç.",
+      "answer_key": "blue",
+      "audio_status": "recording_required",
+      "activity_pattern": "listening_script",
+      "prompt_en": "Listen and choose the blue colour card.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "audio_text_en": "Blue."
+    },
+    {
+      "id": "COL-Q08",
+      "band": "all",
+      "type": "listening",
+      "prompt_tr": "Kayıt metninde “green” kelimesini duyduğunda yeşil kartını seç.",
+      "answer_key": "green",
+      "audio_status": "recording_required",
+      "activity_pattern": "listening_script",
+      "prompt_en": "Listen and choose the green colour card.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "audio_text_en": "Green."
+    },
+    {
+      "id": "COL-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Kırmızı elma görselini seç.",
+      "asset_required": "red_apple",
+      "answer_key": "red_apple",
+      "activity_pattern": "image_identification",
+      "prompt_en": "Choose the picture of a red apple.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Kırmızı bir elma."
+    },
+    {
+      "id": "COL-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "prompt_tr": "Sarı güneş görselini seç.",
+      "asset_required": "yellow_sun",
+      "answer_key": "yellow_sun",
+      "activity_pattern": "image_identification",
+      "prompt_en": "Choose the picture of a yellow sun.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "asset_alt_text_tr": "Sarı bir güneş."
+    },
+    {
+      "id": "COL-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "prompt_tr": "Kırmızı kartı bul: red.",
+      "options": [
+        "red_card",
+        "blue_card"
+      ],
+      "answer_key": "red_card",
+      "activity_pattern": "two_choice",
+      "prompt_en": "Find the red card.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1
+    },
+    {
+      "id": "COL-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "prompt_tr": "Yeşil karta dokun ve “green” kelimesini tekrar et.",
+      "expected_response": "spoken_word: green",
+      "rubric": [
+        "Doğru kartı seçer",
+        "Kelimeyi denemeye çalışır"
+      ],
+      "activity_pattern": "tap_and_say",
+      "prompt_en": "Touch the green card and say “green”.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "assessment_criteria": "Doğru kartı seçer; Kelimeyi denemeye çalışır",
+      "answer_key": "rubric"
+    },
+    {
+      "id": "COL-Q13",
+      "band": "age_6_8",
+      "type": "writing",
+      "prompt_tr": "Elmayı red, yaprağı green olacak şekilde boya.",
+      "expected_response": "apple=red; leaf=green",
+      "rubric": [
+        "Elma kırmızı",
+        "Yaprak yeşil"
+      ],
+      "activity_pattern": "coloring",
+      "prompt_en": "Colour the apple red and the leaf green.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "assessment_criteria": "Elma kırmızı; Yaprak yeşil",
+      "answer_key": "rubric"
+    },
+    {
+      "id": "COL-Q14",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "prompt_tr": "Renk adlarını doğru renk kutularına sürükle.",
+      "answer_key": "all_pairs",
+      "activity_pattern": "drag_drop",
+      "prompt_en": "Drag each colour word to its matching colour card.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "pairs": [
+        {
+          "left": "red",
+          "right": "kırmızı"
+        },
+        {
+          "left": "blue",
+          "right": "mavi"
+        },
+        {
+          "left": "yellow",
+          "right": "sarı"
+        }
+      ]
+    },
+    {
+      "id": "COL-Q15",
+      "band": "age_9_12",
+      "type": "writing",
+      "prompt_tr": "Sınıfındaki beş nesneyi renklerine göre sınıflandır ve İngilizce etiketle.",
+      "rubric": [
+        "En az 3 doğru renk etiketi",
+        "Nesne-renk eşleşmesi tutarlı"
+      ],
+      "activity_pattern": "classification",
+      "prompt_en": "Sort five classroom objects by colour and label them in English.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "answer_key": "rubric",
+      "assessment_criteria": "En az 3 doğru renk etiketi; Nesne-renk eşleşmesi tutarlı"
+    },
+    {
+      "id": "COL-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "prompt_tr": "Çevrenden iki nesne seç ve renklerini İngilizce tek kelimeyle yaz.",
+      "rubric": [
+        "İki uygun renk kelimesi",
+        "Yazım anlaşılır"
+      ],
+      "activity_pattern": "short_response",
+      "prompt_en": "Choose two objects and write their colours in English.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 1,
+      "assessment_criteria": "İki uygun renk kelimesi; Yazım anlaşılır",
+      "answer_key": "rubric"
+    },
+    {
+      "id": "COL-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "prompt_tr": "A: What color is the sky? B: It is ___. Diyaloğu tamamla.",
+      "accepted_answers": [
+        "blue"
+      ],
+      "cefr_extension": "A1",
+      "activity_pattern": "dialogue_completion",
+      "prompt_en": "Complete the dialogue: A: What color is the sky? B: It is ___.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 2,
+      "answer_key": "blue"
+    },
+    {
+      "id": "COL-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "prompt_tr": "Bir kıyafeti iki renk kelimesi kullanarak tanımla.",
+      "rubric": [
+        "En az iki doğru renk kelimesi",
+        "Anlamlı kısa ifade"
+      ],
+      "cefr_extension": "A1",
+      "activity_pattern": "description",
+      "prompt_en": "Describe one item of clothing using two colour words.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "En az iki doğru renk kelimesi; Anlamlı kısa ifade",
+      "answer_key": "rubric"
+    },
+    {
+      "id": "COL-Q19",
+      "band": "age_18_plus",
+      "type": "writing",
+      "prompt_tr": "Bir mağazada aradığın ürünün rengini İngilizce söyle: “I am looking for a ___ shirt.”",
+      "rubric": [
+        "Renk kelimesi doğru yerde",
+        "İfade anlaşılır"
+      ],
+      "cefr_extension": "A1",
+      "activity_pattern": "real_life_task",
+      "prompt_en": "Ask for a shirt in the colour you want.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "Renk kelimesi doğru yerde; İfade anlaşılır",
+      "answer_key": "rubric"
+    },
+    {
+      "id": "COL-Q20",
+      "band": "age_18_plus",
+      "type": "writing",
+      "prompt_tr": "Günlük yaşamında gördüğün beş nesneyi ve renklerini İngilizce listele.",
+      "rubric": [
+        "Beş nesne",
+        "Renk eşleşmeleri tutarlı",
+        "Kelimeler anlaşılır"
+      ],
+      "activity_pattern": "recall",
+      "prompt_en": "List five everyday objects and their colours in English.",
+      "explanation_en": "Use the colour word and its meaning or visual example to check your answer.",
+      "explanation_tr": "Renk kelimesini anlamı ve görsel örneğiyle birlikte kontrol et.",
+      "difficulty": 2,
+      "assessment_criteria": "Beş nesne; Renk eşleşmeleri tutarlı; Kelimeler anlaşılır",
+      "answer_key": "rubric"
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "Renk hakkında basit soru-cevap kurma.",
+    "patterns": [
+      {
+        "en": "What color is it?",
+        "tr": "Bu ne renk?"
+      },
+      {
+        "en": "It is red.",
+        "tr": "O kırmızı."
+      },
+      {
+        "en": "My favorite color is blue.",
+        "tr": "En sevdiğim renk mavi."
+      }
+    ],
+    "note_tr": "Bu tam cümle kalıpları Pre-A1 temel kazanımından ayrı, A1'e geçiş uzantısı olarak değerlendirilir."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Temel renklerden en az altısını görsel destekle tanıma",
+      "En az dört renk kelimesini nesneyle eşleştirme",
+      "En az dört renk kelimesini sözlü veya yazılı adlandırma"
+    ],
+    "retry_guidance_tr": "Yanlış yanıt verilen kelimeler önce görsel ve ses desteğiyle tekrar sunulur; ardından farklı nesne örneğiyle yeniden ölçülür.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), Pre-A1 and A1 illustrative descriptors",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  },
+  "pronunciation_variant": "en-US",
+  "accessibility": {
+    "color_independent_cues": true,
+    "requirements_tr": [
+      "Renk hiçbir etkinlikte tek başına doğru cevabı kodlamaz; renk adı metin etiketiyle birlikte gösterilir.",
+      "Renk kartlarında ayırt edici şekil veya desen desteği kullanılır.",
+      "Dinleme etkinliklerinde yazılı yönerge ve gerektiğinde tekrar olanağı sağlanır.",
+      "Görseller için anlamı açıklayan alternatif metin hazırlanır.",
+      "Renk algısı farklılıklarında görev metin, desen veya nesne etiketiyle tamamlanabilir."
+    ],
+    "asset_alt_text_required": true
+  }
+}

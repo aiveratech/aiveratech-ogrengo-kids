@@ -1,0 +1,573 @@
+{
+  "content_id": "en-pre-a1-animals-v1",
+  "language_code": "en",
+  "support_language_code": "tr",
+  "cefr_level": "Pre-A1",
+  "next_level_extension": "A1",
+  "pronunciation_variant": "en-US",
+  "course_slug": "english-pre-a1-core",
+  "unit_slug": "animals",
+  "status": "draft",
+  "audience_bands": [
+    "age_3_5",
+    "age_6_8",
+    "age_9_12",
+    "age_13_17",
+    "age_18_plus"
+  ],
+  "title": {
+    "en": "Animals",
+    "tr": "Hayvanlar"
+  },
+  "summary": {
+    "tr": "Öğrenci temel hayvan adlarını görsel ve ses desteğiyle tanır; evcil, çiftlik ve vahşi hayvanları örnekler üzerinden gruplandırır."
+  },
+  "learning_objectives": [
+    {
+      "code": "ANI-PREA1-01",
+      "statement_tr": "En az sekiz yaygın hayvanın İngilizce adını görsel destekle tanır.",
+      "evidence": "10 hayvan görselinden en az 8'ini doğru adla eşleştirir."
+    },
+    {
+      "code": "ANI-PREA1-02",
+      "statement_tr": "Duyduğu temel hayvan adını doğru görselle eşleştirir.",
+      "evidence": "Dinleme görevlerinde en az 4/5 doğru."
+    },
+    {
+      "code": "ANI-PREA1-03",
+      "statement_tr": "Örnek hayvanları evcil, çiftlik veya vahşi hayvan gruplarıyla ilişkilendirir.",
+      "evidence": "En az altı örneği makul yaşam/ilişki grubuna yerleştirir; sınıflandırmanın bağlama göre değişebileceğini fark eder."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "cat",
+      "translation_tr": "kedi",
+      "ipa": "/kæt/",
+      "pronunciation_hint_tr": "ket",
+      "example_en": "The cat is small.",
+      "example_tr": "Kedi küçüktür."
+    },
+    {
+      "term": "dog",
+      "translation_tr": "köpek",
+      "ipa": "/dɔːɡ/",
+      "pronunciation_hint_tr": "dog",
+      "example_en": "I see a dog.",
+      "example_tr": "Bir köpek görüyorum."
+    },
+    {
+      "term": "bird",
+      "translation_tr": "kuş",
+      "ipa": "/bɝːd/",
+      "pronunciation_hint_tr": "bör(d)",
+      "example_en": "A bird can fly.",
+      "example_tr": "Bir kuş uçabilir."
+    },
+    {
+      "term": "fish",
+      "translation_tr": "balık",
+      "ipa": "/fɪʃ/",
+      "pronunciation_hint_tr": "fiş",
+      "example_en": "The fish is in the water.",
+      "example_tr": "Balık suda."
+    },
+    {
+      "term": "rabbit",
+      "translation_tr": "tavşan",
+      "ipa": "/ˈræb.ɪt/",
+      "pronunciation_hint_tr": "rebıt",
+      "example_en": "The rabbit has long ears.",
+      "example_tr": "Tavşanın uzun kulakları vardır."
+    },
+    {
+      "term": "horse",
+      "translation_tr": "at",
+      "ipa": "/hɔːrs/",
+      "pronunciation_hint_tr": "hors",
+      "example_en": "A horse can run.",
+      "example_tr": "At koşabilir."
+    },
+    {
+      "term": "cow",
+      "translation_tr": "inek",
+      "ipa": "/kaʊ/",
+      "pronunciation_hint_tr": "kau",
+      "example_en": "The cow is on the farm.",
+      "example_tr": "İnek çiftlikte."
+    },
+    {
+      "term": "sheep",
+      "translation_tr": "koyun",
+      "ipa": "/ʃiːp/",
+      "pronunciation_hint_tr": "şiip",
+      "example_en": "The sheep is white.",
+      "example_tr": "Koyun beyazdır."
+    },
+    {
+      "term": "lion",
+      "translation_tr": "aslan",
+      "ipa": "/ˈlaɪ.ən/",
+      "pronunciation_hint_tr": "layın",
+      "example_en": "The lion is a wild animal.",
+      "example_tr": "Aslan vahşi bir hayvandır."
+    },
+    {
+      "term": "elephant",
+      "translation_tr": "fil",
+      "ipa": "/ˈel.ə.fənt/",
+      "pronunciation_hint_tr": "elifınt",
+      "example_en": "An elephant is big.",
+      "example_tr": "Fil büyüktür."
+    }
+  ],
+  "lesson_steps": [
+    {
+      "stage": "notice",
+      "title_tr": "Hayvanları tanı",
+      "instruction_tr": "Hayvan görsellerini incele ve bildiklerinin adlarını fark et.",
+      "learner_action_tr": "Hayvanları görsel özellikleriyle tanır."
+    },
+    {
+      "stage": "listen",
+      "title_tr": "Dinle ve bul",
+      "instruction_tr": "Hayvan adını dinle ve doğru görseli seç.",
+      "learner_action_tr": "Duyduğu sözcüğü hayvan görseliyle eşleştirir.",
+      "audio_status": "script_only_recording_required"
+    },
+    {
+      "stage": "match",
+      "title_tr": "Sözcükleri eşleştir",
+      "instruction_tr": "İngilizce hayvan adlarını Türkçe karşılıklarıyla eşleştir.",
+      "learner_action_tr": "Sözcük ve anlam arasında bağlantı kurar."
+    },
+    {
+      "stage": "sort",
+      "title_tr": "Gruplara ayır",
+      "instruction_tr": "Hayvanları evcil, çiftlik veya vahşi hayvan örneklerine göre grupla.",
+      "learner_action_tr": "Hayvanları temel bağlam ve yaşam alanlarıyla ilişkilendirir."
+    },
+    {
+      "stage": "describe",
+      "title_tr": "Gözlemle ve anlat",
+      "instruction_tr": "Bir hayvan seç; boyutu veya basit bir özelliği hakkında örnek cümle kur.",
+      "learner_action_tr": "Hayvan sözcüğünü basit betimlemeyle kullanır."
+    },
+    {
+      "stage": "check",
+      "title_tr": "Kendini dene",
+      "instruction_tr": "Görsel tanıma, dinleme ve sınıflandırma görevlerini tamamla.",
+      "learner_action_tr": "Öğrendiklerini farklı hayvan örneklerinde gösterir."
+    }
+  ],
+  "age_adaptations": [
+    {
+      "band": "age_3_5",
+      "method_tr": "Büyük, gerçekçi ve sade hayvan görselleri; iki seçenekli tanıma; yetişkin eşliğinde hayvan adlarını tekrar.",
+      "avoid_tr": "Korkutucu yakın planlar, yüksek sesli hayvan efektleri ve hayvanlara dokunmayı gerektiren görevler."
+    },
+    {
+      "band": "age_6_8",
+      "method_tr": "Hayvan sesi eşleştirme, görsel kartlar ve basit grup oluşturma etkinlikleri.",
+      "avoid_tr": "Hayvanların tüm davranışlarını tek bir kalıba indirgeyen genellemeler."
+    },
+    {
+      "band": "age_9_12",
+      "method_tr": "Evcil/çiftlik/vahşi hayvan örnekleri, yaşam alanı ve gözlenebilir özellikler üzerinden sınıflandırma.",
+      "avoid_tr": "Bilimsel doğruluğu olmayan habitat veya beslenme bilgileri."
+    },
+    {
+      "band": "age_13_17",
+      "method_tr": "Biyoçeşitlilik, yaşam alanları ve insan-hayvan etkileşimi bağlamında sözcük kullanımı.",
+      "avoid_tr": "Bebeksi görsel dil veya hayvanlara zarar veren etkileşimleri normalleştirmek."
+    },
+    {
+      "band": "age_18_plus",
+      "method_tr": "Günlük yaşam, doğa gözlemi ve temel hayvan sınıflandırması üzerinden sade dil çalışması.",
+      "avoid_tr": "Kişinin evcil hayvanı olduğunu varsaymak veya hayvan korkusunu tetikleyebilecek görseller."
+    }
+  ],
+  "activities": [
+    {
+      "id": "ANI-Q01",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "animal_recognition",
+      "prompt_tr": "“cat” hangi hayvandır?",
+      "prompt_en": "Which animal is a cat?",
+      "options": [
+        "Kedi",
+        "Köpek",
+        "Balık"
+      ],
+      "answer_key": "Kedi",
+      "explanation_tr": "Cat, kedi demektir.",
+      "explanation_en": "Cat is the word for this animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q02",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "animal_recognition",
+      "prompt_tr": "“dog” hangi hayvandır?",
+      "prompt_en": "Which animal is a dog?",
+      "options": [
+        "Kuş",
+        "Köpek",
+        "At"
+      ],
+      "answer_key": "Köpek",
+      "explanation_tr": "Dog, köpek demektir.",
+      "explanation_en": "Dog is the word for this animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q03",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "animal_recognition",
+      "prompt_tr": "“rabbit” hangi hayvandır?",
+      "prompt_en": "Which animal is a rabbit?",
+      "options": [
+        "Aslan",
+        "Fil",
+        "Tavşan"
+      ],
+      "answer_key": "Tavşan",
+      "explanation_tr": "Rabbit, tavşan demektir.",
+      "explanation_en": "Rabbit is the word for this animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q04",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "animal_recognition",
+      "prompt_tr": "“elephant” hangi hayvandır?",
+      "prompt_en": "Which animal is an elephant?",
+      "options": [
+        "Fil",
+        "İnek",
+        "Koyun"
+      ],
+      "answer_key": "Fil",
+      "explanation_tr": "Elephant, fil demektir.",
+      "explanation_en": "Elephant is the word for this large animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q05",
+      "band": "all",
+      "type": "multiple_choice",
+      "activity_pattern": "animal_recognition",
+      "prompt_tr": "“lion” hangi hayvandır?",
+      "prompt_en": "Which animal is a lion?",
+      "options": [
+        "Balık",
+        "Aslan",
+        "Kedi"
+      ],
+      "answer_key": "Aslan",
+      "explanation_tr": "Lion, aslan demektir.",
+      "explanation_en": "Lion is the word for this wild animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q06",
+      "band": "all",
+      "type": "word_matching",
+      "activity_pattern": "word_meaning_match",
+      "prompt_tr": "Hayvan adlarını Türkçe karşılıklarıyla eşleştir.",
+      "prompt_en": "Match each animal word to its Turkish meaning.",
+      "pairs": [
+        {
+          "left": "bird",
+          "right": "kuş"
+        },
+        {
+          "left": "fish",
+          "right": "balık"
+        },
+        {
+          "left": "horse",
+          "right": "at"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Her İngilizce hayvan adını doğru Türkçe anlamıyla eşleştir.",
+      "explanation_en": "Match each English animal word with its Turkish meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q07",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun hayvanı seç.",
+      "prompt_en": "Listen and choose the animal you hear.",
+      "audio_text_en": "Rabbit.",
+      "audio_status": "recording_required",
+      "options": [
+        "rabbit",
+        "lion",
+        "cow"
+      ],
+      "answer_key": "rabbit",
+      "explanation_tr": "Rabbit, tavşan demektir.",
+      "explanation_en": "You heard the word rabbit.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q08",
+      "band": "all",
+      "type": "listening",
+      "activity_pattern": "listen_and_select",
+      "prompt_tr": "Duyduğun hayvanı seç.",
+      "prompt_en": "Listen and choose the animal you hear.",
+      "audio_text_en": "Cow.",
+      "audio_status": "recording_required",
+      "options": [
+        "elephant",
+        "cow",
+        "bird"
+      ],
+      "answer_key": "cow",
+      "explanation_tr": "Cow, inek demektir.",
+      "explanation_en": "You heard the word cow.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q09",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Kedi görselini seç.",
+      "prompt_en": "Choose the cat.",
+      "asset_required": "animal_cat",
+      "asset_alt_text_tr": "Sakin biçimde oturan tek bir kedi; hayvan adı metin etiketiyle de sunulur.",
+      "answer_key": "animal_cat",
+      "explanation_tr": "Bu hayvan cat, yani kedidir.",
+      "explanation_en": "This animal is a cat.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q10",
+      "band": "all",
+      "type": "image_vocab",
+      "activity_pattern": "visual_identification",
+      "prompt_tr": "Fil görselini seç.",
+      "prompt_en": "Choose the elephant.",
+      "asset_required": "animal_elephant",
+      "asset_alt_text_tr": "Tek bir filin tam gövde görünümü; hayvan adı metin etiketiyle de sunulur.",
+      "answer_key": "animal_elephant",
+      "explanation_tr": "Bu hayvan elephant, yani fildir.",
+      "explanation_en": "This animal is an elephant.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q11",
+      "band": "age_3_5",
+      "type": "multiple_choice",
+      "activity_pattern": "two_choice_animal",
+      "prompt_tr": "Köpeği bul: dog.",
+      "prompt_en": "Find the dog.",
+      "options": [
+        "dog",
+        "fish"
+      ],
+      "answer_key": "dog",
+      "explanation_tr": "Dog, köpektir.",
+      "explanation_en": "Dog is the word for this animal.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q12",
+      "band": "age_3_5",
+      "type": "pronunciation",
+      "activity_pattern": "tap_and_say",
+      "prompt_tr": "Kedi görseline dokun ve “cat” kelimesini tekrar et.",
+      "prompt_en": "Touch the cat picture and say “cat”.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Doğru hayvanı seçer; cat kelimesini söylemeyi dener.",
+      "explanation_tr": "Cat kelimesini yavaşça tekrar et.",
+      "explanation_en": "Try saying the word cat clearly.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q13",
+      "band": "age_6_8",
+      "type": "word_matching",
+      "activity_pattern": "animal_group_match",
+      "prompt_tr": "Hayvanları uygun örnek grubuyla eşleştir.",
+      "prompt_en": "Match each animal to a common group.",
+      "pairs": [
+        {
+          "left": "cow",
+          "right": "farm animal"
+        },
+        {
+          "left": "lion",
+          "right": "wild animal"
+        },
+        {
+          "left": "dog",
+          "right": "domestic animal"
+        }
+      ],
+      "answer_key": "all_pairs",
+      "explanation_tr": "Bunlar yaygın örneklerdir; hayvanların yaşam biçimleri çevre ve koşullara göre değişebilir.",
+      "explanation_en": "These are common examples; animals' lives can vary with their environment and circumstances.",
+      "difficulty": 2
+    },
+    {
+      "id": "ANI-Q14",
+      "band": "age_6_8",
+      "type": "writing",
+      "activity_pattern": "label_the_animal",
+      "prompt_tr": "Üç hayvan resmi çiz veya seç ve İngilizce adlarını yaz.",
+      "prompt_en": "Draw or choose three animal pictures and write their English names.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç hayvanı tanınabilir biçimde gösterir ve İngilizce adlarını anlaşılır biçimde yazar.",
+      "explanation_tr": "Yazımını kelime listesinden kontrol et.",
+      "explanation_en": "Check each spelling with the vocabulary list.",
+      "difficulty": 1
+    },
+    {
+      "id": "ANI-Q15",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "classification",
+      "prompt_tr": "Hayvanları evcil, çiftlik veya vahşi hayvan örneklerine göre sınıflandır.",
+      "prompt_en": "Sort the animals into domestic, farm, or wild animal examples.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Hayvanları makul gruplara ayırır; sınıflandırmanın bağlama göre değişebileceğini kabul eder.",
+      "explanation_tr": "Gruplar öğretim amaçlı genel örneklerdir; bazı hayvanlar farklı ortamlarda yaşayabilir.",
+      "explanation_en": "These are broad learning groups; some animals can live in different settings.",
+      "difficulty": 2
+    },
+    {
+      "id": "ANI-Q16",
+      "band": "age_9_12",
+      "type": "writing",
+      "activity_pattern": "simple_description",
+      "prompt_tr": "Bir hayvan seç ve “It is big.” veya “It can run.” gibi basit bir cümle yaz.",
+      "prompt_en": "Choose an animal and write a simple sentence such as “It is big” or “It can run.”",
+      "answer_key": "rubric",
+      "assessment_criteria": "Seçtiği hayvanla ilgili anlaşılır ve makul bir temel özellik cümlesi kurar.",
+      "explanation_tr": "Özellik cümlesi hayvanın genel ve doğru bir niteliğini anlatmalıdır.",
+      "explanation_en": "The sentence should describe a reasonable, accurate feature of the animal.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "ANI-Q17",
+      "band": "age_13_17",
+      "type": "fill_blank",
+      "activity_pattern": "dialogue_completion",
+      "prompt_tr": "A: What animal is it? B: It is a ___. Aslan görseline göre tamamla.",
+      "prompt_en": "Complete the dialogue: A: What animal is it? B: It is a ___.",
+      "asset_required": "animal_lion",
+      "asset_alt_text_tr": "Doğal ortamında uzaktan görülen tek bir aslan; görselde tehditkâr yakın plan bulunmaz.",
+      "answer_key": "lion",
+      "explanation_tr": "Lion, aslan demektir.",
+      "explanation_en": "The picture shows a lion.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "ANI-Q18",
+      "band": "age_13_17",
+      "type": "writing",
+      "activity_pattern": "habitat_context",
+      "prompt_tr": "İki hayvan seç ve yaşadıkları ortamlar hakkında birer kısa İngilizce cümle yaz.",
+      "prompt_en": "Choose two animals and write one short English sentence about the environments where they live.",
+      "answer_key": "rubric",
+      "assessment_criteria": "İki hayvan için bilimsel açıdan makul ve anlaşılır yaşam alanı cümlesi yazar.",
+      "explanation_tr": "Hayvanın yaşam alanı bilgisini güvenilir örneklerle kontrol et.",
+      "explanation_en": "Check habitat information against reliable examples.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "ANI-Q19",
+      "band": "age_18_plus",
+      "type": "writing",
+      "activity_pattern": "observation_task",
+      "prompt_tr": "Gördüğün veya bildiğin üç hayvanı İngilizce adlandır ve her biri için bir özellik yaz.",
+      "prompt_en": "Name three animals you know or have seen and write one feature for each.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Üç hayvanı doğru adlandırır ve her biri için anlaşılır, makul bir özellik yazar.",
+      "explanation_tr": "Kendi deneyimini paylaşmak zorunda değilsin; örnek hayvanlar seçebilirsin.",
+      "explanation_en": "You do not need to share personal experiences; example animals are fine.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    },
+    {
+      "id": "ANI-Q20",
+      "band": "age_18_plus",
+      "type": "speaking",
+      "activity_pattern": "describe_and_recall",
+      "prompt_tr": "Bir hayvan seç ve İngilizce adıyla birlikte bir özelliğini söyle.",
+      "prompt_en": "Choose an animal, say its English name, and describe one feature.",
+      "answer_key": "rubric",
+      "assessment_criteria": "Hayvan adını anlaşılır söyler ve bir doğru temel özellik belirtir.",
+      "explanation_tr": "Kısa ve anlaşılır bir cümle yeterlidir.",
+      "explanation_en": "One short, clear sentence is enough.",
+      "difficulty": 2,
+      "cefr_extension": "A1"
+    }
+  ],
+  "a1_extension": {
+    "target_tr": "“It is a …”, “It is big/small.” ve “It can …” kalıplarıyla hayvanları basit biçimde tanımlama.",
+    "patterns": [
+      {
+        "en": "It is a horse.",
+        "tr": "O bir attır."
+      },
+      {
+        "en": "It is big.",
+        "tr": "O büyüktür."
+      },
+      {
+        "en": "It can run.",
+        "tr": "O koşabilir."
+      },
+      {
+        "en": "A bird can fly.",
+        "tr": "Bir kuş uçabilir."
+      }
+    ],
+    "note_tr": "Basit betimleme ve can/can't yapıları A1 uzantısıdır. Hayvan davranışları ve yaşam alanı bilgileri içerik editörü tarafından bilimsel açıdan doğrulanmalıdır."
+  },
+  "assessment": {
+    "mastery_criteria": [
+      "Temel hayvan sözcüklerinden en az sekizini görselle eşleştirme",
+      "Duyduğu hayvan adını doğru görselle eşleştirme",
+      "En az altı hayvanı uygun genel gruplarla ilişkilendirme"
+    ],
+    "retry_guidance_tr": "Yanlış sözcük farklı bir hayvan görseli ve ses kaydıyla yeniden sunulur. Sınıflandırma sorularında tek bir katı kategori yerine bağlam açıklaması kabul edilir.",
+    "publication_gate": "human_editor_approval_required"
+  },
+  "accessibility": {
+    "color_independent_cues": true,
+    "asset_alt_text_required": true,
+    "requirements_tr": [
+      "Hayvanlar yalnızca renkleriyle değil, biçim ve görünür özellikleriyle ayırt edilir.",
+      "Görseller hayvanı net gösterir; gereksiz arka plan ve korkutucu yakın planlardan kaçınılır.",
+      "Alternatif metin hayvanı ve ayırt edici görünür özelliğini açıklar.",
+      "Sesli yönergeler yazılı yönerge ve tekrar seçeneğiyle desteklenir.",
+      "Gerçek hayvanlara dokunma, yaklaşma veya onları besleme hiçbir etkinlikte zorunlu tutulmaz."
+    ]
+  },
+  "provenance": {
+    "framework_reference": "Council of Europe CEFR Companion Volume (2020), used as a language-proficiency reference; animal vocabulary is an original thematic selection, not a claimed verbatim CEFR descriptor.",
+    "sources": [
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/introduction-and-context"
+    ],
+    "original_content": true,
+    "editorial_status": "draft",
+    "revision": 1
+  }
+}
