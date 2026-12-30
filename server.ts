@@ -2185,7 +2185,7 @@ async function buildAuthoritativeLearningState(adminClient: SupabaseClient, user
     parentalControls: parentalRes.data
       ? {
           parentEmail: parentalRes.data.parent_email || '',
-          consentVerified: Boolean(parentalRes.data.consent_verified),
+          consentVerified: Boolean(parentalRes.data.consent_verified && parentalRes.data.parent_consent_declaration_at && parentalRes.data.parent_consent_declaration_version),
           dailyScreenLimitMinutes: parentalRes.data.daily_screen_limit_minutes ?? 30,
           hidePublicLeaderboards: Boolean(parentalRes.data.hide_public_leaderboards),
           disableExternalMessaging: Boolean(parentalRes.data.disable_external_messaging),
@@ -4511,6 +4511,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
 
   let expectedHash = '';
   let expiresAtMs = 0;
+  let declarationAt = '';
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const { data: row, error } = await supabaseAdmin
@@ -4525,6 +4526,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     if (row?.consent_token_hash && row.parent_consent_declaration_at && row.parent_consent_declaration_version) {
       expectedHash = row.consent_token_hash as string;
       expiresAtMs = row.consent_code_expires_at ? Date.parse(row.consent_code_expires_at as string) : 0;
+      declarationAt = row.parent_consent_declaration_at as string;
     }
   }
   if (!expectedHash && !IS_PROD) {
@@ -4557,7 +4559,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
       .update({
         consent_verified: true,
         consent_verified_at: verifiedAt,
-        parent_consent_declaration_at: (await supabaseAdmin.from('parental_controls').select('parent_consent_declaration_at').eq('user_id', auth.userId).maybeSingle()).data?.parent_consent_declaration_at || verifiedAt,
+        parent_consent_declaration_at: declarationAt || verifiedAt,
         consent_token_hash: null,
         consent_code_expires_at: null,
       })
