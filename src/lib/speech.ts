@@ -175,14 +175,26 @@ async function playAudioElement(audio: HTMLAudioElement): Promise<boolean> {
     };
     audio.onended = () => finish(true);
     audio.onerror = () => finish(false);
-    audio.onpause = () => finish(true);
+    // A pause is not a successful playback; only the ended event confirms completion.
+    audio.onpause = () => {
+      if (!audio.ended) finish(false);
+    };
+    audio.preload = 'auto';
+    audio.setAttribute('playsinline', 'true');
     notifySpeaking(true);
+    const playbackTimeout = window.setTimeout(() => finish(false), 20_000);
+    audio.onended = () => {
+      window.clearTimeout(playbackTimeout);
+      finish(true);
+    };
+    audio.onerror = () => {
+      window.clearTimeout(playbackTimeout);
+      finish(false);
+    };
     audio
       .play()
-      .then(() => {
-        // Wait for audio.onended / onpause / onerror
-      })
       .catch(() => {
+        window.clearTimeout(playbackTimeout);
         finish(false);
       });
   });
