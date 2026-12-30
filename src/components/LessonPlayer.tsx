@@ -15,16 +15,16 @@ import {
 } from 'lucide-react';
 import type { ExerciseItem, LearnerState, PronunciationRecord } from '../types';
 
-const PRE_A1_COLOR_SWATCHES: Record<string, { fill: string; border: string; labelTr: string }> = {
-  red: { fill: '#EF4444', border: '#B91C1C', labelTr: 'Kırmızı' },
-  blue: { fill: '#3B82F6', border: '#1D4ED8', labelTr: 'Mavi' },
-  yellow: { fill: '#FACC15', border: '#CA8A04', labelTr: 'Sarı' },
-  green: { fill: '#22C55E', border: '#15803D', labelTr: 'Yeşil' },
-  orange: { fill: '#F97316', border: '#C2410C', labelTr: 'Turuncu' },
-  purple: { fill: '#A855F7', border: '#7E22CE', labelTr: 'Mor' },
-  pink: { fill: '#EC4899', border: '#BE185D', labelTr: 'Pembe' },
-  black: { fill: '#171717', border: '#000000', labelTr: 'Siyah' },
-  white: { fill: '#FFFFFF', border: '#94A3B8', labelTr: 'Beyaz' },
+const PRE_A1_COLOR_SWATCHES: Record<string, { fill: string; border: string; labelTr: string; labelEn: string }> = {
+  red: { labelEn: 'RED', fill: '#EF4444', border: '#B91C1C', labelTr: 'Kırmızı' },
+  blue: { labelEn: 'BLUE', fill: '#3B82F6', border: '#1D4ED8', labelTr: 'Mavi' },
+  yellow: { labelEn: 'YELLOW', fill: '#FACC15', border: '#CA8A04', labelTr: 'Sarı' },
+  green: { labelEn: 'GREEN', fill: '#22C55E', border: '#15803D', labelTr: 'Yeşil' },
+  orange: { labelEn: 'ORANGE', fill: '#F97316', border: '#C2410C', labelTr: 'Turuncu' },
+  purple: { labelEn: 'PURPLE', fill: '#A855F7', border: '#7E22CE', labelTr: 'Mor' },
+  pink: { labelEn: 'PINK', fill: '#EC4899', border: '#BE185D', labelTr: 'Pembe' },
+  black: { labelEn: 'BLACK', fill: '#171717', border: '#000000', labelTr: 'Siyah' },
+  white: { labelEn: 'WHITE', fill: '#FFFFFF', border: '#94A3B8', labelTr: 'Beyaz' },
 };
 import { findLessonById } from '../data/curriculum';
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
@@ -642,7 +642,7 @@ export function LessonPlayer({
                           borderColor: PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].border,
                         }}
                       />
-                      <span className="sr-only">{PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].labelTr}</span>
+                      <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].labelEn}</span>
                     </span>
                   ) : <span>{opt}</span>}
                   {checked && opt === exercise.answerKey && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
