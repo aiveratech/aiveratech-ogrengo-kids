@@ -2570,17 +2570,25 @@ app.post('/api/learning/vocab-review', requireAuth, async (req: AuthenticatedReq
     .eq('slug', vocabSlug)
     .maybeSingle();
 
-  if (!vocabRow?.id) {
+  const isPreA1Editorial = !vocabRow?.id && /^v_kids_[a-z0-9_]+$/.test(vocabSlug);
+  if (!vocabRow?.id && !isPreA1Editorial) {
     res.json({ ok: true, persisted: false, reason: 'CURRICULUM_NOT_SEEDED' });
     return;
   }
 
-  const { data: prev } = await adminClient
-    .from('review_schedule')
-    .select('*')
-    .eq('user_id', auth.userId)
-    .eq('vocabulary_id', vocabRow.id)
-    .maybeSingle();
+  const { data: prev } = isPreA1Editorial
+    ? await adminClient
+        .from('pre_a1_review_schedule')
+        .select('*')
+        .eq('user_id', auth.userId)
+        .eq('vocab_slug', vocabSlug)
+        .maybeSingle()
+    : await adminClient
+        .from('review_schedule')
+        .select('*')
+        .eq('user_id', auth.userId)
+        .eq('vocabulary_id', vocabRow!.id)
+        .maybeSingle();
 
   const ladder = [0, 1, 3, 7, 14, 30];
   const prevIdx = Math.max(0, ladder.indexOf(prev?.interval_days || 0));
@@ -2601,22 +2609,38 @@ app.post('/api/learning/vocab-review', requireAuth, async (req: AuthenticatedReq
   const avgMs = prev?.avg_response_ms ? Math.round((prev.avg_response_ms + responseMs) / 2) : responseMs;
   const retention = Math.round((correctCount / exposures) * 100);
 
-  await adminClient.from('review_schedule').upsert(
-    {
-      user_id: auth.userId,
-      vocabulary_id: vocabRow.id,
-      interval_days: nextInterval,
-      ease_factor: nextEase,
-      exposure_count: exposures,
-      correct_count: correctCount,
-      incorrect_count: incorrectCount,
-      avg_response_ms: avgMs,
-      retention_score: retention,
-      last_reviewed_at: new Date().toISOString(),
-      next_review_at: new Date(Date.now() + nextInterval * 86_400_000).toISOString(),
-    },
-    { onConflict: 'user_id,vocabulary_id' }
-  );
+  const reviewPayload = {
+    user_id: auth.userId,
+    interval_days: nextInterval,
+    ease_factor: nextEase,
+    exposure_count: exposures,
+    correct_count: correctCount,
+    incorrect_count: incorrectCount,
+    avg_response_ms: avgMs,
+    retention_score: retention,
+    last_reviewed_at: new Date().toISOString(),
+    next_review_at: new Date(Date.now() + nextInterval * 86_400_000).toISOString(),
+  };
+  const reviewSave = isPreA1Editorial
+    ? await adminClient.from('pre_a1_review_schedule').upsert(
+        { ...reviewPayload, vocab_slug: vocabSlug },
+        { onConflict: 'user_id,vocab_slug' }
+      )
+    : await adminClient.from('review_schedule').upsert(
+        { ...reviewPayload, vocabulary_id: vocabRow!.id },
+        { onConflict: 'user_id,vocabulary_id' }
+      );
+
+  if (reviewSave.error) {
+    console.error('[learning/vocab-review] review schedule upsert failed', {
+      userId: auth.userId,
+      vocabSlug,
+      code: reviewSave.error.code,
+      message: reviewSave.error.message,
+    });
+    sendError(res, 500, 'REVIEW_SAVE_FAILED', 'Unable to persist vocabulary review.', 'Kelime tekrar kaydı kaydedilemedi.');
+    return;
+  }
 
   // Award small idempotent XP (5 XP) and update streak + vocab mission
   const award = await awardXpServerSide(adminClient, {
