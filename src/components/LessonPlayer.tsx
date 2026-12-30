@@ -929,6 +929,32 @@ export function LessonPlayer({
               <p className="text-xs leading-relaxed">
                 {isTr ? exercise.explanationTr : exercise.explanationEn}
               </p>
+              {!isCorrect && typeof exercise.answerKey === 'string' && exercise.answerKey.trim() && (
+                <div className="mt-3 pt-3 border-t border-[#FDE68A] flex flex-wrap items-center justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="text-[11px] font-semibold uppercase tracking-wide opacity-75">
+                      {isTr ? 'Birlikte öğrenelim' : 'Let’s learn together'}
+                    </p>
+                    <p className="font-display text-base font-extrabold">
+                      {exercise.answerKey}
+                    </p>
+                    {PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)] && (
+                      <p className="text-xs opacity-80">
+                        {PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.answerKey)].tr}
+                      </p>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(exercise.answerKey!, state.profile.preferredTeacher, true)}
+                    className="min-h-[42px] px-3 rounded-xl bg-white/80 border border-[#FCD34D] inline-flex items-center gap-2 text-xs font-bold hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D2B6B]"
+                    aria-label={isTr ? 'Doğru cevabı dinle' : 'Listen to the correct answer'}
+                  >
+                    <Volume2 className="w-4 h-4" />
+                    {isTr ? 'Dinle' : 'Listen'}
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         )}
