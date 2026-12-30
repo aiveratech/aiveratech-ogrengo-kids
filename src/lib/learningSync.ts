@@ -103,7 +103,7 @@ export interface QueuedLearningEvent {
 
 const QUEUE_STORAGE_KEY = 'ogrengo_pending_sync_v1';
 const MAX_QUEUE_LENGTH = 200;
-const MAX_RETRY_ATTEMPTS = 8;
+const MAX_RETRY_ATTEMPTS = 8; // retained for compatibility; queued learning events are never discarded automatically.
 
 type StatusListener = (status: SyncStatusState) => void;
 type SnapshotListener = (snapshot: AuthoritativeLearningSnapshot) => void;
@@ -460,32 +460,28 @@ class LearningSyncManager {
           continue;
         }
 
-        // Permanent 4xx error (bad payload) — remove to avoid blocking queue
+        // Never silently discard a learning event. Even permanent 4xx responses
+        // remain queued for inspection/recovery instead of losing learner progress.
+        const nextAttempts = item.attempts + 1;
+        remaining = remaining.map((q) =>
+          q.idempotencyKey === item.idempotencyKey
+            ? {
+                ...q,
+                attempts: nextAttempts,
+                nextRetryAt: Date.now() + computeRetryDelayMs(nextAttempts),
+              }
+            : q
+        );
+        lastError = res.data.errorTr
+          || res.data.error
+          || (res.status >= 400 && res.status < 500
+            ? `Kayıt sunucu tarafından reddedildi (HTTP ${res.status}); kayıt kuyrukta korundu.`
+            : 'Geçici sunucu hatası; kayıt kuyrukta korunarak yeniden denenecek.');
+        this.persistQueue(remaining);
         if (res.status >= 400 && res.status < 500) {
-          lastError = res.data.errorTr || res.data.error || `Kayıt reddedildi (HTTP ${res.status}).`;
-          remaining = remaining.filter((q) => q.idempotencyKey !== item.idempotencyKey);
-          this.persistQueue(remaining);
+          // Continue with independent events; this event remains persisted.
           continue;
         }
-
-        // Transient 5xx — increment retry with backoff
-        const nextAttempts = item.attempts + 1;
-        if (nextAttempts >= MAX_RETRY_ATTEMPTS) {
-          lastError = res.data.errorTr || 'Sunucu yanıt vermedi; bazı kayıtlar gönderilemedi.';
-          remaining = remaining.filter((q) => q.idempotencyKey !== item.idempotencyKey);
-        } else {
-          remaining = remaining.map((q) =>
-            q.idempotencyKey === item.idempotencyKey
-              ? {
-                  ...q,
-                  attempts: nextAttempts,
-                  nextRetryAt: Date.now() + computeRetryDelayMs(nextAttempts),
-                }
-              : q
-          );
-          lastError = res.data.errorTr || 'Geçici bağlantı hatası; yeniden denenecek.';
-        }
-        this.persistQueue(remaining);
       } catch (err) {
         if (err instanceof Error && err.message === 'NOT_AUTHENTICATED') {
           break;
