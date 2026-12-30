@@ -110,6 +110,7 @@ export function ProfileHub({
   const [billingNotice, setBillingNotice] = useState('');
 
   const [consentCodeInput, setConsentCodeInput] = useState('');
+  const [consentDeclarationAccepted, setConsentDeclarationAccepted] = useState(false);
   const [consentSentMsg, setConsentSentMsg] = useState('');
   const [consentBusy, setConsentBusy] = useState(false);
 
@@ -1010,8 +1011,8 @@ export function ProfileHub({
             </h2>
             <p className="text-xs text-[#52678E] mt-1">
               {isTr
-                ? 'GDPR, KVKK ve COPPA çocuk gizliliği standartlarına uygun 6 haneli doğrulama akışı.'
-                : 'Privacy-first defaults with 6-digit verification aligned with GDPR and child protection rules.'}
+                ? 'E-posta erişimi ve açık veli beyanı ayrı kaydedilir. E-posta kodu, kişinin yasal veli olduğunu tek başına kanıtlamaz.'
+                : 'Mailbox access and an explicit parent declaration are recorded separately. Email verification alone does not establish legal guardianship.'}
             </p>
           </div>
 
@@ -1019,7 +1020,7 @@ export function ProfileHub({
             <div className="flex items-center justify-between gap-2">
               <span className="text-xs font-bold text-[#0D2B6B] inline-flex items-center gap-1.5">
                 <KeyRound className="w-4 h-4 text-[#287CF5]" />
-                {isTr ? '6 Haneli Veli Onayı Doğrulaması' : '6-Digit Parental Consent Verification'}
+                {isTr ? 'E-posta ve veli beyanı doğrulaması' : 'Email and parent declaration verification'}
               </span>
               <span className={`text-xs font-bold ${state.parentalControls.consentVerified ? 'text-[#15803D]' : 'text-[#B45309]'}`}>
                 {state.parentalControls.consentVerified ? (isTr ? '✓ Doğrulandı' : '✓ Verified') : isTr ? 'Bekleniyor' : 'Pending'}
@@ -1036,12 +1037,12 @@ export function ProfileHub({
               />
               <button
                 type="button"
-                disabled={consentBusy}
+                disabled={consentBusy || !consentDeclarationAccepted || !state.parentalControls.parentEmail.trim()}
                 onClick={async () => {
                   setConsentBusy(true);
                   setConsentSentMsg('');
                   try {
-                    const r = await requestParentalConsentCode(state.parentalControls.parentEmail);
+                    const r = await requestParentalConsentCode(state.parentalControls.parentEmail, consentDeclarationAccepted);
                     setConsentSentMsg(r.messageTr);
                   } catch (err) {
                     setConsentSentMsg(err instanceof Error ? err.message : 'Kod oluşturulamadı.');
@@ -1054,6 +1055,20 @@ export function ProfileHub({
                 {isTr ? 'Onay Kodu Gönder' : 'Send Code'}
               </button>
             </div>
+
+            {!state.parentalControls.consentVerified && (
+              <label className="flex items-start gap-2 text-xs text-[#52678E] leading-relaxed">
+                <input
+                  type="checkbox"
+                  checked={consentDeclarationAccepted}
+                  onChange={(e) => setConsentDeclarationAccepted(e.target.checked)}
+                  className="mt-0.5 h-4 w-4 accent-[#287CF5]"
+                />
+                <span>{isTr
+                  ? 'Bu çocuk hesabının ebeveyni veya yasal vasisi olduğumu; çocuğun ÖğrenGo Kids hizmetini kullanması ve açıklanan AI destekli öğrenme özelliklerinin etkinleştirilmesi için veli beyanında bulunduğumu onaylıyorum. E-posta doğrulamasının yasal veli kimliğini tek başına doğrulamadığını biliyorum.'
+                  : 'I confirm that I am the parent or legal guardian of this child and make this declaration for the child to use ÖğrenGo Kids and its described AI learning features. I understand that email verification alone does not verify legal guardianship.'}</span>
+              </label>
+            )}
 
             {!state.parentalControls.consentVerified && (
               <div className="flex flex-wrap gap-2">
@@ -1074,7 +1089,7 @@ export function ProfileHub({
                       const res = await verifyParentalConsentCode(consentCodeInput);
                       if (res.consentVerified) {
                         onUpdateParental({ consentVerified: true });
-                        setConsentSentMsg(isTr ? 'Veli onayı başarıyla doğrulandı.' : 'Parental consent verified.');
+                        setConsentSentMsg(isTr ? 'E-posta erişimi ve veli beyanı kaydedildi. Yasal veli kimliği ayrıca doğrulanmış değildir.' : 'Mailbox access and the parent declaration were recorded. Legal guardian identity has not been independently verified.');
                         setConsentCodeInput('');
                       }
                     } catch (err) {
