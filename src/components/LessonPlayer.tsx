@@ -62,6 +62,10 @@ const PRE_A1_WORD_VISUALS: Record<string, { emoji: string; tr: string }> = {
   sit: { emoji: '🪑', tr: 'Oturmak' }, stand: { emoji: '🧍', tr: 'Ayakta durmak' }, clap: { emoji: '👏', tr: 'Alkışlamak' },
 };
 
+function normalizePreA1Word(value: string): string {
+  return value.trim().toLocaleLowerCase('en-US').replace(/\\s+/g, ' ');
+}
+
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
 import {
   computeWordMatchClarity,
@@ -629,14 +633,14 @@ export function LessonPlayer({
         )}
 
         {exercise.displayText && !(lesson.id.includes('colors-')) && (
-          PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()] ? (
+          PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.displayText)] ? (
             <div className="mx-auto w-full max-w-xs rounded-3xl bg-gradient-to-br from-[#F4F8FD] to-[#EAF2FD] border border-[#DCE6F5] px-5 py-5 text-center space-y-2">
-              <WordIllustration word={exercise.displayText.trim().toLowerCase()} size="large" />
+              <WordIllustration word={normalizePreA1Word(exercise.displayText)} size="large" />
               <p className="font-display text-xl font-extrabold tracking-wide text-[#0D2B6B]">
                 {exercise.displayText.toUpperCase()}
               </p>
               <p className="text-sm font-medium text-[#7183A2]">
-                {PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()].tr}
+                {PRE_A1_WORD_VISUALS[normalizePreA1Word(exercise.displayText)].tr}
               </p>
             </div>
           ) : (
@@ -692,9 +696,9 @@ export function LessonPlayer({
                       />
                       <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].labelEn}</span>
                     </span>
-                  ) : PRE_A1_WORD_VISUALS[opt.toLowerCase()] ? (
+                  ) : PRE_A1_WORD_VISUALS[normalizePreA1Word(opt)] ? (
                     <span className="flex items-center gap-3 py-1">
-                      <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#F4F8FD] border border-[#DCE6F5] flex items-center justify-center shrink-0 overflow-hidden"><WordIllustration word={opt.toLowerCase()} size="small" /></span>
+                      <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#F4F8FD] border border-[#DCE6F5] flex items-center justify-center shrink-0 overflow-hidden"><WordIllustration word={normalizePreA1Word(opt)} size="small" /></span>
                       <span className="flex flex-col gap-0.5">
                         <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{opt.toUpperCase()}</span>
                         <span className="text-xs font-medium text-[#7183A2]">{PRE_A1_WORD_VISUALS[opt.toLowerCase()].tr}</span>
