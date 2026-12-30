@@ -8,13 +8,13 @@ for (const permission of [
   'android.permission.MODIFY_AUDIO_SETTINGS',
 ]) {
   if (manifest.includes(`android:name="${permission}"`)) continue;
-  const applicationTag = /\\s*<application\\b/;
+  const applicationTag = /\s*<application\b/;
   if (!applicationTag.test(manifest)) {
     throw new Error('Android manifest has no <application> element; refusing to modify it.');
   }
   manifest = manifest.replace(
     applicationTag,
-    `\\n    <uses-permission android:name="${permission}" />\\n\\n    <application`
+    `\n    <uses-permission android:name="${permission}" />\n\n    <application`
   );
 }
 await writeFile(manifestPath, manifest, 'utf8');
