@@ -93,7 +93,7 @@ if (!activity.includes('onPermissionRequest')) {
     }
     activity = activity.replace(
       'super.onCreate(savedInstanceState);',
-      'super.onCreate(savedInstanceState);\\n    configureWebViewAudioPermission();'
+      'super.onCreate(savedInstanceState);\n    configureWebViewAudioPermission();'
     );
   } else {
     const classEnd = activity.lastIndexOf('}');
