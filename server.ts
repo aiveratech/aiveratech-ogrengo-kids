@@ -2822,7 +2822,7 @@ app.get('/api/admin/status', async (_req, res) => {
 });
 
 // Live Supabase connection & required table probe (never leaks keys)
-app.post('/api/admin/test-connection', async (_req, res) => {
+app.post('/api/admin/test-connection', requireAuth, requireRole(['admin']), async (_req, res) => {
   const missingKeys: string[] = [];
   if (!SUPABASE_URL) missingKeys.push('VITE_SUPABASE_URL / SUPABASE_URL');
   if (!SUPABASE_ANON_KEY) missingKeys.push('VITE_SUPABASE_ANON_KEY / SUPABASE_ANON_KEY');
