@@ -27,6 +27,29 @@ const PRE_A1_COLOR_SWATCHES: Record<string, { fill: string; border: string; labe
   white: { labelEn: 'WHITE', fill: '#FFFFFF', border: '#94A3B8', labelTr: 'Beyaz' },
 };
 import { findLessonById } from '../data/curriculum';
+
+const PRE_A1_WORD_VISUALS: Record<string, { emoji: string; tr: string }> = {
+  apple: { emoji: '🍎', tr: 'Elma' }, banana: { emoji: '🍌', tr: 'Muz' }, orange: { emoji: '🍊', tr: 'Portakal' },
+  egg: { emoji: '🥚', tr: 'Yumurta' }, bread: { emoji: '🍞', tr: 'Ekmek' }, milk: { emoji: '🥛', tr: 'Süt' },
+  water: { emoji: '💧', tr: 'Su' }, cheese: { emoji: '🧀', tr: 'Peynir' }, juice: { emoji: '🧃', tr: 'Meyve suyu' },
+  cat: { emoji: '🐱', tr: 'Kedi' }, dog: { emoji: '🐶', tr: 'Köpek' }, bird: { emoji: '🐦', tr: 'Kuş' },
+  fish: { emoji: '🐟', tr: 'Balık' }, rabbit: { emoji: '🐰', tr: 'Tavşan' }, cow: { emoji: '🐮', tr: 'İnek' },
+  horse: { emoji: '🐴', tr: 'At' }, sheep: { emoji: '🐑', tr: 'Koyun' }, duck: { emoji: '🦆', tr: 'Ördek' },
+  lion: { emoji: '🦁', tr: 'Aslan' }, elephant: { emoji: '🐘', tr: 'Fil' }, monkey: { emoji: '🐵', tr: 'Maymun' },
+  mother: { emoji: '👩', tr: 'Anne' }, father: { emoji: '👨', tr: 'Baba' }, sister: { emoji: '👧', tr: 'Kız kardeş' },
+  brother: { emoji: '👦', tr: 'Erkek kardeş' }, baby: { emoji: '👶', tr: 'Bebek' }, grandma: { emoji: '👵', tr: 'Büyükanne' },
+  grandpa: { emoji: '👴', tr: 'Büyükbaba' }, friend: { emoji: '🧑‍🤝‍🧑', tr: 'Arkadaş' },
+  circle: { emoji: '🟠', tr: 'Daire' }, square: { emoji: '🟥', tr: 'Kare' }, triangle: { emoji: '🔺', tr: 'Üçgen' },
+  star: { emoji: '⭐', tr: 'Yıldız' }, heart: { emoji: '❤️', tr: 'Kalp' }, rectangle: { emoji: '▭', tr: 'Dikdörtgen' },
+  one: { emoji: '1️⃣', tr: 'Bir' }, two: { emoji: '2️⃣', tr: 'İki' }, three: { emoji: '3️⃣', tr: 'Üç' },
+  four: { emoji: '4️⃣', tr: 'Dört' }, five: { emoji: '5️⃣', tr: 'Beş' }, six: { emoji: '6️⃣', tr: 'Altı' },
+  seven: { emoji: '7️⃣', tr: 'Yedi' }, eight: { emoji: '8️⃣', tr: 'Sekiz' }, nine: { emoji: '9️⃣', tr: 'Dokuz' },
+  ten: { emoji: '🔟', tr: 'On' }, shirt: { emoji: '👕', tr: 'Tişört' }, shoes: { emoji: '👟', tr: 'Ayakkabı' },
+  hat: { emoji: '🧢', tr: 'Şapka' }, dress: { emoji: '👗', tr: 'Elbise' }, socks: { emoji: '🧦', tr: 'Çorap' },
+  ball: { emoji: '⚽', tr: 'Top' }, doll: { emoji: '🪆', tr: 'Oyuncak bebek' }, car: { emoji: '🚗', tr: 'Araba' },
+  train: { emoji: '🚂', tr: 'Tren' }, teddy: { emoji: '🧸', tr: 'Oyuncak ayı' },
+};
+
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
 import {
   computeWordMatchClarity,
@@ -643,6 +666,16 @@ export function LessonPlayer({
                         }}
                       />
                       <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{PRE_A1_COLOR_SWATCHES[opt.toLowerCase()].labelEn}</span>
+                    </span>
+                  ) : PRE_A1_WORD_VISUALS[opt.toLowerCase()] ? (
+                    <span className="flex items-center gap-3 py-1">
+                      <span aria-hidden="true" className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#F4F8FD] border border-[#DCE6F5] flex items-center justify-center text-4xl shrink-0">
+                        {PRE_A1_WORD_VISUALS[opt.toLowerCase()].emoji}
+                      </span>
+                      <span className="flex flex-col gap-0.5">
+                        <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{opt.toUpperCase()}</span>
+                        <span className="text-xs font-medium text-[#7183A2]">{PRE_A1_WORD_VISUALS[opt.toLowerCase()].tr}</span>
+                      </span>
                     </span>
                   ) : <span>{opt}</span>}
                   {checked && opt === exercise.answerKey && <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />}
