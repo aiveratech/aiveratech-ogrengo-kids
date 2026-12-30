@@ -285,9 +285,9 @@ export function LessonPlayer({
     setIsCorrect(ok);
     if (ok) {
       setCorrectCount((c) => c + 1);
-    } else {
-      setHearts((h) => Math.max(0, h - 1));
     }
+    // Incorrect answers are formative practice, not a penalty.
+    // Keep the learner's global hearts/lives unchanged during a lesson.
     setChecked(true);
 
     const submittedAnswer =
