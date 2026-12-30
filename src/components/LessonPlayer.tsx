@@ -616,9 +616,23 @@ export function LessonPlayer({
         )}
 
         {exercise.displayText && !(lesson.id.includes('colors-')) && (
-          <p className="font-display text-lg font-semibold text-[#0D2B6B] text-center bg-[#F4F8FD] py-4 px-5 rounded-2xl border border-[#DCE6F5]">
-            {exercise.displayText}
-          </p>
+          PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()] ? (
+            <div className="mx-auto w-full max-w-xs rounded-3xl bg-gradient-to-br from-[#F4F8FD] to-[#EAF2FD] border border-[#DCE6F5] px-5 py-5 text-center space-y-2">
+              <div aria-hidden="true" className="text-6xl leading-none py-2">
+                {PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()].emoji}
+              </div>
+              <p className="font-display text-xl font-extrabold tracking-wide text-[#0D2B6B]">
+                {exercise.displayText.toUpperCase()}
+              </p>
+              <p className="text-sm font-medium text-[#7183A2]">
+                {PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()].tr}
+              </p>
+            </div>
+          ) : (
+            <p className="font-display text-lg font-semibold text-[#0D2B6B] text-center bg-[#F4F8FD] py-4 px-5 rounded-2xl border border-[#DCE6F5]">
+              {exercise.displayText}
+            </p>
+          )
         )}
 
         {exercise.audioText && (
