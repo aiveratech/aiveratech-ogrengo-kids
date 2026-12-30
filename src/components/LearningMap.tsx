@@ -21,7 +21,10 @@ interface LearningMapProps {
 
 export function LearningMap({ state, onStartLesson }: LearningMapProps) {
   const isTr = state.profile.uiLang === 'tr';
-  const initialLevel: CEFRLevel = state.profile.ageGroup === 'child' ? 'Pre-A1' : state.profile.currentLevel;
+  // ÖğrenGo Kids always starts at the Pre-A1 foundation, regardless of a
+  // previously saved placement level. Learners can still explore other levels
+  // manually after the map has opened.
+  const initialLevel: CEFRLevel = 'Pre-A1';
   const [selectedCefr, setSelectedCefr] = useState<CEFRLevel>(initialLevel);
   const [activeUnit, setActiveUnit] = useState<CurriculumUnit | null>(() => {
     const firstIncomplete = CURRICULUM_UNITS.find(
