@@ -60,8 +60,16 @@ jobs:
       - name: TypeScript validation
         run: bun run lint
 
+      - name: Run unit tests
+        run: bun run test
+
       - name: Validate Pre-A1 curriculum drafts
         run: bun run curriculum:validate
+
+      - name: Audit npm dependency graph
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          npm audit --audit-level=high
 
       - name: Build web application
         run: bun run build
