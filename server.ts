@@ -1034,18 +1034,16 @@ app.post('/api/auth/session-safety', requireAuth, (req: AuthenticatedRequest, re
   }
 
   if (req.body?.consentVerified === true) {
-    if (!session.parentEmail || !isValidEmail(session.parentEmail)) {
-      sendError(
-        res,
-        400,
-        'PARENT_EMAIL_REQUIRED',
-        'A valid parent email is required to record local preview consent.',
-        'Önizleme veli onayı için geçerli bir ebeveyn e-posta adresi gereklidir.'
-      );
-      return;
-    }
-    session.consentVerified = true;
-  } else if (req.body?.consentVerified === false) {
+    sendError(
+      res,
+      403,
+      'PARENTAL_CONSENT_VERIFICATION_REQUIRED',
+      'Consent cannot be marked verified through a client session-safety update. Complete the verification-code flow instead.',
+      'Veli onayı istemci oturum güncellemesiyle doğrulanamaz. Doğrulama kodu akışını tamamlayın.'
+    );
+    return;
+  }
+  if (req.body?.consentVerified === false) {
     session.consentVerified = false;
   }
 
