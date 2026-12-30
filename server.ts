@@ -838,7 +838,7 @@ const jsonParserDefault = express.json({ limit: '512kb' });
 const jsonParserAudio = express.json({ limit: '3mb' });
 app.use((req: Request, res: Response, next: NextFunction) => {
   if (req.path === '/api/billing/stripe-webhook') return next();
-  if (req.path === '/api/ai/evaluate-pronunciation-audio') return jsonParserAudio(req, res, next);
+  if (req.path === '/api/ai/evaluate-pronunciation-audio' || req.path === '/api/ai/transcribe-speech') return jsonParserAudio(req, res, next);
   return jsonParserDefault(req, res, next);
 });
 
