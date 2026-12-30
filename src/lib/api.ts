@@ -225,6 +225,16 @@ export function requestTeacherTts(
   });
 }
 
+export function transcribeSpeechAudio(payload: {
+  audioBase64: string;
+  mimeType: string;
+}): Promise<{ transcript: string }> {
+  return authenticatedRequest('/api/ai/transcribe-speech', {
+    method: 'POST',
+    body: payload,
+  });
+}
+
 export interface AcousticPronunciationResponse {
   recognizedText: string;
   clarityScore: number;
