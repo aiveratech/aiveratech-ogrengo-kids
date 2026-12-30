@@ -100,7 +100,7 @@ if (!activity.includes('onPermissionRequest')) {
 
   const classEnd = activity.lastIndexOf('}');
   if (classEnd < 0) throw new Error('MainActivity Java class is malformed; refusing to patch.');
-  activity = activity.slice(0, classEnd) + permissionBridge + '\\n' + activity.slice(classEnd);
+  activity = activity.slice(0, classEnd) + permissionBridge + '\n' + activity.slice(classEnd);
   await writeFile(activityPath, activity, 'utf8');
   console.log('Installed Android WebView microphone permission bridge.');
 } else {
