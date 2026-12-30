@@ -36,6 +36,7 @@ if (!activity.includes('onPermissionRequest')) {
 
   private void configureWebViewAudioPermission() {
     if (bridge == null || bridge.getWebView() == null) return;
+    bridge.getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);
     bridge.getWebView().setWebChromeClient(new android.webkit.WebChromeClient() {
       @Override
       public void onPermissionRequest(android.webkit.PermissionRequest request) {
