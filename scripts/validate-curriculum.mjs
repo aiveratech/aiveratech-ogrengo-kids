@@ -140,19 +140,32 @@ for (const file of files) {
         .filter((phase) => stageOf(phase) === 'model' && phase.target)
         .map((phase) => targetKey(phase.target))
         .filter(Boolean)
+        .map(normalizeWord)
     );
-    const guidedTargets = timeline
-      .filter((phase) => ['guided_choice', 'guided-choice'].includes(stageOf(phase)) && phase.target)
-      .map((phase) => targetKey(phase.target))
-      .filter(Boolean);
+    const guidedTargets = new Set(
+      timeline
+        .filter((phase) => ['guided_choice', 'guided-choice'].includes(stageOf(phase)) && phase.target)
+        .map((phase) => targetKey(phase.target))
+        .filter(Boolean)
+        .map(normalizeWord)
+    );
 
     for (const target of guidedTargets) {
       if (!modelTargets.has(target)) {
         errors.push(`${file}/${session.id}: guided target '${target}' has no model phase in the same session`);
       }
     }
-    if (targets.length > 0 && guidedTargets.length === 0) {
-      errors.push(`${file}/${session.id}: new targets have no guided-choice checks`);
+    const normalizedNewTargets = targets.map(targetKey).filter(Boolean).map(normalizeWord);
+    if (new Set(normalizedNewTargets).size !== normalizedNewTargets.length) {
+      errors.push(`${file}/${session.id}: new_targets contains duplicate target words`);
+    }
+    for (const target of normalizedNewTargets) {
+      if (!modelTargets.has(target)) {
+        errors.push(`${file}/${session.id}: new target '${target}' has no model phase`);
+      }
+      if (!guidedTargets.has(target)) {
+        errors.push(`${file}/${session.id}: new target '${target}' has no guided-choice check`);
+      }
     }
   }
 
@@ -167,9 +180,9 @@ for (const file of files) {
         ? reviewSession.phases.flatMap((phase) => phase.targets ?? [])
         : []),
     ];
-    const reviewTargets = new Set(rawReviewTargets.map(targetKey).filter(Boolean));
+    const reviewTargets = new Set(rawReviewTargets.map(targetKey).filter(Boolean).map(normalizeWord));
     for (const target of allNewTargets) {
-      if (!reviewTargets.has(target)) {
+      if (!reviewTargets.has(normalizeWord(target))) {
         errors.push(`${file}: final review does not include new target '${target}'`);
       }
     }
