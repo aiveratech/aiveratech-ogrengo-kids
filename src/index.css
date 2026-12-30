@@ -18,7 +18,12 @@
 }
 
 @layer base {
-  html,
+  html {
+    min-height: 100%;
+    scroll-padding-top: calc(60px + env(safe-area-inset-top, 0px));
+    scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  }
+
   body {
     font-family: var(--font-sans);
     background-color: var(--color-canvas);
@@ -49,13 +54,18 @@
 }
 
 /* Keep the fixed mobile navigation above Android/iOS system gesture areas. */
+.mobile-top-bar {
+  min-height: calc(52px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
 .mobile-bottom-nav {
   height: calc(4rem + env(safe-area-inset-bottom, 0px));
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .mobile-content-safe-bottom {
-  padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(7rem + env(safe-area-inset-bottom, 0px));
 }
 
 @keyframes waveBar {
