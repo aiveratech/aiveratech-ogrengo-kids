@@ -1,9 +1,9 @@
-import { useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { Volume2, Search, RotateCcw, CheckCircle2, ArrowRight } from 'lucide-react';
 import type { LearnerState } from '../types';
 import { VOCABULARY_BANK } from '../data/curriculum';
 import { isCardDue, type RecallRating } from '../lib/srs';
-import { speakEnglish } from '../lib/speech';
+import { speakEnglish, subscribeSpeakingState } from '../lib/speech';
 import { ProgressRing } from './Brand';
 import { OgoCharacter } from './OgoCharacter';
 
@@ -21,6 +21,8 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
   const [reviewIdx, setReviewIdx] = useState(0);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const shownAtRef = useRef<number>(Date.now());
+
+  useEffect(() => subscribeSpeakingState(setIsSpeaking), []);
 
   const allCards = VOCABULARY_BANK.map((v) => {
     const sched = state.reviewSchedule[v.id];
@@ -101,7 +103,7 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
             shownAtRef.current = Date.now();
             setReviewOpen(true);
           }}
-          className="min-h-[44px] px-5 rounded-2xl bg-[#FFAB45 hover:bg-[#F59724] text-[#0D2B6B] font-display font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap self-start sm:self-auto"
+          className="min-h-[44px] px-5 rounded-2xl bg-[#FFAB45] hover:bg-[#F59724] text-[#0D2B6B] font-display font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap self-start sm:self-auto"
         >
           <RotateCcw className="w-4 h-4" />
           {isTr ? `Tekrar Başlat (${dueCards.length})` : `Start Review (${dueCards.length})`}
@@ -165,9 +167,7 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
             <button
               onClick={(e) => {
                 e.stopPropagation();
-                setIsSpeaking(true);
-                speakEnglish(activeCard.vocab.term, state.profile.preferredTeacher, false);
-                window.setTimeout(() => setIsSpeaking(false), 1200);
+                void speakEnglish(activeCard.vocab.term, state.profile.preferredTeacher, false).catch(() => undefined);
               }}
               className="min-h-[38px] px-4 rounded-xl bg-white border border-[#DCE6F5] text-xs font-semibold text-[#287CF5] inline-flex items-center gap-1.5 cursor-pointer"
             >
@@ -201,8 +201,8 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
               {[
                 { r: 'again' as RecallRating, labelTr: 'Tekrar', labelEn: 'Again', sub: isTr ? 'Hemen' : 'Now', cls: 'bg-[#FEE2E2] text-[#7F1D1D]' },
                 { r: 'hard' as RecallRating, labelTr: 'Zor', labelEn: 'Hard', sub: '1g', cls: 'bg-[#FEF3C7] text-[#78350F]' },
-                { r: 'good' as RecallRating, labelTr: 'İyi', labelEn: 'Good', sub: '3g+', cls: 'bg-[#EAF2FD] text-[#0D2B6B]' },
-                { r: 'easy' as RecallRating, labelTr: 'Kolay', labelEn: 'Easy', sub: '7g+', cls: 'bg-[#DCFCE7] text-[#14532D]' },
+                { r: 'good' as RecallRating, labelTr: 'İyi', labelEn: 'Good', sub: isTr ? 'Artan aralık' : 'Growing interval', cls: 'bg-[#EAF2FD] text-[#0D2B6B]' },
+                { r: 'easy' as RecallRating, labelTr: 'Kolay', labelEn: 'Easy', sub: isTr ? 'Daha uzun aralık' : 'Longer interval', cls: 'bg-[#DCFCE7] text-[#14532D]' },
               ].map((btn) => (
                 <button
                   key={btn.r}
@@ -256,7 +256,9 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
             <div key={vocab.id} className="py-3.5 flex items-center justify-between gap-4">
               <div className="min-w-0 flex items-center gap-3">
                 <button
-                  onClick={() => speakEnglish(vocab.term, state.profile.preferredTeacher, false)}
+                  onClick={() => {
+                    void speakEnglish(vocab.term, state.profile.preferredTeacher, false).catch(() => undefined);
+                  }}
                   className="min-w-[40px] min-h-[40px] rounded-xl bg-[#EAF2FD] flex items-center justify-center text-[#287CF5] hover:bg-[#D5E6FB] cursor-pointer shrink-0"
                   aria-label={`Listen to ${vocab.term}`}
                 >
