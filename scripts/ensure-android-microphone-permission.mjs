@@ -29,6 +29,8 @@ const activityPath = `${javaDir}/MainActivity.java`;
 const activity = `package com.ogrengokids.app;
 
 import android.os.Bundle;
+import android.graphics.Color;
+import androidx.core.view.WindowCompat;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
@@ -36,6 +38,12 @@ public class MainActivity extends BridgeActivity {
   public void onCreate(Bundle savedInstanceState) {
     registerPlugin(NativeTtsPlugin.class);
     super.onCreate(savedInstanceState);
+
+    // Keep WebView content inside the system bars on Android 15+ as well.
+    WindowCompat.setDecorFitsSystemWindows(getWindow(), true);
+    getWindow().setStatusBarColor(Color.WHITE);
+    getWindow().setNavigationBarColor(Color.WHITE);
+
     if (bridge != null && bridge.getWebView() != null) {
       bridge.getWebView().getSettings().setMediaPlaybackRequiresUserGesture(false);
     }
