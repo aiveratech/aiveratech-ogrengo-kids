@@ -365,10 +365,10 @@ export function ProfileHub({
                       type="button"
                       onClick={() => {
                         const shareText = isTr
-                          ? `ÖGRENGO ile İngilizce öğreniyorum! Davet kodum ${referral.code} ile kayıt ol, +50 XP kazan.`
-                          : `Join me on ÖGRENGO! Use my code ${referral.code} to get +50 XP.`;
+                          ? `ÖğrenGo ile İngilizce öğreniyorum! Davet kodum ${referral.code} ile kayıt ol, +50 XP kazan.`
+                          : `Join me on ÖğrenGo! Use my code ${referral.code} to get +50 XP.`;
                         if (navigator.share) {
-                          navigator.share({ title: 'ÖGRENGO', text: shareText, url: window.location.origin }).catch(() => {});
+                          navigator.share({ title: 'ÖğrenGo', text: shareText, url: window.location.origin }).catch(() => {});
                         } else {
                           navigator.clipboard?.writeText(`${shareText} ${window.location.origin}`).catch(() => {});
                           setCopiedCode(true);
