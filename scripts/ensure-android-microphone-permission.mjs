@@ -30,11 +30,6 @@ try {
 }
 
 if (!activity.includes('onPermissionRequest')) {
-  const onCreateMatch = activity.match(/(@Override\\s+)?public void onCreate\\(android\\.os\\.Bundle savedInstanceState\\)\\s*\\{[\\s\\S]*?super\\.onCreate\\(savedInstanceState\\);/);
-  if (!onCreateMatch) {
-    throw new Error('Could not locate the existing MainActivity.onCreate method; refusing to add a duplicate.');
-  }
-
   const permissionBridge = `
   private static final int WEB_AUDIO_PERMISSION_REQUEST = 7402;
   private android.webkit.PermissionRequest pendingWebPermissionRequest;
@@ -52,10 +47,7 @@ if (!activity.includes('onPermissionRequest')) {
               break;
             }
           }
-          if (!asksForAudio) {
-            request.deny();
-            return;
-          }
+          if (!asksForAudio) { request.deny(); return; }
           if (androidx.core.content.ContextCompat.checkSelfPermission(
               MainActivity.this, android.Manifest.permission.RECORD_AUDIO)
               == android.content.pm.PackageManager.PERMISSION_GRANTED) {
@@ -80,8 +72,7 @@ if (!activity.includes('onPermissionRequest')) {
   }
 
   @Override
-  public void onRequestPermissionsResult(
-      int requestCode, String[] permissions, int[] grantResults) {
+  public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
     super.onRequestPermissionsResult(requestCode, permissions, grantResults);
     if (requestCode == WEB_AUDIO_PERMISSION_REQUEST && pendingWebPermissionRequest != null) {
       android.webkit.PermissionRequest request = pendingWebPermissionRequest;
@@ -96,15 +87,33 @@ if (!activity.includes('onPermissionRequest')) {
   }
 `;
 
-  activity = activity.replace(
-    onCreateMatch[0],
-    onCreateMatch[0] + '\\n    configureWebViewAudioPermission();'
-  );
+  if (activity.includes('void onCreate(')) {
+    if (!activity.includes('super.onCreate(savedInstanceState);')) {
+      throw new Error('Existing MainActivity.onCreate does not have the expected super call.');
+    }
+    activity = activity.replace(
+      'super.onCreate(savedInstanceState);',
+      'super.onCreate(savedInstanceState);\\n    configureWebViewAudioPermission();'
+    );
+  } else {
+    const classEnd = activity.lastIndexOf('}');
+    if (classEnd < 0) throw new Error('MainActivity Java class is malformed; refusing to patch.');
+    const onCreate = `
+  @Override
+  public void onCreate(android.os.Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    configureWebViewAudioPermission();
+  }
+
+`;
+    activity = activity.slice(0, classEnd) + onCreate + activity.slice(classEnd);
+  }
+
   const classEnd = activity.lastIndexOf('}');
   if (classEnd < 0) throw new Error('MainActivity Java class is malformed; refusing to patch.');
   activity = activity.slice(0, classEnd) + permissionBridge + '\\n' + activity.slice(classEnd);
   await writeFile(activityPath, activity, 'utf8');
-  console.log('Installed Android WebView microphone permission bridge into existing MainActivity.onCreate.');
+  console.log('Installed Android WebView microphone permission bridge.');
 } else {
   console.log('Android WebView microphone permission bridge already exists.');
 }
