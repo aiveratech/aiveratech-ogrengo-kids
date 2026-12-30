@@ -150,7 +150,7 @@ function verifySignedToken(token: string): { sid: string; uid: string; exp: numb
 }
 
 function sanitizeAgeGroup(val: unknown): AgeGroup {
-  return val === 'child' || val === 'teen' || val === 'senior' ? val : 'adult';
+  return val === 'child' || val === 'teen' || val === 'adult' || val === 'senior' ? val : 'child';
 }
 
 function sanitizeText(val: unknown, maxLen = 1000): string {
@@ -228,7 +228,7 @@ async function verifySupabaseJwt(token: string): Promise<AuthContext | null> {
     // Default to least privilege if profile/parental rows are not yet present.
     let role: UserRole = 'learner';
     let accountStatus = 'active';
-    let ageGroup: AgeGroup = 'adult';
+    let ageGroup: AgeGroup = 'child';
     let consentVerified = false;
     let tier: SubscriptionTier = 'free';
 
@@ -4308,8 +4308,82 @@ app.post(
 // In-memory parental consent fallback (when 006 columns are not yet applied in Supabase or local preview)
 const consentCodeCache = new Map<string, { email: string; codeHash: string; expiresAt: number }>();
 
+// Resend is called server-side only. Never log or return the verification code or API key.
+function parentalConsentEmailConfigured(): boolean {
+  return Boolean(process.env.RESEND_API_KEY?.trim() && process.env.PARENTAL_CONSENT_FROM_EMAIL?.trim());
+}
+
+async function sendParentalConsentEmail(to: string, code: string): Promise<void> {
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  const from = process.env.PARENTAL_CONSENT_FROM_EMAIL?.trim();
+  if (!apiKey || !from) throw new Error('Parental consent email provider is not configured.');
+
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from,
+      to: [to],
+      subject: 'ÖğrenGo Kids – Veli onay kodu',
+      text: `ÖğrenGo Kids veli onay kodunuz: ${code}\n\nBu kod 15 dakika geçerlidir. Bu isteği siz başlatmadıysanız bu e-postayı dikkate almayın.`,
+      html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:0 auto;color:#14213d"><h2>ÖğrenGo Kids</h2><p>Veli onay işlemini tamamlamak için aşağıdaki kodu uygulamaya girin:</p><p style="font-size:32px;font-weight:700;letter-spacing:8px;padding:16px;background:#f1f5f9;border-radius:12px;text-align:center">${code}</p><p>Bu kod 15 dakika geçerlidir.</p><p style="font-size:12px;color:#64748b">Bu isteği siz başlatmadıysanız bu e-postayı dikkate almayın.</p></div>`,
+    }),
+    signal: AbortSignal.timeout(10_000),
+  });
+
+  if (!response.ok) {
+    // Keep provider response bodies out of logs: they can contain recipient or account details.
+    console.error(`[parental-consent] Resend delivery failed with HTTP ${response.status}.`);
+    throw new Error('Parental consent email delivery failed.');
+  }
+}
+
+// Production consent requires a real sender and persistent Supabase storage.
+function blockParentalConsentWithoutEmailDelivery(res: Response): boolean {
+  if (!IS_PROD) return false;
+  if (parentalConsentEmailConfigured()) return false;
+  sendError(
+    res,
+    503,
+    'PARENTAL_EMAIL_NOT_CONFIGURED',
+    'Parental consent email delivery is not configured on this server.',
+    'Veli onay e-postası gönderimi henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+  );
+  return true;
+}
+
 app.post('/api/auth/parental-consent/request', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  res.setHeader('Cache-Control', 'no-store');
+  if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  // Apply a second limit per source IP to reduce email abuse across multiple accounts.
+  // Store only a keyed hash of the IP address in memory.
+  const ipLimit = checkWindowRate(parentalConsentIpBurstMap, hashIp(req.ip || 'unknown'), 5);
+  if (!ipLimit.allowed) {
+    res.setHeader('Retry-After', String(ipLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_IP_RATE_LIMITED', 'Too many parental consent requests from this network.', 'Bu ağdan çok fazla veli onay isteği gönderildi. Lütfen bekleyin.');
+    return;
+  }
+  const requestLimit = checkWindowRate(userBurstMap, `${auth.userId}:parental-consent-request`, 3);
+  if (!requestLimit.allowed) {
+    res.setHeader('Retry-After', String(requestLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_RATE_LIMITED', 'Too many parental consent requests.', 'Çok fazla veli onay isteği gönderildi. Lütfen bekleyin.');
+    return;
+  }
+  if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
+    sendError(
+      res,
+      503,
+      'PARENTAL_CONSENT_STORAGE_NOT_CONFIGURED',
+      'Persistent parental consent storage is not configured.',
+      'Veli onay kayıt alanı henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+    );
+    return;
+  }
+
   const parentEmail = sanitizeText(req.body?.parentEmail, 254).toLowerCase();
   if (!isValidEmail(parentEmail)) {
     sendError(res, 400, 'INVALID_PARENT_EMAIL', 'Please enter a valid parent email address.', 'Lütfen geçerli bir ebeveyn e-posta adresi girin.');
@@ -4320,8 +4394,6 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
   const codeHash = crypto.createHash('sha256').update(`${SESSION_SECRET}:${auth.userId}:${code}`).digest('hex');
   const expiresAtMs = Date.now() + 15 * 60_000;
   const expiresAtIso = new Date(expiresAtMs).toISOString();
-
-  consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const up006 = await supabaseAdmin.from('parental_controls').upsert(
@@ -4335,23 +4407,58 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
       },
       { onConflict: 'user_id' }
     );
-    if (up006.error && up006.error.code === 'PGRST204') {
-      await supabaseAdmin.from('parental_controls').upsert(
-        {
-          user_id: auth.userId,
-          parent_email: parentEmail,
-          consent_verified: false,
-        },
-        { onConflict: 'user_id' }
-      );
+    if (up006.error) {
+      if (up006.error.code === 'PGRST204' && !IS_PROD) {
+        const fallback = await supabaseAdmin.from('parental_controls').upsert(
+          { user_id: auth.userId, parent_email: parentEmail, consent_verified: false },
+          { onConflict: 'user_id' }
+        );
+        if (fallback.error) {
+          sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
+          return;
+        }
+        consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+      } else {
+        sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
+        return;
+      }
     }
+  } else {
+    consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+  }
+
+  if (IS_PROD) {
+    try {
+      await sendParentalConsentEmail(parentEmail, code);
+    } catch {
+      const cleanup = await supabaseAdmin!
+        .from('parental_controls')
+        .update({ consent_token_hash: null, consent_code_expires_at: null })
+        .eq('user_id', auth.userId)
+        .eq('consent_token_hash', codeHash)
+        .eq('consent_code_expires_at', expiresAtIso);
+      if (cleanup.error) {
+        console.error('[parental-consent] Failed to clear an undelivered verification code.');
+      }
+      sendError(
+        res,
+        502,
+        'PARENTAL_EMAIL_DELIVERY_FAILED',
+        'Parental consent email could not be delivered.',
+        'Veli onay e-postası gönderilemedi. Lütfen daha sonra tekrar deneyin.'
+      );
+      return;
+    }
+  }
+
+  if (supabaseAdmin && auth.authMode === 'supabase') {
     await writeAdminAuditLog({
       actorUserId: auth.userId,
       actorEmail: auth.email,
       action: 'parental.consent_code_requested',
       targetType: 'user',
       targetId: auth.userId,
-      details: { parentEmail },
+      details: { deliveryProvider: IS_PROD ? 'resend' : 'development_preview' },
       req,
     });
   }
@@ -4360,16 +4467,34 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
     ok: true,
     parentEmail,
     expiresAt: expiresAtIso,
-    // Preview verification code is returned ONLY outside production environments until transactional SMTP is wired.
     devPreviewCode: !IS_PROD ? code : undefined,
     messageTr: !IS_PROD
-      ? `6 haneli doğrulama kodu oluşturuldu (${code}). Üretim ortamında ebeveyn e-postasına gönderilir.`
-      : '6 haneli doğrulama kodu üretildi ve onay için kaydedildi.',
+      ? `6 haneli önizleme doğrulama kodu oluşturuldu (${code}).`
+      : 'Veli onay e-postası gönderim sağlayıcısı tarafından kabul edildi.',
   });
 });
 
 app.post('/api/auth/parental-consent/verify', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   const auth = req.auth!;
+  res.setHeader('Cache-Control', 'no-store');
+  if (blockParentalConsentWithoutEmailDelivery(res)) return;
+  const verifyLimit = checkWindowRate(userBurstMap, `${auth.userId}:parental-consent-verify`, 5);
+  if (!verifyLimit.allowed) {
+    res.setHeader('Retry-After', String(verifyLimit.retryAfterSec));
+    sendError(res, 429, 'PARENTAL_CONSENT_RATE_LIMITED', 'Too many parental consent verification attempts.', 'Çok fazla doğrulama denemesi yapıldı. Lütfen bekleyin.');
+    return;
+  }
+  if (IS_PROD && (!supabaseAdmin || auth.authMode !== 'supabase')) {
+    sendError(
+      res,
+      503,
+      'PARENTAL_CONSENT_STORAGE_NOT_CONFIGURED',
+      'Persistent parental consent storage is not configured.',
+      'Veli onay kayıt alanı henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.'
+    );
+    return;
+  }
+
   const code = sanitizeText(req.body?.code, 12).replace(/\D/g, '');
   if (code.length !== 6) {
     sendError(res, 400, 'INVALID_CODE', 'Enter the 6-digit verification code.', '6 haneli doğrulama kodunu girin.');
@@ -4380,17 +4505,21 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
   let expiresAtMs = 0;
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
-    const { data: row } = await supabaseAdmin
+    const { data: row, error } = await supabaseAdmin
       .from('parental_controls')
       .select('consent_token_hash, consent_code_expires_at')
       .eq('user_id', auth.userId)
       .maybeSingle();
+    if (error && IS_PROD) {
+      sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not read parental consent request.', 'Veli onay kaydı okunamadı.');
+      return;
+    }
     if (row?.consent_token_hash) {
       expectedHash = row.consent_token_hash as string;
       expiresAtMs = row.consent_code_expires_at ? Date.parse(row.consent_code_expires_at as string) : 0;
     }
   }
-  if (!expectedHash) {
+  if (!expectedHash && !IS_PROD) {
     const cached = consentCodeCache.get(auth.userId);
     if (cached) {
       expectedHash = cached.codeHash;
@@ -4411,29 +4540,45 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     return;
   }
 
-  consentCodeCache.delete(auth.userId);
-
   if (supabaseAdmin && auth.authMode === 'supabase') {
-    const up = await supabaseAdmin.from('parental_controls').upsert(
-      {
-        user_id: auth.userId,
+    // Consume the exact code with a conditional UPDATE. The hash + expiry predicates
+    // make verification single-use even when two correct requests race concurrently.
+    const verifiedAt = new Date().toISOString();
+    const consume = await supabaseAdmin
+      .from('parental_controls')
+      .update({
         consent_verified: true,
-        consent_verified_at: new Date().toISOString(),
+        consent_verified_at: verifiedAt,
         consent_token_hash: null,
         consent_code_expires_at: null,
-      },
-      { onConflict: 'user_id' }
-    );
-    if (up.error && up.error.code === 'PGRST204') {
-      await supabaseAdmin.from('parental_controls').upsert(
-        {
-          user_id: auth.userId,
-          consent_verified: true,
-          consent_verified_at: new Date().toISOString(),
-        },
-        { onConflict: 'user_id' }
-      );
+      })
+      .eq('user_id', auth.userId)
+      .eq('consent_token_hash', expectedHash)
+      .gt('consent_code_expires_at', verifiedAt)
+      .select('user_id')
+      .maybeSingle();
+
+    if (consume.error) {
+      // Older local preview databases may not yet have migration 006's token columns.
+      if (consume.error.code === 'PGRST204' && !IS_PROD) {
+        const fallback = await supabaseAdmin.from('parental_controls').upsert(
+          { user_id: auth.userId, consent_verified: true, consent_verified_at: verifiedAt },
+          { onConflict: 'user_id' }
+        );
+        if (fallback.error) {
+          sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent verification.', 'Veli onay doğrulaması kaydedilemedi.');
+          return;
+        }
+      } else {
+        sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent verification.', 'Veli onay doğrulaması kaydedilemedi.');
+        return;
+      }
+    } else if (!consume.data) {
+      // Another request may already have consumed the code, or it expired meanwhile.
+      sendError(res, 400, 'CODE_EXPIRED_OR_USED', 'Verification code has expired or was already used.', 'Doğrulama kodunun süresi dolmuş veya daha önce kullanılmış.');
+      return;
     }
+
     await writeAdminAuditLog({
       actorUserId: auth.userId,
       actorEmail: auth.email,
@@ -4450,6 +4595,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
     if (sess) sess.consentVerified = true;
   }
 
+  consentCodeCache.delete(auth.userId);
   res.json({ ok: true, consentVerified: true });
 });
 
