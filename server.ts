@@ -108,6 +108,7 @@ const previewSessions = new Map<string, SessionStateRecord>();
 const userBurstMap = new Map<string, number[]>();
 const userDailyQuotaMap = new Map<string, { date: string; textCalls: number; ttsCalls: number }>();
 const ipSessionBurstMap = new Map<string, number[]>();
+const parentalConsentIpBurstMap = new Map<string, number[]>();
 
 const DAILY_QUOTAS: Record<SubscriptionTier, { text: number; tts: number }> = {
   free: { text: 60, tts: 25 },
