@@ -8,13 +8,13 @@ for (const permission of [
   'android.permission.MODIFY_AUDIO_SETTINGS',
 ]) {
   if (manifest.includes(`android:name="${permission}"`)) continue;
-  const applicationTag = /\\s*<application\\b/;
+  const applicationTag = /\s*<application\b/;
   if (!applicationTag.test(manifest)) {
     throw new Error('Android manifest has no <application> element; refusing to modify it.');
   }
   manifest = manifest.replace(
     applicationTag,
-    `\\n    <uses-permission android:name="${permission}" />\\n\\n    <application`
+    `\n    <uses-permission android:name="${permission}" />\n\n    <application`
   );
 }
 await writeFile(manifestPath, manifest, 'utf8');
@@ -34,12 +34,12 @@ if (!activity.includes('setMediaPlaybackRequiresUserGesture(false)')) {
     }
     activity = activity.replace(
       'super.onCreate(savedInstanceState);',
-      `super.onCreate(savedInstanceState);\\n    if (bridge != null && bridge.getWebView() != null) {\\n      ${playbackConfig}\\n    }`
+      `super.onCreate(savedInstanceState);\n    if (bridge != null && bridge.getWebView() != null) {\n      ${playbackConfig}\n    }`
     );
   } else {
     const classEnd = activity.lastIndexOf('}');
     if (classEnd < 0) throw new Error('MainActivity Java class is malformed.');
-    const onCreate = `\\n  @Override\\n  public void onCreate(android.os.Bundle savedInstanceState) {\\n    super.onCreate(savedInstanceState);\\n    if (bridge != null && bridge.getWebView() != null) {\\n      ${playbackConfig}\\n    }\\n  }\\n\\n`;
+    const onCreate = `\n  @Override\n  public void onCreate(android.os.Bundle savedInstanceState) {\n    super.onCreate(savedInstanceState);\n    if (bridge != null && bridge.getWebView() != null) {\n      ${playbackConfig}\n    }\n  }\n\n`;
     activity = activity.slice(0, classEnd) + onCreate + activity.slice(classEnd);
   }
 }
@@ -48,11 +48,11 @@ if (!activity.includes('setMediaPlaybackRequiresUserGesture(false)')) {
 // BridgeWebChromeClient must remain attached to the WebView.
 const customStart = activity.indexOf('private static final int WEB_AUDIO_PERMISSION_REQUEST');
 if (customStart !== -1) {
-  const methodEnd = activity.indexOf('  @Override\\n  public void onRequestPermissionsResult', customStart);
+  const methodEnd = activity.indexOf('  @Override\n  public void onRequestPermissionsResult', customStart);
   if (methodEnd === -1) throw new Error('Cannot safely remove the old custom audio permission bridge.');
-  const overrideEnd = activity.indexOf('\\n  }', methodEnd);
+  const overrideEnd = activity.indexOf('\n  }', methodEnd);
   if (overrideEnd === -1) throw new Error('Cannot safely locate old permission callback end.');
-  const blockEnd = activity.indexOf('\\n  }', overrideEnd + 5);
+  const blockEnd = activity.indexOf('\n  }', overrideEnd + 5);
   if (blockEnd === -1) throw new Error('Cannot safely locate old permission bridge end.');
   activity = activity.slice(0, customStart) + activity.slice(blockEnd + 5);
 }
