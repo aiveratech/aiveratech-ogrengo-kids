@@ -4432,7 +4432,7 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
       }
     }
   } else {
-    consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+    consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs, declarationAt, declarationVersion: PARENT_CONSENT_DECLARATION_VERSION });
   }
 
   if (IS_PROD) {
