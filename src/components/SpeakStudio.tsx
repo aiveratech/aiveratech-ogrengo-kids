@@ -27,6 +27,7 @@ import { ADVENTURE_SCENARIOS, PRONUNCIATION_DRILLS } from '../data/gamification'
 import {
   ApiClientError,
   evaluatePronunciationAudio,
+  transcribeSpeechAudio,
   fetchAiUsage,
   sendTeacherChat,
   summarizeConversationWithAi,
@@ -35,14 +36,11 @@ import {
 import {
   computeWordMatchClarity,
   isAudioRecordingSupported,
-  isSpeechRecognitionSupported,
   speakEnglish,
   startAudioRecording,
-  startListeningEnglish,
   stopAllSpeech,
   subscribeSpeakingState,
   type AudioRecordingHandle,
-  type SpeechRecognitionHandle,
 } from '../lib/speech';
 import { ResilientImage } from './Brand';
 import { OgoCharacter, type OgoState } from './OgoCharacter';
@@ -87,7 +85,7 @@ export function SpeakStudio({
   const [showTranslations, setShowTranslations] = useState(state.profile.supportTurkish);
   const [preferAiVoice, setPreferAiVoice] = useState(true);
   const [listening, setListening] = useState(false);
-  const [recHandle, setRecHandle] = useState<SpeechRecognitionHandle | null>(null);
+  const [recHandle, setRecHandle] = useState<AudioRecordingHandle | null>(null);
   const [summaryData, setSummaryData] = useState<SpeakingSessionRecord['summary'] | null>(null);
   const [summaryLoading, setSummaryLoading] = useState(false);
   const [usage, setUsage] = useState<AiUsageStatus | null>(null);
@@ -264,28 +262,51 @@ export function SpeakStudio({
     }
   }
 
-  function toggleVoiceInput(forDrill = false) {
+  async function toggleVoiceInput(forDrill = false) {
     if (listening && recHandle) {
       recHandle.stop();
       setListening(false);
+      setRecHandle(null);
       return;
     }
+    if (!isAudioRecordingSupported()) {
+      setErrorMsg(isTr
+        ? 'Bu cihazda mikrofon kaydı kullanılamıyor. Mikrofon iznini ve cihaz ayarlarını kontrol edin.'
+        : 'Microphone recording is unavailable on this device. Check microphone permission and device settings.');
+      return;
+    }
+
     setErrorMsg(null);
     setListening(true);
-    const handle = startListeningEnglish({
-      onTranscript: (text, isFinal) => {
-        if (forDrill) {
-          setDrillInput(text);
-          if (isFinal) checkDrill(text);
-        } else {
-          setInput(text);
-        }
-      },
+    const handle = await startAudioRecording({
+      maxDurationMs: 15_000,
       onError: (msg) => {
         setErrorMsg(msg);
         setListening(false);
+        setRecHandle(null);
       },
-      onEnd: () => setListening(false),
+      onRecorded: async (audioBase64, mimeType) => {
+        setListening(false);
+        setRecHandle(null);
+        try {
+          const result = await transcribeSpeechAudio({ audioBase64, mimeType });
+          if (forDrill) {
+            setDrillInput(result.transcript);
+            checkDrill(result.transcript);
+          } else {
+            setInput((current) => current ? `${current} ${result.transcript}`.trim() : result.transcript);
+          }
+          fetchAiUsage().then(setUsage).catch(() => {});
+        } catch (err) {
+          if (err instanceof ApiClientError) {
+            setErrorMsg(isTr ? err.errorTr : err.message);
+          } else {
+            setErrorMsg(isTr
+              ? 'Konuşma metne dönüştürülemedi. Lütfen tekrar deneyin.'
+              : 'Speech could not be transcribed. Please try again.');
+          }
+        }
+      },
     });
     if (handle) setRecHandle(handle);
     else setListening(false);
