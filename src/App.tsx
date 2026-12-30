@@ -554,6 +554,14 @@ export default function App() {
             ),
           },
         }));
+        // Persist the missed target to the learner's cloud review schedule as well.
+        if (authEmailRef.current && isSupabaseClientConfigured()) {
+          learningSync.enqueueVocabReview({
+            vocabId,
+            rating: 'again',
+            responseMs: payload.responseTimeMs,
+          });
+        }
       }
     }
     if (authEmailRef.current && isSupabaseClientConfigured()) {
