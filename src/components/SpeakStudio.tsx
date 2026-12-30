@@ -1024,11 +1024,11 @@ export function SpeakStudio({
 
               <button
                 onClick={() => toggleVoiceInput(false)}
-                disabled={!isSpeechRecognitionSupported()}
+                disabled={!isAudioRecordingSupported()}
                 className={`min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center text-white cursor-pointer shrink-0 ${
                   listening
                     ? 'bg-[#DC2626]'
-                    : isSpeechRecognitionSupported()
+                    : isAudioRecordingSupported()
                       ? 'bg-[#287CF5] hover:bg-[#1D68D8]'
                       : 'bg-[#C4D4EB]'
                 }`}
