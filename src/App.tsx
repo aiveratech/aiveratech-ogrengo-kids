@@ -891,7 +891,7 @@ export default function App() {
       </aside>
 
       {/* Mobile Compact Top Bar (<= 52px) */}
-      <header className="lg:hidden sticky top-0 z-30 h-[52px] bg-white/95 backdrop-blur-md border-b border-[#DCE6F5] px-4 flex items-center justify-between">
+      <header className="mobile-top-bar lg:hidden sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#DCE6F5] px-4 flex items-center justify-between">
         <OgrengoLogo compact />
         <div className="flex items-center gap-2 text-xs font-bold tabular-nums">
           <PWAInstallButton
@@ -921,7 +921,7 @@ export default function App() {
 
       {/* Main Content Canvas */}
       <main className="flex-1 lg:pl-64 w-full">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-6 mobile-content-safe-bottom lg:pb-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-4 sm:py-6 mobile-content-safe-bottom lg:pb-10">
           {authEmail &&
             (syncState.kind === 'queued' ||
               syncState.kind === 'warning' ||
