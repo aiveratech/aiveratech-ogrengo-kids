@@ -102,7 +102,6 @@ export interface QueuedLearningEvent {
 }
 
 const QUEUE_STORAGE_PREFIX = 'ogrengo_pending_sync_v2:';
-const MAX_QUEUE_LENGTH = 200;
 
 type StatusListener = (status: SyncStatusState) => void;
 type SnapshotListener = (snapshot: AuthoritativeLearningSnapshot) => void;
@@ -126,11 +125,8 @@ export function appendQueuedEvent(
   if (queue.some((item) => item.idempotencyKey === event.idempotencyKey)) {
     return queue;
   }
-  const next = [...queue, event];
-  if (next.length > MAX_QUEUE_LENGTH) {
-    return next.slice(next.length - MAX_QUEUE_LENGTH);
-  }
-  return next;
+  // Preserve every event; never evict older learning records to make room.
+  return [...queue, event];
 }
 
 /**
@@ -418,8 +414,9 @@ class LearningSyncManager {
       return;
     }
 
+    const flushUserId = this.activeUserId;
     const session = await getActiveSupabaseSession();
-    if (!session?.access_token || session.user.id !== this.activeUserId) {
+    if (!session?.access_token || session.user.id !== flushUserId || this.activeUserId !== flushUserId) {
       return;
     }
 
@@ -448,6 +445,9 @@ class LearningSyncManager {
           alreadyAwarded?: boolean;
           state?: AuthoritativeLearningSnapshot;
         }>(item.endpoint, { method: 'POST', body: item.payload });
+
+        // A different account may have signed in while this request was in flight.
+        if (this.activeUserId !== flushUserId) return;
 
         if (res.status === 401) {
           lastError = 'Oturum süresi doldu; lütfen yeniden giriş yapın.';
@@ -494,6 +494,7 @@ class LearningSyncManager {
           continue;
         }
       } catch (err) {
+        if (this.activeUserId !== flushUserId) return;
         if (err instanceof Error && err.message === 'NOT_AUTHENTICATED') {
           break;
         }
