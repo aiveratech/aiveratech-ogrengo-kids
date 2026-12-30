@@ -271,13 +271,12 @@
     },
     {
       "id": "numbers-03",
-      "title": "Numbers 7, 8, 9 and 10",
-      "duration_seconds": 300,
+      "title": "Numbers 7, 8 and 9",
+      "duration_seconds": 235,
       "new_targets": [
         "seven",
         "eight",
-        "nine",
-        "ten"
+        "nine"
       ],
       "phases": [
         {
@@ -354,34 +353,10 @@
           "support_tr": "Dinle. nine. Hangi resimde nine tane var?",
           "choices": [
             "nine",
-            "ten"
+            "seven"
           ],
           "correct": "nine",
           "feedback": "Yes, nine. Let's count again.",
-          "interaction": "Offer two uncluttered picture choices with clearly countable objects. No time limit; learner may replay the prompt."
-        },
-        {
-          "id": "ten-model",
-          "type": "model",
-          "duration_seconds": 40,
-          "target": "ten",
-          "teacher_en": "Ten. Let's count: ten.",
-          "support_tr": "ten sayısı.",
-          "interaction": "Show exactly ten large, clearly separated objects. Count each object once with synchronized highlighting; play the spoken number model twice."
-        },
-        {
-          "id": "ten-check",
-          "type": "guided_choice",
-          "duration_seconds": 25,
-          "target": "ten",
-          "teacher_en": "Listen. ten. Which picture shows ten?",
-          "support_tr": "Dinle. ten. Hangi resimde ten tane var?",
-          "choices": [
-            "ten",
-            "seven"
-          ],
-          "correct": "ten",
-          "feedback": "Yes, ten. Let's count again.",
           "interaction": "Offer two uncluttered picture choices with clearly countable objects. No time limit; learner may replay the prompt."
         },
         {
@@ -396,9 +371,11 @@
     },
     {
       "id": "numbers-04",
-      "title": "Numbers 1–10 Review",
-      "duration_seconds": 270,
-      "new_targets": [],
+      "title": "Number 10 and Numbers 1–10 Review",
+      "duration_seconds": 255,
+      "new_targets": [
+        "ten"
+      ],
       "review_targets": [
         "one",
         "two",
@@ -416,14 +393,38 @@
           "id": "welcome",
           "type": "welcome",
           "duration_seconds": 15,
-          "teacher_en": "Let's count from one to ten.",
-          "support_tr": "Birden ona kadar sayalım.",
-          "interaction": "Show a clear counting path with ten distinct objects; no response required."
+          "teacher_en": "Let's learn ten and count together.",
+          "support_tr": "On sayısını öğrenip birlikte sayalım.",
+          "interaction": "Show ten distinct objects; no response required."
+        },
+        {
+          "id": "ten-model",
+          "type": "model",
+          "duration_seconds": 35,
+          "target": "ten",
+          "teacher_en": "Ten. Let's count: ten.",
+          "support_tr": "ten sayısı.",
+          "interaction": "Show exactly ten large, clearly separated objects. Count each object once with synchronized highlighting; play the spoken number model twice."
+        },
+        {
+          "id": "ten-check",
+          "type": "guided_choice",
+          "duration_seconds": 30,
+          "target": "ten",
+          "teacher_en": "Listen. ten. Which picture shows ten?",
+          "support_tr": "Dinle. ten. Hangi resimde ten tane var?",
+          "choices": [
+            "ten",
+            "nine"
+          ],
+          "correct": "ten",
+          "feedback": "Yes, ten. Let's count again.",
+          "interaction": "Offer two uncluttered picture choices with clearly countable objects. No time limit; learner may replay the prompt."
         },
         {
           "id": "review-small",
           "type": "review",
-          "duration_seconds": 75,
+          "duration_seconds": 50,
           "targets": [
             "one",
             "two",
@@ -436,7 +437,7 @@
         {
           "id": "review-middle",
           "type": "review",
-          "duration_seconds": 75,
+          "duration_seconds": 50,
           "targets": [
             "four",
             "five",
@@ -449,7 +450,7 @@
         {
           "id": "review-large",
           "type": "review",
-          "duration_seconds": 75,
+          "duration_seconds": 50,
           "targets": [
             "seven",
             "eight",
@@ -463,7 +464,7 @@
         {
           "id": "goodbye",
           "type": "close",
-          "duration_seconds": 30,
+          "duration_seconds": 25,
           "teacher_en": "You counted carefully. Well done!",
           "support_tr": "Dikkatle saydın. Aferin!",
           "interaction": "Warm close; no grade, rank or performance claim."
