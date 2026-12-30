@@ -272,7 +272,7 @@
     {
       "id": "numbers-03",
       "title": "Numbers 7, 8 and 9",
-      "duration_seconds": 235,
+      "duration_seconds": 240,
       "new_targets": [
         "seven",
         "eight",
@@ -362,7 +362,7 @@
         {
           "id": "goodbye",
           "type": "close",
-          "duration_seconds": 25,
+          "duration_seconds": 30,
           "teacher_en": "Wonderful counting!",
           "support_tr": "Harika saydın!",
           "interaction": "End calmly; no score or speed judgement."
