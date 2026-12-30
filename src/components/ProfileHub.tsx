@@ -285,7 +285,7 @@ export function ProfileHub({
       </div>
 
       {/* Sub-Navigation Tabs */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+      <div className="profile-subnav pb-1">
         {navItems.map((item) => {
           const Icon = item.icon;
           const active = activeSub === item.id;
@@ -1220,7 +1220,17 @@ export function ProfileHub({
               <strong className="text-[#0D2B6B]">
                 {isTr ? 'Veri Depolama Durumu: ' : 'Storage Mode: '}
               </strong>
-              {isTr ? getStorageModeLabel().descriptionTr : getStorageModeLabel().descriptionEn}
+              {authEmail
+                ? (isTr
+                    ? 'Bulut hesabına giriş yapıldı. Öğrenme ilerlemesi ve profil verileri hesabınızla eşitlenir.'
+                    : 'Signed in to your cloud account. Learning progress and profile data sync with your account.')
+                : (isTr
+                    ? (getStorageModeLabel().configured
+                        ? 'Bulut altyapısı hazır; oturum açılmadı. Veriler şu anda bu cihazda saklanıyor. Bulut eşitlemesi için giriş yapın.'
+                        : 'Bulut altyapısı yapılandırılmamış. Veriler bu cihazda saklanıyor.')
+                    : (getStorageModeLabel().configured
+                        ? 'Cloud services are configured, but no account is signed in. Data is currently stored on this device. Sign in to sync.'
+                        : 'Cloud services are not configured. Data is stored on this device.'))}
             </div>
             {authEmail && (
               <div className="text-[#0D2B6B]">
