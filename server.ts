@@ -2576,6 +2576,55 @@ app.post('/api/learning/vocab-review', requireAuth, async (req: AuthenticatedReq
     return;
   }
 
+  if (isPreA1Editorial) {
+    const { data: appliedReview, error: applyError } = await adminClient.rpc('apply_pre_a1_vocab_review', {
+      p_user_id: auth.userId,
+      p_vocab_slug: vocabSlug,
+      p_idempotency_key: idempotencyKey,
+      p_rating: rating,
+      p_response_ms: responseMs,
+    });
+
+    if (applyError || !appliedReview?.length) {
+      console.error('[learning/vocab-review] atomic Pre-A1 review failed', {
+        userId: auth.userId,
+        vocabSlug,
+        code: applyError?.code,
+        message: applyError?.message,
+      });
+      sendError(res, 500, 'REVIEW_SAVE_FAILED', 'Unable to persist vocabulary review.', 'Kelime tekrar kaydı kaydedilemedi.');
+      return;
+    }
+
+    const duplicate = Boolean(appliedReview[0].duplicate);
+    const award = duplicate ? { xpAwarded: 0 } : await awardXpServerSide(adminClient, {
+      userId: auth.userId,
+      sourceType: 'vocab_review',
+      sourceId: `${vocabSlug}:${getUtcDateStr()}`,
+      xpAmount: 5,
+      idempotencyKey,
+      metadata: { vocabSlug, rating },
+    });
+    if (!duplicate) {
+      await touchDailyStreakServerSide(adminClient, auth.userId);
+      await incrementDailyMissionsServerSide(adminClient, auth.userId, {
+        vocab: 1,
+        xp: award.xpAwarded,
+      });
+      await logLearningActivity(adminClient, {
+        userId: auth.userId,
+        eventType: 'vocab_reviewed',
+        entitySlug: vocabSlug,
+        xpAwarded: award.xpAwarded,
+        idempotencyKey: `act:${idempotencyKey}`,
+      });
+      await evaluateAndAwardAchievementsServerSide(adminClient, auth.userId);
+    }
+    const snapshot = await buildAuthoritativeLearningState(adminClient, auth.userId);
+    res.json({ ok: true, persisted: true, duplicate, xpAwarded: award.xpAwarded, state: snapshot });
+    return;
+  }
+
   const { data: prev } = isPreA1Editorial
     ? await adminClient
         .from('pre_a1_review_schedule')
