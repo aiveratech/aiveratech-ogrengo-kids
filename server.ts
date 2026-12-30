@@ -2590,6 +2590,14 @@ app.post('/api/learning/vocab-review', requireAuth, async (req: AuthenticatedReq
         .eq('vocabulary_id', vocabRow!.id)
         .maybeSingle();
 
+  // A queued request may be replayed when the client loses the first response.
+  // For Pre-A1 records, the last applied key prevents counting that same event twice.
+  if (isPreA1Editorial && prev?.last_idempotency_key === idempotencyKey) {
+    const snapshot = await buildAuthoritativeLearningState(adminClient, auth.userId);
+    res.json({ ok: true, persisted: true, duplicate: true, xpAwarded: 0, state: snapshot });
+    return;
+  }
+
   const ladder = [0, 1, 3, 7, 14, 30];
   const prevIdx = Math.max(0, ladder.indexOf(prev?.interval_days || 0));
   const nextInterval =
@@ -2620,6 +2628,7 @@ app.post('/api/learning/vocab-review', requireAuth, async (req: AuthenticatedReq
     retention_score: retention,
     last_reviewed_at: new Date().toISOString(),
     next_review_at: new Date(Date.now() + nextInterval * 86_400_000).toISOString(),
+    ...(isPreA1Editorial ? { last_idempotency_key: idempotencyKey } : {}),
   };
   const reviewSave = isPreA1Editorial
     ? await adminClient.from('pre_a1_review_schedule').upsert(
