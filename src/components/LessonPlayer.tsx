@@ -48,6 +48,18 @@ const PRE_A1_WORD_VISUALS: Record<string, { emoji: string; tr: string }> = {
   hat: { emoji: '🧢', tr: 'Şapka' }, dress: { emoji: '👗', tr: 'Elbise' }, socks: { emoji: '🧦', tr: 'Çorap' },
   ball: { emoji: '⚽', tr: 'Top' }, doll: { emoji: '🪆', tr: 'Oyuncak bebek' }, car: { emoji: '🚗', tr: 'Araba' },
   train: { emoji: '🚂', tr: 'Tren' }, teddy: { emoji: '🧸', tr: 'Oyuncak ayı' },
+  head: { emoji: '🙂', tr: 'Baş' }, eyes: { emoji: '👀', tr: 'Gözler' }, ears: { emoji: '👂', tr: 'Kulaklar' },
+  nose: { emoji: '👃', tr: 'Burun' }, mouth: { emoji: '👄', tr: 'Ağız' }, hands: { emoji: '👐', tr: 'Eller' },
+  arms: { emoji: '💪', tr: 'Kollar' }, legs: { emoji: '🦵', tr: 'Bacaklar' }, feet: { emoji: '🦶', tr: 'Ayaklar' },
+  grandmother: { emoji: '👵', tr: 'Büyükanne' }, grandfather: { emoji: '👴', tr: 'Büyükbaba' },
+  family: { emoji: '👨‍👩‍👧‍👦', tr: 'Aile' }, oval: { emoji: '🥚', tr: 'Oval' }, diamond: { emoji: '🔷', tr: 'Eşkenar dörtgen' },
+  hexagon: { emoji: '⬡', tr: 'Altıgen' }, trousers: { emoji: '👖', tr: 'Pantolon' }, coat: { emoji: '🧥', tr: 'Kaban' },
+  jacket: { emoji: '🧥', tr: 'Ceket' }, skirt: { emoji: '👗', tr: 'Etek' }, 'teddy bear': { emoji: '🧸', tr: 'Oyuncak ayı' },
+  blocks: { emoji: '🧱', tr: 'Bloklar' }, kite: { emoji: '🪁', tr: 'Uçurtma' }, puzzle: { emoji: '🧩', tr: 'Yapboz' },
+  robot: { emoji: '🤖', tr: 'Robot' }, turtle: { emoji: '🐢', tr: 'Kaplumbağa' }, giraffe: { emoji: '🦒', tr: 'Zürafa' },
+  run: { emoji: '🏃', tr: 'Koşmak' }, walk: { emoji: '🚶', tr: 'Yürümek' }, jump: { emoji: '🤸', tr: 'Zıplamak' },
+  sleep: { emoji: '😴', tr: 'Uyumak' }, eat: { emoji: '🍽️', tr: 'Yemek yemek' }, read: { emoji: '📖', tr: 'Okumak' },
+  sit: { emoji: '🪑', tr: 'Oturmak' }, stand: { emoji: '🧍', tr: 'Ayakta durmak' }, clap: { emoji: '👏', tr: 'Alkışlamak' },
 };
 
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
