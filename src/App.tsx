@@ -278,6 +278,7 @@ export default function App() {
       setExternalAuthToken(accessToken);
       supabaseLearnerRepository.setSession(accessToken, userId);
       setAuthEmail(email);
+      learningSync.setSessionUser(accessToken && userId ? userId : null);
       if (!accessToken || !userId) return;
 
       // Verify the user role from the authoritative backend/Supabase database (never trust client state).
@@ -411,6 +412,7 @@ export default function App() {
           callbackHandledRef.current = false;
           clearMemorySession();
           supabaseLearnerRepository.setSession(null, null);
+          learningSync.setSessionUser(null);
           setAuthEmail(null);
           setSyncStatusText('');
         }
