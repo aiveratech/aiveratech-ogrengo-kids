@@ -10,6 +10,7 @@ import type {
   UserProfile,
 } from './types';
 import { UI_COPY } from './data/i18n';
+import { findLessonById } from './data/curriculum';
 import { createDefaultState, localLearnerRepository, recordActivity } from './lib/storage';
 import { configureSessionIdentity, clearMemorySession, setExternalAuthToken, syncSessionSafety, trackProductEvent } from './lib/api';
 import { adminApi } from './lib/adminApi';
@@ -522,6 +523,27 @@ export default function App() {
     isCorrect: boolean;
     responseTimeMs: number;
   }) {
+    // A missed Pre-A1 target is immediately queued for another local SRS exposure.
+    // Keep this local until the corresponding editorial vocabulary is seeded in Supabase.
+    if (!payload.isCorrect) {
+      const found = findLessonById(payload.lessonId);
+      const target = found?.lesson.exercises.find((item) => item.id === payload.exerciseId)?.displayText;
+      if (found?.unit.id.startsWith('u_kids_') && target) {
+        const vocabId = `v_kids_${target.trim().toLocaleLowerCase('en-US').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')}`;
+        setState((prev) => ({
+          ...prev,
+          reviewSchedule: {
+            ...prev.reviewSchedule,
+            [vocabId]: scheduleNextReview(
+              prev.reviewSchedule[vocabId],
+              vocabId,
+              'again',
+              payload.responseTimeMs
+            ),
+          },
+        }));
+      }
+    }
     if (authEmailRef.current && isSupabaseClientConfigured()) {
       learningSync.enqueueAnswer(payload);
     }
