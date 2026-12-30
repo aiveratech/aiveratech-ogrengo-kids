@@ -127,8 +127,8 @@ export function LearningMap({ state, onStartLesson }: LearningMapProps) {
           </h3>
           <p className="text-sm text-[#52678E] leading-relaxed">
             {isTr
-              ? 'ÖGRENGO ürün standardı gereği tamamlanmamış B1–C2 içerikleri hazır gibi gösterilmez. Veritabanı ve ünite şeması hazırdır; ilk yayın odağı Pre-A1, A1 ve A2 İngilizcedir.'
-              : 'In line with ÖGRENGO quality standards, unfinished B1–C2 modules are not presented as completed lessons. The database and unit schema are ready while launch content focuses on Pre-A1, A1, and A2 English.'}
+              ? 'ÖğrenGo ürün standardı gereği tamamlanmamış B1–C2 içerikleri hazır gibi gösterilmez. Veritabanı ve ünite şeması hazırdır; ilk yayın odağı Pre-A1, A1 ve A2 İngilizcedir.'
+              : 'In line with ÖğrenGo quality standards, unfinished B1–C2 modules are not presented as completed lessons. The database and unit schema are ready while launch content focuses on Pre-A1, A1, and A2 English.'}
           </p>
           <button
             onClick={() => {
