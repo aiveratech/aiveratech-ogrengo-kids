@@ -1493,6 +1493,75 @@ app.post(
   }
 );
 
+// 5.1 Cross-platform speech-to-text for Android WebView and browsers.
+app.post(
+  '/api/ai/transcribe-speech',
+  requireAuth,
+  enforceChildSafety,
+  enforceUserAiQuota('text'),
+  async (req: AuthenticatedRequest, res: Response) => {
+    if (!getApiKeyOrFail(res)) return;
+
+    const rawBase64 = typeof req.body?.audioBase64 === 'string' ? req.body.audioBase64.trim() : '';
+    const cleanBase64 = rawBase64.replace(/^data:[^;]+;base64,/, '');
+    const rawMime = sanitizeText(req.body?.mimeType, 60).toLowerCase().split(';')[0];
+    const allowedMimes = ['audio/webm', 'audio/mp4', 'audio/ogg', 'audio/wav', 'audio/mpeg'];
+    const mimeType = allowedMimes.includes(rawMime) ? rawMime : 'audio/webm';
+
+    if (!cleanBase64 || cleanBase64.length < 200 || cleanBase64.length > 2_800_000) {
+      sendError(
+        res,
+        400,
+        'INVALID_AUDIO_INPUT',
+        'A valid audio recording under 2MB is required.',
+        '2 MB altı geçerli bir ses kaydı gereklidir.'
+      );
+      return;
+    }
+
+    try {
+      const interaction = await ai.interactions.create({
+        model: TEXT_MODEL,
+        input: [
+          {
+            type: 'text',
+            text: 'Transcribe the spoken audio accurately in the language spoken. Return only the words actually heard, without translation, explanation, labels, or invented content. If no intelligible speech is present, return an empty transcript.',
+          },
+          { type: 'audio', mime_type: mimeType, data: cleanBase64 },
+        ],
+        response_format: {
+          type: 'text',
+          mime_type: 'application/json',
+          schema: {
+            type: 'object',
+            properties: { transcript: { type: 'string' } },
+            required: ['transcript'],
+          },
+        },
+        store: false,
+      });
+
+      const rawOut = extractInteractionText(interaction);
+      if (!rawOut) {
+        sendError(res, 502, 'EMPTY_TRANSCRIPTION_RESPONSE', 'Speech transcription returned no result.', 'Ses tanıma yanıt vermedi.');
+        return;
+      }
+
+      const parsed = JSON.parse(rawOut) as { transcript?: unknown };
+      const transcript = typeof parsed.transcript === 'string' ? sanitizeText(parsed.transcript, 1200) : '';
+      if (!transcript) {
+        sendError(res, 422, 'NO_SPEECH_DETECTED', 'No clear speech was detected. Please try again.', 'Anlaşılır bir konuşma algılanamadı. Lütfen tekrar deneyin.');
+        return;
+      }
+      res.json({ transcript });
+    } catch (err) {
+      console.error('[/api/ai/transcribe-speech] error:', err instanceof Error ? err.message : 'unknown');
+      const mapped = mapGeminiError(err);
+      sendError(res, mapped.status, mapped.code, mapped.en, mapped.tr);
+    }
+  }
+);
+
 // 5. Real Multimodal Acoustic Pronunciation Assessment (Gemini Audio + DB persistence)
 app.post(
   '/api/ai/evaluate-pronunciation-audio',
