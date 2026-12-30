@@ -246,7 +246,7 @@ async function verifySupabaseJwt(token: string): Promise<AuthContext | null> {
           { headers: lookupHeaders, signal: controller.signal }
         ),
         fetch(
-          `${SUPABASE_URL}/rest/v1/parental_controls?user_id=eq.${encodeURIComponent(userData.id)}&select=consent_verified`,
+          `${SUPABASE_URL}/rest/v1/parental_controls?user_id=eq.${encodeURIComponent(userData.id)}&select=consent_verified,parent_consent_declaration_at,parent_consent_declaration_version`,
           { headers: lookupHeaders, signal: controller.signal }
         ),
         fetch(
@@ -264,8 +264,9 @@ async function verifySupabaseJwt(token: string): Promise<AuthContext | null> {
         if (rows[0]?.age_group) ageGroup = sanitizeAgeGroup(rows[0].age_group);
       }
       if (parentalRes.ok) {
-        const rows = (await parentalRes.json()) as Array<{ consent_verified?: boolean }>;
-        consentVerified = Boolean(rows[0]?.consent_verified);
+        const rows = (await parentalRes.json()) as Array<{ consent_verified?: boolean; parent_consent_declaration_at?: string | null; parent_consent_declaration_version?: string | null }>;
+        // A verified mailbox alone is not an explicit parental declaration.
+        consentVerified = Boolean(rows[0]?.consent_verified && rows[0]?.parent_consent_declaration_at && rows[0]?.parent_consent_declaration_version);
       }
       if (subRes.ok) {
         const rows = (await subRes.json()) as Array<{ tier?: string; status?: string }>;
@@ -4305,7 +4306,8 @@ app.post(
 // =========================================================================
 
 // In-memory parental consent fallback (when 006 columns are not yet applied in Supabase or local preview)
-const consentCodeCache = new Map<string, { email: string; codeHash: string; expiresAt: number }>();
+const PARENT_CONSENT_DECLARATION_VERSION = '2026-12-30-v1';
+const consentCodeCache = new Map<string, { email: string; codeHash: string; expiresAt: number; declarationAt: string; declarationVersion: string }>();
 
 // Resend is called server-side only. Never log or return the verification code or API key.
 function parentalConsentEmailConfigured(): boolean {
@@ -4384,6 +4386,10 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
   }
 
   const parentEmail = sanitizeText(req.body?.parentEmail, 254).toLowerCase();
+  if (req.body?.declarationAccepted !== true) {
+    sendError(res, 400, 'PARENT_DECLARATION_REQUIRED', 'An explicit parent or legal guardian declaration is required.', 'Devam etmek için ebeveyn veya yasal vasi olduğunuzu ve veli beyanını kabul ettiğinizi onaylamalısınız.');
+    return;
+  }
   if (!isValidEmail(parentEmail)) {
     sendError(res, 400, 'INVALID_PARENT_EMAIL', 'Please enter a valid parent email address.', 'Lütfen geçerli bir ebeveyn e-posta adresi girin.');
     return;
@@ -4393,6 +4399,7 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
   const codeHash = crypto.createHash('sha256').update(`${SESSION_SECRET}:${auth.userId}:${code}`).digest('hex');
   const expiresAtMs = Date.now() + 15 * 60_000;
   const expiresAtIso = new Date(expiresAtMs).toISOString();
+  const declarationAt = new Date().toISOString();
 
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const up006 = await supabaseAdmin.from('parental_controls').upsert(
@@ -4402,21 +4409,23 @@ app.post('/api/auth/parental-consent/request', requireAuth, async (req: Authenti
         consent_verified: false,
         consent_token_hash: codeHash,
         consent_code_expires_at: expiresAtIso,
-        consent_requested_at: new Date().toISOString(),
+        consent_requested_at: declarationAt,
+        parent_consent_declaration_at: declarationAt,
+        parent_consent_declaration_version: PARENT_CONSENT_DECLARATION_VERSION,
       },
       { onConflict: 'user_id' }
     );
     if (up006.error) {
       if (up006.error.code === 'PGRST204' && !IS_PROD) {
         const fallback = await supabaseAdmin.from('parental_controls').upsert(
-          { user_id: auth.userId, parent_email: parentEmail, consent_verified: false },
+          { user_id: auth.userId, parent_email: parentEmail, consent_verified: false, parent_consent_declaration_at: declarationAt, parent_consent_declaration_version: PARENT_CONSENT_DECLARATION_VERSION },
           { onConflict: 'user_id' }
         );
         if (fallback.error) {
           sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
           return;
         }
-        consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs });
+        consentCodeCache.set(auth.userId, { email: parentEmail, codeHash, expiresAt: expiresAtMs, declarationAt, declarationVersion: PARENT_CONSENT_DECLARATION_VERSION });
       } else {
         sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not save parental consent request.', 'Veli onay isteği kaydedilemedi.');
         return;
@@ -4506,14 +4515,14 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
   if (supabaseAdmin && auth.authMode === 'supabase') {
     const { data: row, error } = await supabaseAdmin
       .from('parental_controls')
-      .select('consent_token_hash, consent_code_expires_at')
+      .select('consent_token_hash, consent_code_expires_at, parent_consent_declaration_at, parent_consent_declaration_version')
       .eq('user_id', auth.userId)
       .maybeSingle();
     if (error && IS_PROD) {
       sendError(res, 503, 'PARENTAL_CONSENT_STORAGE_FAILED', 'Could not read parental consent request.', 'Veli onay kaydı okunamadı.');
       return;
     }
-    if (row?.consent_token_hash) {
+    if (row?.consent_token_hash && row.parent_consent_declaration_at && row.parent_consent_declaration_version) {
       expectedHash = row.consent_token_hash as string;
       expiresAtMs = row.consent_code_expires_at ? Date.parse(row.consent_code_expires_at as string) : 0;
     }
@@ -4548,6 +4557,7 @@ app.post('/api/auth/parental-consent/verify', requireAuth, async (req: Authentic
       .update({
         consent_verified: true,
         consent_verified_at: verifiedAt,
+        parent_consent_declaration_at: (await supabaseAdmin.from('parental_controls').select('parent_consent_declaration_at').eq('user_id', auth.userId).maybeSingle()).data?.parent_consent_declaration_at || verifiedAt,
         consent_token_hash: null,
         consent_code_expires_at: null,
       })
