@@ -13,7 +13,8 @@
     "android:sync": "bun run build && bunx cap sync android",
     "android:add": "bunx cap add android",
     "android:open": "bunx cap open android",
-    "curriculum:validate": "node scripts/validate-curriculum.mjs"
+    "curriculum:validate": "node scripts/validate-curriculum.mjs",
+    "test": "tsx --test tests/**/*.test.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
@@ -38,7 +39,7 @@
     "esbuild": "^0.25.0",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.21.0",
-    "typescript": "^7.0.2",
+    "typescript": "7.1.2",
     "vite-plugin-pwa": "^2.0.0",
     "@capacitor/cli": "9.2.1"
   }
