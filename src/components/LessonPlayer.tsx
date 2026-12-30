@@ -63,7 +63,7 @@ const PRE_A1_WORD_VISUALS: Record<string, { emoji: string; tr: string }> = {
 };
 
 function normalizePreA1Word(value: string): string {
-  return value.trim().toLocaleLowerCase('en-US').replace(/\\s+/g, ' ');
+  return value.trim().toLocaleLowerCase('en-US').replace(/\s+/g, ' ');
 }
 
 import { ApiClientError, evaluateWritingWithAi, type WritingEvaluationResponse } from '../lib/api';
