@@ -14,6 +14,7 @@ import { TEACHERS } from '../data/assets';
 import { UI_COPY } from '../data/i18n';
 import { CURRICULUM_UNITS, getAllLessons } from '../data/curriculum';
 import { DAILY_MISSIONS } from '../data/gamification';
+import { VOCABULARY_BANK } from '../data/curriculum';
 import { isCardDue } from '../lib/srs';
 import { getTodayKey } from '../lib/storage';
 import { ResilientImage, ProgressRing } from './Brand';
@@ -50,7 +51,10 @@ export function HomeDashboard({
     (l) => state.lessonProgress[l.id]?.status === 'completed'
   ).length;
 
-  const dueWordsCount = Object.values(state.reviewSchedule).filter((c) => isCardDue(c)).length;
+  const dueWordsCount = VOCABULARY_BANK.filter((word) => {
+    const card = state.reviewSchedule[word.id];
+    return Boolean(card) && isCardDue(card);
+  }).length;
 
   const todayKey = getTodayKey();
   const todayStats = state.dailyHistory.find((d) => d.date === todayKey) || {
@@ -102,7 +106,7 @@ export function HomeDashboard({
         {/* Left Dominant Column */}
         <div className="lg:col-span-7 flex flex-col gap-5">
           {/* Continue Learning Hero Card (Electric Blue + Animated Ogo + Orange Play Button) */}
-          <div className="rounded-3xl bg-gradient-to-br from-[#287CF5] to-[#1D68D8] text-white p-6 shadow-md relative overflow-hidden transition-transform duration-200 hover:-translate-y-0.5">
+          <div className="rounded-3xl bg-gradient-to-br from-[#287CF5] to-[#1D68D8] text-white p-4 sm:p-6 shadow-md relative overflow-hidden transition-transform duration-200 hover:-translate-y-0.5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 relative z-10">
               <div className="flex items-center gap-4 min-w-0">
                 <div className="flex shrink-0">
