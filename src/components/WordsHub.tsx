@@ -70,8 +70,8 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
         <div className="flex items-center gap-3.5">
           <OgoCharacter
             variant="scientist"
@@ -83,10 +83,10 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
             className="shrink-0"
           />
           <div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#0D2B6B]">
+            <h1 className="font-display text-xl sm:text-3xl font-bold text-[#0D2B6B] leading-tight">
               {isTr ? 'Akıllı Hafıza & Kelimeler' : 'Smart Memory & Words'}
             </h1>
-            <p className="text-sm text-[#52678E] mt-1">
+            <p className="text-xs sm:text-sm text-[#52678E] mt-1 leading-relaxed">
               {isTr
                 ? 'Aralıklı tekrar aralıkları: hemen · 1g · 3g · 7g · 14g · 30g'
                 : 'Adaptive spaced repetition: immediate · 1d · 3d · 7d · 14d · 30d'}
@@ -101,7 +101,7 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
             shownAtRef.current = Date.now();
             setReviewOpen(true);
           }}
-          className="min-h-[48px] px-6 rounded-2xl bg-[#FFAB45] hover:bg-[#F59724] text-[#0D2B6B] font-display font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap self-start sm:self-auto"
+          className="min-h-[44px] px-5 rounded-2xl bg-[#FFAB45 hover:bg-[#F59724] text-[#0D2B6B] font-display font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap self-start sm:self-auto"
         >
           <RotateCcw className="w-4 h-4" />
           {isTr ? `Tekrar Başlat (${dueCards.length})` : `Start Review (${dueCards.length})`}
@@ -109,35 +109,35 @@ export function WordsHub({ state, onReviewCard }: WordsHubProps) {
       </div>
 
       {/* Metrics Row */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="bg-white rounded-3xl border border-[#DCE6F5] p-5 flex items-center justify-between">
+      <div className="grid grid-cols-3 gap-2 sm:gap-4">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-[#DCE6F5] p-3 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 min-w-0">
           <div>
             <p className="text-xs font-medium text-[#52678E]">{isTr ? 'Bugün Bekleyen' : 'Due for Review'}</p>
-            <p className="font-display text-3xl font-bold text-[#0D2B6B] tabular-nums mt-1">{dueCards.length}</p>
+            <p className="font-display text-2xl sm:text-3xl font-bold text-[#0D2B6B] tabular-nums mt-1">{dueCards.length}</p>
           </div>
-          <div className="w-12 h-12 rounded-2xl bg-[#FFAB45]/15 flex items-center justify-center text-[#E08A1E]">
+          <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFAB45]/15 flex items-center justify-center text-[#E08A1E]">
             <RotateCcw className="w-6 h-6" />
           </div>
         </div>
 
-        <div className="bg-white rounded-3xl border border-[#DCE6F5] p-5 flex items-center justify-between">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-[#DCE6F5] p-3 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 min-w-0">
           <div>
             <p className="text-xs font-medium text-[#52678E]">{isTr ? 'Öğrenildi (7g+)' : 'Mastered (7d+)'}</p>
             <p className="font-display text-3xl font-bold text-[#0D2B6B] tabular-nums mt-1">
               {masteredCount} <span className="text-sm font-medium text-[#52678E]">/ {allCards.length}</span>
             </p>
           </div>
-          <div className="w-12 h-12 rounded-2xl bg-[#E6F9F9] flex items-center justify-center text-[#19C6C5]">
+          <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#E6F9F9] flex items-center justify-center text-[#19C6C5]">
             <CheckCircle2 className="w-6 h-6" />
           </div>
         </div>
 
-        <div className="bg-white rounded-3xl border border-[#DCE6F5] p-5 flex items-center justify-between">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-[#DCE6F5] p-3 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 min-w-0">
           <div>
             <p className="text-xs font-medium text-[#52678E]">{isTr ? 'Kalıcılık Skoru' : 'Retention Score'}</p>
-            <p className="font-display text-3xl font-bold text-[#287CF5] tabular-nums mt-1">{avgRetention}%</p>
+            <p className="font-display text-2xl sm:text-3xl font-bold text-[#287CF5] tabular-nums mt-1">{avgRetention}%</p>
           </div>
-          <ProgressRing value={avgRetention} max={100} size={52} stroke={5} color="#287CF5" label={`${avgRetention}%`} />
+          <div className="hidden sm:block"><ProgressRing value={avgRetention} max={100} size={52} stroke={5} color="#287CF5" label={`${avgRetention}%`} /></div>
         </div>
       </div>
 
