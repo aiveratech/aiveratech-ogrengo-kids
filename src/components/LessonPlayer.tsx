@@ -61,6 +61,7 @@ import {
   type SpeechRecognitionHandle,
 } from '../lib/speech';
 import { OgoCharacter, type OgoState } from './OgoCharacter';
+import { WordIllustration } from './WordIllustration';
 
 interface LessonPlayerProps {
   lessonId: string;
@@ -618,9 +619,7 @@ export function LessonPlayer({
         {exercise.displayText && !(lesson.id.includes('colors-')) && (
           PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()] ? (
             <div className="mx-auto w-full max-w-xs rounded-3xl bg-gradient-to-br from-[#F4F8FD] to-[#EAF2FD] border border-[#DCE6F5] px-5 py-5 text-center space-y-2">
-              <div aria-hidden="true" className="text-6xl leading-none py-2">
-                {PRE_A1_WORD_VISUALS[exercise.displayText.trim().toLowerCase()].emoji}
-              </div>
+              <WordIllustration word={exercise.displayText.trim().toLowerCase()} size="large" />
               <p className="font-display text-xl font-extrabold tracking-wide text-[#0D2B6B]">
                 {exercise.displayText.toUpperCase()}
               </p>
@@ -683,9 +682,7 @@ export function LessonPlayer({
                     </span>
                   ) : PRE_A1_WORD_VISUALS[opt.toLowerCase()] ? (
                     <span className="flex items-center gap-3 py-1">
-                      <span aria-hidden="true" className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#F4F8FD] border border-[#DCE6F5] flex items-center justify-center text-4xl shrink-0">
-                        {PRE_A1_WORD_VISUALS[opt.toLowerCase()].emoji}
-                      </span>
+                      <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#F4F8FD] border border-[#DCE6F5] flex items-center justify-center shrink-0 overflow-hidden"><WordIllustration word={opt.toLowerCase()} size="small" /></span>
                       <span className="flex flex-col gap-0.5">
                         <span className="text-sm sm:text-base font-display font-bold tracking-wide text-[#0D2B6B]">{opt.toUpperCase()}</span>
                         <span className="text-xs font-medium text-[#7183A2]">{PRE_A1_WORD_VISUALS[opt.toLowerCase()].tr}</span>
