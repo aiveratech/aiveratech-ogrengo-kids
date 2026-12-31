@@ -1032,6 +1032,7 @@ export default function App() {
       </main>
 
       {/* Mobile Fixed 5-Tab Bottom Navigation (64px) — matches exact reference bar */}
+      {!activeLessonId && (
       <nav
         className="lg:hidden fixed bottom-0 left-0 right-0 z-40 mobile-bottom-nav bg-white/95 backdrop-blur-md border-t border-[#DCE6F5] grid grid-cols-5 items-center"
         aria-label="Bottom navigation"
@@ -1059,6 +1060,7 @@ export default function App() {
           );
         })}
       </nav>
+      )}
       <PWAOfflineAndUpdateBanner lang={state.profile.uiLang} />
     </div>
   );
