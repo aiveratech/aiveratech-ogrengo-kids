@@ -1,0 +1,122 @@
+{
+  "collection": "ÖğrenGo Kids — Pre-A1 Animal Character Illustrations",
+  "version": "1.0.0",
+  "status": "artwork-prepared-awaiting-repository-integration",
+  "format": "PNG",
+  "color_mode": "RGBA",
+  "dimensions": {
+    "width": 512,
+    "height": 512
+  },
+  "background": "transparent",
+  "usage": {
+    "primary": "Use the exact same source image for the large learning prompt and small answer option.",
+    "fit": "object-fit: contain",
+    "noEmojiFallback": true,
+    "accessibility": "Provide the English animal name as alt text."
+  },
+  "items": [
+    {
+      "id": "monkey",
+      "label_tr": "maymun",
+      "file": "monkey.png",
+      "alt_en": "monkey"
+    },
+    {
+      "id": "lion",
+      "label_tr": "aslan",
+      "file": "lion.png",
+      "alt_en": "lion"
+    },
+    {
+      "id": "tiger",
+      "label_tr": "kaplan",
+      "file": "tiger.png",
+      "alt_en": "tiger"
+    },
+    {
+      "id": "cat",
+      "label_tr": "kedi",
+      "file": "cat.png",
+      "alt_en": "cat"
+    },
+    {
+      "id": "dog",
+      "label_tr": "köpek",
+      "file": "dog.png",
+      "alt_en": "dog"
+    },
+    {
+      "id": "wolf",
+      "label_tr": "kurt",
+      "file": "wolf.png",
+      "alt_en": "wolf"
+    },
+    {
+      "id": "bear",
+      "label_tr": "ayı",
+      "file": "bear.png",
+      "alt_en": "bear"
+    },
+    {
+      "id": "polar-bear",
+      "label_tr": "kutup ayısı",
+      "file": "polar-bear.png",
+      "alt_en": "polar bear"
+    },
+    {
+      "id": "koala",
+      "label_tr": "koala",
+      "file": "koala.png",
+      "alt_en": "koala"
+    },
+    {
+      "id": "panda",
+      "label_tr": "panda",
+      "file": "panda.png",
+      "alt_en": "panda"
+    },
+    {
+      "id": "hamster",
+      "label_tr": "hamster",
+      "file": "hamster.png",
+      "alt_en": "hamster"
+    },
+    {
+      "id": "mouse",
+      "label_tr": "fare",
+      "file": "mouse.png",
+      "alt_en": "mouse"
+    },
+    {
+      "id": "rabbit",
+      "label_tr": "tavşan",
+      "file": "rabbit.png",
+      "alt_en": "rabbit"
+    },
+    {
+      "id": "fox",
+      "label_tr": "tilki",
+      "file": "fox.png",
+      "alt_en": "fox"
+    },
+    {
+      "id": "cow",
+      "label_tr": "inek",
+      "file": "cow.png",
+      "alt_en": "cow"
+    },
+    {
+      "id": "pig",
+      "label_tr": "domuz",
+      "file": "pig.png",
+      "alt_en": "pig"
+    },
+    {
+      "id": "bird",
+      "label_tr": "kuş",
+      "file": "bird.png",
+      "alt_en": "bird"
+    }
+  ]
+}
