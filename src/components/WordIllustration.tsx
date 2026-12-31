@@ -23,7 +23,34 @@ const palette: Record<string, { bg: string; main: string; accent: string }> = {
   pig: { bg: '#FCE7F3', main: '#F9A8D4', accent: '#9D174D' },
   ball: { bg: '#EDE9FE', main: '#8B5CF6', accent: '#4C1D95' },
 };
+const premiumAnimalSprites: Record<string, { col: number; row: number }> = {
+  cat: { col: 0, row: 0 }, dog: { col: 1, row: 0 }, bird: { col: 2, row: 0 }, fish: { col: 3, row: 0 },
+  rabbit: { col: 0, row: 1 }, turtle: { col: 1, row: 1 }, lion: { col: 2, row: 1 }, elephant: { col: 3, row: 1 },
+  giraffe: { col: 0, row: 2 }, monkey: { col: 1, row: 2 }, tiger: { col: 2, row: 2 }, wolf: { col: 3, row: 2 },
+  bear: { col: 0, row: 3 }, panda: { col: 1, row: 3 }, fox: { col: 2, row: 3 }, cow: { col: 3, row: 3 },
+};
+
 export function WordIllustration({ word, size = 'large' }: Props) {
+  const sprite = premiumAnimalSprites[word.toLowerCase().trim()];
+  if (sprite) {
+    const dimension = size === 'large' ? 112 : 54;
+    return (
+      <span
+        role="img"
+        aria-label={word}
+        className="block shrink-0 overflow-hidden rounded-2xl"
+        style={{
+          width: dimension,
+          height: dimension,
+          backgroundImage: "url('/assets/animals/animal-atlas.webp')",
+          backgroundRepeat: 'no-repeat',
+          backgroundSize: '400% 400%',
+          backgroundPosition: `${sprite.col * 100 / 3}% ${sprite.row * 100 / 3}%`,
+        }}
+      />
+    );
+  }
+
   const colors = palette[word] || { bg: '#EAF2FD', main: '#60A5FA', accent: '#1D4ED8' };
   const dimension = size === 'large' ? 112 : 54;
   const common = { stroke: colors.accent, strokeWidth: 3, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
